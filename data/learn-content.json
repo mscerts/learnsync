@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-11-26T19:08:58.742Z",
+  "lastChecked": "2026-11-30T20:19:38.359Z",
   "learningPaths": [
     {
       "uid": "learn-bizapps.accident-tracking-app",
@@ -5586,6 +5586,17 @@
         "/training/modules/explore-azure-automation-devops",
         "/training/modules/implement-desired-state-configuration-dsc",
         "/training/modules/implement-tools-track-usage-flow"
+      ]
+    },
+    {
+      "uid": "learn.wwl.az-401-operate-evolve-agentic-devops",
+      "title": "AZ-401: Operate and evolve agentic DevOps systems",
+      "path": "/training/paths/az-401-operate-evolve-agentic-devops",
+      "lastModified": "2026-11-26T23:11:00+00:00",
+      "modules": [
+        "/training/modules/design-observability-feedback-agentic-devops",
+        "/training/modules/optimize-azure-reliability-with-sre-agent",
+        "/training/modules/transition-traditional-ops-agent-automation"
       ]
     },
     {
@@ -14278,259 +14289,259 @@
   "studyGuides": [
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0100",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0200",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0302",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0501",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0502",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-1002",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-1003",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-1004",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-1008",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2001",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2003",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2006",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2007",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2014",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2015",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3001",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3008",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3019",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3020",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3021",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3022",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3030",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3031",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3032",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3034",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5002",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5003",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5004",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5007",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5009",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5010",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-6000",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-6006",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-6500",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-6501",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-7001",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-7002",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ab-100",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ai-500",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ai-900",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ai-901",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-220",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-305",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-400",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-401",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-600",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-720",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-800",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-801",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-802",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-210",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-220",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-240",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-335",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-700",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-102",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-220",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-500",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-720",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-740",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/pl-200",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/pl-400",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/pl-600",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/sc-100",
-      "checked": "2026-11-26"
+      "checked": "2026-11-30"
     }
   ],
   "unverifiedStudyGuides": [],

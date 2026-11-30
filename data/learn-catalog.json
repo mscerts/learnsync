@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastChecked": "2026-11-26T19:07:57.864Z",
+  "lastChecked": "2026-11-30T20:18:56.121Z",
   "sourceApi": "https://learn.microsoft.com/api/catalog/?type=modules,units,products,subjects",
   "categoryFilter": [
     "azure",
@@ -54,8 +54,8 @@
     "windows-server",
     "office-word"
   ],
-  "totalModules": 3432,
-  "totalApiModules": 3504,
+  "totalModules": 3434,
+  "totalApiModules": 3506,
   "unitUrlsRefreshedAt": "2026-11-09",
   "modules": [
     {
@@ -47137,8 +47137,8 @@
         "/training/modules/intro-azure-arc-enabled-vmware-vsphere/4-knowledge-check",
         "/training/modules/intro-azure-arc-enabled-vmware-vsphere/5-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "d9efc6776c81d0042a0623f2a7d91691178c4eed"
+      "lastModified": "2026-11-27T08:11:00+00:00",
+      "unitSig": "147da0517a93f369aacb6d90ebb7d792d64a0ab6"
     },
     {
       "uid": "learn.azure-databases.postgresql.basic-sql-aggregate-functions-grouping",
@@ -55647,6 +55647,43 @@
       ],
       "lastModified": "2026-11-25T23:12:00+00:00",
       "unitSig": "dfac38b7ee39832947969be223340c4a1ab44327"
+    },
+    {
+      "uid": "learn.devrel.azure-virtual-machine-platform-maintenance",
+      "title": "Prepare Azure virtual machine workloads for platform maintenance",
+      "url": "https://learn.microsoft.com/training/modules/azure-virtual-machine-platform-maintenance/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/azure-virtual-machine-platform-maintenance",
+      "categories": [
+        "Azure"
+      ],
+      "products": [
+        "Virtual Machines"
+      ],
+      "subjects": [
+        "Infrastructure"
+      ],
+      "units": [
+        "Introduction",
+        "Map workload placement to maintenance exposure",
+        "Distinguish maintenance from patching and failure",
+        "Read Azure Scheduled Events and identify which VMs are affected",
+        "Coordinate bounded preparation and approval",
+        "Verify rejoin and document unprotected cases",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/azure-virtual-machine-platform-maintenance/1-introduction",
+        "/training/modules/azure-virtual-machine-platform-maintenance/2-workload-maintenance-exposure",
+        "/training/modules/azure-virtual-machine-platform-maintenance/3-maintenance-interruption-types",
+        "/training/modules/azure-virtual-machine-platform-maintenance/4-scheduled-event-resources",
+        "/training/modules/azure-virtual-machine-platform-maintenance/5-workload-preparation-approval",
+        "/training/modules/azure-virtual-machine-platform-maintenance/6-workload-recovery-verification",
+        "/training/modules/azure-virtual-machine-platform-maintenance/7-knowledge-check",
+        "/training/modules/azure-virtual-machine-platform-maintenance/8-summary"
+      ],
+      "lastModified": "2026-11-27T08:11:00+00:00",
+      "unitSig": "a2004f669548c84018249a208b52fc0335cfb601"
     },
     {
       "uid": "learn.devrel.certificate-autoenrollment",
@@ -65352,7 +65389,7 @@
     },
     {
       "uid": "learn.introduction-github-app-modernization",
-      "title": "Introduction to GitHub Copilot app modernization",
+      "title": "Introduction to GitHub Copilot modernization",
       "url": "https://learn.microsoft.com/training/modules/intro-github-copilot-app-modernization/?WT.mc_id=studentamb_165290",
       "path": "/training/modules/intro-github-copilot-app-modernization",
       "categories": [
@@ -65363,14 +65400,14 @@
       ],
       "subjects": [],
       "units": [
-        "Introduction to code modernization",
-        "GitHub Copilot app modernization",
+        "Introduction",
+        "GitHub Copilot modernization",
         "How the modernization workflow works",
         "Refactoring legacy code with the modernization agent",
         "Modernizing architecture and frameworks",
         "App modernization case study",
         "Considerations for AI-assisted modernization",
-        "Knowledge check",
+        "Module assessment",
         "Summary"
       ],
       "unitUrls": [
@@ -65384,8 +65421,8 @@
         "/training/modules/intro-github-copilot-app-modernization/8-knowledge-check",
         "/training/modules/intro-github-copilot-app-modernization/9-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "d381b08c42581bb06914f58e822c38d0ef9b4e93"
+      "lastModified": "2026-11-28T08:30:00+00:00",
+      "unitSig": "4b826258261ba93a6a1b6243ec3f2347557bd8a5"
     },
     {
       "uid": "learn.introduction-large-language-models",
@@ -94224,6 +94261,48 @@
       "unitSig": "1cb14a9ebbd245af201143ef2b46ac2928679511"
     },
     {
+      "uid": "learn.wwl.design-observability-feedback-agentic-devops",
+      "title": "Design observability and feedback for agentic DevOps",
+      "url": "https://learn.microsoft.com/training/modules/design-observability-feedback-agentic-devops/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/design-observability-feedback-agentic-devops",
+      "categories": [
+        "Azure",
+        "GitHub"
+      ],
+      "products": [
+        "Azure",
+        "Azure DevOps",
+        "GitHub"
+      ],
+      "subjects": [
+        "DevOps"
+      ],
+      "units": [
+        "Introduction",
+        "Design OpenTelemetry correlation and telemetry access",
+        "Design dashboards and actionable alerts for agentic DevOps",
+        "Verify natural-language and AI-generated KQL analysis",
+        "Govern agent telemetry and Azure Copilot Observability Agent",
+        "Improve agentic workflows with evidence, knowledge, and evaluation",
+        "Exercise: Observe Web and Chat with Copilot",
+        "Knowledge check",
+        "Summary and incident-investigation handoff"
+      ],
+      "unitUrls": [
+        "/training/modules/design-observability-feedback-agentic-devops/1-introduction",
+        "/training/modules/design-observability-feedback-agentic-devops/2-design-correlated-instrumentation-access",
+        "/training/modules/design-observability-feedback-agentic-devops/3-design-dashboards-actionable-alerts-agentic-devops",
+        "/training/modules/design-observability-feedback-agentic-devops/4-verify-natural-language-kql-analysis",
+        "/training/modules/design-observability-feedback-agentic-devops/5-govern-agent-logs-observability-tools",
+        "/training/modules/design-observability-feedback-agentic-devops/6-improve-agentic-workflows-evidence-knowledge-evaluation",
+        "/training/modules/design-observability-feedback-agentic-devops/7-exercise",
+        "/training/modules/design-observability-feedback-agentic-devops/8-knowledge-check",
+        "/training/modules/design-observability-feedback-agentic-devops/9-summary"
+      ],
+      "lastModified": "2026-11-26T23:11:00+00:00",
+      "unitSig": "e0e3ed1059b49b24be75cc4b1b8e0160e58d8c75"
+    },
+    {
       "uid": "learn.wwl.design-optimize-indexing-strategy-azure-cosmos-db-nosql",
       "title": "Design and optimize an indexing strategy in Azure Cosmos DB",
       "url": "https://learn.microsoft.com/training/modules/design-optimize-indexing-strategy-azure-cosmos-db-nosql/?WT.mc_id=studentamb_165290",
@@ -122730,6 +122809,7 @@
         "Use cases from the field",
         "Trust, safety, and governance",
         "Exercise - Optimize Azure reliability using SRE Agent",
+        "Knowledge check",
         "Summary and next steps"
       ],
       "unitUrls": [
@@ -122741,10 +122821,11 @@
         "/training/modules/optimize-azure-reliability-with-sre-agent/6-use-cases",
         "/training/modules/optimize-azure-reliability-with-sre-agent/7-governance",
         "/training/modules/optimize-azure-reliability-with-sre-agent/8-exercise-sre-agent",
+        "/training/modules/optimize-azure-reliability-with-sre-agent/9-knowledge-check",
         "/training/modules/optimize-azure-reliability-with-sre-agent/9-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "d774c008c466b059bef679a7ee2c7069a0a1d6ef"
+      "lastModified": "2026-11-26T23:11:00+00:00",
+      "unitSig": "0177bcb450aeb2c8294357f6122a5d39a1c4907a"
     },
     {
       "uid": "learn.wwl.optimize-business-value-usage-based-ai",
@@ -131763,8 +131844,8 @@
         "/training/modules/transition-traditional-ops-agent-automation/6-knowledge-check",
         "/training/modules/transition-traditional-ops-agent-automation/8-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "da48cb297ac8a3a0b3943905d41f988d6f074044"
+      "lastModified": "2026-11-26T23:11:00+00:00",
+      "unitSig": "4077c2b5ca684f625cc353360cf1e4e1c80a4ccc"
     },
     {
       "uid": "learn.wwl.transition-your-business-azure",
