@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-11-23T21:38:47.686Z",
+  "lastChecked": "2026-11-30T22:54:06.576Z",
   "scope": "relevant",
   "tocs": [
     {
@@ -11430,9 +11430,9 @@
     },
     {
       "path": "/azure/application-gateway",
-      "since": "2026-11-23",
-      "sig": "2de0db0c8f62e236eb7ee2eeb2964a7fbc435f77",
-      "pages": 150,
+      "since": "2026-11-30",
+      "sig": "bdd20bea3efb7371d0446cdabf0f7920d2440f09",
+      "pages": 151,
       "groups": [
         {
           "title": [],
@@ -11497,7 +11497,8 @@
             "/azure/application-gateway/configuration-frontend-ip",
             "/azure/application-gateway/configuration-listeners",
             "/azure/application-gateway/configuration-request-routing-rules",
-            "/azure/application-gateway/configuration-http-settings"
+            "/azure/application-gateway/configuration-http-settings",
+            "/azure/application-gateway/global-configuration"
           ]
         },
         {
@@ -23861,9 +23862,9 @@
     },
     {
       "path": "/azure/azure-monitor/reference",
-      "since": "2026-11-16",
-      "sig": "20c315ffa2232c6ab0fa556a6f7d30c598050bf0",
-      "pages": 1825,
+      "since": "2026-11-30",
+      "sig": "a96a837b9c4838f40030735fd1bfece89e30e476",
+      "pages": 1826,
       "groups": [
         {
           "title": [],
@@ -24006,6 +24007,7 @@
             "/azure/azure-monitor/reference/supported-metrics/microsoft-machinelearningservices-workspaces-onlineendpoints-deployments-metrics",
             "/azure/azure-monitor/reference/supported-metrics/microsoft-managednetworkfabric-internetgateways-metrics",
             "/azure/azure-monitor/reference/supported-metrics/microsoft-managednetworkfabric-l3isolationdomains-metrics",
+            "/azure/azure-monitor/reference/supported-metrics/microsoft-managednetworkfabric-networkbootstrapdevices-metrics",
             "/azure/azure-monitor/reference/supported-metrics/microsoft-managednetworkfabric-networkdevices-metrics",
             "/azure/azure-monitor/reference/supported-metrics/microsoft-managednetworkfabric-networkfabriccontrollers-metrics",
             "/azure/azure-monitor/reference/supported-metrics/microsoft-managednetworkfabric-networkfabrics-metrics",
@@ -26967,9 +26969,9 @@
     },
     {
       "path": "/azure/azure-resource-manager/bicep",
-      "since": "2026-11-16",
-      "sig": "e860df228b923769ae8455d7fa498348f02ac134",
-      "pages": 332,
+      "since": "2026-11-30",
+      "sig": "c4a53c5a434c24b5089fb64702383e8bdc6eb92f",
+      "pages": 333,
       "groups": [
         {
           "title": [],
@@ -27389,6 +27391,7 @@
             "/azure/azure-resource-manager/bicep/deployment-stacks",
             "/azure/azure-resource-manager/bicep/deployment-stacks-what-if",
             "/azure/azure-resource-manager/bicep/deployment-stacks-what-if-noise-reduction",
+            "/azure/azure-resource-manager/bicep/deployment-stacks-child-resources",
             "/azure/azure-resource-manager/bicep/deployment-stacks-known-issues"
           ]
         },
@@ -28016,9 +28019,9 @@
     },
     {
       "path": "/azure/azure-resource-manager/management",
-      "since": "2026-11-09",
-      "sig": "7810aeaae1413adda33cf9f6bd8aa61d1d8c9cc8",
-      "pages": 125,
+      "since": "2026-11-30",
+      "sig": "64b1f2ca96ad75bfcd0a301280d3f38b7fd0ff04",
+      "pages": 126,
       "groups": [
         {
           "title": [],
@@ -28063,7 +28066,8 @@
             "/azure/azure-resource-manager/management/azure-services-resource-providers",
             "/azure/azure-resource-manager/management/control-plane-and-data-plane",
             "/azure/azure-resource-manager/management/extension-resource-types",
-            "/azure/azure-resource-manager/management/resources-without-resource-group-limit"
+            "/azure/azure-resource-manager/management/resources-without-resource-group-limit",
+            "/azure/reliability/reliability-resource-manager"
           ]
         },
         {
@@ -36299,9 +36303,9 @@
     },
     {
       "path": "/azure/batch",
-      "since": "2026-10-26",
-      "sig": "fe8d6932bb8afb56d13bbe801b1a9273cad5987d",
-      "pages": 142,
+      "since": "2026-11-30",
+      "sig": "21bfe45ff68682733e0ca1897e981fae6fab28aa",
+      "pages": 143,
       "groups": [
         {
           "title": [],
@@ -36553,6 +36557,7 @@
           "pages": [
             "/azure/batch/monitor-batch-pool-nodes",
             "/azure/batch/monitor-application-insights",
+            "/azure/batch/batch-sre-agent",
             "/azure/batch/batch-efficient-list-queries",
             "/azure/batch/batch-get-resource-counts"
           ]
@@ -36980,9 +36985,9 @@
     },
     {
       "path": "/azure/chaos-studio",
-      "since": "2026-11-23",
-      "sig": "c883cc12cd038bc6dd57ab19f146a2a2cbe3748f",
-      "pages": 76,
+      "since": "2026-11-30",
+      "sig": "c6874e98eff06d8613aaa46f1c6b758bd8747858",
+      "pages": 78,
       "groups": [
         {
           "title": [],
@@ -37230,8 +37235,7 @@
             "/azure/chaos-studio/experiment-examples",
             "/azure/chaos-studio/chaos-studio-versions",
             "/azure/chaos-studio/chaos-studio-limitations",
-            "/azure/chaos-studio/chaos-studio-service-limits",
-            "/python/api/azure-mgmt-chaos"
+            "/azure/chaos-studio/chaos-studio-service-limits"
           ]
         },
         {
@@ -37244,7 +37248,10 @@
             "/azure/chaos-studio/chaos-studio-region-availability",
             "/azure/reliability/reliability-chaos-studio",
             "/rest/api/chaosstudio",
-            "/dotnet/api/overview/azure/resourcemanager.chaos-readme"
+            "/dotnet/api/overview/azure/resourcemanager.chaos-readme",
+            "/python/api/overview/azure/mgmt-chaos-readme",
+            "/javascript/api/overview/azure/arm-chaos-readme",
+            "/java/api/overview/azure/resourcemanager-chaos-readme"
           ]
         }
       ]
@@ -40844,9 +40851,9 @@
     },
     {
       "path": "/azure/confidential-ledger",
-      "since": "2026-10-26",
-      "sig": "b6e3baeec33e927ddda59a90a1b4bf67f1d0259c",
-      "pages": 48,
+      "since": "2026-11-30",
+      "sig": "e20f58755647912b11f1cca315d89544cd92fe77",
+      "pages": 49,
       "groups": [
         {
           "title": [],
@@ -40981,6 +40988,7 @@
             "/azure/confidential-ledger/microsoft-signing-transparency-concepts",
             "/azure/confidential-ledger/microsoft-signing-transparency-usage",
             "/azure/confidential-ledger/microsoft-signing-transparency-verify-signatures",
+            "/azure/confidential-ledger/microsoft-signing-transparency-verify-transparent-statements",
             "/azure/confidential-ledger/microsoft-signing-transparency-troubleshoot"
           ]
         },
@@ -42321,9 +42329,9 @@
     },
     {
       "path": "/azure/container-registry",
-      "since": "2026-10-26",
-      "sig": "51c2ac47ad0e6a26184841e8a2093cc11f5e4cae",
-      "pages": 146,
+      "since": "2026-11-30",
+      "sig": "6066950d73a4006752f56094b9642b3af006ba86",
+      "pages": 147,
       "groups": [
         {
           "title": [],
@@ -42398,6 +42406,7 @@
             "/azure/container-registry/artifact-cache-overview",
             "/azure/container-registry/artifact-cache-cli",
             "/azure/container-registry/artifact-cache-portal",
+            "/azure/container-registry/artifact-cache-writable-repos",
             "/azure/container-registry/artifact-cache-acr-to-acr-cli",
             "/azure/container-registry/wildcards-artifact-cache",
             "/azure/container-registry/troubleshoot-artifact-cache",
@@ -42801,9 +42810,9 @@
     },
     {
       "path": "/azure/cosmos-db",
-      "since": "2026-11-23",
-      "sig": "012f8b4e2ec267cc7e780190b4e751a7ea851590",
-      "pages": 638,
+      "since": "2026-11-30",
+      "sig": "50fd1de5ad96f6545574a7f9ee8e506e7bbdaec2",
+      "pages": 647,
       "groups": [
         {
           "title": [],
@@ -43024,6 +43033,23 @@
             "/azure/cosmos-db/how-to-setup-cross-tenant-customer-managed-keys",
             "/azure/cosmos-db/troubleshoot-cmk",
             "/azure/cosmos-db/access-key-vault-managed-identity"
+          ]
+        },
+        {
+          "title": [
+            "Create secure solutions",
+            "Ransomware Recovery"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/cosmos-db/ransomware-recovery-overview",
+            "/azure/cosmos-db/ransomware-recovery-protect",
+            "/azure/cosmos-db/ransomware-recovery-detect",
+            "/azure/cosmos-db/ransomware-recovery-contain",
+            "/azure/cosmos-db/ransomware-recovery-assess",
+            "/azure/cosmos-db/ransomware-recovery-restore",
+            "/azure/cosmos-db/ransomware-recovery-validate",
+            "/azure/cosmos-db/ransomware-recovery-harden"
           ]
         },
         {
@@ -43619,6 +43645,17 @@
           "landing": null,
           "pages": [
             "/azure/cosmos-db/best-practices-javascript"
+          ]
+        },
+        {
+          "title": [
+            "Develop modern applications",
+            "Performance",
+            "Go"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/cosmos-db/best-practices-go"
           ]
         },
         {
@@ -46908,9 +46945,9 @@
     },
     {
       "path": "/azure/cost-management-billing",
-      "since": "2026-11-23",
-      "sig": "001b55428d195e0bb1d9486f166883f7a5882d3e",
-      "pages": 151,
+      "since": "2026-11-30",
+      "sig": "c8b2ac269d3b3d72a7a94523afee128aa1686e68",
+      "pages": 155,
       "groups": [
         {
           "title": [],
@@ -47098,6 +47135,7 @@
           "pages": [
             "/azure/cost-management-billing/understand/download-azure-invoice",
             "/azure/cost-management-billing/understand/download-azure-daily-usage",
+            "/azure/cost-management-billing/understand/compare-downloads-exports",
             "/azure/cost-management-billing/understand/billing-meter-location",
             "/azure/cost-management-billing/understand/billing-meter-id-updates",
             "/azure/cost-management-billing/manage/download-azure-invoice-daily-usage-date",
@@ -47204,6 +47242,9 @@
             "/azure/cost-management-billing/benefits/flex-plan/buy-flex-plan",
             "/azure/cost-management-billing/benefits/flex-plan/manage-flex-plan",
             "/azure/cost-management-billing/benefits/flex-plan/flex-plan-billing",
+            "/azure/cost-management-billing/benefits/flex-plan/view-flex-plan-costs",
+            "/azure/cost-management-billing/benefits/flex-plan/review-flex-plan-prices",
+            "/azure/cost-management-billing/benefits/flex-plan/reconcile-flex-plan-charges",
             "/azure/cost-management-billing/benefits/flex-plan/automate-flex-plan",
             "/azure/cost-management-billing/benefits/flex-plan/troubleshoot-flex-plan"
           ]
@@ -47296,9 +47337,9 @@
     },
     {
       "path": "/azure/cost-management-billing/costs",
-      "since": "2026-10-26",
-      "sig": "c6eca5314a1f40acc6de647292408ac8cc1e0ac8",
-      "pages": 107,
+      "since": "2026-11-30",
+      "sig": "fcd23f2a54e8c386e30b1bc18db069cee150ae25",
+      "pages": 114,
       "groups": [
         {
           "title": [],
@@ -47335,6 +47376,8 @@
           "pages": [
             "/azure/cost-management-billing/costs/cost-mgt-best-practices",
             "/azure/cost-management-billing/costs/understand-cost-mgt-data",
+            "/azure/cost-management-billing/automate/understand-price-factors-supplemental-charge-details",
+            "/azure/cost-management-billing/understand/compare-downloads-exports",
             "/azure/cost-management-billing/costs/understand-work-scopes",
             "/azure/cost-management-billing/costs/get-started-partners",
             "/azure/cost-management-billing/costs/cost-management-error-codes"
@@ -47464,6 +47507,18 @@
         {
           "title": [
             "Pricing and estimation",
+            "How-to guides"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/cost-management-billing/manage/ea-pricing",
+            "/azure/cost-management-billing/manage/mca-understand-pricesheet",
+            "/azure/cost-management-billing/benefits/flex-plan/review-flex-plan-prices"
+          ]
+        },
+        {
+          "title": [
+            "Pricing and estimation",
             "Reference"
           ],
           "landing": null,
@@ -47519,6 +47574,18 @@
           "pages": [
             "/power-bi/connect-data/desktop-connect-azure-cost-management",
             "/azure/cost-management-billing/costs/analyze-cost-data-azure-cost-management-power-bi-template-app"
+          ]
+        },
+        {
+          "title": [
+            "Reporting and analytics",
+            "How-to guides"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/cost-management-billing/reservations/view-amortized-costs",
+            "/azure/cost-management-billing/benefits/flex-plan/view-flex-plan-costs",
+            "/azure/cost-management-billing/benefits/flex-plan/reconcile-flex-plan-charges"
           ]
         },
         {
@@ -48279,9 +48346,9 @@
     },
     {
       "path": "/azure/cyclecloud",
-      "since": "2026-11-02",
-      "sig": "3f52f1ec3ae2ee52e1b16b3dbce5a9bd13a9766c",
-      "pages": 127,
+      "since": "2026-11-30",
+      "sig": "c4d4d09ac55677496a2624878e37bd81030a5f86",
+      "pages": 128,
       "groups": [
         {
           "title": [],
@@ -48599,6 +48666,7 @@
             "/azure/cyclecloud/release-notes",
             "/previous-versions/azure/cyclecloud/release-notes-previous",
             "/previous-versions/azure/cyclecloud/release-notes-archive",
+            "/azure/cyclecloud/release-notes/8-11-0",
             "/azure/cyclecloud/release-notes/8-10-1",
             "/azure/cyclecloud/release-notes/8-9-3",
             "/azure/cyclecloud/release-notes/8-9-2",
@@ -54998,9 +55066,9 @@
     },
     {
       "path": "/azure/databricks",
-      "since": "2026-11-23",
-      "sig": "b19bd631ead9527a07dc64f0fdbfc7ddd413af2b",
-      "pages": 6155,
+      "since": "2026-11-30",
+      "sig": "db6c8c5d434643d75d6e7ba8f659057d0d124099",
+      "pages": 6183,
       "groups": [
         {
           "title": [],
@@ -55971,6 +56039,24 @@
             "/azure/databricks/ingestion/lakeflow-connect/1password-event-logs-limits",
             "/azure/databricks/ingestion/lakeflow-connect/1password-event-logs-reference",
             "/azure/databricks/ingestion/lakeflow-connect/1password-event-logs-troubleshoot"
+          ]
+        },
+        {
+          "title": [
+            "Data engineering",
+            "Lakeflow Connect",
+            "SaaS connectors",
+            "Adobe Commerce"
+          ],
+          "landing": "/azure/databricks/ingestion/lakeflow-connect/adobe-commerce",
+          "pages": [
+            "/azure/databricks/ingestion/lakeflow-connect/adobe-commerce-source-setup",
+            "/azure/databricks/ingestion/lakeflow-connect/adobe-commerce-connection",
+            "/azure/databricks/ingestion/lakeflow-connect/adobe-commerce-pipeline",
+            "/azure/databricks/ingestion/lakeflow-connect/adobe-commerce-faq",
+            "/azure/databricks/ingestion/lakeflow-connect/adobe-commerce-limits",
+            "/azure/databricks/ingestion/lakeflow-connect/adobe-commerce-reference",
+            "/azure/databricks/ingestion/lakeflow-connect/adobe-commerce-troubleshoot"
           ]
         },
         {
@@ -57623,10 +57709,16 @@
           "landing": null,
           "pages": [
             "/azure/databricks/ingestion/zerobus-integrations/nifi",
+            "/azure/databricks/ingestion/zerobus-integrations/datadog-observability-pipelines",
             "/azure/databricks/ingestion/zerobus-integrations/debezium",
             "/azure/databricks/ingestion/zerobus-integrations/dlt",
             "/azure/databricks/ingestion/zerobus-integrations/filament",
             "/azure/databricks/ingestion/zerobus-integrations/grafana-alloy",
+            "/azure/databricks/ingestion/zerobus-integrations/litellm",
+            "/azure/databricks/ingestion/zerobus-integrations/litmus-edge",
+            "/azure/databricks/ingestion/zerobus-integrations/mathworks-matlab",
+            "/azure/databricks/ingestion/zerobus-integrations/mqtt-clients",
+            "/azure/databricks/ingestion/zerobus-integrations/node-red",
             "/azure/databricks/ingestion/zerobus-integrations/otel-collector",
             "/azure/databricks/ingestion/zerobus-integrations/syslog-ng",
             "/azure/databricks/ingestion/zerobus-integrations/telegraf",
@@ -58307,6 +58399,7 @@
           "landing": null,
           "pages": [
             "/azure/databricks/jobs/monitor",
+            "/azure/databricks/jobs/jobs-health",
             "/azure/databricks/jobs/diagnose-job-performance",
             "/azure/databricks/jobs/notifications",
             "/azure/databricks/jobs/repair-job-failures"
@@ -58607,6 +58700,17 @@
             "/azure/databricks/oltp/projects/logical-replication-subscription",
             "/azure/databricks/oltp/projects/logical-replication-publication",
             "/azure/databricks/oltp/projects/logical-replication-manage"
+          ]
+        },
+        {
+          "title": [
+            "Lakebase Postgres",
+            "Manage",
+            "Migrations"
+          ],
+          "landing": "/azure/databricks/oltp/projects/migrations",
+          "pages": [
+            "/azure/databricks/oltp/projects/migration-assessment-checks"
           ]
         },
         {
@@ -59288,7 +59392,6 @@
           "pages": [
             "/azure/databricks/unity-gateway/quickstart",
             "/azure/databricks/unity-gateway/concepts",
-            "/azure/databricks/ai-gateway/moderate-tutorial",
             "/azure/databricks/data-governance/unity-catalog/ai-gateway-service-lineage",
             "/azure/databricks/ai-gateway/agent-services"
           ]
@@ -59568,6 +59671,53 @@
             "/azure/databricks/agents/uc-skills/create-share-uc-skills",
             "/azure/databricks/ai-gateway/govern-skills",
             "/azure/databricks/ai-gateway/skill-reference"
+          ]
+        },
+        {
+          "title": [
+            "Unity Gateway",
+            "Guardrails"
+          ],
+          "landing": "/azure/databricks/data-governance/unity-catalog/service-policies",
+          "pages": [
+            "/azure/databricks/ai-gateway/moderate-tutorial",
+            "/azure/databricks/data-governance/unity-catalog/service-policies/evaluator-models",
+            "/azure/databricks/data-governance/unity-catalog/service-policies/test-and-monitor"
+          ]
+        },
+        {
+          "title": [
+            "Unity Gateway",
+            "Guardrails",
+            "Built-in guardrails"
+          ],
+          "landing": "/azure/databricks/data-governance/unity-catalog/service-policies/built-in-guardrails",
+          "pages": [
+            "/azure/databricks/data-governance/unity-catalog/service-policies/detect-sensitive-data"
+          ]
+        },
+        {
+          "title": [
+            "Unity Gateway",
+            "Guardrails",
+            "Custom guardrails"
+          ],
+          "landing": "/azure/databricks/data-governance/unity-catalog/service-policies/create-service-policy",
+          "pages": [
+            "/azure/databricks/data-governance/unity-catalog/service-policies/policy-examples",
+            "/azure/databricks/data-governance/unity-catalog/service-policies/python-policies",
+            "/azure/databricks/data-governance/unity-catalog/service-policies/policy-function-reference"
+          ]
+        },
+        {
+          "title": [
+            "Unity Gateway",
+            "Guardrails",
+            "External guardrails"
+          ],
+          "landing": "/azure/databricks/data-governance/unity-catalog/service-policies/external-policies",
+          "pages": [
+            "/azure/databricks/data-governance/unity-catalog/service-policies/external-policy-api"
           ]
         },
         {
@@ -62211,6 +62361,7 @@
           "landing": null,
           "pages": [
             "/azure/databricks/structured-streaming/watermarks",
+            "/azure/databricks/structured-streaming/deduplication",
             "/azure/databricks/structured-streaming/stateful-streaming",
             "/azure/databricks/structured-streaming/rolling-window",
             "/azure/databricks/structured-streaming/read-state",
@@ -63197,6 +63348,7 @@
           ],
           "landing": null,
           "pages": [
+            "/azure/databricks/integrations/msft-genie",
             "/azure/databricks/integrations/msft-cowork",
             "/azure/databricks/integrations/microsoft-foundry",
             "/azure/databricks/integrations/msft-teams",
@@ -64330,9 +64482,11 @@
           "landing": "/azure/databricks/data-governance/unity-catalog/abac",
           "pages": [
             "/azure/databricks/data-governance/unity-catalog/abac/policies",
+            "/azure/databricks/data-governance/unity-catalog/abac/ai-guardrails",
             "/azure/databricks/data-governance/unity-catalog/abac/metastore-policies",
             "/azure/databricks/data-governance/unity-catalog/abac/grant-policies",
             "/azure/databricks/data-governance/unity-catalog/abac/deny-policies",
+            "/azure/databricks/data-governance/unity-catalog/abac/identity-attributes",
             "/azure/databricks/data-governance/unity-catalog/abac/common-patterns",
             "/azure/databricks/data-governance/unity-catalog/abac/requirements"
           ]
@@ -64347,35 +64501,6 @@
           "landing": "/azure/databricks/data-governance/unity-catalog/abac/core-concepts",
           "pages": [
             "/azure/databricks/data-governance/unity-catalog/abac/policy-evaluation"
-          ]
-        },
-        {
-          "title": [
-            "Data governance with Unity Catalog",
-            "Access control",
-            "Attribute-based access control (ABAC)",
-            "Service policies for AI securables"
-          ],
-          "landing": "/azure/databricks/data-governance/unity-catalog/service-policies",
-          "pages": [
-            "/azure/databricks/data-governance/unity-catalog/service-policies/create-service-policy",
-            "/azure/databricks/data-governance/unity-catalog/service-policies/policy-examples",
-            "/azure/databricks/data-governance/unity-catalog/service-policies/detect-sensitive-data",
-            "/azure/databricks/data-governance/unity-catalog/service-policies/python-policies",
-            "/azure/databricks/data-governance/unity-catalog/service-policies/policy-function-reference"
-          ]
-        },
-        {
-          "title": [
-            "Data governance with Unity Catalog",
-            "Access control",
-            "Attribute-based access control (ABAC)",
-            "Service policies for AI securables",
-            "External service policies"
-          ],
-          "landing": "/azure/databricks/data-governance/unity-catalog/service-policies/external-policies",
-          "pages": [
-            "/azure/databricks/data-governance/unity-catalog/service-policies/external-policy-api"
           ]
         },
         {
@@ -64469,6 +64594,7 @@
           "pages": [
             "/azure/databricks/uc-semantics/metric-views/create",
             "/azure/databricks/uc-semantics/metric-views/query",
+            "/azure/databricks/uc-semantics/metric-views/user-joins",
             "/azure/databricks/uc-semantics/metric-views/use-parameters",
             "/azure/databricks/uc-semantics/metric-views/bi-tools",
             "/azure/databricks/uc-semantics/metric-views/manage"
@@ -64586,7 +64712,8 @@
           "landing": "/azure/databricks/ai-gateway",
           "pages": [
             "/azure/databricks/ai-gateway/ai-governance",
-            "/azure/databricks/unity-gateway"
+            "/azure/databricks/unity-gateway",
+            "/azure/databricks/data-governance/unity-catalog/service-policies"
           ]
         },
         {
@@ -64684,7 +64811,9 @@
           ],
           "landing": "/azure/databricks/lakewatch/detections",
           "pages": [
-            "/azure/databricks/lakewatch/detections/write-detection-rules",
+            "/azure/databricks/lakewatch/detections/choose-detection-rule-type",
+            "/azure/databricks/lakewatch/detections/scheduled-detection-rules",
+            "/azure/databricks/lakewatch/detections/streaming-detection-rules",
             "/azure/databricks/lakewatch/detections/manage-detection-rules",
             "/azure/databricks/lakewatch/detections/signals"
           ]
@@ -67519,6 +67648,7 @@
             "/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-alter-share",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-alter-view-set-managed",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-alter-view",
+            "/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-alter-view-manage-column",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-alter-volume",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-aux-call",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-comment",
@@ -72253,9 +72383,9 @@
     },
     {
       "path": "/azure/developer/azure-developer-cli",
-      "since": "2026-11-23",
-      "sig": "1ae6a95bee283c9ed84d96fd3f80168c5a8e47c3",
-      "pages": 79,
+      "since": "2026-11-30",
+      "sig": "10fc67107f9c658930cb943fb6a5e9864fb39f8f",
+      "pages": 80,
       "groups": [
         {
           "title": [
@@ -72403,6 +72533,7 @@
             "/azure/developer/azure-developer-cli/app-service-slots",
             "/azure/developer/azure-developer-cli/app-service-containers",
             "/azure/developer/azure-developer-cli/function-app-deployments",
+            "/azure/developer/azure-developer-cli/storage-static-website-deployments",
             "/azure/developer/azure-developer-cli/docker-language-support",
             "/azure/developer/azure-developer-cli/metadata",
             "/azure/developer/azure-developer-cli/resource-group-scoped-deployments",
@@ -84988,9 +85119,9 @@
     },
     {
       "path": "/azure/documentdb",
-      "since": "2026-11-23",
-      "sig": "cba668ae75c8183d242164a5040d07cbf3c63145",
-      "pages": 387,
+      "since": "2026-11-30",
+      "sig": "8a300a31d29c220fb4d1d28bcc5295f6265197dd",
+      "pages": 399,
       "groups": [
         {
           "title": [],
@@ -85240,6 +85371,78 @@
             "/azure/documentdb/how-to-build-java-console-app",
             "/azure/documentdb/how-to-build-go-console-app",
             "/azure/documentdb/how-to-build-rust-console-app"
+          ]
+        },
+        {
+          "title": [
+            "Develop",
+            "Build with application frameworks",
+            "Mongoose (Node.js)"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/documentdb/quickstart-nodejs-mongoose",
+            "/azure/documentdb/tutorial-nodejs-mongoose"
+          ]
+        },
+        {
+          "title": [
+            "Develop",
+            "Build with application frameworks",
+            "Spring Data MongoDB (Java)"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/documentdb/quickstart-java-spring-data",
+            "/azure/documentdb/tutorial-java-spring-data"
+          ]
+        },
+        {
+          "title": [
+            "Develop",
+            "Build with application frameworks",
+            "MongoDB EF Core Provider (.NET)"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/documentdb/quickstart-mongodb-ef-core",
+            "/azure/documentdb/tutorial-mongodb-ef-core"
+          ]
+        },
+        {
+          "title": [
+            "Develop",
+            "Build with application frameworks",
+            "Django MongoDB Backend (Python)"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/documentdb/quickstart-python-django",
+            "/azure/documentdb/tutorial-python-django"
+          ]
+        },
+        {
+          "title": [
+            "Develop",
+            "Build with application frameworks",
+            "Prisma (Node.js)"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/documentdb/quickstart-nodejs-prisma",
+            "/azure/documentdb/tutorial-nodejs-prisma"
+          ]
+        },
+        {
+          "title": [
+            "Develop",
+            "Build with application frameworks",
+            "Beanie (Python)"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/documentdb/quickstart-python-beanie",
+            "/azure/documentdb/tutorial-python-beanie"
           ]
         },
         {
@@ -86036,9 +86239,9 @@
     },
     {
       "path": "/azure/durable-task/common",
-      "since": "2026-11-09",
-      "sig": "538a4bc326c608e45351975440d3d494361cda24",
-      "pages": 108,
+      "since": "2026-11-30",
+      "sig": "b573862e9ac4450b030c07ea1fad321ba02f18b2",
+      "pages": 110,
       "groups": [
         {
           "title": [],
@@ -86065,7 +86268,9 @@
           "pages": [
             "/azure/durable-task/sdks/durable-task-for-ai-agents",
             "/azure/durable-task/sdks/durable-agents-patterns",
-            "/azure/durable-task/sdks/durable-agents-microsoft-agent-framework"
+            "/azure/durable-task/sdks/durable-agents-microsoft-agent-framework",
+            "/azure/durable-task/sdks/durable-agents-pydantic-ai",
+            "/azure/durable-task/sdks/durable-agents-langgraph"
           ]
         },
         {
@@ -88090,9 +88295,9 @@
     },
     {
       "path": "/azure/event-hubs",
-      "since": "2026-10-26",
-      "sig": "84ea2b23ea75d2192a6af4d540df3ccfad7c4f1b",
-      "pages": 157,
+      "since": "2026-11-30",
+      "sig": "8ae61fc231290b6ba224335b1616edb1e95c7547",
+      "pages": 158,
       "groups": [
         {
           "title": [],
@@ -88512,6 +88717,7 @@
           ],
           "landing": null,
           "pages": [
+            "/azure/event-hubs/partitioned-dns",
             "/azure/event-hubs/resource-governance-with-app-groups",
             "/azure/event-hubs/configure-event-hub-properties",
             "/azure/event-hubs/event-hubs-auto-inflate",
@@ -88684,9 +88890,9 @@
     },
     {
       "path": "/azure/expressroute",
-      "since": "2026-11-23",
-      "sig": "2cfeea4563e1e49970fad814926512211c47df5e",
-      "pages": 122,
+      "since": "2026-11-30",
+      "sig": "a59a3e4675b49da744c5a87a5744eb50ba3be278",
+      "pages": 123,
       "groups": [
         {
           "title": [],
@@ -88939,6 +89145,7 @@
           "landing": null,
           "pages": [
             "/azure/expressroute/expressroute-erdirect-about",
+            "/azure/expressroute/expressroute-direct-link-groups",
             "/azure/expressroute/how-to-expressroute-direct-portal",
             "/azure/expressroute/expressroute-howto-macsec",
             "/azure/expressroute/rate-limit"
@@ -89987,9 +90194,9 @@
     },
     {
       "path": "/azure/foundry",
-      "since": "2026-11-23",
-      "sig": "011e29fd847e544b631e665e97b020c2fc0149dd",
-      "pages": 986,
+      "since": "2026-11-30",
+      "sig": "d3f89b508f63d10d887f5345b3f2b552e81a1e2e",
+      "pages": 989,
       "groups": [
         {
           "title": [],
@@ -91256,7 +91463,8 @@
             "/azure/foundry/how-to/fireworks/enable-fireworks-models",
             "/azure/foundry/how-to/fireworks/fireworks-model-catalog",
             "/azure/foundry/how-to/fireworks/import-custom-models",
-            "/azure/foundry/how-to/fireworks/privacy-compliance-faq"
+            "/azure/foundry/how-to/fireworks/privacy-compliance-faq",
+            "/azure/foundry/how-to/fireworks/fireworks-quota"
           ]
         },
         {
@@ -91860,6 +92068,7 @@
           ],
           "landing": null,
           "pages": [
+            "/azure/foundry/agents/how-to/deploy-gpt-live-agent",
             "/azure/foundry/agents/how-to/voice-agent-channels-publish",
             "/azure/foundry/agents/how-to/migrate-from-voice-live"
           ]
@@ -92107,6 +92316,17 @@
           "title": [
             "Agents",
             "Hosted agents",
+            "Voice agents"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/foundry/agents/how-to/deploy-hosted-voice-agent-cli"
+          ]
+        },
+        {
+          "title": [
+            "Agents",
+            "Hosted agents",
             "Voice agents",
             "Concepts"
           ],
@@ -92132,18 +92352,6 @@
             "/azure/foundry/agents/how-to/optimize-voice-agent-instructions",
             "/azure/foundry/agents/concepts/voice-agent-observability",
             "/azure/foundry/agents/concepts/voice-agent-pricing"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Hosted agents",
-            "Voice agents",
-            "Deploy"
-          ],
-          "landing": null,
-          "pages": [
-            "/azure/foundry/agents/how-to/deploy-hosted-agent"
           ]
         },
         {
@@ -93197,9 +93405,9 @@
     },
     {
       "path": "/azure/frontdoor",
-      "since": "2026-11-16",
-      "sig": "9d9e4a1f328b540713545683ff55bfa36892c04d",
-      "pages": 193,
+      "since": "2026-11-30",
+      "sig": "faa4294cd89e631a8b83b67b95150dc0c0ccf1fb",
+      "pages": 194,
       "groups": [
         {
           "title": [],
@@ -93231,6 +93439,7 @@
           "landing": null,
           "pages": [
             "/azure/frontdoor/front-door-routing-architecture",
+            "/azure/frontdoor/unicast-routing-architecture",
             "/azure/frontdoor/front-door-route-matching",
             "/azure/frontdoor/front-door-routing-limits"
           ]
@@ -100664,9 +100873,9 @@
     },
     {
       "path": "/azure/kubernetes-fleet",
-      "since": "2026-11-23",
-      "sig": "3ad38c82dc9a81b57697506c474b46c75a632977",
-      "pages": 77,
+      "since": "2026-11-30",
+      "sig": "9b013257b7c98d40eb5c7524a65caaf4e40dc50a",
+      "pages": 75,
       "groups": [
         {
           "title": [],
@@ -100735,8 +100944,7 @@
             "/azure/kubernetes-fleet/concepts-placement-snapshots",
             "/azure/kubernetes-fleet/concepts-placement-takeover",
             "/azure/kubernetes-fleet/concepts-placement-drift",
-            "/azure/kubernetes-fleet/concepts-placement-eviction-disruption",
-            "/azure/kubernetes-fleet/concepts-automated-deployments"
+            "/azure/kubernetes-fleet/concepts-placement-eviction-disruption"
           ]
         },
         {
@@ -100810,8 +101018,7 @@
             "/azure/kubernetes-fleet/quickstart-envelope-reserved-resources",
             "/azure/kubernetes-fleet/use-taints-tolerations",
             "/azure/kubernetes-fleet/howto-use-overrides-customize-resources-placement",
-            "/azure/kubernetes-fleet/access-fleet-hub-cluster-kubernetes-api",
-            "/azure/kubernetes-fleet/howto-automated-deployments"
+            "/azure/kubernetes-fleet/access-fleet-hub-cluster-kubernetes-api"
           ]
         },
         {
@@ -102410,9 +102617,9 @@
     },
     {
       "path": "/azure/machine-learning",
-      "since": "2026-10-26",
-      "sig": "3676cafc0963d059154fe69ae188473e9e6e4c3f",
-      "pages": 487,
+      "since": "2026-11-30",
+      "sig": "04308b640612ebab9bbd0b61f5716bf29d8f7c0a",
+      "pages": 488,
       "groups": [
         {
           "title": [],
@@ -102696,7 +102903,8 @@
           "pages": [
             "/azure/machine-learning/how-to-datastore",
             "/azure/machine-learning/create-datastore-with-user-interface",
-            "/azure/machine-learning/how-to-administrate-data-authentication"
+            "/azure/machine-learning/how-to-administrate-data-authentication",
+            "/azure/machine-learning/how-to-onelake-zero-copy-aml"
           ]
         },
         {
@@ -111049,8 +111257,8 @@
     },
     {
       "path": "/azure/quantum",
-      "since": "2026-11-16",
-      "sig": "e8d6c3c56dcb9322eb071d49f1f4ac737f99f632",
+      "since": "2026-11-30",
+      "sig": "6dd9ab45e63858daebbc1c717c5f0cf4d6258789",
       "pages": 154,
       "groups": [
         {
@@ -111250,17 +111458,6 @@
             "/azure/quantum/install-overview-qdk",
             "/azure/quantum/qdk-vscode-agent-setup",
             "/azure/quantum/vscode-qdk-reference"
-          ]
-        },
-        {
-          "title": [
-            "The Microsoft Quantum Development Kit",
-            "Test and debug"
-          ],
-          "landing": null,
-          "pages": [
-            "/azure/quantum/test-quantum-code",
-            "/azure/quantum/debug-quantum-code"
           ]
         },
         {
@@ -112051,9 +112248,9 @@
     },
     {
       "path": "/azure/reliability",
-      "since": "2026-11-23",
-      "sig": "663a67e649c3fc33b9e2d43f96277217ea974343",
-      "pages": 96,
+      "since": "2026-11-30",
+      "sig": "99f8cb6e2447857872ee99d4fd438d18f610f3c4",
+      "pages": 97,
       "groups": [
         {
           "title": [],
@@ -112272,6 +112469,7 @@
             "/azure/reliability/reliability-ddos-protection",
             "/azure/reliability/reliability-virtual-network-gateway",
             "/azure/reliability/reliability-firewall",
+            "/azure/reliability/reliability-front-door",
             "/azure/reliability/reliability-load-balancer",
             "/azure/reliability/reliability-nat-gateway",
             "/azure/reliability/reliability-private-link-service",
@@ -112290,6 +112488,7 @@
             "/azure/reliability/reliability-application-gateway-v2",
             "/azure/reliability/reliability-application-gateway-containers",
             "/azure/reliability/reliability-firewall",
+            "/azure/reliability/reliability-front-door",
             "/azure/reliability/reliability-key-vault",
             "/azure/reliability/reliability-managed-hsm"
           ]
@@ -114361,9 +114560,9 @@
     },
     {
       "path": "/azure/security/develop",
-      "since": "2026-10-26",
-      "sig": "ffa09cbf3e43f6ad87c62a01d64d7c1a33885974",
-      "pages": 38,
+      "since": "2026-11-30",
+      "sig": "d8edf149c0675f66e527b6eaeffee7c2f9f95aea",
+      "pages": 40,
       "groups": [
         {
           "title": [],
@@ -114388,10 +114587,12 @@
         {
           "title": [
             "Resources",
-            "Microsoft Threat Modeling tool"
+            "Microsoft threat modeling tools"
           ],
           "landing": "/azure/security/develop/threat-modeling-tool",
           "pages": [
+            "/azure/security/develop/secure-design-studio-getting-started",
+            "/azure/security/develop/secure-design-studio-feature-overview",
             "/azure/security/develop/threat-modeling-tool-getting-started",
             "/azure/security/develop/threat-modeling-tool-feature-overview",
             "/azure/security/develop/threat-modeling-tool-threats"
@@ -114400,7 +114601,7 @@
         {
           "title": [
             "Resources",
-            "Microsoft Threat Modeling tool",
+            "Microsoft threat modeling tools",
             "Releases"
           ],
           "landing": "/azure/security/develop/threat-modeling-tool-releases",
@@ -114427,7 +114628,7 @@
         {
           "title": [
             "Resources",
-            "Microsoft Threat Modeling tool",
+            "Microsoft threat modeling tools",
             "Mitigations"
           ],
           "landing": "/azure/security/develop/threat-modeling-tool-mitigations",
@@ -116206,9 +116407,9 @@
     },
     {
       "path": "/azure/service-bus-messaging",
-      "since": "2026-10-26",
-      "sig": "f04442774eda56f30e8945b389e3849934948899",
-      "pages": 150,
+      "since": "2026-11-30",
+      "sig": "06040fce17e34d7b1c3dee256733bd89b353518c",
+      "pages": 151,
       "groups": [
         {
           "title": [],
@@ -116348,6 +116549,7 @@
           ],
           "landing": null,
           "pages": [
+            "/azure/event-hubs/partitioned-dns",
             "/azure/service-bus-messaging/service-bus-queues-topics-subscriptions",
             "/azure/service-bus-messaging/service-bus-premium-messaging",
             "/azure/service-bus-messaging/service-bus-azure-and-service-bus-queues-compared-contrasted",
@@ -121092,9 +121294,9 @@
     },
     {
       "path": "/azure/storage/blobs",
-      "since": "2026-11-23",
-      "sig": "4b6409b7108671046b72cc9948f8af8989606f32",
-      "pages": 550,
+      "since": "2026-11-30",
+      "sig": "bd2533bf1e0951fd2a5a520f5be5552fbfed2ac0",
+      "pages": 551,
       "groups": [
         {
           "title": [],
@@ -121720,7 +121922,8 @@
           "landing": null,
           "pages": [
             "/azure/storage/common/storage-network-security-set-default-access",
-            "/azure/storage/common/storage-network-security-perimeter"
+            "/azure/storage/common/storage-network-security-perimeter",
+            "/azure/storage/common/storage-ipv6-endpoints"
           ]
         },
         {
@@ -123823,16 +124026,15 @@
     },
     {
       "path": "/azure/storage/elastic-san",
-      "since": "2026-11-23",
-      "sig": "0c483b0b7b6ecbfe357f8f8c587071c6d08ed036",
-      "pages": 51,
+      "since": "2026-11-30",
+      "sig": "55d9a2a04af154409b102b9083bae38db2e02246",
+      "pages": 50,
       "groups": [
         {
           "title": [],
           "landing": null,
           "pages": [
-            "/azure/storage/elastic-san",
-            "/azure/storage/elastic-san/next-generation-index"
+            "/azure/storage/elastic-san"
           ]
         },
         {
@@ -124310,9 +124512,9 @@
     },
     {
       "path": "/azure/storage/files",
-      "since": "2026-11-02",
-      "sig": "92247618e6686e188ceaaec7961dc4f3513a4524",
-      "pages": 155,
+      "since": "2026-11-30",
+      "sig": "9dc3fd02f91766cb57861e1843f8c3e4b53fc733",
+      "pages": 158,
       "groups": [
         {
           "title": [],
@@ -124400,7 +124602,8 @@
           "pages": [
             "/azure/storage/files/storage-files-identity-auth-hybrid-identities-enable",
             "/azure/storage/files/storage-files-identity-auth-hybrid-cloud-trust",
-            "/azure/storage/files/identity-kerberos-authentication-macos"
+            "/azure/storage/files/identity-kerberos-authentication-macos",
+            "/azure/storage/files/identity-kerberos-authentication-linux"
           ]
         },
         {
@@ -124505,7 +124708,8 @@
             "/azure/expressroute/expressroute-introduction",
             "/azure/storage/files/storage-files-networking-dns",
             "/azure/storage/files/files-manage-namespaces",
-            "/windows-server/storage/file-server/troubleshoot/detect-enable-and-disable-smbv1-v2-v3"
+            "/windows-server/storage/file-server/troubleshoot/detect-enable-and-disable-smbv1-v2-v3",
+            "/azure/storage/common/storage-ipv6-endpoints"
           ]
         },
         {
@@ -124619,6 +124823,7 @@
           ],
           "landing": null,
           "pages": [
+            "/azure/storage/files/windows-365-cloud-pc-workloads",
             "/azure/storage/files/azure-kubernetes-service-workloads",
             "/azure/sap/workloads/planning-guide-storage-azure-files",
             "/azure/azure-sql/virtual-machines/windows/failover-cluster-instance-premium-file-share-manually-configure"
@@ -124795,9 +125000,9 @@
     },
     {
       "path": "/azure/storage/queues",
-      "since": "2026-10-26",
-      "sig": "d12df420c5d0a69e873465568d3de5a818f77e7e",
-      "pages": 99,
+      "since": "2026-11-30",
+      "sig": "2c1e69b05976a58d95bbea1fc321578f8c97839e",
+      "pages": 100,
       "groups": [
         {
           "title": [],
@@ -124999,6 +125204,15 @@
           "landing": "/azure/storage/common/storage-service-encryption",
           "pages": [
             "/azure/storage/common/customer-managed-keys-overview"
+          ]
+        },
+        {
+          "title": [
+            "How to"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/storage/common/storage-ipv6-endpoints"
           ]
         },
         {
@@ -125313,9 +125527,9 @@
     },
     {
       "path": "/azure/storage/tables",
-      "since": "2026-10-26",
-      "sig": "ecc7804c72d583ce37fce56a9debe0d46faef47d",
-      "pages": 80,
+      "since": "2026-11-30",
+      "sig": "92fcfa659123b62c27884dab51acc98086f24677",
+      "pages": 81,
       "groups": [
         {
           "title": [],
@@ -125446,6 +125660,7 @@
             "/azure/storage/common/storage-account-upgrade",
             "/azure/storage/common/storage-account-recover",
             "/azure/storage/common/storage-account-get-info",
+            "/azure/storage/common/storage-ipv6-endpoints",
             "/azure/storage/common/storage-use-emulator"
           ]
         },
@@ -138710,9 +138925,9 @@
     },
     {
       "path": "/azure/well-architected",
-      "since": "2026-11-23",
-      "sig": "0f68aff6d6ac88ebfdde05dab2f8c93724995cc5",
-      "pages": 157,
+      "since": "2026-11-30",
+      "sig": "2f1326fa443d18da61ca31b77598e69bdacec4f7",
+      "pages": 158,
       "groups": [
         {
           "title": [
@@ -139013,6 +139228,7 @@
             "/azure/well-architected/service-guides/azure-log-analytics",
             "/azure/well-architected/service-guides/azure-machine-learning",
             "/azure/well-architected/service-guides/azure-managed-redis",
+            "/azure/well-architected/service-guides/azure-monitor-health-models",
             "/azure/well-architected/service-guides/azure-netapp-files",
             "/azure/well-architected/service-guides/azure-service-bus",
             "/azure/well-architected/service-guides/azure-service-fabric",
@@ -140013,6 +140229,61 @@
           "pages": [
             "/microsoft-365/copilot/previous-year-release-notes",
             "/microsoft-365/copilot/release-notes-archive"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/copilot/autopilot",
+      "since": "2026-11-30",
+      "sig": "9564872f69486f898ad627e85f5758673551645d",
+      "pages": 13,
+      "groups": [
+        {
+          "title": [
+            "Autopilot (Frontier) documentation"
+          ],
+          "landing": "/copilot/autopilot",
+          "pages": [
+            "/copilot/autopilot/overview",
+            "/copilot/autopilot/get-started",
+            "/copilot/autopilot/scenarios",
+            "/copilot/autopilot/faq"
+          ]
+        },
+        {
+          "title": [
+            "Autopilot (Frontier) documentation",
+            "Use Autopilot"
+          ],
+          "landing": null,
+          "pages": [
+            "/copilot/autopilot/using",
+            "/copilot/autopilot/edge",
+            "/copilot/autopilot/memory",
+            "/copilot/autopilot/plugins",
+            "/copilot/autopilot/approval"
+          ]
+        },
+        {
+          "title": [
+            "Autopilot (Frontier) documentation",
+            "Administer Autopilot"
+          ],
+          "landing": null,
+          "pages": [
+            "/copilot/autopilot/requirements",
+            "/copilot/autopilot/admin-configure"
+          ]
+        },
+        {
+          "title": [
+            "Autopilot (Frontier) documentation",
+            "Responsible AI"
+          ],
+          "landing": null,
+          "pages": [
+            "/copilot/autopilot/microsoft-autopilot-application-card"
           ]
         }
       ]
@@ -142133,9 +142404,9 @@
     },
     {
       "path": "/defender-endpoint",
-      "since": "2026-11-16",
-      "sig": "2ebc7e4ee1147ed35ca3e4ee20a0c59037a070f9",
-      "pages": 595,
+      "since": "2026-11-30",
+      "sig": "bbd6c2a709cba77d9e8152d79a3cadb1515b1b80",
+      "pages": 597,
       "groups": [
         {
           "title": [
@@ -143770,7 +144041,9 @@
             "/defender-endpoint/api/get-assessment-secure-config",
             "/defender-endpoint/api/get-assessment-software-inventory",
             "/defender-endpoint/api/get-assessment-non-cpe-software-inventory",
-            "/defender-endpoint/api/get-assessment-software-vulnerabilities"
+            "/defender-endpoint/api/get-assessment-software-vulnerabilities",
+            "/defender-endpoint/api/download-assessment-export-files",
+            "/defender-endpoint/api/export-assessment-server-side-filtering"
           ]
         },
         {
@@ -167710,9 +167983,9 @@
     },
     {
       "path": "/dynamics365/commerce",
-      "since": "2026-11-23",
-      "sig": "bff743f73d6fd4a0938761055dd5f436dd5f6e1c",
-      "pages": 1279,
+      "since": "2026-11-30",
+      "sig": "b48540544c26c598c6e766d1c4487a328e704e85",
+      "pages": 1280,
       "groups": [
         {
           "title": [
@@ -169040,7 +169313,8 @@
             "/dynamics365/commerce/channel-side-calculation-faq",
             "/dynamics365/commerce/inventory-aware-product-listing",
             "/dynamics365/commerce/inventory-availability-checks",
-            "/dynamics365/commerce/enable-cross-company-inventory-lookup-pos"
+            "/dynamics365/commerce/enable-cross-company-inventory-lookup-pos",
+            "/dynamics365/commerce/inventory-lookup-atp-transfer"
           ]
         },
         {
@@ -172249,9 +172523,9 @@
     },
     {
       "path": "/dynamics365/contact-center/administer",
-      "since": "2026-11-23",
-      "sig": "e34569b43507a4c62ec9833b789c5f854f0ab678",
-      "pages": 320,
+      "since": "2026-11-30",
+      "sig": "c921e20672e29813434ea3dd869f4b59c1044c18",
+      "pages": 323,
       "groups": [
         {
           "title": [
@@ -172330,6 +172604,7 @@
             "/dynamics365/customer-service/administer/set-up-routing-process",
             "/dynamics365/customer-service/administer/create-workstreams",
             "/dynamics365/customer-service/administer/queues-omnichannel",
+            "/dynamics365/contact-center/administer/manage-queue-profiles",
             "/dynamics365/customer-service/administer/model-tables-as-skills-ur",
             "/dynamics365/customer-service/administer/use-sentiment-prediction-for-routing",
             "/dynamics365/customer-service/administer/use-effort-estimation-for-routing",
@@ -172722,6 +172997,7 @@
             "/dynamics365/customer-service/administer/voice-channel-emergency-calling",
             "/dynamics365/contact-center/administer/configure-teams-phone-in-voice-channel",
             "/dynamics365/customer-service/administer/voice-forward-calls",
+            "/dynamics365/contact-center/administer/sync-csr-presence-in-microsoft-teams",
             "/dynamics365/customer-service/administer/voice-channel-voicemail",
             "/dynamics365/contact-center/administer/configure-customer-first-callback",
             "/dynamics365/customer-service/administer/voice-channel-direct-callback",
@@ -173007,6 +173283,7 @@
           ],
           "landing": null,
           "pages": [
+            "/dynamics365/contact-center/administer/manage-next-presence",
             "/dynamics365/customer-service/administer/create-operating-hours",
             "/dynamics365/customer-service/administer/manage-context-variables",
             "/dynamics365/customer-service/administer/record-identification-rule",
@@ -174674,9 +174951,9 @@
     },
     {
       "path": "/dynamics365/customer-insights/data",
-      "since": "2026-11-23",
-      "sig": "4e9f86d6d76d8af449202fc0870b970bfa827313",
-      "pages": 174,
+      "since": "2026-11-30",
+      "sig": "a59e67e8b99bec3bf391d39d19551dfa2f25f97e",
+      "pages": 176,
       "groups": [
         {
           "title": [],
@@ -174845,8 +175122,10 @@
           "pages": [
             "/dynamics365/customer-insights/data/real-time-web-personalization-overview",
             "/dynamics365/customer-insights/data/real-time-web-personalization",
+            "/dynamics365/customer-insights/data/real-time-web-tracking-cookies",
             "/dynamics365/customer-insights/data/optimizely-integration",
-            "/dynamics365/customer-insights/data/real-time-web-personalization-scenarios"
+            "/dynamics365/customer-insights/data/real-time-web-personalization-scenarios",
+            "/dynamics365/customer-insights/data/real-time-web-personalization-troubleshoot"
           ]
         },
         {
@@ -176186,9 +176465,9 @@
     },
     {
       "path": "/dynamics365/customer-service/administer",
-      "since": "2026-11-23",
-      "sig": "d1e9c2199daedfb4d4a4539059713130cdd3e45e",
-      "pages": 430,
+      "since": "2026-11-30",
+      "sig": "2bbcc378afe05f2cb4cee1ca0ea3b45a5037cd88",
+      "pages": 433,
       "groups": [
         {
           "title": [
@@ -176912,6 +177191,9 @@
           ],
           "landing": null,
           "pages": [
+            "/dynamics365/customer-service/administer/set-up-customer-knowledge-management-agent",
+            "/dynamics365/customer-service/administer/create-manage-article-automation-plan",
+            "/dynamics365/customer-service/administer/monitor-customer-knowledge-management-agent-activity",
             "/dynamics365/customer-service/administer/admin-km-agent"
           ]
         },
@@ -184940,9 +185222,9 @@
     },
     {
       "path": "/dynamics365/finance",
-      "since": "2026-11-23",
-      "sig": "68c503dac9a6291c357766fd4cfda1580649ca6d",
-      "pages": 2537,
+      "since": "2026-11-30",
+      "sig": "bf5ea5746b0f8e0a09ac6b9b962bfde56b1c290d",
+      "pages": 2538,
       "groups": [
         {
           "title": [
@@ -186772,6 +187054,7 @@
             "/dynamics365/finance/localizations/iberoamerica/ltm-paraguay-electronic-invoice-configuration",
             "/dynamics365/finance/localizations/poland/gs-e-invoicing-pol-get-started",
             "/dynamics365/finance/localizations/singapore/apac-singapore-electronic-invoices",
+            "/dynamics365/finance/localizations/mea/uae-e-invoicing",
             "/dynamics365/finance/localizations/iberoamerica/ltm-uruguay-electronic-invoice-configuration"
           ]
         },
@@ -191826,9 +192109,9 @@
     },
     {
       "path": "/dynamics365/guidance",
-      "since": "2026-11-16",
-      "sig": "65c311795dac00619a72aa5ab191615baf0edfb7",
-      "pages": 627,
+      "since": "2026-11-30",
+      "sig": "3edf70e4b75f2c60dd8bdcc10159173244770f02",
+      "pages": 632,
       "groups": [
         {
           "title": [
@@ -192493,6 +192776,17 @@
           "title": [
             "Dynamics 365 guidance",
             "Implementation guide",
+            "Discover"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/guidance/implementation-guide/success-by-design-discover"
+          ]
+        },
+        {
+          "title": [
+            "Dynamics 365 guidance",
+            "Implementation guide",
             "Discover",
             "Implement cloud solutions"
           ],
@@ -192552,6 +192846,7 @@
           ],
           "landing": null,
           "pages": [
+            "/dynamics365/guidance/implementation-guide/success-by-design-initiate",
             "/dynamics365/guidance/organizational-strategy/define-organizational-strategy"
           ]
         },
@@ -192664,6 +192959,17 @@
           "title": [
             "Dynamics 365 guidance",
             "Implementation guide",
+            "Implement"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/guidance/implementation-guide/success-by-design-implement"
+          ]
+        },
+        {
+          "title": [
+            "Dynamics 365 guidance",
+            "Implementation guide",
             "Implement",
             "Application lifecycle management"
           ],
@@ -192756,6 +193062,17 @@
           "title": [
             "Dynamics 365 guidance",
             "Implementation guide",
+            "Prepare"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/guidance/implementation-guide/success-by-design-prepare"
+          ]
+        },
+        {
+          "title": [
+            "Dynamics 365 guidance",
+            "Implementation guide",
             "Prepare",
             "Prepare to go live"
           ],
@@ -192784,6 +193101,17 @@
             "/dynamics365/guidance/implementation-guide/training-strategy-process-and-best-practices",
             "/dynamics365/guidance/implementation-guide/training-strategy-checklist",
             "/dynamics365/guidance/implementation-guide/training-strategy-case-study"
+          ]
+        },
+        {
+          "title": [
+            "Dynamics 365 guidance",
+            "Implementation guide",
+            "Operate"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/guidance/implementation-guide/success-by-design-operate"
           ]
         },
         {
@@ -193899,9 +194227,9 @@
     },
     {
       "path": "/dynamics365/human-resources",
-      "since": "2026-11-23",
-      "sig": "6025844deb4c188fc27d9854937f4386c15125b2",
-      "pages": 538,
+      "since": "2026-11-30",
+      "sig": "54be9409e5dcbca2494c084f036cdd7aa3eaec4d",
+      "pages": 541,
       "groups": [
         {
           "title": [
@@ -194634,7 +194962,22 @@
             "Dynamics 365 Human Resources",
             "Recruiting",
             "Human Resources recruiting app",
-            "Offer management (preview)"
+            "Agency management (preview)"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/human-resources/agency-management",
+            "/dynamics365/human-resources/agency-procedure",
+            "/dynamics365/human-resources/agency-troubleshooting"
+          ]
+        },
+        {
+          "title": [
+            "Dynamics 365 Human Resources",
+            "Dynamics 365 Human Resources",
+            "Recruiting",
+            "Human Resources recruiting app",
+            "Offer management"
           ],
           "landing": null,
           "pages": [
@@ -196740,9 +197083,9 @@
     },
     {
       "path": "/dynamics365/sales",
-      "since": "2026-11-23",
-      "sig": "27a823696cdde32007debaddc7a092eba553d539",
-      "pages": 833,
+      "since": "2026-11-30",
+      "sig": "71253a4a64b299373f7fa1718f144f920f0edbf4",
+      "pages": 838,
       "groups": [
         {
           "title": [],
@@ -197061,8 +197404,19 @@
           ],
           "landing": null,
           "pages": [
-            "/dynamics365/sales/sales-research-agent",
             "/dynamics365/sales/configure-sales-research-agent"
+          ]
+        },
+        {
+          "title": [
+            "Administration guide",
+            "AI agents",
+            "AI-powered seller guidance (preview)"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/sales/seller-guidance-agent",
+            "/dynamics365/sales/configure-seller-guidance-agent"
           ]
         },
         {
@@ -197869,11 +198223,6 @@
           "landing": null,
           "pages": [
             "/dynamics365/sales/sales-research-agent",
-            "/dynamics365/sales/sales-research-agent-provide-context",
-            "/dynamics365/sales/sales-research-agent-connect-data",
-            "/dynamics365/sales/sales-research-agent-lakehouse-integration",
-            "/dynamics365/sales/use-sales-research-agent",
-            "/dynamics365/sales/sales-research-agent-quick-insights",
             "/dynamics365/sales/faqs-sales-research-agent"
           ]
         },
@@ -197882,15 +198231,13 @@
             "Seller guide",
             "AI agents",
             "Sales Research Agent",
-            "Business functions"
+            "Use the agent"
           ],
           "landing": null,
           "pages": [
-            "/dynamics365/sales/sales-research-agent-business-function-builder",
-            "/dynamics365/sales/sales-research-agent-business-function-builder-create",
-            "/dynamics365/sales/sales-research-agent-business-function-builder-evaluate",
-            "/dynamics365/sales/sales-research-agent-starter-prompts",
-            "/dynamics365/sales/sales-research-agent-business-function-builder-share"
+            "/dynamics365/sales/use-sales-research-agent",
+            "/dynamics365/sales/sales-research-agent-default-blueprints-use",
+            "/dynamics365/sales/sales-research-agent-quick-insights"
           ]
         },
         {
@@ -197898,13 +198245,44 @@
             "Seller guide",
             "AI agents",
             "Sales Research Agent",
-            "Default blueprints"
+            "Add context and data"
           ],
           "landing": null,
           "pages": [
+            "/dynamics365/sales/sales-research-agent-provide-context",
+            "/dynamics365/sales/sales-research-agent-connect-data",
+            "/dynamics365/sales/sales-research-agent-lakehouse-integration"
+          ]
+        },
+        {
+          "title": [
+            "Seller guide",
+            "AI agents",
+            "Sales Research Agent",
+            "Build business functions (preview)"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/sales/sales-research-agent-business-function-builder",
+            "/dynamics365/sales/sales-research-agent-business-function-builder-create",
+            "/dynamics365/sales/sales-research-agent-business-function-builder-evaluate",
+            "/dynamics365/sales/sales-research-agent-starter-prompts",
             "/dynamics365/sales/sales-research-agent-default-blueprints",
             "/dynamics365/sales/sales-research-agent-default-blueprints-author",
-            "/dynamics365/sales/sales-research-agent-default-blueprints-use"
+            "/dynamics365/sales/sales-research-agent-business-function-builder-share"
+          ]
+        },
+        {
+          "title": [
+            "Seller guide",
+            "AI agents",
+            "AI-powered seller guidance (preview)"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/sales/seller-guidance-agent",
+            "/dynamics365/sales/use-seller-guidance-agent",
+            "/dynamics365/sales/seller-guidance-cue-card-analytics"
           ]
         },
         {
@@ -198939,6 +199317,7 @@
             "/dynamics365/sales/faqs-data-enrichment-agent",
             "/dynamics365/sales/faqs-about-recommended-actions-agent-responsible-ai",
             "/dynamics365/sales/faqs-about-sales-research-agent",
+            "/dynamics365/sales/faqs-seller-guidance-agent",
             "/dynamics365/sales/microsoft-365-copilot-for-sales"
           ]
         },
@@ -198966,9 +199345,9 @@
     },
     {
       "path": "/dynamics365/supply-chain",
-      "since": "2026-11-23",
-      "sig": "f092d50f13531ee4cd4b38c5e818ed2af5befaa4",
-      "pages": 1966,
+      "since": "2026-11-30",
+      "sig": "b0d213680b8fda4112a827ee47d9c26732c54436",
+      "pages": 1967,
       "groups": [
         {
           "title": [
@@ -199355,6 +199734,7 @@
             "/dynamics365/finance/localizations/iberoamerica/ltm-paraguay-electronic-invoice-configuration",
             "/dynamics365/finance/localizations/poland/gs-e-invoicing-pol-get-started",
             "/dynamics365/finance/localizations/singapore/apac-singapore-electronic-invoices",
+            "/dynamics365/finance/localizations/mea/uae-e-invoicing",
             "/dynamics365/finance/localizations/iberoamerica/ltm-uruguay-electronic-invoice-configuration"
           ]
         },
@@ -212498,9 +212878,9 @@
     },
     {
       "path": "/entra/identity/authentication",
-      "since": "2026-11-23",
-      "sig": "157fba9eb1a6a783b712294945dee3fb68452c96",
-      "pages": 183,
+      "since": "2026-11-30",
+      "sig": "c0dc46bc650e6a8f5abcf5c1d5504bfc5fab5add",
+      "pages": 184,
       "groups": [
         {
           "title": [],
@@ -212654,6 +213034,7 @@
             "/entra/identity/authentication/configure-cloud-only-identities-on-premises-access-kerberos",
             "/entra/identity/authentication/kerberos-server-key-rotation",
             "/entra/identity/authentication/configure-microsoft-entra-kerberos-trust",
+            "/entra/identity/authentication/kerberos-channel-binding",
             "/entra/identity/authentication/troubleshoot-microsoft-entra-kerberos",
             "/entra/identity/authentication/kerberos-faq"
           ]
@@ -213722,9 +214103,9 @@
     },
     {
       "path": "/entra/identity/enterprise-apps",
-      "since": "2026-10-26",
-      "sig": "b191072d004923f5cdb73483d4187056c51dfecd",
-      "pages": 143,
+      "since": "2026-11-30",
+      "sig": "69bd647f2c1b5a8e4574ea2d0a300c3c9102b433",
+      "pages": 144,
       "groups": [
         {
           "title": [],
@@ -214137,7 +214518,8 @@
             "/entra/identity/enterprise-apps/application-list",
             "/entra/identity/enterprise-apps/ways-users-get-assigned-to-applications",
             "/entra/identity/enterprise-apps/methods-for-removing-user-access",
-            "/entra/identity/enterprise-apps/block-password-addition"
+            "/entra/identity/enterprise-apps/block-password-addition",
+            "/entra/identity/enterprise-apps/restrict-multitenant-apps"
           ]
         },
         {
@@ -215514,9 +215896,9 @@
     },
     {
       "path": "/entra/identity/saas-apps",
-      "since": "2026-10-26",
-      "sig": "fee24e48c4440a13a7e5ea9c1b91c8077102329e",
-      "pages": 1981,
+      "since": "2026-11-30",
+      "sig": "d549fe812e721463bdf7a320fb5f2d2cadc567a1",
+      "pages": 1980,
       "groups": [
         {
           "title": [],
@@ -217355,7 +217737,6 @@
             "/entra/identity/saas-apps/colloquial-provisioning-tutorial",
             "/entra/identity/saas-apps/connecter-provisioning-tutorial",
             "/entra/identity/saas-apps/contentful-provisioning-tutorial",
-            "/entra/identity/saas-apps/contentstack-provisioning-tutorial",
             "/entra/identity/saas-apps/comeet-recruiting-software-provisioning-tutorial",
             "/entra/identity/saas-apps/cornerstone-ondemand-provisioning-tutorial",
             "/entra/identity/saas-apps/culturehq-provisioning-tutorial",
@@ -218393,9 +218774,9 @@
     },
     {
       "path": "/entra/verified-id",
-      "since": "2026-11-23",
-      "sig": "be726149fbd031de00b5aa2de01a7f35f8bc02b5",
-      "pages": 52,
+      "since": "2026-11-30",
+      "sig": "fce77518a7e6b7928fd3fdcd352900728652d0c4",
+      "pages": 53,
       "groups": [
         {
           "title": [],
@@ -218442,7 +218823,8 @@
             "/entra/id-governance/entitlement-management-verified-id-settings",
             "/entra/verified-id/plan-verification-solution",
             "/entra/identity/authentication/concept-account-recovery-overview",
-            "/entra/verified-id/helpdesk-with-verified-id"
+            "/entra/verified-id/helpdesk-with-verified-id",
+            "/microsoftteams/granular-conditional-access-meetings"
           ]
         },
         {
@@ -226988,9 +227370,9 @@
     },
     {
       "path": "/fabric/data-factory",
-      "since": "2026-11-23",
-      "sig": "593be612b0ea686996047e483566488c06d19ede",
-      "pages": 554,
+      "since": "2026-11-30",
+      "sig": "130f82ef15e7f6a56fd7b598e261a83780b04b3e",
+      "pages": 555,
       "groups": [
         {
           "title": [],
@@ -228779,7 +229161,6 @@
             "/fabric/data-factory/dataflow-gen2-my-queries-shared-queries",
             "/fabric/data-factory/tutorial-dataflows-gen2-pipeline-activity",
             "/fabric/data-factory/dataflows-gen2-save-draft",
-            "/fabric/data-factory/send-email-dataflow-gen2",
             "/fabric/data-factory/back-up-query-data-lakehouse",
             "/fabric/data-factory/dataflow-gen2-mapping-data-flows-transforms"
           ]
@@ -228823,6 +229204,17 @@
           "pages": [
             "/fabric/data-factory/dataflow-gen2-data-destinations-excel-styles",
             "/fabric/data-factory/dataflow-gen2-data-destinations-excel-conditional-formatting"
+          ]
+        },
+        {
+          "title": [
+            "Transform data",
+            "Dataflows",
+            "Send email from Dataflow Gen2 (preview)"
+          ],
+          "landing": "/fabric/data-factory/send-email-dataflow-gen2",
+          "pages": [
+            "/fabric/data-factory/send-html-email-dataflow"
           ]
         },
         {
@@ -236209,9 +236601,9 @@
     },
     {
       "path": "/fabric/security",
-      "since": "2026-11-23",
-      "sig": "07556221a05813c2d84ebb74101f7aa9278dcb90",
-      "pages": 69,
+      "since": "2026-11-30",
+      "sig": "8ff85e5fdd5f18a6cc04b07397b3399405dd9f77",
+      "pages": 70,
       "groups": [
         {
           "title": [],
@@ -236231,6 +236623,7 @@
             "/fabric/security/security-feature-availability",
             "/fabric/security/power-bi-security",
             "/fabric/security/permission-model",
+            "/fabric/security/security-privileged-identity-management",
             "/fabric/security/workspace-identity",
             "/fabric/security/workspace-identity-authenticate",
             "/fabric/admin",
@@ -236420,9 +236813,7 @@
             "/fabric/security/workspace-outbound-access-protection-data-warehouse",
             "/fabric/security/workspace-outbound-access-protection-mirrored-databases",
             "/fabric/security/workspace-outbound-access-protection-mirrored-catalogs-snowflake-database",
-            "/fabric/security/workspace-outbound-access-protection-onelake",
-            "/fabric/security/workspace-outbound-access-protection-semantic-models",
-            "/fabric/security/workspace-outbound-access-protection-power-bi-reports"
+            "/fabric/security/workspace-outbound-access-protection-onelake"
           ]
         },
         {
@@ -236459,7 +236850,21 @@
             "Outbound protection",
             "Workspace outbound access protection",
             "Scenarios by Fabric workload",
-            "Real-Time Intelligence (preview)"
+            "Power BI"
+          ],
+          "landing": null,
+          "pages": [
+            "/fabric/security/workspace-outbound-access-protection-semantic-models",
+            "/fabric/security/workspace-outbound-access-protection-power-bi-reports"
+          ]
+        },
+        {
+          "title": [
+            "Network security",
+            "Outbound protection",
+            "Workspace outbound access protection",
+            "Scenarios by Fabric workload",
+            "Real-Time Intelligence"
           ],
           "landing": null,
           "pages": [
@@ -240013,9 +240418,9 @@
     },
     {
       "path": "/microsoft-365/admin",
-      "since": "2026-11-23",
-      "sig": "87271056b27c05947fd8c0a4ef11a6acd2198cf9",
-      "pages": 307,
+      "since": "2026-11-30",
+      "sig": "a8ddbfed49a9972a349560a10b30619fe730e9da",
+      "pages": 313,
       "groups": [
         {
           "title": [
@@ -240458,6 +240863,23 @@
             "/microsoft-365/admin/manage/apps/alerts",
             "/microsoft-365/admin/manage/apps/monitor-export-metrics",
             "/microsoft-365/admin/manage/apps/reassign-app-owners"
+          ]
+        },
+        {
+          "title": [
+            "Microsoft 365 admin center help",
+            "Manage your data and services",
+            "Apps in Microsoft 365 admin center",
+            "Admin 101 playbook"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-365/copilot-managed-runtime/guidance/admin-playbook/overview",
+            "/microsoft-365/copilot-managed-runtime/guidance/admin-playbook/day-zero",
+            "/microsoft-365/copilot-managed-runtime/guidance/admin-playbook/before-start",
+            "/microsoft-365/copilot-managed-runtime/guidance/admin-playbook/review-defaults",
+            "/microsoft-365/copilot-managed-runtime/guidance/admin-playbook/first-ninety-days",
+            "/microsoft-365/copilot-managed-runtime/guidance/admin-playbook/reference"
           ]
         },
         {
@@ -241289,6 +241711,98 @@
       ]
     },
     {
+      "path": "/microsoft-365/baseline-security-mode",
+      "since": "2026-11-30",
+      "sig": "617146d8dd76050a7f1911a4ed3eb190c2cca6be",
+      "pages": 42,
+      "groups": [
+        {
+          "title": [
+            "Baseline security mode settings"
+          ],
+          "landing": "/microsoft-365/baseline-security-mode/baseline-security-mode-settings",
+          "pages": []
+        },
+        {
+          "title": [
+            "Baseline security mode settings",
+            "Authentication"
+          ],
+          "landing": null,
+          "pages": [
+            "/entra/identity/conditional-access/policy-admin-phish-resistant-mfa",
+            "/entra/identity/conditional-access/policy-block-legacy-authentication",
+            "/entra/identity/enterprise-apps/block-password-addition",
+            "/entra/identity/enterprise-apps/configure-user-consent",
+            "/microsoft-365/baseline-security-mode/block-access-exchange-web-services",
+            "/microsoft-365/baseline-security-mode/block-basic-authentication",
+            "/microsoft-365/baseline-security-mode/block-insecure-protocols-file-opens",
+            "/microsoft-365/baseline-security-mode/block-server-extensions-protocol-file-opens",
+            "/sharepoint/allow-or-prevent-custom-script",
+            "/sharepoint/configure-sharepoint-store-settings",
+            "/microsoft-365/baseline-security-mode/require-mfa-admins-signing-into-power-platforms",
+            "/microsoft-365/baseline-security-mode/disable-client-facing-preauth-3p",
+            "/microsoft-365/baseline-security-mode/block-chats-initiated-by-teams-free-accounts",
+            "/microsoft-365/baseline-security-mode/block-microsoft365-trial-tenants-federate-with-your-organization",
+            "/microsoft-365/baseline-security-mode/enable-continuous-access-evaluation",
+            "/entra/identity/conditional-access/policy-old-require-mfa-guest"
+          ]
+        },
+        {
+          "title": [
+            "Baseline security mode settings",
+            "Applications"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-365/baseline-security-mode/block-apps-without-exchange-rbac",
+            "/microsoft-365/baseline-security-mode/block-com-addins-not-on-admin-allow-list",
+            "/microsoft-365/baseline-security-mode/harden-macro-security-microsoft-365-apps",
+            "/microsoft-365/baseline-security-mode/block-worksheet-functions-excel",
+            "/microsoft-365/baseline-security-mode/block-dde-server-lookups-excel",
+            "/microsoft-365/baseline-security-mode/disable-xl4-xlm-macros",
+            "/microsoft-365/baseline-security-mode/block-connection-untrusted-microsoft-query-files",
+            "/microsoft-365/baseline-security-mode/require-external-users-wait-lobby-before-meetings",
+            "/microsoft-365/baseline-security-mode/dont-allow-meeting-participants-to-change-names",
+            "/microsoft-365/baseline-security-mode/block-creation-editing-classic-pages-sharepoint",
+            "/microsoft-365/baseline-security-mode/require-scoped-access-to-files-and-sites-for-hpa-applications",
+            "/microsoft-365/baseline-security-mode/block-new-guest-users-assigned-ediscovery-roles",
+            "/entra/identity/enterprise-apps/restrict-multitenant-apps"
+          ]
+        },
+        {
+          "title": [
+            "Baseline security mode settings",
+            "Files"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-365/baseline-security-mode/open-ancient-legacy-formats-protected-view-disallow-editing",
+            "/microsoft-365/baseline-security-mode/open-old-legacy-formats-protected-view-disallow-editing",
+            "/microsoft-365/baseline-security-mode/block-active-x-controls",
+            "/microsoft-365/baseline-security-mode/block-ole-graph-org-chart-objects",
+            "/microsoft-365/baseline-security-mode/block-dynamic-data-exchange-server-launches-excel",
+            "/microsoft-365/baseline-security-mode/block-microsoft-publisher",
+            "/microsoft-365/baseline-security-mode/minimum-version-numbers-office"
+          ]
+        },
+        {
+          "title": [
+            "Baseline security mode settings",
+            "Devices"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoftteams/rooms/block-non-compliant-teams-rooms-devices",
+            "/microsoft-365/baseline-security-mode/enforce-device-compliance-intune-portal-access",
+            "/microsoft-365/baseline-security-mode/restrict-total-devices-enrolled-intune",
+            "/microsoft-365/baseline-security-mode/alert-users-new-device-enrolled",
+            "/microsoft-365/baseline-security-mode/require-second-admin-approve-sensitive-actions"
+          ]
+        }
+      ]
+    },
+    {
       "path": "/microsoft-365/bookings",
       "since": "2026-10-26",
       "sig": "8a25aac25b9824c29717294e3529af0c0427e2f7",
@@ -242060,9 +242574,9 @@
     },
     {
       "path": "/microsoft-365/copilot-managed-runtime",
-      "since": "2026-11-23",
-      "sig": "2e0c87a883643250a601daf5ebeb627d20960ae8",
-      "pages": 66,
+      "since": "2026-11-30",
+      "sig": "ac4fb497b633b64499c04b456166de729e0dac1a",
+      "pages": 77,
       "groups": [
         {
           "title": [],
@@ -242138,7 +242652,25 @@
           "landing": null,
           "pages": [
             "/microsoft-365/admin/manage/apps/inventory",
-            "/microsoft-365/admin/manage/apps/visibility-monitoring"
+            "/microsoft-365/admin/manage/apps/visibility-monitoring",
+            "/microsoft-365/admin/manage/apps/alerts",
+            "/microsoft-365/admin/manage/apps/monitor-export-metrics",
+            "/microsoft-365/admin/manage/apps/reassign-app-owners"
+          ]
+        },
+        {
+          "title": [
+            "Manage",
+            "Admin 101 playbook"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-365/copilot-managed-runtime/guidance/admin-playbook/overview",
+            "/microsoft-365/copilot-managed-runtime/guidance/admin-playbook/day-zero",
+            "/microsoft-365/copilot-managed-runtime/guidance/admin-playbook/before-start",
+            "/microsoft-365/copilot-managed-runtime/guidance/admin-playbook/review-defaults",
+            "/microsoft-365/copilot-managed-runtime/guidance/admin-playbook/first-ninety-days",
+            "/microsoft-365/copilot-managed-runtime/guidance/admin-playbook/reference"
           ]
         },
         {
@@ -242162,6 +242694,7 @@
             "/microsoft-copilot-studio/apps-experience/create-app",
             "/microsoft-copilot-studio/apps-experience/data-and-connections",
             "/microsoft-copilot-studio/apps-experience/publish-share-app",
+            "/microsoft-copilot-studio/geo-data-residency-build-apps",
             "/microsoft-copilot-studio/apps-experience/faq-apps"
           ]
         },
@@ -242198,7 +242731,8 @@
           "pages": [
             "/microsoft-365/copilot-managed-runtime/developer/apps/configure-app-settings",
             "/microsoft-365/copilot-managed-runtime/developer/apps/dev-inner-loop",
-            "/microsoft-365/copilot-managed-runtime/developer/apps/collaborate-on-app"
+            "/microsoft-365/copilot-managed-runtime/developer/apps/collaborate-on-app",
+            "/microsoft-365/copilot-managed-runtime/developer/apps/secret-scanning"
           ]
         },
         {
@@ -242305,9 +242839,9 @@
     },
     {
       "path": "/microsoft-365/copilot/connectors",
-      "since": "2026-11-23",
-      "sig": "6fb46adc4f9deb540004c9d5d9289c1fa2271862",
-      "pages": 280,
+      "since": "2026-11-30",
+      "sig": "7b6424d01ec990413d6c9e55ebb5234a5201e560",
+      "pages": 281,
       "groups": [
         {
           "title": [],
@@ -243457,7 +243991,8 @@
           ],
           "landing": "/microsoft-365/copilot/connectors/admin-published-federated-connectors",
           "pages": [
-            "/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector"
+            "/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector",
+            "/microsoft-365/copilot/connectors/servicenow-admin-published-federated-connector"
           ]
         },
         {
@@ -243478,9 +244013,9 @@
     },
     {
       "path": "/microsoft-365/copilot/extensibility",
-      "since": "2026-11-23",
-      "sig": "f677a707e739f947b2a388dfae3c31fd592755c1",
-      "pages": 288,
+      "since": "2026-11-30",
+      "sig": "f0d7ed680af4dc192707240aac7b6e9fe492fccc",
+      "pages": 289,
       "groups": [
         {
           "title": [],
@@ -243613,6 +244148,7 @@
             "/microsoft-365/copilot/extensibility/work-iq/gemini-enterprise",
             "/microsoft-365/copilot/extensibility/work-iq/cli",
             "/microsoft-365/copilot/extensibility/work-iq/listen",
+            "/microsoft-365/copilot/extensibility/work-iq/real-time-transcripts",
             "/microsoft-365/copilot/extensibility/work-iq/sharepoint-iq",
             "/microsoft-365/copilot/extensibility/work-iq/office-agent-iq",
             "/microsoft-365/copilot/extensibility/work-iq/pages-iq",
@@ -248229,9 +248765,9 @@
     },
     {
       "path": "/microsoft-copilot-studio",
-      "since": "2026-11-23",
-      "sig": "c3ae3dca5da4652cbb135c6ea33cd30d483713a8",
-      "pages": 487,
+      "since": "2026-11-30",
+      "sig": "5d5c52e7193663f4fc2bea4cd88a207eeccb6f01",
+      "pages": 489,
       "groups": [
         {
           "title": [],
@@ -248303,8 +248839,7 @@
           "landing": null,
           "pages": [
             "/microsoft-copilot-studio/agents-overview",
-            "/microsoft-copilot-studio/agents-experience/authoring-share-agent",
-            "/microsoft-copilot-studio/agents-experience/end-user-manage-shared-agent",
+            "/microsoft-copilot-studio/agents-experience/agents-page",
             "/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials",
             "/microsoft-copilot-studio/unified-authoring-conversion"
           ]
@@ -248312,36 +248847,381 @@
         {
           "title": [
             "Agents",
-            "Create an agent (Microsoft Copilot)"
+            "Microsoft Copilot harness"
           ],
           "landing": null,
           "pages": [
             "/microsoft-copilot-studio/agents-experience/overview",
-            "/microsoft-copilot-studio/agents-experience/faqs-copilot-harness",
             "/microsoft-copilot-studio/agents-experience/build-new-agent",
-            "/microsoft-copilot-studio/agents-experience/agents-page",
-            "/microsoft-copilot-studio/upgrade-to-microsoft-copilot-from-standard-harness",
-            "/microsoft-copilot-studio/agents-experience/settings-overview",
             "/microsoft-copilot-studio/agents-experience/troubleshooting-error-codes",
+            "/microsoft-copilot-studio/upgrade-to-microsoft-copilot-from-standard-harness",
+            "/microsoft-copilot-studio/agents-experience/faqs-copilot-harness"
+          ]
+        },
+        {
+          "title": [
+            "Agents",
+            "Microsoft Copilot harness",
+            "Build your agent"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/agents-experience/authoring-instructions",
+            "/microsoft-copilot-studio/agents-experience/task-agents-overview",
+            "/microsoft-copilot-studio/agents-experience/authoring-agent-account",
+            "/microsoft-copilot-studio/agents-experience/authoring-agent-status"
+          ]
+        },
+        {
+          "title": [
+            "Agents",
+            "Microsoft Copilot harness",
+            "Build your agent",
+            "Knowledge"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/agents-experience/knowledge-copilot-studio",
+            "/microsoft-copilot-studio/agents-experience/knowledge-sources-overview",
+            "/microsoft-copilot-studio/agents-experience/knowledge-add-existing-copilot",
+            "/microsoft-copilot-studio/agents-experience/knowledge-sharepoint-lists",
+            "/microsoft-copilot-studio/agents-experience/knowledge-add-azure-sql-tables",
+            "/microsoft-copilot-studio/agents-experience/knowledge-add-dataverse-tables",
+            "/microsoft-copilot-studio/agents-experience/knowledge-edit-source"
+          ]
+        },
+        {
+          "title": [
+            "Agents",
+            "Microsoft Copilot harness",
+            "Build your agent",
+            "Tools"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/agents-experience/tools-overview",
+            "/microsoft-copilot-studio/agents-experience/tools-available",
+            "/microsoft-copilot-studio/agents-experience/add-tools-custom-agent",
+            "/microsoft-copilot-studio/agents-experience/tools-add-mcp-server",
+            "/microsoft-copilot-studio/agents-experience/mcp-apps",
+            "/microsoft-copilot-studio/agents-experience/tools-add-workflow",
+            "/microsoft-copilot-studio/agents-experience/add-work-iq",
+            "/microsoft-copilot-studio/agents-experience/foundry-iq-connect",
+            "/microsoft-copilot-studio/agents-experience/fabric-iq-connect",
+            "/microsoft-copilot-studio/agents-experience/tools-manage",
+            "/microsoft-copilot-studio/agents-experience/end-user-connections"
+          ]
+        },
+        {
+          "title": [
+            "Agents",
+            "Microsoft Copilot harness",
+            "Build your agent",
+            "Skills"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/agents-experience/skills-overview",
+            "/microsoft-copilot-studio/agents-experience/skills-create",
+            "/microsoft-copilot-studio/agents-experience/skills-add-existing",
+            "/microsoft-copilot-studio/agents-experience/skills-manage"
+          ]
+        },
+        {
+          "title": [
+            "Agents",
+            "Microsoft Copilot harness",
+            "Build your agent",
+            "Connected agents"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/agents-experience/authoring-add-other-agents",
+            "/microsoft-copilot-studio/agents-experience/add-agent-connected",
+            "/microsoft-copilot-studio/agents-experience/add-agent-foundry",
+            "/microsoft-copilot-studio/agents-experience/add-agent-to-agent",
+            "/microsoft-copilot-studio/agents-experience/add-agent-m-365-sdk",
+            "/microsoft-copilot-studio/agents-experience/manage-connected-agents"
+          ]
+        },
+        {
+          "title": [
+            "Agents",
+            "Microsoft Copilot harness",
+            "Build your agent",
+            "Models"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/agents-experience/authoring-select-agent-model",
+            "/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability"
+          ]
+        },
+        {
+          "title": [
+            "Agents",
+            "Microsoft Copilot harness",
+            "Build your agent",
+            "Memory"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/agents-experience/memory-overview",
+            "/microsoft-copilot-studio/agents-experience/memory-manage-privacy",
+            "/microsoft-copilot-studio/agents-experience/memory-what-agents-remember",
+            "/microsoft-copilot-studio/agents-experience/memory-instructions"
+          ]
+        },
+        {
+          "title": [
+            "Agents",
+            "Microsoft Copilot harness",
+            "Build your agent",
+            "Triggers and hooks"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger",
+            "/microsoft-copilot-studio/agents-experience/hooks-overview"
+          ]
+        },
+        {
+          "title": [
+            "Agents",
+            "Microsoft Copilot harness",
+            "Build your agent",
+            "Files and attachments"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/agents-experience/attachments-overview",
+            "/microsoft-copilot-studio/agents-experience/created-files-overview"
+          ]
+        },
+        {
+          "title": [
+            "Agents",
+            "Microsoft Copilot harness",
+            "Preview and test"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/agents-experience/preview-overview",
+            "/microsoft-copilot-studio/agents-experience/authoring-activity-trace",
+            "/microsoft-copilot-studio/agents-experience/authoring-test-bot",
+            "/microsoft-copilot-studio/agents-experience/preview-history"
+          ]
+        },
+        {
+          "title": [
+            "Agents",
+            "Microsoft Copilot harness",
+            "Evaluate (preview)"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/agents-experience/analytics-agent-evaluation-intro",
+            "/microsoft-copilot-studio/agents-experience/analytics-agent-evaluation-create",
+            "/microsoft-copilot-studio/agents-experience/analytics-agent-evaluation-results",
+            "/microsoft-copilot-studio/agents-experience/analytics-agent-evaluation-view"
+          ]
+        },
+        {
+          "title": [
+            "Agents",
+            "Microsoft Copilot harness",
+            "Publish and distribute"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/agents-experience/publication-fundamentals-publish-channels",
+            "/microsoft-copilot-studio/agents-experience/publication-publish-agent",
+            "/microsoft-copilot-studio/agents-experience/publication-channels-overview",
+            "/microsoft-copilot-studio/agents-experience/publication-channels-mcp-agent-to-agent",
+            "/microsoft-copilot-studio/agents-experience/integrate-copilot-studio-web-native-apps"
+          ]
+        },
+        {
+          "title": [
+            "Agents",
+            "Microsoft Copilot harness",
+            "Monitor"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/agents-experience/analytics-overview",
+            "/microsoft-copilot-studio/agents-experience/authoring-review-activity"
+          ]
+        },
+        {
+          "title": [
+            "Agents",
+            "Microsoft Copilot harness",
+            "Share and collaborate"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/agents-experience/authoring-share-agent",
+            "/microsoft-copilot-studio/agents-experience/end-user-manage-shared-agent"
+          ]
+        },
+        {
+          "title": [
+            "Agents",
+            "Microsoft Copilot harness",
+            "Settings and limits"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/agents-experience/settings-overview",
             "/microsoft-copilot-studio/agents-experience/runtime-limits"
           ]
         },
         {
           "title": [
             "Agents",
-            "Create an agent (Customer Conversation)"
+            "Customer Conversation harness"
           ],
           "landing": null,
           "pages": [
             "/microsoft-copilot-studio/agents-experience/overview-customer-conversation",
-            "/microsoft-copilot-studio/agents-experience/build-new-agent-customer-conversation"
+            "/microsoft-copilot-studio/agents-experience/build-new-agent-customer-conversation",
+            "/microsoft-copilot-studio/agents-experience/preview-test-customer-conversation",
+            "/microsoft-copilot-studio/agents-experience/analytics-agent-evaluation-customer-conversation",
+            "/microsoft-copilot-studio/agents-experience/analytics-overview-customer-conversation"
           ]
         },
         {
           "title": [
             "Agents",
-            "Create an agent (Customer Conversation)",
-            "Settings (Customer Conversation)"
+            "Customer Conversation harness",
+            "Build your agent"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/agents-experience/authoring-instructions-customer-conversation",
+            "/microsoft-copilot-studio/agents-experience/authoring-select-agent-model-customer-conversation",
+            "/microsoft-copilot-studio/agents-experience/memory-overview-customer-conversation"
+          ]
+        },
+        {
+          "title": [
+            "Agents",
+            "Customer Conversation harness",
+            "Build your agent",
+            "Knowledge"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/agents-experience/knowledge-sources-overview-customer-conversation",
+            "/microsoft-copilot-studio/agents-experience/knowledge-add-customer-conversation"
+          ]
+        },
+        {
+          "title": [
+            "Agents",
+            "Customer Conversation harness",
+            "Build your agent",
+            "Tools"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/agents-experience/tools-available-customer-conversation",
+            "/microsoft-copilot-studio/agents-experience/add-tools-custom-agent-customer-conversation",
+            "/microsoft-copilot-studio/agents-experience/tools-add-mcp-server-customer-conversation",
+            "/microsoft-copilot-studio/agents-experience/tools-add-workflow-customer-conversation",
+            "/microsoft-copilot-studio/agents-experience/tools-add-rest-api-customer-conversation",
+            "/microsoft-copilot-studio/agents-experience/foundry-iq-connect-customer-conversation",
+            "/microsoft-copilot-studio/agents-experience/tools-prebuilt-customer-conversation",
+            "/microsoft-copilot-studio/agents-experience/tools-prebuilt-add-customer-conversation",
+            "/microsoft-copilot-studio/agents-experience/tools-manage-customer-conversation"
+          ]
+        },
+        {
+          "title": [
+            "Agents",
+            "Customer Conversation harness",
+            "Build your agent",
+            "Skills and topics"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/agents-experience/skills-create-customer-conversation",
+            "/microsoft-copilot-studio/agents-experience/topics-create-customer-conversation"
+          ]
+        },
+        {
+          "title": [
+            "Agents",
+            "Customer Conversation harness",
+            "Build your agent",
+            "Connected agents"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/agents-experience/add-agent-connected-customer-conversation",
+            "/microsoft-copilot-studio/agents-experience/manage-connected-agents-customer-conversation"
+          ]
+        },
+        {
+          "title": [
+            "Agents",
+            "Customer Conversation harness",
+            "Build your agent",
+            "Speech and chat settings"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/agents-experience/speech-chat-overview-customer-conversation",
+            "/microsoft-copilot-studio/agents-experience/speech-chat-configure-customer-conversation"
+          ]
+        },
+        {
+          "title": [
+            "Agents",
+            "Customer Conversation harness",
+            "Build your agent",
+            "Events"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/agents-experience/events-overview-customer-conversation",
+            "/microsoft-copilot-studio/agents-experience/events-configure-customer-conversation"
+          ]
+        },
+        {
+          "title": [
+            "Agents",
+            "Customer Conversation harness",
+            "Build your agent",
+            "Sub-agents"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/agents-experience/sub-agents-overview-customer-conversation",
+            "/microsoft-copilot-studio/agents-experience/sub-agents-add-customer-conversation"
+          ]
+        },
+        {
+          "title": [
+            "Agents",
+            "Customer Conversation harness",
+            "Deploy and distribute"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/agents-experience/publication-deploy-overview-customer-conversation",
+            "/microsoft-copilot-studio/agents-experience/publication-deploy-customer-conversation",
+            "/microsoft-copilot-studio/agents-experience/voice-teams-phone-agent-customer-conversation",
+            "/microsoft-copilot-studio/agents-experience/publication-channels-overview-customer-conversation",
+            "/microsoft-copilot-studio/agents-experience/authoring-solutions-import-export-customer-conversation"
+          ]
+        },
+        {
+          "title": [
+            "Agents",
+            "Customer Conversation harness",
+            "Settings"
           ],
           "landing": null,
           "pages": [
@@ -248360,411 +249240,7 @@
         {
           "title": [
             "Agents",
-            "Build your agent"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/task-agents-overview",
-            "/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger",
-            "/microsoft-copilot-studio/agents-experience/hooks-overview",
-            "/microsoft-copilot-studio/agents-experience/authoring-agent-account",
-            "/microsoft-copilot-studio/agents-experience/authoring-agent-status",
-            "/microsoft-copilot-studio/agents-experience/attachments-overview",
-            "/microsoft-copilot-studio/agents-experience/created-files-overview"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Build your agent",
-            "Configure agent details and instructions"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/authoring-instructions",
-            "/microsoft-copilot-studio/agents-experience/authoring-instructions-customer-conversation"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Build your agent",
-            "Knowledge"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/knowledge-copilot-studio",
-            "/microsoft-copilot-studio/agents-experience/knowledge-edit-source"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Build your agent",
-            "Knowledge",
-            "Add knowledge sources (Microsoft Copilot)"
-          ],
-          "landing": "/microsoft-copilot-studio/agents-experience/knowledge-sources-overview",
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/knowledge-add-existing-copilot",
-            "/microsoft-copilot-studio/agents-experience/knowledge-sharepoint-lists",
-            "/microsoft-copilot-studio/agents-experience/knowledge-add-azure-sql-tables",
-            "/microsoft-copilot-studio/agents-experience/knowledge-add-dataverse-tables"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Build your agent",
-            "Knowledge",
-            "Add knowledge sources (Customer Conversation)"
-          ],
-          "landing": "/microsoft-copilot-studio/agents-experience/knowledge-sources-overview-customer-conversation",
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/knowledge-add-customer-conversation"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Build your agent",
-            "Tools"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/tools-overview"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Build your agent",
-            "Tools",
-            "Available tools (Microsoft Copilot)"
-          ],
-          "landing": "/microsoft-copilot-studio/agents-experience/tools-available",
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/tools-manage",
-            "/microsoft-copilot-studio/agents-experience/end-user-connections"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Build your agent",
-            "Tools",
-            "Available tools (Microsoft Copilot)",
-            "Add a tool"
-          ],
-          "landing": "/microsoft-copilot-studio/agents-experience/add-tools-custom-agent",
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/tools-add-mcp-server",
-            "/microsoft-copilot-studio/agents-experience/mcp-apps",
-            "/microsoft-copilot-studio/agents-experience/tools-add-workflow",
-            "/microsoft-copilot-studio/agents-experience/add-work-iq",
-            "/microsoft-copilot-studio/agents-experience/foundry-iq-connect",
-            "/microsoft-copilot-studio/agents-experience/fabric-iq-connect"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Build your agent",
-            "Tools",
-            "Available tools (Customer Conversation)"
-          ],
-          "landing": "/microsoft-copilot-studio/agents-experience/tools-available-customer-conversation",
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/tools-manage-customer-conversation"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Build your agent",
-            "Tools",
-            "Available tools (Customer Conversation)",
-            "Add a tool"
-          ],
-          "landing": "/microsoft-copilot-studio/agents-experience/add-tools-custom-agent-customer-conversation",
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/tools-add-mcp-server-customer-conversation",
-            "/microsoft-copilot-studio/agents-experience/tools-add-workflow-customer-conversation",
-            "/microsoft-copilot-studio/agents-experience/tools-add-rest-api-customer-conversation",
-            "/microsoft-copilot-studio/agents-experience/foundry-iq-connect-customer-conversation"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Build your agent",
-            "Tools",
-            "Available tools (Customer Conversation)",
-            "Add a tool",
-            "Prebuilt contact center tools"
-          ],
-          "landing": "/microsoft-copilot-studio/agents-experience/tools-prebuilt-customer-conversation",
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/tools-prebuilt-add-customer-conversation"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Build your agent",
-            "Skills"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/skills-overview",
-            "/microsoft-copilot-studio/agents-experience/skills-manage"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Build your agent",
-            "Skills",
-            "Create a skill (Microsoft Copilot)"
-          ],
-          "landing": "/microsoft-copilot-studio/agents-experience/skills-create",
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/skills-add-existing"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Build your agent",
-            "Skills",
-            "Create a skill (Customer Conversation)"
-          ],
-          "landing": "/microsoft-copilot-studio/agents-experience/skills-create-customer-conversation",
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/topics-create-customer-conversation"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Build your agent",
-            "Connected agents"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/authoring-add-other-agents"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Build your agent",
-            "Connected agents",
-            "Add a connected agent (Microsoft Copilot)"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/add-agent-connected",
-            "/microsoft-copilot-studio/agents-experience/add-agent-foundry",
-            "/microsoft-copilot-studio/agents-experience/add-agent-to-agent",
-            "/microsoft-copilot-studio/agents-experience/add-agent-m-365-sdk",
-            "/microsoft-copilot-studio/agents-experience/manage-connected-agents"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Build your agent",
-            "Connected agents",
-            "Add a connected agent (Customer Conversation)"
-          ],
-          "landing": "/microsoft-copilot-studio/agents-experience/add-agent-connected-customer-conversation",
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/manage-connected-agents-customer-conversation"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Build your agent",
-            "Models"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/authoring-select-agent-model-customer-conversation"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Build your agent",
-            "Models",
-            "Select a model (Microsoft Copilot)"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/authoring-select-agent-model",
-            "/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Build your agent",
-            "Memory"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/memory-overview-customer-conversation"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Build your agent",
-            "Memory",
-            "Memory (Microsoft Copilot)"
-          ],
-          "landing": "/microsoft-copilot-studio/agents-experience/memory-overview",
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/memory-manage-privacy",
-            "/microsoft-copilot-studio/agents-experience/memory-what-agents-remember",
-            "/microsoft-copilot-studio/agents-experience/memory-instructions"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Build your agent",
-            "Speech and chat settings (Customer Conversation)"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/speech-chat-overview-customer-conversation",
-            "/microsoft-copilot-studio/agents-experience/speech-chat-configure-customer-conversation"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Build your agent",
-            "Events (Customer Conversation)"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/events-overview-customer-conversation",
-            "/microsoft-copilot-studio/agents-experience/events-configure-customer-conversation"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Build your agent",
-            "Sub-agents (Customer Conversation)"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/sub-agents-overview-customer-conversation",
-            "/microsoft-copilot-studio/agents-experience/sub-agents-add-customer-conversation"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Preview your agent"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/preview-test-customer-conversation"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Preview your agent",
-            "Preview overview (Microsoft Copilot)"
-          ],
-          "landing": "/microsoft-copilot-studio/agents-experience/preview-overview",
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/authoring-activity-trace",
-            "/microsoft-copilot-studio/agents-experience/authoring-test-bot",
-            "/microsoft-copilot-studio/agents-experience/preview-history"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Evaluate your agent (preview)"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/analytics-agent-evaluation-customer-conversation"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Evaluate your agent (preview)",
-            "Evaluate overview (Microsoft Copilot)"
-          ],
-          "landing": "/microsoft-copilot-studio/agents-experience/analytics-agent-evaluation-intro",
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/analytics-agent-evaluation-create",
-            "/microsoft-copilot-studio/agents-experience/analytics-agent-evaluation-results",
-            "/microsoft-copilot-studio/agents-experience/analytics-agent-evaluation-view"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Publish and distribute",
-            "Publish overview (Microsoft Copilot)"
-          ],
-          "landing": "/microsoft-copilot-studio/agents-experience/publication-fundamentals-publish-channels",
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/publication-publish-agent",
-            "/microsoft-copilot-studio/agents-experience/publication-channels-overview",
-            "/microsoft-copilot-studio/agents-experience/publication-channels-mcp-agent-to-agent"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Publish and distribute",
-            "Deploy overview (Customer Conversation)"
-          ],
-          "landing": "/microsoft-copilot-studio/agents-experience/publication-deploy-overview-customer-conversation",
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/publication-deploy-customer-conversation",
-            "/microsoft-copilot-studio/agents-experience/publication-channels-overview-customer-conversation",
-            "/microsoft-copilot-studio/agents-experience/authoring-solutions-import-export-customer-conversation"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Monitor your agent"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/analytics-overview-customer-conversation"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Monitor your agent",
-            "Monitor overview (Microsoft Copilot)"
-          ],
-          "landing": "/microsoft-copilot-studio/agents-experience/analytics-overview",
-          "pages": [
-            "/microsoft-copilot-studio/agents-experience/authoring-review-activity"
-          ]
-        },
-        {
-          "title": [
-            "Agents",
-            "Create an agent (standard)"
+            "Standard harness"
           ],
           "landing": null,
           "pages": [
@@ -248775,7 +249251,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create"
           ],
           "landing": null,
@@ -248795,7 +249271,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Create from an agent template"
           ],
@@ -248813,7 +249289,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Choose AI models"
           ],
@@ -248829,7 +249305,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Add or configure knowledge sources"
           ],
@@ -248844,7 +249320,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Add or configure knowledge sources",
             "Configure knowledge sources"
@@ -248864,7 +249340,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Add or configure knowledge sources",
             "Connectors as knowledge sources"
@@ -248879,7 +249355,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Add or configure knowledge sources",
             "Unstructured data knowledge sources"
@@ -248893,7 +249369,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Add and manage topics"
           ],
@@ -248917,7 +249393,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Add and manage topics",
             "Use Adaptive Cards"
@@ -248932,7 +249408,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Add and manage topics",
             "Use variables"
@@ -248950,7 +249426,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Add and manage topics",
             "Add a generative answers node"
@@ -248963,7 +249439,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Add and manage topics",
             "Add a generative answers node",
@@ -248981,7 +249457,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Add other agents"
           ],
@@ -248999,7 +249475,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Add triggers"
           ],
@@ -249012,7 +249488,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Add tools"
           ],
@@ -249026,7 +249502,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Add tools",
             "Use prompts as tools"
@@ -249041,7 +249517,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Add tools",
             "Use prompts as tools",
@@ -249066,7 +249542,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Add tools",
             "Use prompts as tools",
@@ -249082,7 +249558,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Add tools",
             "Use prompts as tools",
@@ -249098,7 +249574,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Add tools",
             "Use agent flows as tools"
@@ -249114,7 +249590,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Add tools",
             "Integrate with Model Context Protocol (MCP) server"
@@ -249133,7 +249609,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Add tools",
             "Integrate with Model Context Protocol (MCP) server",
@@ -249158,7 +249634,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Add tools",
             "Add computer use"
@@ -249177,7 +249653,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Add tools",
             "Add topic-only tools"
@@ -249191,7 +249667,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Add tools",
             "Share tools on the Tools page"
@@ -249205,7 +249681,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Integrate Azure Bot Service skills into agents and chatbots"
           ],
@@ -249219,7 +249695,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Create voice-enabled agents"
           ],
@@ -249232,7 +249708,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Create voice-enabled agents",
             "Real-time agents"
@@ -249250,7 +249726,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Create voice-enabled agents",
             "Basic voice agents"
@@ -249266,7 +249742,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Create voice-enabled agents",
             "Advanced voice agent capabilities"
@@ -249288,7 +249764,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Customize your agent"
           ],
@@ -249308,7 +249784,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Manage agents"
           ],
@@ -249324,7 +249800,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Manage agents",
             "NLU and CLU integration"
@@ -249342,7 +249818,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Create",
             "Edit agents in Visual Studio Code"
           ],
@@ -249358,7 +249834,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Evaluate"
           ],
           "landing": null,
@@ -249377,7 +249853,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Publish"
           ],
           "landing": null,
@@ -249389,7 +249865,6 @@
             "/microsoft-copilot-studio/publication-connect-bot-to-azure-bot-service-channels",
             "/microsoft-copilot-studio/publication-add-bot-to-sharepoint",
             "/microsoft-copilot-studio/publication-connect-bot-to-custom-application",
-            "/microsoft-copilot-studio/publication-integrate-web-or-native-app-m365-agents-sdk",
             "/microsoft-copilot-studio/publication-add-bot-to-whatsapp",
             "/microsoft-copilot-studio/publication-communicate-with-agent-from-native-app"
           ]
@@ -249397,7 +249872,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Publish",
             "Publish to Teams and Microsoft Copilot"
           ],
@@ -249412,7 +249887,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Publish",
             "Hand off conversations"
           ],
@@ -249430,7 +249905,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Monitor"
           ],
           "landing": null,
@@ -249443,7 +249918,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Monitor",
             "Detailed analytics insights"
           ],
@@ -249460,7 +249935,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Monitor",
             "Billings, savings, and ROI"
           ],
@@ -249473,7 +249948,7 @@
         {
           "title": [
             "Agents",
-            "Create an agent (standard)",
+            "Standard harness",
             "Monitor",
             "Telemetry and external insights"
           ],
@@ -249850,6 +250325,7 @@
             "/microsoft-copilot-studio/faq-code-interpreter",
             "/microsoft-copilot-studio/faq-prompts",
             "/microsoft-copilot-studio/faq-apps",
+            "/microsoft-copilot-studio/faq-memory",
             "/microsoft-copilot-studio/faqs-memory-customer-conversation",
             "/microsoft-copilot-studio/faq-agent-accounts"
           ]
@@ -249858,9 +250334,9 @@
     },
     {
       "path": "/microsoft-copilot-studio/guidance",
-      "since": "2026-11-23",
-      "sig": "926e43f2e4c05bfa7aaaf96dbd9e2dd7ef5ba380",
-      "pages": 158,
+      "since": "2026-11-30",
+      "sig": "38c8a53e3129a7e1a4c6ebc4931468d1c51f2c46",
+      "pages": 173,
       "groups": [
         {
           "title": [],
@@ -249878,17 +250354,28 @@
           "landing": null,
           "pages": [
             "/microsoft-copilot-studio/guidance/plan-overview",
-            "/microsoft-copilot-studio/guidance/project-getting-started",
-            "/microsoft-copilot-studio/guidance/project-best-practices",
-            "/microsoft-copilot-studio/guidance/project-planning",
-            "/microsoft-copilot-studio/guidance/project-building-a-team",
             "/microsoft-copilot-studio/guidance/plan-agent-throughput-rate-limits",
             "/microsoft-copilot-studio/guidance/technical-readiness",
             "/microsoft-copilot-studio/guidance/choose-harness",
             "/microsoft-copilot-studio/guidance/architecture-overview",
             "/microsoft-copilot-studio/guidance/responsible-ai",
             "/microsoft-copilot-studio/guidance/language-understanding",
+            "/microsoft-copilot-studio/guidance/ai-powered-automation",
+            "/microsoft-copilot-studio/guidance/conversational-agents-capabilities",
             "/microsoft-copilot-studio/guidance/plan-checklist"
+          ]
+        },
+        {
+          "title": [
+            "Plan",
+            "Plan your project"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/guidance/project-getting-started",
+            "/microsoft-copilot-studio/guidance/project-best-practices",
+            "/microsoft-copilot-studio/guidance/project-planning",
+            "/microsoft-copilot-studio/guidance/project-building-a-team"
           ]
         },
         {
@@ -249925,11 +250412,10 @@
           "landing": null,
           "pages": [
             "/microsoft-copilot-studio/guidance/implement-overview",
-            "/microsoft-copilot-studio/guidance/ai-capabilities",
-            "/microsoft-copilot-studio/guidance/retrieval-augmented-generation",
+            "/microsoft-copilot-studio/guidance/understand-harnesses",
+            "/microsoft-copilot-studio/guidance/migrate-harness",
             "/microsoft-copilot-studio/guidance/integrations",
-            "/microsoft-copilot-studio/guidance/agent-tools",
-            "/microsoft-copilot-studio/guidance/agentic-loops-in-practice",
+            "/microsoft-copilot-studio/guidance/extend-with-model-context-protocol",
             "/microsoft-copilot-studio/guidance/channels",
             "/microsoft-copilot-studio/guidance/deploy-agent-teams",
             "/microsoft-copilot-studio/guidance/implement-checklist"
@@ -249938,36 +250424,59 @@
         {
           "title": [
             "Implement",
-            "Apply generative orchestration capabilities"
+            "Build with the Microsoft Copilot harness"
           ],
           "landing": null,
           "pages": [
-            "/microsoft-copilot-studio/guidance/generative-orchestration",
-            "/microsoft-copilot-studio/guidance/generative-mode-guidance",
-            "/microsoft-copilot-studio/guidance/autonomous-agents",
-            "/microsoft-copilot-studio/guidance/multi-agent-patterns",
-            "/microsoft-copilot-studio/guidance/generative-ai-public-websites",
-            "/microsoft-copilot-studio/guidance/custom-knowledge-sources"
+            "/microsoft-copilot-studio/guidance/microsoft-copilot-harness-overview",
+            "/microsoft-copilot-studio/guidance/agentic-loops-in-practice"
           ]
         },
         {
           "title": [
             "Implement",
-            "Apply generative orchestration capabilities",
-            "Prevent duplicate messages with context-aware design"
+            "Build with the Microsoft Copilot harness",
+            "Apply skill best practices"
           ],
           "landing": null,
           "pages": [
-            "/microsoft-copilot-studio/guidance/generative-orchestration-context-design",
-            "/microsoft-copilot-studio/guidance/generative-orchestration-duplicate-messages",
-            "/microsoft-copilot-studio/guidance/generative-orchestration-subagents",
-            "/microsoft-copilot-studio/guidance/generative-orchestration-topics",
-            "/microsoft-copilot-studio/guidance/generative-orchestration-duplicate-messages-troubleshoot"
+            "/microsoft-copilot-studio/guidance/skills-when-to-use",
+            "/microsoft-copilot-studio/guidance/skills-structure",
+            "/microsoft-copilot-studio/guidance/skills-flexibility-control"
           ]
         },
         {
           "title": [
             "Implement",
+            "Build with the Microsoft Copilot harness",
+            "Use workflows to automate processes"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/guidance/workflows-overview",
+            "/microsoft-copilot-studio/guidance/workflows-deterministic-ai-powered",
+            "/microsoft-copilot-studio/guidance/workflows-inline-referenced-agents",
+            "/microsoft-copilot-studio/guidance/workflows-human-in-the-loop",
+            "/microsoft-copilot-studio/guidance/workflows-credit-consumption"
+          ]
+        },
+        {
+          "title": [
+            "Implement",
+            "Build with the standard harness"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/guidance/standard-harness-overview",
+            "/microsoft-copilot-studio/guidance/ai-capabilities",
+            "/microsoft-copilot-studio/guidance/retrieval-augmented-generation",
+            "/microsoft-copilot-studio/guidance/agent-tools"
+          ]
+        },
+        {
+          "title": [
+            "Implement",
+            "Build with the standard harness",
             "Apply topic best practices"
           ],
           "landing": null,
@@ -249983,12 +250492,45 @@
         {
           "title": [
             "Implement",
+            "Build with the standard harness",
+            "Apply generative orchestration capabilities"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/guidance/generative-orchestration",
+            "/microsoft-copilot-studio/guidance/generative-mode-guidance",
+            "/microsoft-copilot-studio/guidance/autonomous-agents",
+            "/microsoft-copilot-studio/guidance/multi-agent-patterns"
+          ]
+        },
+        {
+          "title": [
+            "Implement",
+            "Build with the standard harness",
+            "Apply generative orchestration capabilities",
+            "Prevent duplicate messages with context-aware design"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoft-copilot-studio/guidance/generative-orchestration-context-design",
+            "/microsoft-copilot-studio/guidance/generative-orchestration-duplicate-messages",
+            "/microsoft-copilot-studio/guidance/generative-orchestration-subagents",
+            "/microsoft-copilot-studio/guidance/generative-orchestration-topics",
+            "/microsoft-copilot-studio/guidance/generative-orchestration-duplicate-messages-troubleshoot"
+          ]
+        },
+        {
+          "title": [
+            "Implement",
+            "Build with the standard harness",
             "Apply classic orchestration best practices"
           ],
           "landing": null,
           "pages": [
             "/microsoft-copilot-studio/guidance/trigger-phrases-best-practices",
-            "/microsoft-copilot-studio/guidance/slot-filling-best-practices"
+            "/microsoft-copilot-studio/guidance/slot-filling-best-practices",
+            "/microsoft-copilot-studio/guidance/generative-ai-public-websites",
+            "/microsoft-copilot-studio/guidance/custom-knowledge-sources"
           ]
         },
         {
@@ -250756,9 +251298,9 @@
     },
     {
       "path": "/microsoftteams",
-      "since": "2026-11-23",
-      "sig": "040a03de3a5df3c2dd1e0224ef55c3d68496900f",
-      "pages": 1153,
+      "since": "2026-11-30",
+      "sig": "91cd5fe237153250c205ce6e894ef1e0f8ea2aef",
+      "pages": 1155,
       "groups": [
         {
           "title": [],
@@ -251161,8 +251703,8 @@
             "/microsoftteams/end-user-reporting-security",
             "/microsoftteams/end-user-reporting-teams-meeting",
             "/microsoftteams/end-user-reporting-teams-calling",
-            "/microsoftteams/security-report-privacy",
             "/microsoftteams/third-party-synthetic-audio-video-detection-meetings",
+            "/microsoftteams/granular-conditional-access-meetings",
             "/microsoftteams/security-remove-external-chat"
           ]
         },
@@ -251236,6 +251778,7 @@
           "pages": [
             "/microsoftteams/privacy/location-of-data-in-teams",
             "/microsoftteams/privacy/teams-privacy-feedback",
+            "/microsoftteams/security-report-privacy",
             "/microsoftteams/privacy/policy-control-overview",
             "/microsoftteams/privacy/policy-control-diagnostic-data-mobile",
             "/microsoftteams/privacy/policy-control-diagnostic-data-desktop",
@@ -251874,7 +252417,8 @@
             "/microsoftteams/meeting-speaker-coach",
             "/microsoftteams/set-up-meeting-registration",
             "/microsoftteams/intelligent-recap-without-saving-transcripts",
-            "/microsoftteams/third-party-synthetic-audio-video-detection-meetings"
+            "/microsoftteams/third-party-synthetic-audio-video-detection-meetings",
+            "/microsoftteams/granular-conditional-access-meetings"
           ]
         },
         {
@@ -253441,6 +253985,7 @@
             "/microsoft-365/frontline/pin-teams-apps-based-on-license",
             "/microsoftteams/app-permissions",
             "/microsoftteams/manage-consent-app-permissions",
+            "/microsoftteams/preapproval-rsc-permissions",
             "/microsoftteams/customize-your-app-store",
             "/microsoftteams/apps-external-users",
             "/microsoftteams/apps-update-experience",
@@ -253968,22 +254513,20 @@
     },
     {
       "path": "/microsoftteams/platform",
-      "since": "2026-11-23",
-      "sig": "b62ca223126757a65599bc3b1fe182ad0782e4db",
-      "pages": 403,
+      "since": "2026-11-30",
+      "sig": "00b94137b66a31c38170f14e7a06379899462af2",
+      "pages": 341,
       "groups": [
         {
           "title": [],
           "landing": null,
           "pages": [
             "/microsoftteams/platform",
+            "/microsoftteams/platform/agents-in-teams/quickstart-create-agent-teams-sdk",
             "/microsoftteams/platform/overview",
+            "/microsoftteams/platform/concepts/sdk-graph-api-client",
             "/microsoftteams/platform/developer-announcements",
-            "/microsoftteams/platform/get-started/code-samples",
-            "/microsoftteams/platform/developer-preview-features",
-            "/microsoftteams/platform/teams-faq",
-            "/microsoftteams/platform/get-started/glossary",
-            "/microsoftteams/platform/developer-support-feedback"
+            "/microsoftteams/platform/get-started/code-samples"
           ]
         },
         {
@@ -253993,9 +254536,9 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoftteams/platform/agents-in-teams/quickstart-create-agent-teams-sdk",
             "/microsoftteams/platform/agents-in-teams/overview",
-            "/microsoftteams/platform/bots/bot-concepts",
+            "/microsoftteams/platform/bots/agent-scopes",
+            "/microsoftteams/platform/bots/activities-handlers",
             "/microsoftteams/platform/agents-in-teams/agent-connectivity",
             "/microsoftteams/platform/bots/build-conversational-capability",
             "/microsoftteams/platform/bots/how-to/teams-conversational-ai/agents-best-practices-features-checklist"
@@ -254076,7 +254619,6 @@
             "/microsoftteams/platform/agents-in-teams/connect-agent-without-sdk",
             "/microsoftteams/platform/agents-in-teams/port-slack-bolt-javascript-app",
             "/microsoftteams/platform/bots/how-to/conversations/send-proactive-messages",
-            "/microsoftteams/platform/bots/how-to/conversations/subscribe-to-conversation-events",
             "/microsoftteams/platform/bots/how-to/get-teams-context",
             "/microsoftteams/platform/bots/how-to/bot-configuration-experience",
             "/microsoftteams/platform/bots/how-to/conversations/channel-and-group-conversations",
@@ -254125,11 +254667,8 @@
           "pages": [
             "/microsoftteams/platform/concepts/build-and-test/tool-sdk-overview",
             "/microsoftteams/platform/teams-developer-cli-overview",
-            "/microsoftteams/platform/coding-agent-skill",
-            "/microsoftteams/platform/llms-txt",
-            "/microsoftteams/platform/tabs/how-to/using-teams-client-library",
-            "/graph/sdks/sdks-overview",
-            "/microsoftteams/platform/deprecated-tools-sdks"
+            "/microsoftteams/platform/add-coding-agent-support",
+            "/microsoftteams/platform/tabs/how-to/using-teams-client-library"
           ]
         },
         {
@@ -254144,8 +254683,6 @@
             "/microsoftteams/platform/concepts/sdk-code-basics",
             "/microsoftteams/platform/concepts/sdk-app-basics",
             "/microsoftteams/platform/concepts/listening-events",
-            "/microsoftteams/platform/concepts/listening-activities",
-            "/microsoftteams/platform/concepts/sdk-graph-api-client",
             "/microsoftteams/platform/concepts/sdk-teams-api-client",
             "/microsoftteams/platform/concepts/sdk-opentelemetry",
             "/microsoftteams/platform/agents-in-teams/agent-observability",
@@ -254178,208 +254715,19 @@
             "/microsoftteams/platform/concepts/build-and-test/teams-developer-portal",
             "/microsoftteams/platform/concepts/build-and-test/manage-your-apps-in-developer-portal",
             "/microsoftteams/platform/concepts/build-and-test/manage-azure-bots",
-            "/microsoftteams/platform/concepts/build-and-test/develop-your-apps-with-toolkit",
             "/microsoftteams/platform/concepts/build-and-test/analyze-your-apps-usage-in-developer-portal"
           ]
         },
         {
           "title": [
-            "Tools and SDKs",
-            "Microsoft 365 Agents Toolkit"
+            "Configure agent and app permissions"
           ],
           "landing": null,
           "pages": [
-            "/microsoftteams/platform/toolkit/overview-agents-toolkit",
-            "/microsoftteams/platform/toolkit/microsoft-365-agents-toolkit-cli",
-            "/microsoftteams/platform/concepts/build-and-test/adaptive-card-previewer-vs"
-          ]
-        },
-        {
-          "title": [
-            "Tools and SDKs",
-            "Microsoft 365 Agents Toolkit",
-            "Agents Toolkit for VSC"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoftteams/platform/toolkit/agents-toolkit-fundamentals",
-            "/microsoftteams/platform/toolkit/install-agents-toolkit",
-            "/microsoftteams/platform/toolkit/explore-agents-toolkit"
-          ]
-        },
-        {
-          "title": [
-            "Tools and SDKs",
-            "Microsoft 365 Agents Toolkit",
-            "Agents Toolkit for VSC",
-            "Build apps using Agents Toolkit"
-          ],
-          "landing": "/microsoftteams/platform/toolkit/build-environments",
-          "pages": [
-            "/microsoftteams/platform/toolkit/tools-prerequisites",
-            "/microsoftteams/platform/agents-in-teams/build-agent-toolkit",
-            "/microsoftteams/platform/toolkit/create-new-project"
-          ]
-        },
-        {
-          "title": [
-            "Tools and SDKs",
-            "Microsoft 365 Agents Toolkit",
-            "Agents Toolkit for VSC",
-            "Develop your app in VSC"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoftteams/platform/toolkit/teamsfx-multi-env",
-            "/microsoftteams/platform/toolkit/add-how-to-guides-vsc",
-            "/microsoftteams/platform/toolkit/add-resource",
-            "/microsoftteams/platform/toolkit/add-single-sign-on",
-            "/microsoftteams/platform/toolkit/develop-single-sign-on-experience-in-teams",
-            "/microsoftteams/platform/toolkit/use-existing-aad-app",
-            "/microsoftteams/platform/toolkit/update-bot-me-app-to-use-certificate-or-msi-for-authentication"
-          ]
-        },
-        {
-          "title": [
-            "Tools and SDKs",
-            "Microsoft 365 Agents Toolkit",
-            "Agents Toolkit for VSC",
-            "Customize app manifest"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoftteams/platform/toolkit/teamsfx-preview-and-customize-app-manifest",
-            "/microsoftteams/platform/toolkit/aad-manifest-customization"
-          ]
-        },
-        {
-          "title": [
-            "Tools and SDKs",
-            "Microsoft 365 Agents Toolkit",
-            "Agents Toolkit for VSC",
-            "Debug your Teams app"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoftteams/platform/toolkit/debug-overview",
-            "/microsoftteams/platform/toolkit/debug-your-agents-playground",
-            "/microsoftteams/platform/toolkit/debug-message-extension-app-in-test-tool",
-            "/microsoftteams/platform/toolkit/debug-local",
-            "/microsoftteams/platform/toolkit/debug-apps-in-teams-desktop-client",
-            "/microsoftteams/platform/toolkit/debug-background-process",
-            "/microsoftteams/platform/toolkit/debug-mobile"
-          ]
-        },
-        {
-          "title": [
-            "Tools and SDKs",
-            "Microsoft 365 Agents Toolkit",
-            "Agents Toolkit for VSC",
-            "Host your app on Azure"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoftteams/platform/toolkit/provision",
-            "/microsoftteams/platform/toolkit/deploy",
-            "/microsoftteams/platform/toolkit/deploy-teams-app-to-container-service",
-            "/microsoftteams/platform/toolkit/use-cicd-template"
-          ]
-        },
-        {
-          "title": [
-            "Tools and SDKs",
-            "Microsoft 365 Agents Toolkit",
-            "Agents Toolkit for VSC",
-            "Test your Teams app"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoftteams/platform/toolkit/teamsfx-collaboration",
-            "/microsoftteams/platform/toolkit/test-app-behavior"
-          ]
-        },
-        {
-          "title": [
-            "Tools and SDKs",
-            "Microsoft 365 Agents Toolkit",
-            "Agents Toolkit for VSC",
-            "Publish your Teams app"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoftteams/platform/toolkit/publish",
-            "/microsoftteams/platform/toolkit/publish-your-teams-apps-using-developer-portal",
-            "/microsoftteams/platform/toolkit/faq"
-          ]
-        },
-        {
-          "title": [
-            "Tools and SDKs",
-            "Microsoft 365 Agents Toolkit",
-            "Agents Toolkit for VS"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoftteams/platform/toolkit/toolkit-v4/agents-toolkit-fundamentals-vs",
-            "/microsoftteams/platform/toolkit/toolkit-v4/install-agents-toolkit-vs",
-            "/microsoftteams/platform/toolkit/toolkit-v4/explore-agents-toolkit-vs",
-            "/microsoftteams/platform/toolkit/toolkit-v4/add-single-sign-on-vs",
-            "/microsoftteams/platform/toolkit/toolkit-v4/teamsfx-preview-and-customize-app-manifest-vs",
-            "/microsoftteams/platform/toolkit/teams-toolkit-migration-guide_1714",
-            "/microsoftteams/platform/toolkit/teams-toolkit-migration-guide"
-          ]
-        },
-        {
-          "title": [
-            "Tools and SDKs",
-            "Microsoft 365 Agents Toolkit",
-            "Agents Toolkit for VS",
-            "Prepare to build apps using Agents Toolkit"
-          ],
-          "landing": "/microsoftteams/platform/toolkit/toolkit-v4/build-environments-vs",
-          "pages": [
-            "/microsoftteams/platform/toolkit/toolkit-v4/tools-prerequisites-vs",
-            "/microsoftteams/platform/toolkit/toolkit-v4/create-new-project-vs"
-          ]
-        },
-        {
-          "title": [
-            "Tools and SDKs",
-            "Microsoft 365 Agents Toolkit",
-            "Agents Toolkit for VS",
-            "Debug your Teams app"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoftteams/platform/toolkit/toolkit-v4/debug-overview-vs",
-            "/microsoftteams/platform/toolkit/toolkit-v4/debug-your-agents-playground-vs",
-            "/microsoftteams/platform/toolkit/toolkit-v4/debug-local-vs",
-            "/microsoftteams/platform/toolkit/toolkit-v4/debug-background-process-vs"
-          ]
-        },
-        {
-          "title": [
-            "Tools and SDKs",
-            "Microsoft 365 Agents Toolkit",
-            "Agents Toolkit for VS",
-            "Host your app on Azure"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoftteams/platform/toolkit/toolkit-v4/provision-vs",
-            "/microsoftteams/platform/toolkit/toolkit-v4/deploy-vs"
-          ]
-        },
-        {
-          "title": [
-            "Tools and SDKs",
-            "Microsoft 365 Agents Toolkit",
-            "Adaptive Card Previewer for VSC"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoftteams/platform/concepts/build-and-test/adaptive-card-previewer",
-            "/microsoftteams/platform/concepts/build-and-test/install-adaptive-card-previewer"
+            "/microsoftteams/platform/graph-api/app-permissions/teams-app-permissions",
+            "/microsoftteams/platform/graph-api/rsc/resource-specific-consent",
+            "/microsoftteams/platform/graph-api/rsc/declare-resource-specific-consent-requirements",
+            "/microsoftteams/platform/graph-api/rsc/preapproval-instruction-docs"
           ]
         },
         {
@@ -254443,6 +254791,7 @@
           "pages": [
             "/microsoftteams/platform/tabs/how-to/authentication/auth-flow-tab",
             "/microsoftteams/platform/tabs/how-to/authentication/auth-tab-aad",
+            "/microsoftteams/platform/bots/how-to/authentication/configure-oauth",
             "/microsoftteams/platform/bots/how-to/authentication/add-authentication",
             "/microsoftteams/platform/messaging-extensions/how-to/add-authentication",
             "/microsoftteams/platform/task-modules-and-cards/cards/universal-actions-for-adaptive-cards/authentication-flow-in-universal-action-for-adaptive-cards"
@@ -254463,35 +254812,7 @@
         },
         {
           "title": [
-            "Integrate Microsoft Graph"
-          ],
-          "landing": null,
-          "pages": [
-            "/graph/teams-concept-overview",
-            "/graph/toolkit/overview",
-            "/graph/toolkit/get-started/build-a-microsoft-teams-tab",
-            "/microsoftteams/platform/graph-api/app-permissions/teams-app-permissions",
-            "/microsoftteams/platform/graph-api/proactive-bots-and-messages/graph-proactive-bots-and-messages",
-            "/microsoftteams/platform/graph-api/proactive-bots-and-messages/send-personal-welcome-message",
-            "/graph/approvals-app-api",
-            "/microsoftteams/platform/graph-api/import-messages/import-external-messages-to-teams"
-          ]
-        },
-        {
-          "title": [
-            "Integrate Microsoft Graph",
-            "Resource-specific consent"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoftteams/platform/graph-api/rsc/resource-specific-consent",
-            "/microsoftteams/platform/graph-api/rsc/preapproval-instruction-docs",
-            "/microsoftteams/platform/graph-api/rsc/declare-resource-specific-consent-requirements"
-          ]
-        },
-        {
-          "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Get started"
           ],
           "landing": null,
@@ -254504,7 +254825,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Plan your app"
           ],
           "landing": null,
@@ -254519,7 +254840,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Plan your app",
             "Plan analytics for your Teams app"
           ],
@@ -254532,7 +254853,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Plan your app",
             "Plan for special clouds"
           ],
@@ -254544,7 +254865,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Design your app"
           ],
           "landing": null,
@@ -254556,7 +254877,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Design your app",
             "Design system"
           ],
@@ -254573,7 +254894,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Design your app",
             "App capabilities"
           ],
@@ -254589,7 +254910,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Design your app",
             "UI components"
           ],
@@ -254600,12 +254921,13 @@
             "/microsoftteams/platform/task-modules-and-cards/cards/design-effective-cards",
             "/microsoftteams/platform/task-modules-and-cards/task-modules/design-teams-task-modules",
             "/microsoftteams/platform/concepts/design/design-teams-app-light-box-view",
-            "/microsoftteams/platform/concepts/design/activity-feed-notifications"
+            "/microsoftteams/platform/concepts/design/activity-feed-notifications",
+            "/microsoftteams/platform/tabs/send-activity-feed-notification"
           ]
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Build tabs"
           ],
           "landing": null,
@@ -254618,7 +254940,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Build tabs",
             "Build with Teams SDK"
           ],
@@ -254633,7 +254955,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Build tabs",
             "Tab features"
           ],
@@ -254653,7 +254975,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Build message extensions"
           ],
           "landing": null,
@@ -254663,7 +254985,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Build message extensions",
             "Build message extensions using API"
           ],
@@ -254675,7 +254997,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Build message extensions",
             "Build message extensions using Teams SDK"
           ],
@@ -254688,7 +255010,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Build message extensions",
             "Build message extensions using Teams SDK",
             "Action commands"
@@ -254702,7 +255024,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Build message extensions",
             "Build message extensions using Teams SDK",
             "Search commands"
@@ -254714,13 +255036,12 @@
             "/microsoftteams/platform/messaging-extensions/how-to/search-commands/universal-actions-for-search-based-message-extensions",
             "/microsoftteams/platform/messaging-extensions/dev-guidelines-agents",
             "/microsoftteams/platform/messaging-extensions/build-bot-based-agent",
-            "/microsoft-365-copilot/extensibility/debugging-copilot-plugin",
             "/microsoftteams/platform/bots/how-to/conversations/bot-copilot-handoff"
           ]
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Calls and meetings bots"
           ],
           "landing": null,
@@ -254734,7 +255055,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Build apps for Teams meetings and calls"
           ],
           "landing": null,
@@ -254745,7 +255066,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Build apps for Teams meetings and calls",
             "Enable and configure apps for Teams meetings and calls"
           ],
@@ -254764,7 +255085,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Build apps for Teams meetings and calls",
             "Get meeting transcripts, recordings, and AI summaries"
           ],
@@ -254779,7 +255100,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Build apps for Teams meetings and calls",
             "Enhanced collaboration with Live Share"
           ],
@@ -254794,7 +255115,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Build apps for Teams meetings and calls",
             "Enhanced collaboration with Live Share",
             "Getting started"
@@ -254807,7 +255128,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Build apps for Teams meetings and calls",
             "Enhanced collaboration with Live Share",
             "How-to guides"
@@ -254820,7 +255141,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Build webhooks and connectors"
           ],
           "landing": null,
@@ -254834,7 +255155,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Build cards and dialogs"
           ],
           "landing": null,
@@ -254844,7 +255165,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Build cards and dialogs",
             "Build cards"
           ],
@@ -254863,7 +255184,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Build cards and dialogs",
             "Build cards",
             "Universal Actions for Adaptive Cards"
@@ -254879,7 +255200,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Build cards and dialogs",
             "Build cards with Teams SDK"
           ],
@@ -254891,7 +255212,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Build cards and dialogs",
             "Build dialogs"
           ],
@@ -254905,26 +255226,42 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
+            "Integrate device capabilities"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoftteams/platform/concepts/device-capabilities/device-capabilities-overview",
+            "/microsoftteams/platform/concepts/device-capabilities/native-device-permissions",
+            "/microsoftteams/platform/concepts/device-capabilities/browser-device-permissions",
+            "/microsoftteams/platform/concepts/device-capabilities/media-capabilities",
+            "/microsoftteams/platform/concepts/device-capabilities/qr-barcode-scanner-capability",
+            "/microsoftteams/platform/concepts/device-capabilities/location-capability"
+          ]
+        },
+        {
+          "title": [
+            "Add app capabilities",
             "Integrate with Teams"
           ],
           "landing": null,
           "pages": [
             "/microsoftteams/platform/samples/integrate-web-apps-overview",
             "/microsoftteams/platform/samples/integrating-web-apps",
-            "/microsoftteams/platform/samples/virtual-assistant",
             "/power-apps/teams/overview",
             "/microsoftteams/platform/samples/app-templates",
             "/microsoftteams/platform/samples/shifts-wfm-connectors",
             "/microsoftteams/platform/tabs/how-to/tabs-in-sharepoint",
             "/microsoftteams/platform/concepts/device-capabilities/third-party-storage-capability",
             "/microsoftteams/platform/concepts/device-capabilities/people-picker-capability",
-            "/microsoftteams/platform/tabs/how-to/using-fluid-msteam"
+            "/microsoftteams/platform/tabs/how-to/using-fluid-msteam",
+            "/graph/approvals-app-api",
+            "/microsoftteams/platform/graph-api/import-messages/import-external-messages-to-teams"
           ]
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Integrate with Teams",
             "Share to Teams"
           ],
@@ -254936,7 +255273,7 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Integrate with Teams",
             "Create deep links"
           ],
@@ -254951,20 +255288,19 @@
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Resources"
           ],
           "landing": null,
           "pages": [
             "/microsoftteams/platform/resources/samesite-cookie-update",
             "/microsoftteams/platform/resources/teams-mobile-best-practices",
-            "/microsoftteams/platform/resources/troubleshoot",
-            "/microsoftteams/platform/messaging-extensions/how-to-extend-copilot"
+            "/microsoftteams/platform/resources/troubleshoot"
           ]
         },
         {
           "title": [
-            "Add Teams app capabilities",
+            "Add app capabilities",
             "Resources",
             "Localization"
           ],
@@ -254972,20 +255308,6 @@
           "pages": [
             "/microsoftteams/platform/concepts/build-and-test/apps-localization",
             "/microsoft-365/extensibility/schema/loc-schema/root"
-          ]
-        },
-        {
-          "title": [
-            "Integrate device capabilities"
-          ],
-          "landing": null,
-          "pages": [
-            "/microsoftteams/platform/concepts/device-capabilities/device-capabilities-overview",
-            "/microsoftteams/platform/concepts/device-capabilities/native-device-permissions",
-            "/microsoftteams/platform/concepts/device-capabilities/browser-device-permissions",
-            "/microsoftteams/platform/concepts/device-capabilities/media-capabilities",
-            "/microsoftteams/platform/concepts/device-capabilities/qr-barcode-scanner-capability",
-            "/microsoftteams/platform/concepts/device-capabilities/location-capability"
           ]
         },
         {
@@ -255105,8 +255427,7 @@
             "/microsoftteams/platform/concepts/design/enable-app-customization",
             "/microsoftteams/platform/concepts/deploy-and-publish/add-default-install-scope",
             "/microsoftteams/platform/concepts/build-and-test/apps-package",
-            "/microsoftteams/platform/concepts/deploy-and-publish/apps-upload",
-            "/microsoftteams/platform/promote-app-adoption"
+            "/microsoftteams/platform/concepts/deploy-and-publish/apps-upload"
           ]
         },
         {
@@ -255149,6 +255470,7 @@
             "/microsoftteams/platform/concepts/deploy-and-publish/appsource/post-publish/app-growth/build-app",
             "/microsoftteams/platform/concepts/deploy-and-publish/appsource/post-publish/app-growth/launch-app",
             "/microsoftteams/platform/concepts/deploy-and-publish/appsource/post-publish/app-growth/gain-traction",
+            "/microsoftteams/platform/promote-app-adoption",
             "/microsoftteams/platform/concepts/deploy-and-publish/appsource/post-publish/app-growth/scale-app",
             "/microsoftteams/platform/concepts/deploy-and-publish/appsource/post-publish/app-growth/succeed"
           ]
@@ -255174,10 +255496,24 @@
           "landing": null,
           "pages": [
             "/microsoft-365/extensibility/schema",
+            "/microsoftteams/platform/bots/agent-activity-handler-reference",
             "/dotnet/teams-sdk-dotnet",
             "/javascript/api/teams-sdk-typescript",
             "/python/api/msteams-sdk-python",
             "/javascript/api/overview/msteams-client"
+          ]
+        },
+        {
+          "title": [
+            "Additional resources"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoftteams/platform/developer-support-feedback",
+            "/microsoftteams/platform/developer-preview-features",
+            "/microsoftteams/platform/teams-faq",
+            "/microsoftteams/platform/get-started/glossary",
+            "/microsoftteams/platform/deprecated-tools-sdks"
           ]
         }
       ]
@@ -264447,9 +264783,9 @@
     },
     {
       "path": "/power-apps/maker",
-      "since": "2026-11-23",
-      "sig": "e0ec213caaf91777d68068c1a0b8616809abfc04",
-      "pages": 1037,
+      "since": "2026-11-30",
+      "sig": "13b56beb31c86766ec2ffcd7df7a3eb92700bab8",
+      "pages": 1038,
       "groups": [
         {
           "title": [],
@@ -266915,6 +267251,7 @@
           "pages": [
             "/power-apps/maker/data-platform/azure-synapse-link-view-in-fabric",
             "/power-apps/maker/data-platform/fabric-link-to-data-platform",
+            "/power-apps/maker/data-platform/fabric-link-migrate-low-latency",
             "/power-apps/maker/data-platform/fabric-link-monitoring-dashboard",
             "/power-apps/maker/data-platform/fabric-link-plan-latency",
             "/power-apps/maker/data-platform/fabric-link-retention-environment-lifecycle",
@@ -267190,8 +267527,8 @@
     },
     {
       "path": "/power-automate",
-      "since": "2026-10-26",
-      "sig": "7b56955964d8c4f61de8bf428f0029218ed66662",
+      "since": "2026-11-30",
+      "sig": "c0276a99b69d0e1aa8a2149e539fe15e064a0918",
       "pages": 631,
       "groups": [
         {
@@ -268302,7 +268639,7 @@
         {
           "title": [
             "Process Mining",
-            "Process Mining model context protocol (preview)"
+            "Process Mining model context protocol"
           ],
           "landing": null,
           "pages": [
@@ -272955,9 +273292,9 @@
     },
     {
       "path": "/power-platform/admin",
-      "since": "2026-11-23",
-      "sig": "5702affbf5a62c0cba8b5cde8922b8ef11dfe9cb",
-      "pages": 544,
+      "since": "2026-11-30",
+      "sig": "ef1bc8aec7e97aaf352fc1185ded72aee094cb90",
+      "pages": 545,
       "groups": [
         {
           "title": [
@@ -274223,7 +274560,8 @@
             "/power-platform/admin/programmability-tutorial-rbac-role-assignment",
             "/power-platform/admin/programmability-tutorial-manage-advanced-connector-policies",
             "/power-platform/admin/programmability-tutorial-manage-copilot-credit-allocations",
-            "/power-platform/admin/programmability-tutorial-download-copilot-credit-usage-reports"
+            "/power-platform/admin/programmability-tutorial-download-copilot-credit-usage-reports",
+            "/power-platform/admin/programmability-tutorial-copilot-credit-fabric"
           ]
         },
         {
@@ -275191,9 +275529,9 @@
     },
     {
       "path": "/power-platform/architecture",
-      "since": "2026-11-09",
-      "sig": "e99e558514ec3a76af81cf91367f07f26cc0a26f",
-      "pages": 95,
+      "since": "2026-11-30",
+      "sig": "b71c1eaa53168ab64ed60edf9f0148b047a2087c",
+      "pages": 102,
       "groups": [
         {
           "title": [
@@ -275214,6 +275552,20 @@
           "pages": [
             "/power-platform/architecture/key-concepts",
             "/power-platform/architecture/key-concepts/dataverse-auditing"
+          ]
+        },
+        {
+          "title": [
+            "Power Platform and Copilot Studio Architecture Center",
+            "Architecture key concepts",
+            "Copilot Studio agents over Microsoft Fabric data"
+          ],
+          "landing": null,
+          "pages": [
+            "/power-platform/architecture/key-concepts/copilot-studio-fabric",
+            "/power-platform/architecture/key-concepts/copilot-studio-fabric/semantic-model-ai-agents",
+            "/power-platform/architecture/key-concepts/copilot-studio-fabric/copilot-studio-fabric-analytics-agent",
+            "/power-platform/architecture/key-concepts/copilot-studio-fabric/evaluate-analytical-agents"
           ]
         },
         {
@@ -275359,6 +275711,7 @@
           "pages": [
             "/power-platform/architecture/reference-architectures/regulatory-application-management",
             "/power-platform/architecture/reference-architectures/power-apps-virtual-tables",
+            "/power-platform/architecture/reference-architectures/design-scalable-canvas-apps",
             "/power-platform/architecture/reference-architectures/modernize-legacy-applications",
             "/power-platform/architecture/reference-architectures/modernize-frontline-applications",
             "/power-platform/architecture/reference-architectures/optimize-performance-canvas-apps",
@@ -275380,7 +275733,8 @@
             "/power-platform/architecture/reference-architectures/service-order-process",
             "/power-platform/architecture/reference-architectures/scalable-notification-system",
             "/power-platform/architecture/reference-architectures/rpa-scale-operations",
-            "/power-platform/architecture/reference-architectures/secure-document-automation"
+            "/power-platform/architecture/reference-architectures/secure-document-automation",
+            "/power-platform/architecture/reference-architectures/supplier-onboarding-architecture"
           ]
         },
         {
@@ -275395,6 +275749,7 @@
             "/power-platform/architecture/reference-architectures/implement-alm-approach",
             "/power-platform/architecture/reference-architectures/sharepoint-dataverse-security",
             "/power-platform/architecture/reference-architectures/power-pages-multi-account-access",
+            "/power-platform/architecture/reference-architectures/secure-power-pages-file-uploads",
             "/power-platform/architecture/reference-architectures/secure-access-azure-resources",
             "/power-platform/architecture/reference-architectures/standardize-dataverse-access-control"
           ]
@@ -276641,9 +276996,9 @@
     },
     {
       "path": "/purview",
-      "since": "2026-10-26",
-      "sig": "3a32fd9370af2805b41efce843d57c1dd50da4ac",
-      "pages": 1374,
+      "since": "2026-11-30",
+      "sig": "fd7b25f43c0596f83c388124f7e0c9297a67b183",
+      "pages": 1375,
       "groups": [
         {
           "title": [],
@@ -276730,7 +277085,6 @@
           "landing": null,
           "pages": [
             "/purview/zero-trust-microsoft-purview",
-            "/purview/purview-adaptive-scopes",
             "/purview/purview-admin-units",
             "/purview/purview-policy-export"
           ]
@@ -276745,6 +277099,16 @@
             "/purview/insider-risk-management-adaptive-protection",
             "/purview/dlp-adaptive-protection-learn",
             "/purview/insider-risk-management-adaptive-protection-guide"
+          ]
+        },
+        {
+          "title": [
+            "Shared capabilities",
+            "Adaptive scopes"
+          ],
+          "landing": "/purview/purview-adaptive-scopes",
+          "pages": [
+            "/purview/purview-adaptive-scopes-relative-date-filters"
           ]
         },
         {
@@ -280794,8 +281158,8 @@
     },
     {
       "path": "/security/agentic-security",
-      "since": "2026-11-23",
-      "sig": "651e143ee3c41096f5fe2b82a5aca1828c926979",
+      "since": "2026-11-30",
+      "sig": "7540d13e2c71dbd12f5fec6bddc880a2025a2a7e",
       "pages": 34,
       "groups": [
         {
@@ -280848,21 +281212,11 @@
           ],
           "landing": null,
           "pages": [
-            "/security/agentic-security/recon-agent-setup",
             "/security/agentic-security/recon-agent",
+            "/security/agentic-security/recon-agent-setup",
+            "/security/agentic-security/web-app-pen-test-agent",
+            "/security/agentic-security/web-app-pen-test-agent-setup",
             "/security/agentic-security/agentic-security-red-agent-considerations"
-          ]
-        },
-        {
-          "title": [
-            "Perception",
-            "Set up and run agents",
-            "Use red team agents to simulate attacks and expose gaps",
-            "Web App Pen Test Agent"
-          ],
-          "landing": "/security/agentic-security/web-app-pen-test-agent",
-          "pages": [
-            "/security/agentic-security/web-app-pen-test-agent-setup"
           ]
         },
         {
@@ -320712,9 +321066,9 @@
     },
     {
       "path": "/troubleshoot/system-center/scom",
-      "since": "2026-10-26",
-      "sig": "2c5c19cff4456a7508f463d4353eff4fd702b775",
-      "pages": 74,
+      "since": "2026-11-30",
+      "sig": "acbe42b890c86ab53114baed8b4d3323b7b2d20a",
+      "pages": 75,
       "groups": [
         {
           "title": [],
@@ -320873,7 +321227,8 @@
             "/troubleshoot/system-center/scom/install-opsmgr-service-manager-consoles-on-same-server",
             "/troubleshoot/system-center/scom/reporting-services-installation-fails",
             "/troubleshoot/system-center/scom/error-3000-unable-to-register-to-advisor-service",
-            "/troubleshoot/system-center/scom/use-ca-certificate-on-scx-agent"
+            "/troubleshoot/system-center/scom/use-ca-certificate-on-scx-agent",
+            "/troubleshoot/system-center/scom/troubleshoot-scom-server-log-remediation-steps"
           ]
         }
       ]
@@ -329755,14 +330110,14 @@
     "/azure/databricks/lakehouse": "2026-11-23",
     "/azure/databricks/lakehouse-architecture": "2026-11-23",
     "/azure/databricks/lakehouse-architecture/deployment-guide": "2026-11-23",
-    "/azure/databricks/lakewatch": "2026-11-02",
-    "/azure/databricks/lakewatch/admin": "2026-11-02",
-    "/azure/databricks/lakewatch/admin/access-control": "2026-11-02",
-    "/azure/databricks/lakewatch/alerts/alert-destinations": "2026-11-02",
-    "/azure/databricks/lakewatch/detections": "2026-11-02",
-    "/azure/databricks/lakewatch/ingest-data": "2026-11-02",
-    "/azure/databricks/lakewatch/ingest-data/ingestion-methods": "2026-11-02",
-    "/azure/databricks/lakewatch/ingest-data/supported-logs": "2026-11-02",
+    "/azure/databricks/lakewatch": "2026-11-30",
+    "/azure/databricks/lakewatch/admin": "2026-11-30",
+    "/azure/databricks/lakewatch/admin/access-control": "2026-11-30",
+    "/azure/databricks/lakewatch/alerts/alert-destinations": "2026-11-30",
+    "/azure/databricks/lakewatch/detections": "2026-11-30",
+    "/azure/databricks/lakewatch/ingest-data": "2026-11-30",
+    "/azure/databricks/lakewatch/ingest-data/ingestion-methods": "2026-11-30",
+    "/azure/databricks/lakewatch/ingest-data/supported-logs": "2026-11-30",
     "/azure/databricks/languages": "2026-11-23",
     "/azure/databricks/large-language-models": "2026-11-23",
     "/azure/databricks/large-language-models/foundation-model-training": "2026-11-23",
@@ -329773,13 +330128,13 @@
     "/azure/databricks/libraries": "2026-11-23",
     "/azure/databricks/machine-learning": "2026-11-23",
     "/azure/databricks/machine-learning/ai-runtime": "2026-11-23",
-    "/azure/databricks/machine-learning/ai-runtime/connecting": "2026-11-02",
-    "/azure/databricks/machine-learning/ai-runtime/connecting/cli": "2026-11-02",
-    "/azure/databricks/machine-learning/ai-runtime/develop-workloads": "2026-11-02",
+    "/azure/databricks/machine-learning/ai-runtime/connecting": "2026-11-30",
+    "/azure/databricks/machine-learning/ai-runtime/connecting/cli": "2026-11-30",
+    "/azure/databricks/machine-learning/ai-runtime/develop-workloads": "2026-11-30",
     "/azure/databricks/machine-learning/ai-runtime/examples": "2026-11-23",
     "/azure/databricks/machine-learning/ai-runtime/examples/tutorials": "2026-11-23",
-    "/azure/databricks/machine-learning/ai-runtime/guides": "2026-11-02",
-    "/azure/databricks/machine-learning/ai-runtime/monitor-deploy": "2026-11-02",
+    "/azure/databricks/machine-learning/ai-runtime/guides": "2026-11-30",
+    "/azure/databricks/machine-learning/ai-runtime/monitor-deploy": "2026-11-30",
     "/azure/databricks/machine-learning/automl": "2026-11-23",
     "/azure/databricks/machine-learning/automl-hyperparam-tuning": "2026-11-23",
     "/azure/databricks/machine-learning/feature-store": "2026-11-23",
@@ -330140,7 +330495,7 @@
     "/azure/foundry/concepts/evaluation-evaluators": "2026-11-23",
     "/azure/foundry/control-plane": "2026-11-23",
     "/azure/foundry/fine-tuning": "2026-11-23",
-    "/azure/foundry/fine-tuning/programmed-training": "2026-11-02",
+    "/azure/foundry/fine-tuning/programmed-training": "2026-11-30",
     "/azure/foundry/foundry-models/concepts": "2026-11-23",
     "/azure/foundry/foundry-models/how-to": "2026-11-23",
     "/azure/foundry/guardrails": "2026-11-23",
@@ -330153,8 +330508,8 @@
     "/azure/foundry/openai": "2026-11-23",
     "/azure/foundry/openai/concepts": "2026-11-23",
     "/azure/foundry/openai/how-to": "2026-11-23",
-    "/azure/foundry/reference": "2026-11-02",
-    "/azure/foundry/reference/rest": "2026-11-02",
+    "/azure/foundry/reference": "2026-11-30",
+    "/azure/foundry/reference/rest": "2026-11-30",
     "/azure/foundry/responsible-ai/anomaly-detector": "2026-11-23",
     "/azure/foundry/responsible-ai/clu": "2026-11-23",
     "/azure/foundry/responsible-ai/computer-vision": "2026-11-23",
@@ -330218,7 +330573,7 @@
     "/azure/iot-central/retail": "2026-11-23",
     "/azure/iot-operations/ai/inference-connector": "2026-11-16",
     "/azure/iot-operations/connect-to-cloud": "2026-11-23",
-    "/azure/iot-operations/connect-to-cloud/dataflow-patterns": "2026-11-02",
+    "/azure/iot-operations/connect-to-cloud/dataflow-patterns": "2026-11-30",
     "/azure/iot-operations/deploy-iot-ops": "2026-11-23",
     "/azure/iot-operations/deployment-plan": "2026-11-23",
     "/azure/iot-operations/develop-edge-apps": "2026-11-23",
@@ -330373,13 +330728,14 @@
     "/cli/azure/ad/app": "2026-11-23",
     "/cli/azure/afd": "2026-11-23",
     "/cli/azure/afd/log-analytic": "2026-11-23",
-    "/cli/azure/agentfabric": "2026-11-02",
+    "/cli/azure/agent/tool": "2026-11-30",
+    "/cli/azure/agentfabric": "2026-11-30",
     "/cli/azure/aimanager": "2026-11-23",
     "/cli/azure/aks": "2026-11-23",
     "/cli/azure/aks/approuting": "2026-11-23",
     "/cli/azure/aks/nodepool": "2026-11-23",
     "/cli/azure/aksarc": "2026-11-23",
-    "/cli/azure/aldo": "2026-11-02",
+    "/cli/azure/aldo": "2026-11-30",
     "/cli/azure/amlfs": "2026-11-23",
     "/cli/azure/ams": "2026-11-23",
     "/cli/azure/ams/account": "2026-11-23",
@@ -330391,6 +330747,7 @@
     "/cli/azure/apim/api": "2026-11-23",
     "/cli/azure/appconfig": "2026-11-23",
     "/cli/azure/appservice": "2026-11-23",
+    "/cli/azure/appservice/plan": "2026-11-30",
     "/cli/azure/appservice/plan/managed-instance": "2026-11-23",
     "/cli/azure/apr": "2026-11-23",
     "/cli/azure/apr/package": "2026-11-23",
@@ -330478,7 +330835,7 @@
     "/cli/azure/dt": "2026-11-23",
     "/cli/azure/dt/twin": "2026-11-23",
     "/cli/azure/durabletask": "2026-11-23",
-    "/cli/azure/durabletask/scheduler": "2026-11-02",
+    "/cli/azure/durabletask/scheduler": "2026-11-30",
     "/cli/azure/dynatrace/monitor": "2026-11-23",
     "/cli/azure/edgeorder": "2026-11-23",
     "/cli/azure/elastic": "2026-11-23",
@@ -330544,7 +330901,7 @@
     "/cli/azure/load/test": "2026-11-23",
     "/cli/azure/load/test-run": "2026-11-23",
     "/cli/azure/logic/integration-account": "2026-11-23",
-    "/cli/azure/logicapp": "2026-11-02",
+    "/cli/azure/logicapp": "2026-11-30",
     "/cli/azure/maintenance": "2026-11-23",
     "/cli/azure/managedcleanroom": "2026-11-23",
     "/cli/azure/managedcleanroom/frontend": "2026-11-23",
@@ -330571,6 +330928,7 @@
     "/cli/azure/monitor/log-analytics": "2026-11-23",
     "/cli/azure/monitor/log-analytics/workspace": "2026-11-23",
     "/cli/azure/monitor/private-link-scope": "2026-11-23",
+    "/cli/azure/msgraph": "2026-11-30",
     "/cli/azure/mysql": "2026-11-23",
     "/cli/azure/mysql/flexible-server": "2026-11-23",
     "/cli/azure/mysql/server": "2026-11-23",
@@ -330610,6 +330968,7 @@
     "/cli/azure/networkcloud": "2026-11-23",
     "/cli/azure/networkcloud/cluster": "2026-11-23",
     "/cli/azure/networkfabric": "2026-11-23",
+    "/cli/azure/neuroshield": "2026-11-30",
     "/cli/azure/new-relic": "2026-11-23",
     "/cli/azure/nginx/deployment": "2026-11-23",
     "/cli/azure/notification-hub": "2026-11-23",
@@ -330638,10 +330997,14 @@
     "/cli/azure/redisenterprise": "2026-11-23",
     "/cli/azure/relationship": "2026-11-16",
     "/cli/azure/relay": "2026-11-23",
+    "/cli/azure/relay/namespace": "2026-11-30",
     "/cli/azure/repos": "2026-11-23",
     "/cli/azure/repos/policy": "2026-11-23",
     "/cli/azure/repos/pr": "2026-11-23",
     "/cli/azure/reservations": "2026-11-23",
+    "/cli/azure/resiliency": "2026-11-30",
+    "/cli/azure/resiliency/drill": "2026-11-30",
+    "/cli/azure/resiliency/recovery-plan": "2026-11-30",
     "/cli/azure/role": "2026-11-23",
     "/cli/azure/scvmm": "2026-11-23",
     "/cli/azure/scvmm/vm": "2026-11-23",
@@ -330717,6 +331080,7 @@
     "/cli/azure/workload-orchestration-preview": "2026-11-23",
     "/cli/azure/workloads": "2026-11-23",
     "/copilot/adopt": "2026-11-09",
+    "/copilot/cowork/guidance": "2026-11-30",
     "/copilot/finance/agent-in-copilot-chat": "2026-11-23",
     "/copilot/finance/collections": "2026-11-23",
     "/copilot/finance/get-started": "2026-11-23",
@@ -330961,6 +331325,7 @@
     "/dynamics365/business-central/srb/working-with-contracts": "2026-11-23",
     "/dynamics365/business-central/ubb/masterdata": "2026-11-23",
     "/dynamics365/business-central/ubb/processing-usage-data": "2026-11-23",
+    "/dynamics365/canvas-designer": "2026-11-30",
     "/dynamics365/channel-integration-framework/v1/administer": "2026-11-23",
     "/dynamics365/channel-integration-framework/v1/develop/reference/entities-attributes": "2026-11-23",
     "/dynamics365/channel-integration-framework/v1/develop/reference/events": "2026-11-23",
@@ -330986,7 +331351,7 @@
     "/dynamics365/contact-center/extend/api": "2026-11-23",
     "/dynamics365/customer-insights": "2026-11-23",
     "/dynamics365/customer-insights/journeys/developer": "2026-11-23",
-    "/dynamics365/customer-service/develop/analytics": "2026-11-02",
+    "/dynamics365/customer-service/develop/analytics": "2026-11-30",
     "/dynamics365/customer-service/develop/reference/entities": "2026-11-23",
     "/dynamics365/customer-service/develop/reference/events": "2026-11-23",
     "/dynamics365/customer-service/develop/reference/methods": "2026-11-23",
@@ -331217,7 +331582,7 @@
     "/dynamics365/supply-chain/production-control": "2026-11-23",
     "/dynamics365/supply-chain/production-control/tasks": "2026-11-23",
     "/dynamics365/supply-chain/rebate-management": "2026-11-23",
-    "/dynamics365/supply-chain/rental-management": "2026-11-02",
+    "/dynamics365/supply-chain/rental-management": "2026-11-30",
     "/dynamics365/supply-chain/sales-marketing": "2026-11-23",
     "/dynamics365/supply-chain/sales-marketing/tasks": "2026-11-23",
     "/dynamics365/supply-chain/sensor-data-intelligence": "2026-11-23",
@@ -331234,7 +331599,7 @@
     "/dynamics365/sustainability/esg-data-model": "2026-11-23",
     "/dynamics365/sustainability/external-reporting": "2026-11-23",
     "/dynamics365/sustainability/sustainability-shared": "2026-11-23",
-    "/dynamics365/sustainability/well-architected": "2026-11-02",
+    "/dynamics365/sustainability/well-architected": "2026-11-30",
     "/dynamics365/sustainability/whats-new": "2026-11-23",
     "/dynamics365/unified-service-desk/admin": "2026-11-23",
     "/dynamics365/unified-service-desk/oc-customizer": "2026-11-23",
@@ -331361,7 +331726,7 @@
     "/exchange/security-and-compliance/journaling": "2026-11-23",
     "/exchange/security-and-compliance/mail-flow-rules": "2026-11-23",
     "/exchange/security-and-compliance/messaging-records-management": "2026-11-23",
-    "/exchange/sharing": "2026-11-02",
+    "/exchange/sharing": "2026-11-30",
     "/exchange/sharing/organization-relationships": "2026-11-23",
     "/exchange/sharing/sharing-policies": "2026-11-23",
     "/exchange/standalone-eop": "2026-11-23",
@@ -331378,6 +331743,7 @@
     "/fabric/data-science/ai-functions/pyspark": "2026-11-23",
     "/fabric/data-science/ai-services": "2026-11-23",
     "/fabric/database/cosmos-db": "2026-11-23",
+    "/fabric/database/horizondb": "2026-11-30",
     "/fabric/database/hub": "2026-11-23",
     "/fabric/database/sql": "2026-11-23",
     "/fabric/enterprise/powerbi": "2026-11-23",
@@ -331405,7 +331771,7 @@
     "/fabric/iq/plan/planning-tutorial/planning": "2026-11-23",
     "/fabric/iq/plan/planning-writeback": "2026-11-23",
     "/fabric/iq/plan/powertable-how-to-configure-columns": "2026-11-23",
-    "/fabric/iq/plan/powertable-how-to-create-automation": "2026-11-02",
+    "/fabric/iq/plan/powertable-how-to-create-automation": "2026-11-30",
     "/fabric/iq/plan/powertable-how-to-insert-columns": "2026-11-23",
     "/fabric/iq/plan/powertable-layouts": "2026-11-23",
     "/fabric/iq/plan/resources": "2026-11-23",
@@ -331601,7 +331967,7 @@
     "/microsoft-365/admin/setup": "2026-11-23",
     "/microsoft-365/admin/simplified-signup": "2026-11-23",
     "/microsoft-365/admin/usage-analytics": "2026-11-23",
-    "/microsoft-365/agents-sdk/production-ready-agent": "2026-11-02",
+    "/microsoft-365/agents-sdk/production-ready-agent": "2026-11-30",
     "/microsoft-365/agents-sdk/teams": "2026-11-23",
     "/microsoft-365/backup/storage": "2026-11-23",
     "/microsoft-365/cloud-storage-partner-program/faq": "2026-11-23",
@@ -331627,10 +331993,10 @@
     "/microsoft-365/commerce/services": "2026-11-23",
     "/microsoft-365/commerce/subscriptions": "2026-11-23",
     "/microsoft-365/copilot": "2026-11-09",
+    "/microsoft-365/copilot-managed-runtime/developer/agents/cli": "2026-11-30",
     "/microsoft-365/copilot-managed-runtime/developer/apps": "2026-11-16",
+    "/microsoft-365/copilot-managed-runtime/guidance/admin-playbook": "2026-11-30",
     "/microsoft-365/copilot-managed-runtime/partner-integration": "2026-11-16",
-    "/microsoft-365/copilot/agent-essentials": "2026-11-23",
-    "/microsoft-365/copilot/agent-essentials/agent-lifecycle": "2026-11-23",
     "/microsoft-365/copilot/extensibility/api/admin-settings": "2026-11-23",
     "/microsoft-365/copilot/extensibility/api/admin-settings/agent-registration": "2026-11-23",
     "/microsoft-365/copilot/extensibility/api/admin-settings/cost-management": "2026-11-23",
@@ -331692,6 +332058,7 @@
     "/microsoftteams/platform/bots/how-to/conversations": "2026-11-23",
     "/microsoftteams/platform/concepts": "2026-11-23",
     "/microsoftteams/platform/concepts/agentic-identity": "2026-11-16",
+    "/microsoftteams/platform/concepts/agentic-identity/agent-factory": "2026-11-30",
     "/microsoftteams/platform/concepts/build-and-test": "2026-11-23",
     "/microsoftteams/platform/concepts/deploy-and-publish": "2026-11-23",
     "/microsoftteams/platform/concepts/deploy-and-publish/appsource": "2026-11-23",
@@ -331701,6 +332068,7 @@
     "/microsoftteams/platform/concepts/device-capabilities": "2026-11-23",
     "/microsoftteams/platform/get-started": "2026-11-23",
     "/microsoftteams/platform/graph-api/rsc": "2026-11-23",
+    "/microsoftteams/platform/html-widgets": "2026-11-30",
     "/microsoftteams/platform/m365-apps": "2026-11-23",
     "/microsoftteams/platform/messaging-extensions": "2026-11-23",
     "/microsoftteams/platform/messaging-extensions/how-to": "2026-11-23",
@@ -331817,7 +332185,7 @@
     "/power-apps/developer/model-driven-apps/clientapi/reference/xrm-utility": "2026-11-23",
     "/power-apps/developer/model-driven-apps/clientapi/reference/xrm-utility/getglobalcontext": "2026-11-23",
     "/power-apps/developer/model-driven-apps/clientapi/reference/xrm-webapi": "2026-11-23",
-    "/power-apps/developer/model-driven-apps/generative-page/data-api": "2026-11-02",
+    "/power-apps/developer/model-driven-apps/generative-page/data-api": "2026-11-30",
     "/power-apps/guidance/co-develop": "2026-11-23",
     "/power-apps/guidance/coding-guidelines": "2026-11-23",
     "/power-apps/maker/canvas-apps": "2026-11-23",
@@ -331880,6 +332248,7 @@
     "/power-platform/admin/unified-experience": "2026-11-23",
     "/power-platform/alm/checker-api": "2026-11-23",
     "/power-platform/alm/git-integration": "2026-11-23",
+    "/power-platform/alm/power-pages": "2026-11-30",
     "/power-platform/alm/tutorials": "2026-11-23",
     "/power-platform/architecture/key-concepts": "2026-11-23",
     "/power-platform/architecture/key-concepts/data-migration": "2026-11-23",
@@ -331933,6 +332302,9 @@
     "/purview/legacy": "2026-11-23",
     "/security": "2026-11-23",
     "/security/benchmark/azure/baselines": "2026-11-23",
+    "/security/saf/foundations": "2026-11-30",
+    "/security/saf/framework-mappings": "2026-11-30",
+    "/security/saf/scenarios/ai-security": "2026-11-30",
     "/security/store/customers": "2026-11-23",
     "/security/store/partners": "2026-11-23",
     "/security/trusted-root/2019": "2026-11-23",
@@ -332488,7 +332860,8 @@
     "/troubleshoot/exchange/antispam-and-protection": "2026-11-23",
     "/troubleshoot/exchange/calendars": "2026-11-23",
     "/troubleshoot/exchange/calendars/cdl": "2026-11-23",
-    "/troubleshoot/exchange/calendars/permissions": "2026-11-02",
+    "/troubleshoot/exchange/calendars/permissions": "2026-11-30",
+    "/troubleshoot/exchange/calendars/sharing": "2026-11-30",
     "/troubleshoot/exchange/client-connectivity": "2026-11-23",
     "/troubleshoot/exchange/compliance": "2026-11-23",
     "/troubleshoot/exchange/development": "2026-10-26",
@@ -332583,7 +332956,7 @@
     "/troubleshoot/power-platform/ai-builder/power-apps": "2026-11-23",
     "/troubleshoot/power-platform/ai-builder/power-automate": "2026-11-23",
     "/troubleshoot/power-platform/copilot-studio/actions": "2026-11-23",
-    "/troubleshoot/power-platform/copilot-studio/authoring": "2026-11-02",
+    "/troubleshoot/power-platform/copilot-studio/authoring": "2026-11-30",
     "/troubleshoot/power-platform/copilot-studio/knowledge": "2026-11-23",
     "/troubleshoot/power-platform/copilot-studio/licensing": "2026-11-23",
     "/troubleshoot/power-platform/copilot-studio/lifecycle-management": "2026-11-23",
