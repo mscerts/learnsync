@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-11-23T20:31:47.755Z",
+  "lastChecked": "2026-11-30T21:39:12.303Z",
   "scope": "courses",
   "fullRefreshAt": "2026-11-16",
   "modules": [
@@ -860,7 +860,8 @@
           "kind": "learn-other",
           "path": "/shows/introduction-to-github-copilot/what-is-github-copilot-1-of-6",
           "text": "What is GitHub Copilot?",
-          "section": "References"
+          "section": "References",
+          "checked": "2026-11-30"
         },
         {
           "kind": "training",
@@ -898,10 +899,10 @@
     },
     {
       "path": "/training/modules/agent-365-monitor-manage",
-      "unitSig": "84166df3bc987aa086f657016207b647f893ade0",
+      "unitSig": "6e2182efc4c4cab09e1166e77c9f3cf4bbb3bb70",
       "unit": "/training/modules/agent-365-monitor-manage/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-11-30",
       "links": []
     },
     {
@@ -2615,10 +2616,10 @@
     },
     {
       "path": "/training/modules/build-forms-optimize-finance-operations",
-      "unitSig": "53ca691b68ebd8e1236025ea775db2183b887335",
+      "unitSig": "274a7ba742895df4a41b89542b188991cf9ce7b2",
       "unit": "/training/modules/build-forms-optimize-finance-operations/11-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-11-30",
       "links": [
         {
           "kind": "docs",
@@ -2962,10 +2963,10 @@
     },
     {
       "path": "/training/modules/build-reports-finance-operations",
-      "unitSig": "72057ff9e80bc49086b1f4b3572171d6f654e8fd",
+      "unitSig": "7995ed7cf4af62f194cd71998b4d2d5f00d1f007",
       "unit": "/training/modules/build-reports-finance-operations/06-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-11-30",
       "links": []
     },
     {
@@ -3104,10 +3105,10 @@
     },
     {
       "path": "/training/modules/build-study-guides-copilot-notebooks",
-      "unitSig": "741345417cc91910ffba9a29f21dea1e461acb3d",
+      "unitSig": "5ab8a7bb2ad1bdeeef4cf9042349f5754ddf16da",
       "unit": "/training/modules/build-study-guides-copilot-notebooks/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-23",
+      "harvestedAt": "2026-11-30",
       "links": [
         {
           "kind": "external",
@@ -3124,7 +3125,7 @@
         {
           "kind": "external",
           "url": "https://support.microsoft.com/microsoft-365-copilot/role-based-onboarding-copilot-notebook-study-guide",
-          "text": "Role-based onboarding - Copilot Workspace Study Guide",
+          "text": "Role-based onboarding: Copilot Workspace Study Guide",
           "section": "Resources"
         },
         {
@@ -3160,7 +3161,7 @@
       "links": [
         {
           "kind": "docs",
-          "path": "/microsoft-365/copilot/extensibility/overview-declarative-agent",
+          "path": "/plugins/overview-declarative-agent",
           "text": "Declarative agents for Microsoft 365 Copilot overview",
           "section": "Learn more",
           "was": "/microsoft-365-copilot/extensibility/overview-declarative-agent"
@@ -3778,10 +3779,10 @@
     },
     {
       "path": "/training/modules/code-reviews-pull-requests-github-copilot",
-      "unitSig": "77bc2f5dc1efe0b67c639f080bf58923277e5d98",
+      "unitSig": "0bd1647b1531f6e9814a9112d2fa56ac2ba73ad1",
       "unit": "/training/modules/code-reviews-pull-requests-github-copilot/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-11-30",
       "links": [
         {
           "kind": "external",
@@ -3793,6 +3794,12 @@
           "kind": "external",
           "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/request-a-code-review/use-code-review",
           "text": "Using GitHub Copilot code review",
+          "section": "Learn more"
+        },
+        {
+          "kind": "external",
+          "url": "https://docs.github.com/en/actions/concepts/runners/github-hosted-runners",
+          "text": "GitHub-hosted runners",
           "section": "Learn more"
         },
         {
@@ -7216,17 +7223,18 @@
     },
     {
       "path": "/training/modules/connect-power-platform-finance-operations",
-      "unitSig": "8bd0bc26500f78acb24318345d4f236f5b14f451",
+      "unitSig": "8aee3f90aba67a61269ddf2b319a9b8692ffb1b6",
       "unit": "/training/modules/connect-power-platform-finance-operations/4-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-11-30",
       "links": [
         {
           "kind": "training",
           "path": "/training/paths/automate-process-power-automate",
           "text": "Automate a business process using Power Automate",
           "section": "Links to related modules (and sites) for specific topics",
-          "was": "/training/paths/automate-process-using-flow"
+          "was": "/training/paths/automate-process-using-flow",
+          "checked": "2026-11-30"
         },
         {
           "kind": "training",
@@ -8004,8 +8012,7 @@
           "path": "/microsoft-copilot-studio/agents-experience/overview",
           "text": "Build an agent",
           "section": "Learn more",
-          "was": "/microsoft-copilot-studio/agents-experience/build-overview",
-          "checked": "2026-11-23"
+          "was": "/microsoft-copilot-studio/agents-experience/build-overview"
         },
         {
           "kind": "docs",
@@ -8459,10 +8466,10 @@
     },
     {
       "path": "/training/modules/create-workflows",
-      "unitSig": "712ec659446e50a8e904f6a4c3a39d219558640d",
-      "unit": "/training/modules/create-workflows/8-summary",
+      "unitSig": "f8b3937bc674653705bd56507cabc4f451a5f876",
+      "unit": "/training/modules/create-workflows/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-11-30",
       "links": []
     },
     {
@@ -8531,7 +8538,8 @@
           "path": "/microsoft-agent-365/admin/agent-tools-overview",
           "text": "Manage tools for agents in Microsoft 365 admin center",
           "section": "Learn more",
-          "was": "/microsoft-365/admin/manage/manage-tools-for-agent"
+          "was": "/microsoft-365/admin/manage/manage-tools-for-agent",
+          "checked": "2026-11-30"
         },
         {
           "kind": "docs",
@@ -8592,10 +8600,10 @@
     },
     {
       "path": "/training/modules/customer-discounts-dynamics-365-business-central",
-      "unitSig": "be7bdf844b8a7deb678e018d961e551893e84ff8",
+      "unitSig": "9f38aaec54ade97ddc6b4e38178844ef5c654bba",
       "unit": "/training/modules/customer-discounts-dynamics-365-business-central/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-11-30",
       "links": []
     },
     {
@@ -8693,10 +8701,10 @@
     },
     {
       "path": "/training/modules/customize-visual-studio-finance-operations",
-      "unitSig": "2c0004d4cdc056aee598b6ccc1f9f2c58c0815df",
+      "unitSig": "80aeff4c85917d606652c333a50a756b6bdadc17",
       "unit": "/training/modules/customize-visual-studio-finance-operations/9-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-11-30",
       "links": []
     },
     {
@@ -11072,8 +11080,7 @@
           "path": "/power-apps/maker/data-platform/create-edit-entities-portal",
           "text": "Create tables in Dataverse",
           "section": "Further reading",
-          "was": "/power-apps/maker/data-platform/create-edit-entities",
-          "checked": "2026-11-23"
+          "was": "/power-apps/maker/data-platform/create-edit-entities"
         }
       ]
     },
@@ -11095,8 +11102,7 @@
           "path": "/power-platform/admin/security/security-overview",
           "text": "Power Platform security and governance overview",
           "section": "Further reading",
-          "was": "/power-platform/admin/security/overview",
-          "checked": "2026-11-23"
+          "was": "/power-platform/admin/security/overview"
         },
         {
           "kind": "external",
@@ -12682,10 +12688,10 @@
     },
     {
       "path": "/training/modules/design-data-model-report",
-      "unitSig": "288b80c94057a608a5a178eb381c9261ac0f7750",
+      "unitSig": "10f9f526cb03be501bd50e353c089d714f15b1df",
       "unit": "/training/modules/design-data-model-report/6-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-11-30",
       "links": []
     },
     {
@@ -12903,10 +12909,10 @@
     },
     {
       "path": "/training/modules/design-deployment-finance-operations",
-      "unitSig": "2a57bfd65bd8b34dea89481302d555f02369573e",
+      "unitSig": "41d4813f2a7e4bb6c205dd7180d50311b6e4534b",
       "unit": "/training/modules/design-deployment-finance-operations/10-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-11-30",
       "links": [
         {
           "kind": "docs",
@@ -17198,9 +17204,10 @@
         },
         {
           "kind": "docs",
-          "path": "/microsoft-365/copilot/agent-essentials/m365-agents-admin-guide",
+          "path": "/microsoft-agent-365/admin/manage-copilot-agents-integrated-apps",
           "text": "Writing Coach agent",
-          "section": "Additional reading"
+          "section": "Additional reading",
+          "was": "/microsoft-365/copilot/agent-essentials/m365-agents-admin-guide"
         }
       ]
     },
@@ -18682,10 +18689,10 @@
     },
     {
       "path": "/training/modules/enter-payments-dynamics-365-business-central",
-      "unitSig": "234d57708672d927229a77d97b5730243d24afb8",
+      "unitSig": "e4d8d7daef02a619b608e54de0314686ce58b1ab",
       "unit": "/training/modules/enter-payments-dynamics-365-business-central/9-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-11-30",
       "links": []
     },
     {
@@ -20589,24 +20596,26 @@
     },
     {
       "path": "/training/modules/explore-ecosystem-main-components-finance-operations",
-      "unitSig": "dd14c13afc0fbfac8bf3c84ca0daa03b548822e4",
+      "unitSig": "2d4b8bc45c6fe20d0cd8b51c20e8a156c508c5d3",
       "unit": "/training/modules/explore-ecosystem-main-components-finance-operations/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-11-30",
       "links": [
         {
           "kind": "docs",
           "path": "/power-apps/maker/data-platform/data-platform-intro",
           "text": "What is Dataverse?",
           "section": "Links to related modules (and sites) for specific topics",
-          "was": "/power-apps/maker/common-data-service/data-platform-intro"
+          "was": "/power-apps/maker/common-data-service/data-platform-intro",
+          "checked": "2026-11-30"
         },
         {
           "kind": "docs",
           "path": "/dynamics365/fin-ops-core/dev-itpro/organization-administration/architecture-overview",
           "text": "finance and operations apps application architecture",
           "section": "Links to related modules (and sites) for specific topics",
-          "was": "/dynamics365/fin-ops-core/fin-ops/imp-lifecycle/architecture-overview"
+          "was": "/dynamics365/fin-ops-core/fin-ops/imp-lifecycle/architecture-overview",
+          "checked": "2026-11-30"
         },
         {
           "kind": "docs",
@@ -20619,7 +20628,8 @@
           "path": "/dynamics365/fin-ops-core/dev-itpro/get-started/cloud-prem-comparison",
           "text": "Comparison of cloud and on-premises features",
           "section": "Links to related modules (and sites) for specific topics",
-          "was": "/dynamics365/fin-ops-core/fin-ops/get-started/cloud-prem-comparison"
+          "was": "/dynamics365/fin-ops-core/fin-ops/get-started/cloud-prem-comparison",
+          "checked": "2026-11-30"
         },
         {
           "kind": "docs",
@@ -21790,26 +21800,27 @@
     },
     {
       "path": "/training/modules/explore-technical-architecture-finance-operations",
-      "unitSig": "0043177801d8ded96a23eb5b406974605de13af6",
+      "unitSig": "40c3a6b73e10bb3da16814325adb7d706ddfce1d",
       "unit": "/training/modules/explore-technical-architecture-finance-operations/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-11-30",
       "links": [
         {
           "kind": "docs",
           "path": "/dynamics365/fin-ops-core/dev-itpro/get-started/cloud-prem-comparison",
           "text": "Comparison of cloud and on-premises features",
           "section": "Links to related modules (and sites) for specific topics",
-          "was": "/dynamics365/fin-ops-core/fin-ops/get-started/cloud-prem-comparison"
+          "was": "/dynamics365/fin-ops-core/fin-ops/get-started/cloud-prem-comparison",
+          "checked": "2026-11-30"
         }
       ]
     },
     {
       "path": "/training/modules/explore-test-framework-tools-finance-operations",
-      "unitSig": "548c65abd0fd4598cd38e11b2fb47b790d11dc53",
+      "unitSig": "baea2a214f4851f3d29cb7d1e8e65d0096ac97e1",
       "unit": "/training/modules/explore-test-framework-tools-finance-operations/11-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-11-30",
       "links": [
         {
           "kind": "docs",
@@ -22517,9 +22528,10 @@
         },
         {
           "kind": "docs",
-          "path": "/microsoft-365/copilot/extensibility/agent-template-writing-coach",
+          "path": "/plugins/agent-template-writing-coach",
           "text": "Writing Coach agent template",
-          "section": "Additional reading"
+          "section": "Additional reading",
+          "was": "/microsoft-365/copilot/extensibility/agent-template-writing-coach"
         }
       ]
     },
@@ -23178,10 +23190,10 @@
     },
     {
       "path": "/training/modules/get-started-warehouse-management",
-      "unitSig": "a33d14cf159d3ce6acf28ff873fe178d59c823a9",
+      "unitSig": "ba50c15c98522b5f24ea3acba33f42dc98f2f03b",
       "unit": "/training/modules/get-started-warehouse-management/9-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-11-30",
       "links": []
     },
     {
@@ -23935,10 +23947,10 @@
     },
     {
       "path": "/training/modules/github-copilot-across-environments",
-      "unitSig": "ec77d9a7d5d7fb3d201f6555d365d4dd11d0598a",
+      "unitSig": "0ca44d06564745e76b0576e24d9fa4070bc9a5e4",
       "unit": "/training/modules/github-copilot-across-environments/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-11-30",
       "links": [
         {
           "kind": "external",
@@ -27397,8 +27409,7 @@
           "path": "/azure/logic-apps/set-up-security-permissions",
           "text": "Secure access and data for workflows in Azure Logic Apps",
           "section": "Learn more",
-          "was": "/azure/logic-apps/logic-apps-securing-a-logic-app",
-          "checked": "2026-11-23"
+          "was": "/azure/logic-apps/logic-apps-securing-a-logic-app"
         },
         {
           "kind": "docs",
@@ -29542,10 +29553,10 @@
     },
     {
       "path": "/training/modules/introduction-copilot-python",
-      "unitSig": "1a4787d2d379301278133ba101f6a466d754bf62",
+      "unitSig": "4fc1f8871a007764e7aeb4219d66089f597f9dab",
       "unit": "/training/modules/introduction-copilot-python/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-11-30",
       "links": [
         {
           "kind": "external",
@@ -29558,7 +29569,7 @@
           "path": "/shows/introduction-to-github-copilot/what-is-github-copilot-1-of-6",
           "text": "What is GitHub Copilot?",
           "section": "References",
-          "checked": "2026-11-16"
+          "checked": "2026-11-30"
         },
         {
           "kind": "training",
@@ -29634,7 +29645,7 @@
         },
         {
           "kind": "docs",
-          "path": "/microsoft-365/copilot/extensibility/orchestrator",
+          "path": "/plugins/orchestrator",
           "text": "Overview of the Microsoft Copilot orchestrator",
           "section": "Learn more",
           "was": "/microsoft-365-copilot/extensibility/orchestrator"
@@ -30256,10 +30267,10 @@
     },
     {
       "path": "/training/modules/introduction-to-github-copilot",
-      "unitSig": "efeb2773a10a013a629d1b2d357687d8161e26d6",
+      "unitSig": "face3731394c8518a42b01cd08142d2f41dde8cc",
       "unit": "/training/modules/introduction-to-github-copilot/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-11-30",
       "links": [
         {
           "kind": "external",
@@ -32106,10 +32117,10 @@
     },
     {
       "path": "/training/modules/manage-lifecycle-services-finance-operations",
-      "unitSig": "7d16caaf28a1fc123d297aa8afd17fe010175279",
+      "unitSig": "b4ab0a95538dbae0b751521a9cd27eadd1a9ccf5",
       "unit": "/training/modules/manage-lifecycle-services-finance-operations/07-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-11-30",
       "links": [
         {
           "kind": "training",
@@ -32843,10 +32854,10 @@
     },
     {
       "path": "/training/modules/manage-source-code-version-control-finance-operations",
-      "unitSig": "57e7bd0842387594e267834787cf211c122184a0",
+      "unitSig": "2168aea03a1ef12d77c6b3c8b289eda29eb31821",
       "unit": "/training/modules/manage-source-code-version-control-finance-operations/06-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-11-30",
       "links": []
     },
     {
@@ -33558,8 +33569,7 @@
           "path": "/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview",
           "text": "What is Azure SQL Managed Instance?",
           "section": "lead",
-          "was": "/azure/sql-database/sql-database-managed-instance",
-          "checked": "2026-11-23"
+          "was": "/azure/sql-database/sql-database-managed-instance"
         },
         {
           "kind": "training",
@@ -33572,8 +33582,7 @@
           "path": "/azure/dms/dms-overview",
           "text": "Tutorial: Migrate SQL Server to an Azure SQL Managed Instance online using DMS (classic)",
           "section": "lead",
-          "was": "/azure/dms/tutorial-sql-server-managed-instance-online",
-          "checked": "2026-11-23"
+          "was": "/azure/dms/tutorial-sql-server-managed-instance-online"
         }
       ]
     },
@@ -33603,8 +33612,7 @@
           "path": "/azure/azure-sql/managed-instance/replication-transactional-overview",
           "text": "Transactional Replication with Azure SQL Database",
           "section": "lead",
-          "was": "/azure/sql-database/sql-database-managed-instance-transactional-replication",
-          "checked": "2026-11-23"
+          "was": "/azure/sql-database/sql-database-managed-instance-transactional-replication"
         }
       ]
     },
@@ -34555,10 +34563,10 @@
     },
     {
       "path": "/training/modules/netting-customer-vendor",
-      "unitSig": "d03de66abacf627224ff3ced8aa8e33b51f9108e",
+      "unitSig": "1f2825a56c9b9438bc59e76b2b3b45abf2bba118",
       "unit": "/training/modules/netting-customer-vendor/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-11-30",
       "links": [
         {
           "kind": "docs",
@@ -36409,10 +36417,10 @@
     },
     {
       "path": "/training/modules/prepare-go-live-finance-operations",
-      "unitSig": "c1fb200383fd605b2d573377bcbd0fd81b220035",
+      "unitSig": "dd56740a6f513d14a89b0d5bf59debe34bc46031",
       "unit": "/training/modules/prepare-go-live-finance-operations/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-11-30",
       "links": [
         {
           "kind": "docs",
@@ -36509,9 +36517,10 @@
       "links": [
         {
           "kind": "docs",
-          "path": "/microsoft-365/copilot/extensibility/agent-template-idea-coach",
+          "path": "/plugins/agent-template-idea-coach",
           "text": "Plan your presentation with Idea Coach",
-          "section": "Additional reading"
+          "section": "Additional reading",
+          "was": "/microsoft-365/copilot/extensibility/agent-template-idea-coach"
         },
         {
           "kind": "external",
@@ -41640,10 +41649,10 @@
     },
     {
       "path": "/training/modules/unlock-power-microsoft-agents",
-      "unitSig": "960bc5c34da2f35c30042562417fa539efb828ea",
+      "unitSig": "c700ab51cbe27f12aba98fdb9e18c6e70d64538c",
       "unit": "/training/modules/unlock-power-microsoft-agents/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-11-30",
       "links": [
         {
           "kind": "external",
@@ -41659,10 +41668,11 @@
         },
         {
           "kind": "docs",
-          "path": "/microsoft-365/copilot/extensibility/manage",
+          "path": "/plugins/manage",
           "text": "Manage agents for Microsoft 365 Copilot",
           "section": "Resources for further learning",
-          "was": "/microsoft-365-copilot/extensibility/manage"
+          "was": "/microsoft-365-copilot/extensibility/manage",
+          "checked": "2026-11-30"
         },
         {
           "kind": "external",
@@ -41672,7 +41682,7 @@
         },
         {
           "kind": "docs",
-          "path": "/copilot/manage/manage-agents-copilot-chat",
+          "path": "/copilot/manage-agents-copilot-chat",
           "text": "Additional materials",
           "section": "Resources for further learning",
           "was": "/copilot/agents"
@@ -42739,10 +42749,10 @@
     },
     {
       "path": "/training/modules/work-taxes-finance",
-      "unitSig": "eeaa40cff65329a5b485a92f29aa15997b0974b8",
+      "unitSig": "1ef5ba9ecb04dd44c1798449301e4ab71e2f0bfd",
       "unit": "/training/modules/work-taxes-finance/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-11-30",
       "links": []
     },
     {
@@ -42815,10 +42825,10 @@
     },
     {
       "path": "/training/modules/work-with-pages",
-      "unitSig": "3e304d3fdc0f5fb55a26ed18d031cc32a4a89a9b",
+      "unitSig": "7db2b9aa12cc1b17f0b161a02be19271a26bd85a",
       "unit": "/training/modules/work-with-pages/14-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-11-30",
       "links": []
     },
     {
