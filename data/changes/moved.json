@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T20:55:01.175Z",
+  "generatedAt": "2026-12-04T06:48:01.697Z",
   "sources": {
-    "learn": "2026-11-30T20:19:38.359Z",
+    "learn": "2026-12-04T06:48:01.697Z",
     "docs": "2026-11-30T20:55:01.175Z"
   },
   "entries": [
@@ -5618,7 +5618,7 @@
       "title": "Microsoft Certified: Dynamics 365 Customer Service Functional Consultant Associate (Legacy)",
       "parent": null,
       "firstSeen": "2026-11-23",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -5631,7 +5631,7 @@
       "title": "Microsoft Certified: Dynamics 365 Customer Service Functional Consultant Associate (Legacy with Power Platform)",
       "parent": null,
       "firstSeen": "2026-11-23",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -5644,7 +5644,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-10-06",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "live-probe",
       "status": 301
     },
@@ -16070,7 +16070,7 @@
       "title": "Enhance service representative productivity and personalization in Customer Service Hub",
       "parent": null,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16083,7 +16083,7 @@
       "title": "Enhance service representative productivity and personalization in Omnichannel for Customer Service",
       "parent": null,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16096,7 +16096,7 @@
       "title": "Develop finance skills with AI agents",
       "parent": null,
       "firstSeen": "2026-09-04",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "history",
       "status": 301
     },
@@ -16109,7 +16109,7 @@
       "title": "Develop marketing skills with AI agents",
       "parent": null,
       "firstSeen": "2026-09-04",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "history",
       "status": 301
     },
@@ -16122,7 +16122,7 @@
       "title": "Develop sales skills with AI agents",
       "parent": null,
       "firstSeen": "2026-09-04",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "history",
       "status": 301
     },
@@ -16135,7 +16135,7 @@
       "title": "Automate Dynamics 365 Customer Voice surveys with Power Automate",
       "parent": null,
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16148,7 +16148,7 @@
       "title": "Set up Apple Message for Business and Google Business Messages as channels in Dynamics 365 Customer Service",
       "parent": null,
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16161,7 +16161,7 @@
       "title": "Register and manage devices with Connected Customer Service for Dynamics 365 and Azure IoT",
       "parent": null,
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16174,7 +16174,7 @@
       "title": "Craft a compelling product pitch using AI",
       "parent": null,
       "firstSeen": "2026-09-04",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "history",
       "status": 301
     },
@@ -16187,7 +16187,7 @@
       "title": "Guided Project - Create agents with Microsoft Copilot Studio",
       "parent": null,
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16200,7 +16200,7 @@
       "title": "Create customer Power BI reports in Dynamics 365 Customer Voice",
       "parent": null,
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16213,7 +16213,7 @@
       "title": "Create customer surveys with Dynamics 365 Customer Voice",
       "parent": null,
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16226,7 +16226,7 @@
       "title": null,
       "parent": "/training/modules/create-manage-automated-processes-with-power-automate",
       "firstSeen": "2026-10-06",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "live-probe",
       "status": 301
     },
@@ -16239,7 +16239,7 @@
       "title": "Create smart assist solutions in Contact Center for Dynamics 365 Customer Service",
       "parent": null,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16252,7 +16252,7 @@
       "title": "Describe concepts of relational data",
       "parent": null,
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16265,7 +16265,7 @@
       "title": "Describe Dynamics 365 Customer Insights - Data",
       "parent": null,
       "firstSeen": "2026-11-17",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16278,7 +16278,7 @@
       "title": "Design a machine learning operations solution (MLOps)",
       "parent": null,
       "firstSeen": "2026-09-21",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "history",
       "status": 301
     },
@@ -16291,7 +16291,7 @@
       "title": "Dragon Copilot (physicians) create customizable templates",
       "parent": null,
       "firstSeen": "2026-09-14",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "history",
       "status": 301
     },
@@ -16304,7 +16304,7 @@
       "title": "Embed surveys in your website with Dynamics 365 Customer Voice",
       "parent": null,
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16317,7 +16317,7 @@
       "title": "Employ Copilot Chat as your AI assistant",
       "parent": null,
       "firstSeen": "2026-09-04",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "history",
       "status": 301
     },
@@ -16330,7 +16330,7 @@
       "title": "Explore concepts of data analytics",
       "parent": null,
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16343,7 +16343,7 @@
       "title": "Explore Dynamics 365 Customer Insights - Journeys",
       "parent": null,
       "firstSeen": "2026-11-17",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16356,7 +16356,7 @@
       "title": "Foundations of a modern public sector security operations center",
       "parent": null,
       "firstSeen": "2026-10-13",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16369,7 +16369,7 @@
       "title": "Get started with Customer Service Insights",
       "parent": null,
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16382,7 +16382,7 @@
       "title": "Deploy a Voice channel in Dynamics 365 Customer Service",
       "parent": null,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16395,7 +16395,7 @@
       "title": "Design secure Delta Sharing strategy",
       "parent": "/training/modules/govern-unity-catalog-objects",
       "firstSeen": "2026-10-13",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16408,7 +16408,7 @@
       "title": "Work with incidents",
       "parent": "/training/modules/implement-work-order-management-agreements-inventory-and-purchasing",
       "firstSeen": "2026-11-17",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16421,7 +16421,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-10-06",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "live-probe",
       "status": 301
     },
@@ -16434,7 +16434,7 @@
       "title": "Deploy chat widgets with Omnichannel for Dynamics 365 Customer Service",
       "parent": null,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16447,7 +16447,7 @@
       "title": "Integrate an agent for Contact Center and Dynamics 365 Customer Service",
       "parent": null,
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16460,7 +16460,7 @@
       "title": "Query relational data in Azure",
       "parent": null,
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16473,7 +16473,7 @@
       "title": "Schedule services with Customer Service scheduling",
       "parent": null,
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16486,7 +16486,7 @@
       "title": "Send Dynamics 365 Customer Voice surveys",
       "parent": null,
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16499,7 +16499,7 @@
       "title": "Get started with Connected Customer Service for Dynamics 365 and Azure IoT",
       "parent": null,
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16512,7 +16512,7 @@
       "title": "Set up Customer Service scheduling",
       "parent": null,
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16525,7 +16525,7 @@
       "title": "Deploy an SMS channel in Omnichannel for Dynamics 365 Customer Service",
       "parent": null,
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16538,7 +16538,7 @@
       "title": "Deploy social messaging channels in Omnichannel for Dynamics 365 Customer Service",
       "parent": null,
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16551,7 +16551,7 @@
       "title": "Check your knowledge",
       "parent": "/training/modules/sovereignty-confidential-computing",
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16564,7 +16564,7 @@
       "title": "Confidential analytics services",
       "parent": "/training/modules/sovereignty-confidential-computing",
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16577,7 +16577,7 @@
       "title": "Confidential secrets management",
       "parent": "/training/modules/sovereignty-confidential-computing",
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16590,7 +16590,7 @@
       "title": "Introduction",
       "parent": "/training/modules/sovereignty-confidential-computing",
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16603,7 +16603,7 @@
       "title": "Key components of Azure confidential computing",
       "parent": "/training/modules/sovereignty-confidential-computing",
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16616,7 +16616,7 @@
       "title": "Overview of Confidential Computing",
       "parent": "/training/modules/sovereignty-confidential-computing",
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16629,7 +16629,7 @@
       "title": "Summary",
       "parent": "/training/modules/sovereignty-confidential-computing",
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16642,7 +16642,7 @@
       "title": "Azure certificate management",
       "parent": "/training/modules/sovereignty-key-management",
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16655,7 +16655,7 @@
       "title": "Azure key management solutions",
       "parent": "/training/modules/sovereignty-key-management",
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16668,7 +16668,7 @@
       "title": "Azure key management strategies",
       "parent": "/training/modules/sovereignty-key-management",
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16681,7 +16681,7 @@
       "title": "Best practices for using Azure key management",
       "parent": "/training/modules/sovereignty-key-management",
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16694,7 +16694,7 @@
       "title": "Check your knowledge",
       "parent": "/training/modules/sovereignty-key-management",
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16707,7 +16707,7 @@
       "title": "Introduction",
       "parent": "/training/modules/sovereignty-key-management",
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16720,7 +16720,7 @@
       "title": "Summary",
       "parent": "/training/modules/sovereignty-key-management",
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16733,7 +16733,7 @@
       "title": "Evaluation of resources through Azure Policy",
       "parent": "/training/modules/sovereignty-policy-initiatives",
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16746,7 +16746,7 @@
       "title": "Azure Policy definitions",
       "parent": "/training/modules/sovereignty-policy-initiatives",
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16759,7 +16759,7 @@
       "title": "Azure Policy design principles",
       "parent": "/training/modules/sovereignty-policy-initiatives",
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16772,7 +16772,7 @@
       "title": "Azure Policy resources",
       "parent": "/training/modules/sovereignty-policy-initiatives",
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16785,7 +16785,7 @@
       "title": "Check your knowledge",
       "parent": "/training/modules/sovereignty-policy-initiatives",
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16798,7 +16798,7 @@
       "title": "Cloud Adoption Framework for Azure",
       "parent": "/training/modules/sovereignty-policy-initiatives",
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16811,7 +16811,7 @@
       "title": "Introduction",
       "parent": "/training/modules/sovereignty-policy-initiatives",
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16824,7 +16824,7 @@
       "title": "Summary",
       "parent": "/training/modules/sovereignty-policy-initiatives",
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16837,7 +16837,7 @@
       "title": "Get suggested segments",
       "parent": "/training/modules/working-with-customer-insights",
       "firstSeen": "2026-11-23",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16850,7 +16850,7 @@
       "title": "Use Copilot in Dynamics 365 Customer Insights - Data",
       "parent": "/training/modules/working-with-customer-insights",
       "firstSeen": "2026-11-23",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "unit-diff",
       "status": 301
     },
@@ -16863,7 +16863,7 @@
       "title": "Get started with Dynamics 365 Customer Service scheduling",
       "parent": null,
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16876,7 +16876,7 @@
       "title": "Implement Generative AI engineering with Azure Databricks",
       "parent": null,
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16889,7 +16889,7 @@
       "title": "Explore the fundamentals of Microsoft Dynamics 365 Customer Insights",
       "parent": null,
       "firstSeen": "2026-11-17",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
@@ -16902,7 +16902,7 @@
       "title": "Use Connected Customer Service with Dynamics 365",
       "parent": null,
       "firstSeen": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-04",
       "evidence": "tombstone",
       "status": 301
     },
