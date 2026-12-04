@@ -1,4 +1,9 @@
 {
+  "a365-business-analytics": {
+    "relevant": false,
+    "checked": "2026-12-04",
+    "scope": "67e479cbfb"
+  },
   "accessibility-tools-docs": {
     "relevant": false,
     "checked": "2026-11-30",
@@ -16,7 +21,7 @@
   },
   "agent-framework": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "agents": {
@@ -71,12 +76,12 @@
   },
   "autopilot": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "azure": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "azure-sphere": {
@@ -111,37 +116,37 @@
   },
   "clarity": {
     "relevant": false,
-    "checked": "2026-11-02",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "cli": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "clipchamp": {
     "relevant": false,
-    "checked": "2026-11-02",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "cloud-computing": {
     "relevant": false,
-    "checked": "2026-11-02",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "collaborate": {
     "relevant": false,
-    "checked": "2026-11-02",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "common-data-model": {
     "relevant": false,
-    "checked": "2026-11-02",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "community": {
     "relevant": false,
-    "checked": "2026-11-02",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "compliance": {
@@ -166,7 +171,7 @@
   },
   "contact-center-intelligence": {
     "relevant": false,
-    "checked": "2026-11-02",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "contribute": {
@@ -176,7 +181,7 @@
   },
   "copilot": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "cosmos-db": {
@@ -216,47 +221,47 @@
   },
   "defender": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "defender-business": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "defender-cloud-apps": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "defender-endpoint": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "defender-for-identity": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "defender-for-iot": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "defender-office-365": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "defender-vulnerability-management": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "defender-xdr": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "deployedge": {
@@ -291,7 +296,7 @@
   },
   "dynamics365": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "ecdn": {
@@ -316,17 +321,17 @@
   },
   "entra": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "exchange": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "fabric": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "fluent-ui": {
@@ -391,7 +396,7 @@
   },
   "intune": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "intune-education": {
@@ -456,7 +461,7 @@
   },
   "microsoft-365": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "microsoft-365-app-certification": {
@@ -486,7 +491,7 @@
   },
   "microsoft-copilot-studio": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "microsoft-desktop-optimization-pack": {
@@ -521,7 +526,7 @@
   },
   "microsoft-sales-copilot": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "microsoft-scout": {
@@ -536,7 +541,7 @@
   },
   "microsoftteams": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "minecraft": {
@@ -616,7 +621,7 @@
   },
   "partner-center": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "partner-support": {
@@ -639,6 +644,11 @@
     "checked": "2026-11-23",
     "scope": "67e479cbfb"
   },
+  "plugins": {
+    "relevant": false,
+    "checked": "2026-12-04",
+    "scope": "67e479cbfb"
+  },
   "postgresql": {
     "relevant": false,
     "checked": "2026-11-23",
@@ -646,17 +656,17 @@
   },
   "power-apps": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "power-automate": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "power-bi": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "power-pages": {
@@ -666,7 +676,7 @@
   },
   "power-platform": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "power-query": {
@@ -721,7 +731,7 @@
   },
   "purview": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "python": {
@@ -761,12 +771,12 @@
   },
   "security": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "security-exposure-management": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "security-updates": {
@@ -781,12 +791,12 @@
   },
   "services-hub": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "sharepoint": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "sharepointmigration": {
@@ -811,7 +821,7 @@
   },
   "sql": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "ssms": {
@@ -866,7 +876,7 @@
   },
   "troubleshoot": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "typography": {
@@ -901,7 +911,7 @@
   },
   "viva": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "volume-licensing-central": {
@@ -946,7 +956,7 @@
   },
   "windows-server": {
     "relevant": true,
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "scope": "67e479cbfb"
   },
   "winrtc": {

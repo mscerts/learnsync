@@ -285,7 +285,7 @@
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-11-26",
-    "lastSeen": "2026-11-26"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/app-testing/playwright-workspaces/quickstart-automate-browser-tasks-remote-mcp",
@@ -408,6 +408,14 @@
     "lastSeen": "2026-11-02"
   },
   {
+    "from": "/azure/architecture/guide/testing/mission-critical-deployment-testing",
+    "to": "/azure/well-architected/mission-critical/mission-critical-deployment-testing",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
     "from": "/azure/architecture/mainframe/virtualization-of-unisys-clearpath-forward-os-2200-enterprise-server-on-azure",
     "to": null,
     "kind": "moved",
@@ -464,6 +472,22 @@
     "lastSeen": "2026-10-12"
   },
   {
+    "from": "/azure/azure-linux/manage-cves",
+    "to": "/azure/azure-linux/manage-common-vulnerabilities-exposures",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/azure-linux/pod-sandboxing-aks",
+    "to": "/azure/aks/concepts-pod-sandboxing",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
     "from": "/azure/azure-managed-lustre/auto-export",
     "to": "/azure/azure-managed-lustre/export-data",
     "kind": "moved",
@@ -494,6 +518,14 @@
     "status": 301,
     "firstSeen": "2026-10-26",
     "lastSeen": "2026-10-26"
+  },
+  {
+    "from": "/azure/azure-maps/azure-maps-event-grid-integration",
+    "to": "/azure/azure-maps/about-azure-maps",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/azure-maps/how-to-use-services-module",
@@ -600,6 +632,14 @@
     "lastSeen": "2026-11-02"
   },
   {
+    "from": "/azure/azure-sql/azure-sql-decision-tree",
+    "to": "/azure/azure-sql/azure-sql-iaas-vs-paas-what-is-overview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
     "from": "/azure/azure-sql/database/free-offer",
     "to": "/azure/azure-sql/database/free-tier",
     "kind": "moved",
@@ -622,6 +662,14 @@
     "status": 301,
     "firstSeen": "2026-10-19",
     "lastSeen": "2026-11-23"
+  },
+  {
+    "from": "/azure/azure-vmware/arc-enable-guest-management",
+    "to": "/azure/azure-vmware/arc-onboard-vms",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/azure-web-pubsub/chat-reference-service-sdk-java",
@@ -720,6 +768,14 @@
     "lastSeen": "2026-11-30"
   },
   {
+    "from": "/azure/cloud-adoption-framework/antipatterns/ready-antipatterns",
+    "to": "/azure/cloud-adoption-framework/ready/landing-zone",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
     "from": "/azure/cloud-adoption-framework/data/architecture-azure-landing-zones-unify-data-platform",
     "to": "/azure/cloud-adoption-framework/data/architecture-unified-data-platform",
     "kind": "moved",
@@ -790,6 +846,222 @@
     "status": 301,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-11-02"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/migrate/decommission-source-workload",
+    "to": "/azure/cloud-adoption-framework/migration/evaluation-decommission",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/migrate/execute-migration",
+    "to": "/azure/cloud-adoption-framework/migration/execution-cutover",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/migrate/migration-wave-planning",
+    "to": "/azure/cloud-adoption-framework/migration/roadmap-waves",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/migrate/optimize-workloads-after-migration",
+    "to": "/azure/cloud-adoption-framework/migration/evaluation-decommission",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/migrate/plan-migration",
+    "to": "/azure/cloud-adoption-framework/migration/readiness-discovery-inventory",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/migrate/prepare-workloads-cloud",
+    "to": "/azure/cloud-adoption-framework/migration/preparation-compatibility",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/modernize/modernization-cloud-replatform-refactor-rearchitect",
+    "to": "/azure/cloud-adoption-framework/modernize/prepare-organization-cloud-modernization",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/organize",
+    "to": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/organize/cloud-automation",
+    "to": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/organize/cloud-center-of-excellence",
+    "to": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/organize/cloud-data",
+    "to": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/organize/cloud-operations",
+    "to": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/organize/cost-conscious-organization",
+    "to": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/organize/fiefdoms-silos",
+    "to": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/organize/organization-structures",
+    "to": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/organize/raci-alignment",
+    "to": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/plan/assess-workloads-for-cloud-migration",
+    "to": "/azure/cloud-adoption-framework/migration/business-case-assessment",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/plan/cloud-native-adoption-plan",
+    "to": "/azure/cloud-adoption-framework/cloud-native/plan-cloud-native-solutions",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/plan/discover-existing-workload-inventory",
+    "to": "/azure/cloud-adoption-framework/migration/readiness-discovery-inventory",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/plan/document-cloud-adoption-plan",
+    "to": "/azure/cloud-adoption-framework/migration/readiness-discovery-inventory",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/plan/estimate-total-cost-of-ownership",
+    "to": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/plan/migration-adoption-plan",
+    "to": "/azure/cloud-adoption-framework/migration/roadmap-waves",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/plan/prepare-organization-for-cloud",
+    "to": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/plan/prepare-people-for-cloud",
+    "to": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/plan/select-cloud-migration-strategy",
+    "to": "/azure/cloud-adoption-framework/migration/rationalization-strategies",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/plan/shared-management-operating-model",
+    "to": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/resources/tools-templates",
+    "to": "/azure/cloud-adoption-framework/overview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/cloud-adoption-framework/scenarios/app-platform",
@@ -2024,12 +2296,36 @@
     "lastSeen": "2026-11-02"
   },
   {
+    "from": "/azure/cloud-adoption-framework/strategy",
+    "to": "/azure/cloud-adoption-framework/strategy/azure-adoption-strategy",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/strategy/inform/cost-efficiency",
+    "to": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
     "from": "/azure/cloud-hsm/tutorial-operation-event-logging",
     "to": "/azure/cloud-hsm/tutorial-hsm-operation-audit-logs",
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-10-14",
     "lastSeen": "2026-10-19"
+  },
+  {
+    "from": "/azure/communication-services/quickstarts/identity/microsoft-entra-id-authentication-integration",
+    "to": "/azure/communication-services/quickstarts/identity/access-tokens",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/confidential-computing/partner-pages/enclaive",
@@ -2213,7 +2509,7 @@
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-11-30"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/databricks/compute/serverless/notebooks/git-folder-serverless",
@@ -2238,6 +2534,14 @@
     "status": 301,
     "firstSeen": "2026-10-14",
     "lastSeen": "2026-10-14"
+  },
+  {
+    "from": "/azure/databricks/getting-started/gen-ai-llm-agent",
+    "to": "/azure/databricks/agents/quickstart",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/databricks/integrations/excel-genie",
@@ -2277,7 +2581,7 @@
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-11-26",
-    "lastSeen": "2026-11-26"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/databricks/lakewatch/system-health/system-events",
@@ -2493,7 +2797,7 @@
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/databricks/machine-learning/ai-runtime/convert-workload-to-bundle",
@@ -2598,6 +2902,14 @@
     "status": 301,
     "firstSeen": "2026-11-17",
     "lastSeen": "2026-11-17"
+  },
+  {
+    "from": "/azure/databricks/oltp/projects/lakehouse-integrations",
+    "to": "/azure/databricks/oltp/projects/ltap",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/databricks/oltp/projects/logical-replication-quickstart",
@@ -2757,7 +3069,7 @@
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-11-26",
-    "lastSeen": "2026-11-26"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/developer/azure-skills/skills/azure-cost",
@@ -2872,6 +3184,14 @@
     "lastSeen": "2026-10-12"
   },
   {
+    "from": "/azure/foundry/control-plane/quickstart-create-guardrail-policy",
+    "to": "/azure/foundry/control-plane/how-to-manage-compliance-security",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
     "from": "/azure/foundry/fine-tuning/fine-tune-cli",
     "to": "/azure/foundry/openai/how-to/fine-tuning",
     "kind": "moved",
@@ -2952,12 +3272,12 @@
     "lastSeen": "2026-10-12"
   },
   {
-    "from": "/azure/foundry/responsible-ai/content-safety/enable-text-watermarking-gpt-models",
-    "to": "/azure/foundry/responsible-ai/content-safety/provenance-disclosure",
+    "from": "/azure/foundry/openai/how-to/responses-model-routing",
+    "to": "/azure/foundry/openai/how-to/model-router-apis",
     "kind": "moved",
     "status": 301,
-    "firstSeen": "2026-11-09",
-    "lastSeen": "2026-11-09"
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/healthcare-apis/fhir/smart-on-fhir-proxy",
@@ -2968,12 +3288,204 @@
     "lastSeen": "2026-10-12"
   },
   {
+    "from": "/azure/horizondb/overview",
+    "to": "/azure/horizondb/overview/overview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/horizondb/parameters/how-to-parameter-groups-connect",
+    "to": "/azure/horizondb/parameters/configure-parameter-groups-portal",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/horizondb/parameters/how-to-parameter-groups-create",
+    "to": "/azure/horizondb/parameters/configure-parameter-groups-portal",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/horizondb/parameters/how-to-parameter-groups-delete",
+    "to": "/azure/horizondb/parameters/configure-parameter-groups-portal",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/horizondb/parameters/how-to-parameter-groups-identify-connected-cluster",
+    "to": "/azure/horizondb/parameters/configure-parameter-groups-portal",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/horizondb/parameters/how-to-parameter-groups-list",
+    "to": "/azure/horizondb/parameters/configure-parameter-groups-portal",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/horizondb/parameters/how-to-parameter-groups-list-connected",
+    "to": "/azure/horizondb/parameters/configure-parameter-groups-portal",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/horizondb/parameters/how-to-parameter-groups-update",
+    "to": "/azure/horizondb/parameters/configure-parameter-groups-portal",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/horizondb/parameters/how-to-parameter-groups-versions",
+    "to": "/azure/horizondb/parameters/concepts-parameter-groups",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/horizondb/parameters/parameters-adaptive-autovacuum",
+    "to": "/azure/horizondb/parameters/parameters-autovacuum",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/horizondb/parameters/parameters-developer-options",
+    "to": "/azure/horizondb/parameters/concepts-parameters",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/horizondb/parameters/parameters-file-locations",
+    "to": "/azure/horizondb/parameters/concepts-parameters",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/horizondb/parameters/parameters-migration",
+    "to": "/azure/horizondb/parameters/concepts-parameters",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/horizondb/parameters/parameters-pgbouncer",
+    "to": "/azure/horizondb/parameters/concepts-parameters",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/horizondb/parameters/parameters-process-title",
+    "to": "/azure/horizondb/parameters/concepts-parameters",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/horizondb/parameters/parameters-replication-master-server",
+    "to": "/azure/horizondb/parameters/concepts-parameters",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/horizondb/parameters/parameters-replication-primary-server",
+    "to": "/azure/horizondb/parameters/concepts-parameters",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/horizondb/parameters/parameters-resource-usage-background-writer",
+    "to": "/azure/horizondb/parameters/concepts-parameters",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/horizondb/parameters/parameters-resource-usage-kernel-resources",
+    "to": "/azure/horizondb/parameters/concepts-parameters",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/horizondb/parameters/parameters-statistics-query-index-statistics-collector",
+    "to": "/azure/horizondb/parameters/concepts-parameters",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/horizondb/parameters/parameters-tls",
+    "to": "/azure/horizondb/parameters/parameters-connections-authentication-ssl",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/horizondb/parameters/parameters-write-ahead-log-archive-recovery",
+    "to": "/azure/horizondb/parameters/concepts-parameters",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/horizondb/parameters/parameters-write-ahead-log-recovery-target",
+    "to": "/azure/horizondb/parameters/concepts-parameters",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
     "from": "/azure/iot-hub/how-to-disable-enable-device",
     "to": "/azure/iot/device-registry/how-to-disable-enable-device",
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-10-12",
     "lastSeen": "2026-10-12"
+  },
+  {
+    "from": "/azure/iot-hub/iot-hub-device-registry-setup",
+    "to": "/azure/iot/device-registry/get-started-azure-device-registry",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/iot/iot-device-registry-namespace-guidance",
@@ -3000,6 +3512,14 @@
     "lastSeen": "2026-10-12"
   },
   {
+    "from": "/azure/kubernetes-fleet/concepts-automated-deployments",
+    "to": "/azure/kubernetes-fleet/concepts-gitops-fleet-scale",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
     "from": "/azure/kubernetes-fleet/concepts-eviction-disruption",
     "to": "/azure/kubernetes-fleet/concepts-placement-eviction-disruption",
     "kind": "moved",
@@ -3014,6 +3534,22 @@
     "status": 301,
     "firstSeen": "2026-11-17",
     "lastSeen": "2026-11-17"
+  },
+  {
+    "from": "/azure/kubernetes-fleet/howto-automated-deployments",
+    "to": "/azure/kubernetes-fleet/howto-gitops-fleet-flux",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/logic-apps/estimate-storage-costs",
+    "to": "/azure/logic-apps/plan-manage-costs",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/microsoft-discovery/concept-azure-container-registry",
@@ -3061,7 +3597,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/concepts-assessment-calculation",
@@ -3069,7 +3605,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/concepts-azure-sap-systems-assessment",
@@ -3077,7 +3613,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/concepts-azure-sql-assessment-calculation",
@@ -3085,7 +3621,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/concepts-azure-vmware-solution-assessment-calculation",
@@ -3093,7 +3629,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/concepts-azure-webapps-assessment-calculation",
@@ -3101,7 +3637,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/concepts-migration-planning",
@@ -3109,7 +3645,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/concepts-migration-webapps",
@@ -3117,7 +3653,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/create-manage-projects",
@@ -3125,7 +3661,7 @@
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/create-project",
@@ -3133,7 +3669,7 @@
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/how-to-complete-wave-plan",
@@ -3149,7 +3685,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/how-to-create-azure-app-service-assessment",
@@ -3157,7 +3693,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/how-to-create-azure-sql-assessment",
@@ -3165,7 +3701,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/how-to-create-sql-assessment",
@@ -3173,7 +3709,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/how-to-discover-applications",
@@ -3181,7 +3717,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/how-to-execute-track-waves",
@@ -3197,7 +3733,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/how-to-modify-assessment",
@@ -3205,7 +3741,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/how-to-plan-create-waves",
@@ -3221,7 +3757,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/how-to-set-up-appliance-hyper-v",
@@ -3229,7 +3765,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/how-to-set-up-appliance-vmware",
@@ -3237,7 +3773,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/migrate-replication-appliance",
@@ -3245,7 +3781,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/migrate-support-matrix-physical-migration",
@@ -3253,7 +3789,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/overview",
@@ -3269,7 +3805,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/tutorial-assess-aspnet-aks",
@@ -3277,7 +3813,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/tutorial-assess-aws",
@@ -3285,7 +3821,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/tutorial-assess-gcp",
@@ -3293,7 +3829,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/tutorial-assess-hyper-v",
@@ -3301,7 +3837,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/tutorial-assess-sap-systems",
@@ -3309,7 +3845,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/tutorial-assess-webapps",
@@ -3317,7 +3853,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/tutorial-discover-sap-systems",
@@ -3325,7 +3861,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/migrate/tutorial-migrate-gcp-virtual-machines",
@@ -3333,7 +3869,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-02",
-    "lastSeen": "2026-11-02"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/partner-solutions/arize-ai",
@@ -3341,7 +3877,15 @@
     "kind": "retired",
     "status": 301,
     "firstSeen": "2026-11-26",
-    "lastSeen": "2026-11-26"
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/partner-solutions/arize-ai/create",
+    "to": "/previous-versions/azure/partner-solutions/arize-ai/create",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/partner-solutions/arize-ai/faq",
@@ -3349,7 +3893,23 @@
     "kind": "retired",
     "status": 301,
     "firstSeen": "2026-11-26",
-    "lastSeen": "2026-11-26"
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/partner-solutions/arize-ai/manage",
+    "to": "/previous-versions/azure/partner-solutions/arize-ai/manage",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/partner-solutions/arize-ai/overview",
+    "to": "/previous-versions/azure/partner-solutions/arize-ai/overview",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/partner-solutions/astronomer",
@@ -3405,7 +3965,15 @@
     "kind": "retired",
     "status": 301,
     "firstSeen": "2026-11-26",
-    "lastSeen": "2026-11-26"
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/partner-solutions/lambda-test/create",
+    "to": "/previous-versions/azure/partner-solutions/lambda-test/create",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/partner-solutions/lambda-test/faq",
@@ -3413,7 +3981,23 @@
     "kind": "retired",
     "status": 301,
     "firstSeen": "2026-11-26",
-    "lastSeen": "2026-11-26"
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/partner-solutions/lambda-test/manage",
+    "to": "/previous-versions/azure/partner-solutions/lambda-test/manage",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/partner-solutions/lambda-test/overview",
+    "to": "/previous-versions/azure/partner-solutions/lambda-test/overview",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/postgresql/migrate/oracle-conversions-schema/schema-conversions-review-tasks-artifacts",
@@ -3446,6 +4030,14 @@
     "status": 301,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-11-02"
+  },
+  {
+    "from": "/azure/reliability/reliability-ai-search",
+    "to": "/azure/reliability/reliability-foundry-iq",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/azure/reliability/reliability-app-gateway-containers",
@@ -3944,6 +4536,14 @@
     "lastSeen": "2026-10-12"
   },
   {
+    "from": "/azure/virtual-wan/customer-controlled-gateway-maintenance",
+    "to": "/azure/virtual-wan/customer-controlled-maintenance",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
     "from": "/cli/azure/install-azure-cli-macos-preview",
     "to": "/cli/azure/install-azure-cli-macos",
     "kind": "moved",
@@ -4150,6 +4750,14 @@
     "status": 301,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-09"
+  },
+  {
+    "from": "/dynamics365/business-central/dev-itpro/compliance/apptest-userscenario",
+    "to": "/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-validation-process",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/dynamics365/business-central/dev-itpro/developer/word-layout-add-in",
@@ -17560,6 +18168,526 @@
     "lastSeen": "2026-11-30"
   },
   {
+    "from": "/entra/agent-id/autonomous-agent-authentication-authorization-flow",
+    "to": "/entra/agent-id/call-api-custom",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/agent-id/configure-third-party-agents",
+    "to": "/entra/agent-id/choose-agent-integration-path",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/agent-id/interactive-agent-authentication-authorization-flow",
+    "to": "/entra/agent-id/aspnet-core-call-custom-api-as-user",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/external-id/customers/tutorial-third-party-account-take-over-protection-native-api",
+    "to": "/entra/identity-platform/concept-native-authentication",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/external-id/customers/tutorial-third-party-bot-protection-native-api-sign-up",
+    "to": "/entra/identity-platform/concept-native-authentication",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/concept-native-authentication-challenge-types",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/concept-native-authentication-sms-mfa-third-party-fraud-protection",
+    "to": "/entra/identity-platform/concept-native-authentication",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/concept-native-authentication-user-attribute-builder",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/how-to-native-authentication-cors-solution-production-environment",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/how-to-native-authentication-cors-solution-test-environment",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/how-to-native-authentication-single-page-app-javascript-sdk-set-up-local-cors",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/quickstart-native-authentication-android-call-api",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/quickstart-native-authentication-android-sign-in",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/quickstart-native-authentication-ios-call-api",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/quickstart-native-authentication-ios-sign-in",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/quickstart-native-authentication-macos-sign-in",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/quickstart-native-authentication-single-page-app-react-sign-in",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/quickstart-native-authentication-single-page-app-sdk-sign-in",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/reference-native-authentication-api",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-android-custom-headers",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-android-email-one-time-passcode-sign-in",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-android-email-strong-authentication-method",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-android-identity-provider-sign-in-sign-up",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-android-self-service-password-reset",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-android-sign-in-after-sign-up",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-android-sign-in-call-api",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-android-sign-in-sign-out",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-android-sign-up",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-android-sms-one-time-passcode-sign-in",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-android-sms-strong-authentication-method",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-android-support-web-fallback",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-ios-macos-identity-provider-sign-in-sign-up",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-ios-macos-self-service-password-reset",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-ios-macos-sign-in-sign-out",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-ios-macos-sign-in-user-after-sign-up",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-ios-macos-sign-up",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-ios-macos-support-web-fallback",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-ios-sign-in-call-api",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-ios-swift-custom-headers",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-ios-swift-email-one-time-passcode-sign-in",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-ios-swift-email-strong-authentication-method",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-ios-swift-sms-one-time-passcode-sign-in",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-ios-swift-sms-strong-authentication-method",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-prepare-android-app",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-prepare-ios-macos-app",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-single-page-app-angular-enable-mfa",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-single-page-app-angular-register-strong-method",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-single-page-app-angular-reset-password",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-single-page-app-angular-sign-in",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-single-page-app-angular-sign-up",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-single-page-app-angular-social-sign-in",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-single-page-app-javascript-custom-headers",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-single-page-app-javascript-sdk-web-fallback",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-single-page-app-react-enable-mfa",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-single-page-app-react-register-strong-method",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-single-page-app-react-reset-password",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-single-page-app-react-sdk-reset-password",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-single-page-app-react-sdk-sign-in",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-single-page-app-react-sdk-sign-up",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-single-page-app-react-set-up-local-cors",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-single-page-app-react-sign-in",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-single-page-app-react-sign-up",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity-platform/tutorial-native-authentication-single-page-app-react-social-sign-in",
+    "to": "/entra/identity-platform/reference-native-authentication-api-v1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity/authentication/choose-your-own-telephony-fraud-costs",
+    "to": "/entra/identity/authentication/choose-your-own-telephony-fraud-protection",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/entra/identity/authentication/concept-phone-providers",
+    "to": "/entra/identity/authentication/concept-telephony-providers",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
     "from": "/entra/identity/authentication/how-to-set-up-sms-voice-api",
     "to": "/entra/identity/authentication/choose-your-own-telephony-set-up",
     "kind": "moved",
@@ -17574,6 +18702,14 @@
     "status": 301,
     "firstSeen": "2026-10-12",
     "lastSeen": "2026-10-12"
+  },
+  {
+    "from": "/entra/identity/authentication/phone-providers-faq",
+    "to": "/entra/identity/authentication/telephony-providers-faq",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/entra/identity/hybrid/cloud-sync/how-to-ad-group-enforcement",
@@ -17598,6 +18734,14 @@
     "status": 301,
     "firstSeen": "2026-10-06",
     "lastSeen": "2026-10-06"
+  },
+  {
+    "from": "/entra/identity/saas-apps/contentstack-provisioning-tutorial",
+    "to": "/entra/identity/saas-apps/tutorial-list",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/fabric/data-factory/dataflow-gen2-my-queries",
@@ -17774,6 +18918,62 @@
     "status": 301,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-11-02"
+  },
+  {
+    "from": "/fabric/real-time-hub/add-source-azure-diagnostic-logs-metrics",
+    "to": "/fabric/real-time-hub/add-source-azure-event-hubs",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/intune/copilot/agents/change-review-agent",
+    "to": "/intune/copilot/agents",
+    "kind": "landing",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/intune/copilot/agents/device-offboarding-agent",
+    "to": "/intune/copilot/agents",
+    "kind": "landing",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/intune/copilot/agents/manage-change-review-agent",
+    "to": "/intune/copilot/agents",
+    "kind": "landing",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/intune/copilot/agents/manage-device-offboarding-agent",
+    "to": "/intune/copilot/agents",
+    "kind": "landing",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/intune/copilot/agents/manage-policy-configuration-agent",
+    "to": "/intune/copilot/agents",
+    "kind": "landing",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/intune/copilot/agents/policy-configuration-agent",
+    "to": "/intune/copilot/agents",
+    "kind": "landing",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/intune/device-management/actions/rename",
@@ -22224,6 +23424,14 @@
     "lastSeen": "2026-11-02"
   },
   {
+    "from": "/microsoft-copilot-studio/publication-integrate-web-or-native-app-m365-agents-sdk",
+    "to": "/microsoft-copilot-studio/agents-experience/integrate-copilot-studio-web-native-apps",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
     "from": "/microsoft-copilot-studio/sensitivity-label-copilot-studio",
     "to": "/microsoft-copilot-studio/admin-data-loss-prevention",
     "kind": "moved",
@@ -22270,6 +23478,30 @@
     "status": 301,
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-11-30"
+  },
+  {
+    "from": "/microsoftteams/administrative-unit",
+    "to": "/microsoftteams/rooms/rooms-pro-rbac",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/alerts/device-health-status",
+    "to": "/microsoftteams/rooms/signals",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/devices/device-management",
+    "to": "/microsoftteams/rooms/inventory",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/microsoftteams/devices/how-to-get-support",
@@ -22408,6 +23640,14 @@
     "lastSeen": "2026-11-02"
   },
   {
+    "from": "/microsoftteams/devices/teams-device-health",
+    "to": "/microsoftteams/rooms/signals",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
     "from": "/microsoftteams/devices/troubleshooting-collect-device-logs",
     "to": "/troubleshoot/microsoftteams/teams-rooms-and-devices/collect-device-logs",
     "kind": "moved",
@@ -22456,6 +23696,30 @@
     "lastSeen": "2026-11-02"
   },
   {
+    "from": "/microsoftteams/platform/agents-in-teams/build-agent-toolkit",
+    "to": "/previous-versions/microsoftteams/platform/agents-in-teams/build-agent-toolkit",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/archive/how-to-extend-copilot",
+    "to": "/microsoft-365/copilot/extensibility",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/bots/bot-concepts",
+    "to": "/microsoftteams/platform/bots/agent-scopes",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
     "from": "/microsoftteams/platform/bots/how-to/bot-messages-ai-generated-content",
     "to": "/microsoftteams/platform/agents-in-teams/integrate-ai/ai-content-labels",
     "kind": "moved",
@@ -22480,6 +23744,14 @@
     "lastSeen": "2026-10-12"
   },
   {
+    "from": "/microsoftteams/platform/bots/how-to/conversations/subscribe-to-conversation-events",
+    "to": "/microsoftteams/platform/bots/agent-scopes",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
     "from": "/microsoftteams/platform/bots/how-to/teams-conversational-ai/assistants-api-quick-start",
     "to": "/microsoftteams/platform/agents-in-teams/quickstart-create-agent-teams-sdk",
     "kind": "moved",
@@ -22488,12 +23760,68 @@
     "lastSeen": "2026-10-14"
   },
   {
+    "from": "/microsoftteams/platform/coding-agent-skill",
+    "to": "/microsoftteams/platform/add-coding-agent-support",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/concepts/build-and-test/adaptive-card-previewer",
+    "to": "/previous-versions/microsoftteams/platform/concepts/build-and-test/adaptive-card-previewer",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/concepts/build-and-test/adaptive-card-previewer-vs",
+    "to": "/previous-versions/microsoftteams/platform/concepts/build-and-test/adaptive-card-previewer-vs",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/concepts/build-and-test/develop-your-apps-with-toolkit",
+    "to": "/previous-versions/microsoftteams/platform/concepts/build-and-test/develop-your-apps-with-toolkit",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/concepts/build-and-test/install-adaptive-card-previewer",
+    "to": "/previous-versions/microsoftteams/platform/concepts/build-and-test/install-adaptive-card-previewer",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/concepts/listening-activities",
+    "to": "/microsoftteams/platform/bots/activities-handlers",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
     "from": "/microsoftteams/platform/feedback",
     "to": "/microsoftteams/platform/developer-support-feedback",
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-11-02"
+  },
+  {
+    "from": "/microsoftteams/platform/graph-api/proactive-bots-and-messages/send-personal-welcome-message",
+    "to": "/microsoftteams/platform/bots/how-to/conversations/send-proactive-messages",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/microsoftteams/platform/graph-api/rsc/grant-resource-specific-consent",
@@ -22510,6 +23838,14 @@
     "status": 301,
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-11-30"
+  },
+  {
+    "from": "/microsoftteams/platform/llms-txt",
+    "to": "/microsoftteams/platform/add-coding-agent-support",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/microsoftteams/platform/m365-apps/agent-connectors",
@@ -22542,6 +23878,14 @@
     "status": 301,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-11-02"
+  },
+  {
+    "from": "/microsoftteams/platform/samples/virtual-assistant",
+    "to": "/previous-versions/microsoftteams/platform/samples/virtual-assistant",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/microsoftteams/platform/teams-sdk",
@@ -23320,6 +24664,390 @@
     "lastSeen": "2026-11-16"
   },
   {
+    "from": "/microsoftteams/platform/toolkit/aad-manifest-customization",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/aad-manifest-customization",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/add-how-to-guides-vsc",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/add-how-to-guides-vsc",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/add-resource",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/add-resource",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/add-single-sign-on",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/add-single-sign-on",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/agents-toolkit-fundamentals",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/agents-toolkit-fundamentals",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/agents-toolkit-migration-guide",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/agents-toolkit-migration-guide",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/build-environments",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/build-environments",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/create-new-project",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/create-new-project",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/debug-apps-in-teams-desktop-client",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/debug-apps-in-teams-desktop-client",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/debug-background-process",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/debug-background-process",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/debug-local",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/debug-local",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/debug-message-extension-app-in-test-tool",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/debug-message-extension-app-in-test-tool",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/debug-mobile",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/debug-mobile",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/debug-overview",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/debug-overview",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/debug-your-agents-playground",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/debug-your-agents-playground",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/deploy",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/deploy",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/deploy-teams-app-to-container-service",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/deploy-teams-app-to-container-service",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/develop-single-sign-on-experience-in-teams",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/develop-single-sign-on-experience-in-teams",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/explore-agents-toolkit",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/explore-agents-toolkit",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/install-agents-toolkit",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/install-agents-toolkit",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/microsoft-365-agents-toolkit-cli",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/microsoft-365-agents-toolkit-cli",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/overview-agents-toolkit",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/overview-agents-toolkit",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/provision",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/provision",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/publish",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/publish",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/publish-your-teams-apps-using-developer-portal",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/publish-your-teams-apps-using-developer-portal",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/teams-toolkit-migration-guide_1714",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/teams-toolkit-migration-guide_1714",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/teamsfx-collaboration",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/teamsfx-collaboration",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/teamsfx-multi-env",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/teamsfx-multi-env",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/teamsfx-preview-and-customize-app-manifest",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/teamsfx-preview-and-customize-app-manifest",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/test-app-behavior",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/test-app-behavior",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/toolkit-v4/add-single-sign-on-vs",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/toolkit-v4/add-single-sign-on-vs",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/toolkit-v4/agents-toolkit-fundamentals-vs",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/toolkit-v4/agents-toolkit-fundamentals-vs",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/toolkit-v4/build-environments-vs",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/toolkit-v4/build-environments-vs",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/toolkit-v4/create-new-project-vs",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/toolkit-v4/create-new-project-vs",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/toolkit-v4/debug-background-process-vs",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/toolkit-v4/debug-background-process-vs",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/toolkit-v4/debug-local-vs",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/toolkit-v4/debug-local-vs",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/toolkit-v4/debug-overview-vs",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/toolkit-v4/debug-overview-vs",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/toolkit-v4/debug-your-agents-playground-vs",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/toolkit-v4/debug-your-agents-playground-vs",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/toolkit-v4/deploy-vs",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/toolkit-v4/deploy-vs",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/toolkit-v4/explore-agents-toolkit-vs",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/toolkit-v4/explore-agents-toolkit-vs",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/toolkit-v4/install-agents-toolkit-vs",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/toolkit-v4/install-agents-toolkit-vs",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/toolkit-v4/provision-vs",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/toolkit-v4/provision-vs",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/toolkit-v4/teamsfx-preview-and-customize-app-manifest-vs",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/toolkit-v4/teamsfx-preview-and-customize-app-manifest-vs",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/toolkit-v4/tools-prerequisites-vs",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/toolkit-v4/tools-prerequisites-vs",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/tools-prerequisites",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/tools-prerequisites",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/update-bot-me-app-to-use-certificate-or-msi-for-authentication",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/update-bot-me-app-to-use-certificate-or-msi-for-authentication",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/use-cicd-template",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/use-cicd-template",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/platform/toolkit/use-existing-aad-app",
+    "to": "/previous-versions/microsoftteams/platform/toolkit/use-existing-aad-app",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
     "from": "/microsoftteams/rooms/manual-update",
     "to": "/troubleshoot/microsoftteams/teams-rooms-and-devices/update-device-manually",
     "kind": "moved",
@@ -23334,6 +25062,14 @@
     "status": 301,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-11-02"
+  },
+  {
+    "from": "/microsoftteams/rooms/rooms-manage",
+    "to": "/microsoftteams/rooms/rooms-pro-management",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/microsoftteams/rooms/surface-hub-manage-config",
@@ -23486,6 +25222,134 @@
     "status": 301,
     "firstSeen": "2026-11-16",
     "lastSeen": "2026-11-16"
+  },
+  {
+    "from": "/power-apps/maker/data-platform/data-platform-complex-entities",
+    "to": null,
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/power-apps/maker/data-platform/data-platform-restricted-entities",
+    "to": null,
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/power-automate/copilot-cloud-flows-tips",
+    "to": "/power-platform/important-changes-coming",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/power-automate/create-cloud-flow-from-description",
+    "to": "/power-platform/important-changes-coming",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/power-automate/create-cloud-flow-using-copilot",
+    "to": "/power-platform/important-changes-coming",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/power-automate/faq-copilot-cloud-flows",
+    "to": "/power-platform/important-changes-coming",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/power-automate/faqs-copilot",
+    "to": "/power-platform/important-changes-coming",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/power-automate/format-data-by-examples",
+    "to": "/power-platform/important-changes-coming",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/power-automate/intune-support",
+    "to": "/power-platform/important-changes-coming",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/power-automate/mobile-approvals",
+    "to": "/power-platform/important-changes-coming",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/power-automate/mobile/manage-approvals",
+    "to": "/power-platform/important-changes-coming",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/power-automate/mobile/manage-cloud-flows",
+    "to": "/power-platform/important-changes-coming",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/power-automate/mobile/mobile-create-flow",
+    "to": "/power-platform/important-changes-coming",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/power-automate/mobile/notifications",
+    "to": "/power-platform/important-changes-coming",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/power-automate/mobile/overview-mobile",
+    "to": "/power-platform/important-changes-coming",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/power-automate/mobile/widgets",
+    "to": "/power-platform/important-changes-coming",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/power-bi/connect-data/desktop-data-privacy-firewall-partitions",
@@ -28360,6 +30224,22 @@
     "lastSeen": "2026-11-02"
   },
   {
+    "from": "/services-hub/microsoft-engage-center/health/getting-started-microsoftassessmentapplication",
+    "to": "/services-hub/health/get-started-with-on-demand-assessments",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/requirements-oda",
+    "to": "/services-hub/health/get-started-with-on-demand-assessments",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
     "from": "/sharepoint/home-sites-improvements",
     "to": "/sharepoint/homesites/home-sites-improvements",
     "kind": "moved",
@@ -28440,6 +30320,22 @@
     "lastSeen": "2026-11-30"
   },
   {
+    "from": "/sql/connect/php/how-to-connect-using-sql-server-authentication",
+    "to": "/sql/connect/php/sql-windows-authentication",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/sql/connect/php/how-to-connect-using-windows-authentication",
+    "to": "/sql/connect/php/sql-windows-authentication",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
     "from": "/sql/linux/sql-server-linux-develop-connectivity-libraries",
     "to": "/sql/connect/sql-connection-libraries",
     "kind": "moved",
@@ -28501,7 +30397,7 @@
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-11-30"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/troubleshoot/dynamics-365/supply-chain/inventory/minimum-quantity-pick-qty-catch-weight-quantity-split-into-batches",
@@ -28509,7 +30405,7 @@
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-11-30"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/troubleshoot/dynamics-365/supply-chain/inventory/picking-list-report-not-show-new-notes-attached-to-journal",
@@ -28517,7 +30413,7 @@
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-11-30"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/troubleshoot/dynamics-365/supply-chain/inventory/reverse-report-as-finished-creates-open-transaction",
@@ -28525,7 +30421,7 @@
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-11-30"
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/troubleshoot/dynamics-365/supply-chain/planning/delay-value-not-updated",
@@ -29086,6 +30982,22 @@
     "status": 301,
     "firstSeen": "2026-10-14",
     "lastSeen": "2026-10-14"
+  },
+  {
+    "from": "/troubleshoot/sql/analysis-services/no-dimension-hierarchy-properties",
+    "to": "/previous-versions/troubleshoot/sql/analysis-services/no-dimension-hierarchy-properties",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/troubleshoot/sql/database-engine/backup-restore/error-backing-up-memory-database",
+    "to": "/previous-versions/troubleshoot/sql/backup-restore/error-backing-up-memory-database",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/troubleshoot/sql/releases/download-and-install-latest-updates",
@@ -30334,6 +32246,14 @@
     "status": 301,
     "firstSeen": "2026-10-12",
     "lastSeen": "2026-10-12"
+  },
+  {
+    "from": "/troubleshoot/sql/ssms/uninstall-management-studio",
+    "to": "/previous-versions/troubleshoot/sql/tools/uninstall-management-studio",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-04",
+    "lastSeen": "2026-12-04"
   },
   {
     "from": "/troubleshoot/windows-client/installing-updates-features-roles/command-switches-supported-by-self-extractor-package",
