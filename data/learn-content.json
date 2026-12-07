@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-04T06:48:01.697Z",
+  "lastChecked": "2026-12-07T20:51:02.399Z",
   "learningPaths": [
     {
       "uid": "learn-bizapps.accident-tracking-app",
@@ -41,7 +41,7 @@
       "uid": "learn-bizapps.agent-365-solutions",
       "title": "Explore Microsoft Agent 365",
       "path": "/training/paths/agent-365-solutions",
-      "lastModified": "2026-10-27T17:09:00+00:00",
+      "lastModified": "2026-12-07T18:13:00+00:00",
       "modules": [
         "/training/modules/agent-365-get-started",
         "/training/modules/agent-365-monitor-manage",
@@ -1706,6 +1706,16 @@
       ]
     },
     {
+      "uid": "learn-dynamics.design-business-central-solutions",
+      "title": "Design Business Central solutions",
+      "path": "/training/paths/design-business-central-solutions",
+      "lastModified": "2026-12-03T23:08:00+00:00",
+      "modules": [
+        "/training/modules/assess-business-central-architecture",
+        "/training/modules/analyze-business-central-apps"
+      ]
+    },
+    {
       "uid": "learn-dynamics.design-deploy-project-operations",
       "title": "Deploy Dynamics 365 Project Operations",
       "path": "/training/paths/deploy-project-operations",
@@ -1727,6 +1737,30 @@
         "/training/modules/evaluate-requirements-dynamics-365-projects",
         "/training/modules/business-process-mapping-dynamics-365",
         "/training/modules/work-with-requirements"
+      ]
+    },
+    {
+      "uid": "learn-dynamics.develop-objects-by-using-al",
+      "title": "Develop objects by using Application Language",
+      "path": "/training/paths/develop-objects-by-using-al",
+      "lastModified": "2026-12-03T23:08:00+00:00",
+      "modules": [
+        "/training/modules/build-extend-business-central-tables-pages",
+        "/training/modules/build-extend-reports",
+        "/training/modules/develop-codeunits",
+        "/training/modules/create-manage-entitlement",
+        "/training/modules/create-manage-queries"
+      ]
+    },
+    {
+      "uid": "learn-dynamics.develop-user-experiences-and-logic",
+      "title": "Develop user experiences and logic by using Application Language",
+      "path": "/training/paths/develop-user-experiences-and-logic",
+      "lastModified": "2026-12-04T23:13:00+00:00",
+      "modules": [
+        "/training/modules/customize-interface-implement-onboarding",
+        "/training/modules/implement-essential-development-standards",
+        "/training/modules/extend-using-application-language"
       ]
     },
     {
@@ -2040,6 +2074,16 @@
       "modules": [
         "/training/modules/designing-power-platform-deployments",
         "/training/modules/administrating-power-platform-subscriptions"
+      ]
+    },
+    {
+      "uid": "learn-dynamics.install-develop-deploy-business-central",
+      "title": "Install, develop, and deploy for Business Central",
+      "path": "/training/paths/install-develop-deploy-business-central",
+      "lastModified": "2026-12-03T23:08:00+00:00",
+      "modules": [
+        "/training/modules/configure-manage-business-central-development-environment",
+        "/training/modules/create-debug-deploy-business-central-extension"
       ]
     },
     {
@@ -2575,6 +2619,16 @@
         "/training/modules/build-assisted-setup",
         "/training/modules/send-notifications",
         "/training/modules/customize-ui-experience"
+      ]
+    },
+    {
+      "uid": "learn-dynamics.test-and-monitor-al-code",
+      "title": "Test and monitor Application Language code",
+      "path": "/training/paths/test-and-monitor-al-code",
+      "lastModified": "2026-12-03T23:08:00+00:00",
+      "modules": [
+        "/training/modules/implement-semiautomated-tests",
+        "/training/modules/manage-analyze-telemetry"
       ]
     },
     {
@@ -3303,7 +3357,7 @@
       "uid": "learn-wwl.develop-data-driven-app-sql-db",
       "title": "Develop data-driven applications by using Azure SQL Database",
       "path": "/training/paths/develop-data-driven-app-sql-db",
-      "lastModified": "2026-10-28T17:12:00+00:00",
+      "lastModified": "2026-12-03T23:19:00+00:00",
       "modules": [
         "/training/modules/get-started-sql-database-application-development",
         "/training/modules/develop-azure-sql-database",
@@ -3316,7 +3370,7 @@
       "uid": "learn-wwl.implement-operational-databases-in-microsoft-fabric",
       "title": "Implement operational databases in Microsoft Fabric",
       "path": "/training/paths/implement-operational-databases-in-microsoft-fabric",
-      "lastModified": "2026-10-28T17:12:00+00:00",
+      "lastModified": "2026-12-03T23:19:00+00:00",
       "modules": [
         "/training/modules/get-started-sql-database-microsoft-fabric",
         "/training/modules/get-started-with-graphql-microsoft-fabric",
@@ -5396,7 +5450,7 @@
       "uid": "learn.wwl.automate-tasks-sql-server",
       "title": "Automate database tasks for Azure SQL",
       "path": "/training/paths/automate-tasks-sql-server",
-      "lastModified": "2026-10-28T17:12:00+00:00",
+      "lastModified": "2026-12-03T23:19:00+00:00",
       "modules": [
         "/training/modules/configure-automatic-deployment-azure-sql-database",
         "/training/modules/schedule-tasks-using-sql-server-agent",
@@ -7275,7 +7329,7 @@
       "uid": "learn.wwl.explore-sql-server-capabilities",
       "title": "Explore SQL Server 2025 capabilities",
       "path": "/training/paths/explore-sql-server-capabilities",
-      "lastModified": "2026-10-28T17:12:00+00:00",
+      "lastModified": "2026-12-03T23:19:00+00:00",
       "modules": [
         "/training/modules/introduction-to-sql-server",
         "/training/modules/build-ai-solutions-sql-server",
@@ -7542,7 +7596,7 @@
       "uid": "learn.wwl.get-started-querying-with-transact-sql",
       "title": "Query and modify data with Transact-SQL",
       "path": "/training/paths/get-started-querying-with-transact-sql",
-      "lastModified": "2026-10-28T17:12:00+00:00",
+      "lastModified": "2026-12-03T23:19:00+00:00",
       "modules": [
         "/training/modules/introduction-to-transact-sql",
         "/training/modules/sort-filter-queries",
@@ -7988,7 +8042,7 @@
       "uid": "learn.wwl.implement-secure-environment-database-service",
       "title": "Implement a secure environment for a database service",
       "path": "/training/paths/implement-secure-environment-database-service",
-      "lastModified": "2026-10-28T17:12:00+00:00",
+      "lastModified": "2026-12-03T23:19:00+00:00",
       "modules": [
         "/training/modules/configure-database-authentication-authorization",
         "/training/modules/protect-data-transit-rest",
@@ -8814,7 +8868,7 @@
       "uid": "learn.wwl.migrate-sql-workloads-to-azure",
       "title": "Migrate SQL Server workloads to Azure SQL",
       "path": "/training/paths/migrate-sql-workloads-azure",
-      "lastModified": "2026-10-28T17:12:00+00:00",
+      "lastModified": "2026-12-03T23:19:00+00:00",
       "modules": [
         "/training/modules/introduction-data-platform-modernization",
         "/training/modules/assess-sql-server-databases-for-migration-to-azure-sql",
@@ -8891,7 +8945,7 @@
       "uid": "learn.wwl.monitor-optimize-operational-resources-sql-server",
       "title": "Monitor and optimize operational resources in Azure SQL",
       "path": "/training/paths/monitor-optimize-operational-resources-sql-server",
-      "lastModified": "2026-10-28T17:12:00+00:00",
+      "lastModified": "2026-12-03T23:19:00+00:00",
       "modules": [
         "/training/modules/describe-performance-monitoring",
         "/training/modules/configure-sql-server-resources-optimal-performance",
@@ -9017,7 +9071,7 @@
       "uid": "learn.wwl.optimize-query-performance-sql-server",
       "title": "Optimize query performance in Azure SQL",
       "path": "/training/paths/optimize-query-performance-sql-server",
-      "lastModified": "2026-10-28T17:12:00+00:00",
+      "lastModified": "2026-12-03T23:19:00+00:00",
       "modules": [
         "/training/modules/explore-query-performance-optimization",
         "/training/modules/explore-performance-based-design",
@@ -9128,7 +9182,7 @@
       "uid": "learn.wwl.plan-implement-data-platform-resources",
       "title": "Plan and implement data platform resources",
       "path": "/training/paths/plan-implement-data-platform-resources",
-      "lastModified": "2026-10-28T17:12:00+00:00",
+      "lastModified": "2026-12-03T23:19:00+00:00",
       "modules": [
         "/training/modules/deploy-iaas-solutions-with-azure-sql",
         "/training/modules/deploy-paas-solutions-with-azure-sql",
@@ -9140,7 +9194,7 @@
       "uid": "learn.wwl.plan-implement-ha-dr-environment",
       "title": "Plan and implement a high availability and disaster recovery environment",
       "path": "/training/paths/plan-implement-high-availability-disaster-recovery-environment",
-      "lastModified": "2026-10-28T17:12:00+00:00",
+      "lastModified": "2026-12-03T23:19:00+00:00",
       "modules": [
         "/training/modules/describe-high-availability-disaster-recovery-strategies",
         "/training/modules/explore-iaas-paas-platform-tools-for-high-availability-disaster-recovery",
@@ -9580,7 +9634,7 @@
       "uid": "learn.wwl.program-transact-sql",
       "title": "Program with Transact-SQL",
       "path": "/training/paths/program-transact-sql",
-      "lastModified": "2026-10-28T17:12:00+00:00",
+      "lastModified": "2026-12-03T23:19:00+00:00",
       "modules": [
         "/training/modules/get-started-transact-sql-programming",
         "/training/modules/create-stored-procedures-table-valued-functions",
@@ -10626,7 +10680,7 @@
       "uid": "learn.wwl.write-advanced-transact-sql-queries",
       "title": "Write advanced Transact-SQL queries",
       "path": "/training/paths/write-advanced-transact-sql-queries",
-      "lastModified": "2026-10-28T17:12:00+00:00",
+      "lastModified": "2026-12-03T23:19:00+00:00",
       "modules": [
         "/training/modules/create-tables-views-temporary-objects",
         "/training/modules/combine-query-results-set-operators",
@@ -10711,7 +10765,7 @@
       "code": "AB-6010",
       "title": "Understand AI spend and measure value in Microsoft 365",
       "path": "/training/courses/ab-6010",
-      "lastModified": "2026-11-23T19:58:00+00:00"
+      "lastModified": "2026-12-07T17:41:00+00:00"
     },
     {
       "uid": "course.ab-620t00",
@@ -10879,7 +10933,7 @@
       "code": "AZ-401T00",
       "title": "Design and Implement Microsoft Agentic DevOps Solutions",
       "path": "/training/courses/az-401t00",
-      "lastModified": "2026-11-30T22:40:00+00:00"
+      "lastModified": "2026-12-07T17:41:00+00:00"
     },
     {
       "uid": "course.az-700t00",
@@ -12079,28 +12133,28 @@
       "uid": "certification.github-actions",
       "title": "GitHub Actions",
       "path": "/credentials/certifications/github-actions",
-      "lastModified": "2026-11-05T22:08:00+00:00",
+      "lastModified": "2026-12-07T17:41:00+00:00",
       "exams": []
     },
     {
       "uid": "certification.github-administration",
       "title": "GitHub Administration",
       "path": "/credentials/certifications/github-administration",
-      "lastModified": "2026-11-05T22:08:00+00:00",
+      "lastModified": "2026-12-07T17:41:00+00:00",
       "exams": []
     },
     {
       "uid": "certification.github-advanced-security",
       "title": "GitHub Advanced Security",
       "path": "/credentials/certifications/github-advanced-security",
-      "lastModified": "2026-11-05T22:08:00+00:00",
+      "lastModified": "2026-12-07T17:41:00+00:00",
       "exams": []
     },
     {
       "uid": "certification.github-copilot",
       "title": "GitHub Copilot",
       "path": "/credentials/certifications/github-copilot",
-      "lastModified": "2026-11-05T22:08:00+00:00",
+      "lastModified": "2026-12-07T17:41:00+00:00",
       "exams": []
     },
     {
@@ -14283,259 +14337,259 @@
   "studyGuides": [
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0100",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0200",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0302",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0501",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0502",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-1002",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-1003",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-1004",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-1008",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2001",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2003",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2006",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2007",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2014",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2015",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3001",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3008",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3019",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3020",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3021",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3022",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3030",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3031",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3032",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3034",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5002",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5003",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5004",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5007",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5009",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5010",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-6000",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-6006",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-6500",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-6501",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-7001",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-7002",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ab-100",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ai-500",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ai-900",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ai-901",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-220",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-305",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-400",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-401",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-600",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-720",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-800",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-801",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-802",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-210",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-220",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-240",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-335",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-700",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-102",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-220",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-500",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-720",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-740",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/pl-200",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/pl-400",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/pl-600",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/sc-100",
-      "checked": "2026-12-04"
+      "checked": "2026-12-07"
     }
   ],
   "unverifiedStudyGuides": [],

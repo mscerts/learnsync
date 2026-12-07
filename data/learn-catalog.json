@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastChecked": "2026-12-04T06:47:00.429Z",
+  "lastChecked": "2026-12-07T20:50:13.229Z",
   "sourceApi": "https://learn.microsoft.com/api/catalog/?type=modules,units,products,subjects",
   "categoryFilter": [
     "azure",
@@ -384,7 +384,7 @@
     },
     {
       "uid": "learn-bizapps.agent-365-govern",
-      "title": "Govern agents using Agent 365",
+      "title": "Govern agents using Microsoft Agent 365",
       "url": "https://learn.microsoft.com/training/modules/agent-365-govern/?WT.mc_id=studentamb_165290",
       "path": "/training/modules/agent-365-govern",
       "categories": [
@@ -403,15 +403,16 @@
         "Govern agents scenarios",
         "Exercise – Set up agent settings and access",
         "Security and governance policies",
+        "Exercise – Set up permissions using access packages in Microsoft Entra",
         "Exercise – Set up policy template",
-        "Exercise – Set up permissions using access packages",
         "Exercise – Onboard an agent",
         "Exercise – Deploy and activate agents",
         "Exercise - Assign owners to agents to prevent agent sprawl",
         "Exercise - Block agents with security risks",
         "Exercise – Use rules and automate agent management",
         "Manage tools",
-        "Exercise - Activate and manage tools",
+        "Exercise - Manage tools",
+        "Exercise - Manage plugins and skills",
         "View audit logs",
         "Check your knowledge",
         "Summary"
@@ -421,8 +422,8 @@
         "/training/modules/agent-365-govern/govern-agents-scenarios",
         "/training/modules/agent-365-govern/exercise-agent-settings",
         "/training/modules/agent-365-govern/security-governance-policies",
-        "/training/modules/agent-365-govern/exercise-set-up-policy-template",
         "/training/modules/agent-365-govern/exercise-set-up-permissions",
+        "/training/modules/agent-365-govern/exercise-set-up-policy-template",
         "/training/modules/agent-365-govern/exercise-set-up-policies",
         "/training/modules/agent-365-govern/exercise-deploy-agents",
         "/training/modules/agent-365-govern/exercise-assign-owners-agents",
@@ -430,12 +431,13 @@
         "/training/modules/agent-365-govern/exercise-use-rules",
         "/training/modules/agent-365-govern/manage-tools",
         "/training/modules/agent-365-govern/exercise-manage-tools",
+        "/training/modules/agent-365-govern/exercise-manage-plugins",
         "/training/modules/agent-365-govern/exercise-view-audit-logs",
         "/training/modules/agent-365-govern/check",
         "/training/modules/agent-365-govern/summary"
       ],
-      "lastModified": "2026-10-27T17:09:00+00:00",
-      "unitSig": "6772d935c52889ba54c6d4191a501c31e4210a15"
+      "lastModified": "2026-12-07T18:13:00+00:00",
+      "unitSig": "bcd84c1523f5d0d8c3098f49f9816c59e4e77564"
     },
     {
       "uid": "learn-bizapps.agent-365-monitor-manage",
@@ -15905,7 +15907,7 @@
     },
     {
       "uid": "learn-dynamics.administer-customer-data-platform",
-      "title": "Configure and administer Customer Insights - Data",
+      "title": "Configure and administer Dynamics 365 Customer Insights - Data",
       "url": "https://learn.microsoft.com/training/modules/administer-customer-data-platform/?WT.mc_id=studentamb_165290",
       "path": "/training/modules/administer-customer-data-platform",
       "categories": [
@@ -15920,24 +15922,26 @@
       ],
       "units": [
         "Introduction",
-        "Create and set up environments",
-        "System process status",
+        "Plan and manage environments",
+        "Assign roles and define data boundaries",
         "Schedule system refreshes",
-        "Set up user permissions",
-        "Check your knowledge",
+        "Monitor performance and investigate failures",
+        "Monitor capacity and review operational readiness",
+        "Module assessment",
         "Summary"
       ],
       "unitUrls": [
         "/training/modules/administer-customer-data-platform/1-introduction",
         "/training/modules/administer-customer-data-platform/2-create-environments",
-        "/training/modules/administer-customer-data-platform/3-system-process-status",
-        "/training/modules/administer-customer-data-platform/4-schedule-system-refreshes",
         "/training/modules/administer-customer-data-platform/5-configure-permissions",
+        "/training/modules/administer-customer-data-platform/4-schedule-system-refreshes",
+        "/training/modules/administer-customer-data-platform/3-system-process-status",
+        "/training/modules/administer-customer-data-platform/6-capacity",
         "/training/modules/administer-customer-data-platform/6-check",
         "/training/modules/administer-customer-data-platform/7-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "fe902dd274e5ce12a6f937b55f90d2ddc56f6adb"
+      "lastModified": "2026-12-04T23:13:00+00:00",
+      "unitSig": "22e8279f1fc4aab23c19b2ba37d6d56519b7f14a"
     },
     {
       "uid": "learn-dynamics.administrating-power-platform-subscriptions",
@@ -17405,8 +17409,8 @@
         "/training/modules/build-edt-enums-finance-operations/5-check",
         "/training/modules/build-edt-enums-finance-operations/6-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "3aa1abceb92e5e067b709383d176bfc8111f5d5a"
+      "lastModified": "2026-12-04T17:14:00+00:00",
+      "unitSig": "db97f2f9cf6d8006bc3eb170df57acb5ec24e8be"
     },
     {
       "uid": "learn-dynamics.build-extend-business-central-tables-pages",
@@ -17705,8 +17709,8 @@
         "/training/modules/build-tables-finance-operations/5-check",
         "/training/modules/build-tables-finance-operations/6-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "f3b0868e7f0af71475ae274d2c3ebf7dced47ac9"
+      "lastModified": "2026-12-04T17:14:00+00:00",
+      "unitSig": "4420ecee37feae9b1ffc44838d996685d6b43a19"
     },
     {
       "uid": "learn-dynamics.build-workspaces-dynamics-365-finance-operations",
@@ -19147,8 +19151,8 @@
         "/training/modules/configure-electronic-reporting-finance-operations/5-quiz",
         "/training/modules/configure-electronic-reporting-finance-operations/6-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "14cc3e5ef478c00a28c17ca31e7f7f60d348f7ea"
+      "lastModified": "2026-12-04T17:14:00+00:00",
+      "unitSig": "9f8aa03d9a2f7264ea782546eaf46660cc3b4089"
     },
     {
       "uid": "learn-dynamics.configure-email-channel-customer-service",
@@ -20356,8 +20360,8 @@
         "/training/modules/configure-use-budget-planning-dyn365-finance/4-quiz",
         "/training/modules/configure-use-budget-planning-dyn365-finance/5-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "3c92e4244f11d0fb2434ed31b2a3681b4afab219"
+      "lastModified": "2026-12-04T17:14:00+00:00",
+      "unitSig": "dcd15c76f14b25011826a381b3a13f6442a6971b"
     },
     {
       "uid": "learn-dynamics.configure-voice-agents-contact-center",
@@ -24987,8 +24991,8 @@
         "/training/modules/extend-elements-finance-operations/5-check",
         "/training/modules/extend-elements-finance-operations/6-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "6ec4a52ba88cfda6efd636518f2561707a4d3382"
+      "lastModified": "2026-12-04T17:14:00+00:00",
+      "unitSig": "ad44e55544a4a5773070365aaf63d32574af780e"
     },
     {
       "uid": "learn-dynamics.extend-export-control-supply-chain-management",
@@ -25502,8 +25506,8 @@
         "/training/modules/fixed-asset-deprecation-disposal-finance/check",
         "/training/modules/fixed-asset-deprecation-disposal-finance/summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "d8ed345c5e99f11919a7f71f5daa2828a6432644"
+      "lastModified": "2026-12-04T17:14:00+00:00",
+      "unitSig": "2fa66893bba5effdd8be799240f497df99b98b0b"
     },
     {
       "uid": "learn-dynamics.fixed-asset-related-records",
@@ -26310,7 +26314,7 @@
     },
     {
       "uid": "learn-dynamics.get-started-customer-data-platform",
-      "title": "Explore customer data platforms with Dynamics 365 Customer Insights - Data",
+      "title": "Get started with Dynamics 365 Customer Insights - Data",
       "url": "https://learn.microsoft.com/training/modules/get-started-customer-data-platform/?WT.mc_id=studentamb_165290",
       "path": "/training/modules/get-started-customer-data-platform",
       "categories": [
@@ -26325,14 +26329,14 @@
       ],
       "units": [
         "Introduction",
-        "Explore the core capabilities of Customer Insights - Data",
-        "Customer Insights architecture",
-        "Customer Insights - Data in action",
+        "Explore Customer Insights - Data capabilities",
+        "Trace the customer data architecture",
+        "Follow the retail source-to-action scenario",
         "Explore the application",
-        "Consume Customer Insights data",
         "Choose tools to explore customer insights",
-        "Check your knowledge",
-        "Summary"
+        "Plan how business applications use customer insights",
+        "Summary",
+        "Module assessment"
       ],
       "unitUrls": [
         "/training/modules/get-started-customer-data-platform/1-introduction",
@@ -26340,13 +26344,13 @@
         "/training/modules/get-started-customer-data-platform/customer-insights-architecture",
         "/training/modules/get-started-customer-data-platform/3-audience-insights",
         "/training/modules/get-started-customer-data-platform/get-started",
-        "/training/modules/get-started-customer-data-platform/consume",
         "/training/modules/get-started-customer-data-platform/copilot-in-customer-insights-data",
-        "/training/modules/get-started-customer-data-platform/knowledge-check",
-        "/training/modules/get-started-customer-data-platform/6-summary"
+        "/training/modules/get-started-customer-data-platform/consume",
+        "/training/modules/get-started-customer-data-platform/6-summary",
+        "/training/modules/get-started-customer-data-platform/knowledge-check"
       ],
-      "lastModified": "2026-11-17T23:09:00+00:00",
-      "unitSig": "4c23d924c2581e6de84fc854239044a0badb812b"
+      "lastModified": "2026-12-04T23:13:00+00:00",
+      "unitSig": "e74f3e9c0feac2eb38d1cdd50fbd873618445d54"
     },
     {
       "uid": "learn-dynamics.get-started-demand-planning",
@@ -26479,8 +26483,8 @@
         "/training/modules/get-started-expense-management/10-check",
         "/training/modules/get-started-expense-management/11-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "e4e69aa60ac0ebbb2ba1f4d50bb363803a4e8d46"
+      "lastModified": "2026-12-04T17:14:00+00:00",
+      "unitSig": "3fb50cc5c24f1c2b875108d167eeb2c5b3914502"
     },
     {
       "uid": "learn-dynamics.get-started-finance-insights",
@@ -28501,7 +28505,7 @@
     },
     {
       "uid": "learn-dynamics.ingest-data-customer-insights",
-      "title": "Ingest data into Customer Insights - Data",
+      "title": "Ingest and unify customer data in Dynamics 365 Customer Insights - Data",
       "url": "https://learn.microsoft.com/training/modules/ingest-data-customer-insights/?WT.mc_id=studentamb_165290",
       "path": "/training/modules/ingest-data-customer-insights",
       "categories": [
@@ -28517,13 +28521,14 @@
       ],
       "units": [
         "Introduction",
-        "Import data sources using Power Query",
-        "Clean, transform, and load data",
-        "Connect to an Azure Data Lake",
-        "Connect to a Microsoft Dataverse",
-        "Work with data sets",
-        "Refresh data sources",
-        "Check your knowledge",
+        "Choose a data ingestion pattern",
+        "Plan preparation with the retail example",
+        "Prepare lake-based connections",
+        "Connect customer data from Dataverse",
+        "Select customer fields and remove duplicates",
+        "Match customers and merge profile fields",
+        "Validate profiles and refresh dependencies",
+        "Module assessment",
         "Summary"
       ],
       "unitUrls": [
@@ -28533,12 +28538,13 @@
         "/training/modules/ingest-data-customer-insights/3-common-data-model",
         "/training/modules/ingest-data-customer-insights/4-dataverse",
         "/training/modules/ingest-data-customer-insights/5-work-with-data",
+        "/training/modules/ingest-data-customer-insights/7-match-merge",
         "/training/modules/ingest-data-customer-insights/6-refresh",
         "/training/modules/ingest-data-customer-insights/knowledge-check",
         "/training/modules/ingest-data-customer-insights/9-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "78e9dfb852d84c2824857ffaac9a25e8cf51a617"
+      "lastModified": "2026-12-04T23:13:00+00:00",
+      "unitSig": "ab66fa7e5698262c537a88bf36f3a242653fb613"
     },
     {
       "uid": "learn-dynamics.initialize-data-extension-installation",
@@ -28613,8 +28619,8 @@
         "/training/modules/integrate-azure-finance-operations/9-check",
         "/training/modules/integrate-azure-finance-operations/10-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "8abf43ebd64d71af743fc7ab18bd72cf5ab13814"
+      "lastModified": "2026-12-04T17:14:00+00:00",
+      "unitSig": "5669ee7361a359ef55073ced18349c1b696f9824"
     },
     {
       "uid": "learn-dynamics.integrate-sales-business-central",
@@ -28879,8 +28885,8 @@
         "/training/modules/intercompany-accounting-dyn365-finance/6-quiz",
         "/training/modules/intercompany-accounting-dyn365-finance/7-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "8999197386111c056e24d8cb8433538ab75c4999"
+      "lastModified": "2026-12-04T17:14:00+00:00",
+      "unitSig": "2883772cbc51356b77eeae70f1dee95c9f5d284b"
     },
     {
       "uid": "learn-dynamics.interfaces",
@@ -30055,8 +30061,8 @@
         "/training/modules/manage-lifecycle-services-finance-operations/06-check",
         "/training/modules/manage-lifecycle-services-finance-operations/07-summary"
       ],
-      "lastModified": "2026-11-24T23:07:00+00:00",
-      "unitSig": "b4ab0a95538dbae0b751521a9cd27eadd1a9ccf5"
+      "lastModified": "2026-12-04T17:14:00+00:00",
+      "unitSig": "7bc3ebdabfc4d58e017aa91015dd80227bdcb0cf"
     },
     {
       "uid": "learn-dynamics.manage-maintenance-requests",
@@ -40508,7 +40514,7 @@
     },
     {
       "uid": "learn-dynamics.working-with-customer-insights",
-      "title": "Analyze customer behavior and build audiences with Dynamics 365 Customer Insights - Data",
+      "title": "Analyze customer data and build audiences in Dynamics 365 Customer Insights - Data",
       "url": "https://learn.microsoft.com/training/modules/working-with-customer-insights/?WT.mc_id=studentamb_165290",
       "path": "/training/modules/working-with-customer-insights",
       "categories": [
@@ -40527,9 +40533,10 @@
         "Define customer activities",
         "Calculate customer measures",
         "Create customer audiences",
+        "Enrich profiles and interpret the results",
         "Review and refine segments",
-        "Use insights in business applications",
-        "Check your knowledge",
+        "Activate a validated audience in Customer Insights - Journeys",
+        "Module assessment",
         "Summary"
       ],
       "unitUrls": [
@@ -40538,13 +40545,14 @@
         "/training/modules/working-with-customer-insights/3-relationship-activities",
         "/training/modules/working-with-customer-insights/5-measures",
         "/training/modules/working-with-customer-insights/6-segmentation",
+        "/training/modules/working-with-customer-insights/6-enrichment",
         "/training/modules/working-with-customer-insights/6-5-segment-insights",
         "/training/modules/working-with-customer-insights/7-solution",
         "/training/modules/working-with-customer-insights/8-check",
         "/training/modules/working-with-customer-insights/9-summary"
       ],
-      "lastModified": "2026-11-17T23:09:00+00:00",
-      "unitSig": "85472bebad2af244b2f5b9ce969f9dbcbe3ba4bd"
+      "lastModified": "2026-12-04T23:13:00+00:00",
+      "unitSig": "aa518fc51a32fb9309074f0d498e7b113cc8f66d"
     },
     {
       "uid": "learn-dynamics.working-with-option-sets",
@@ -44272,8 +44280,8 @@
         "/training/modules/sharepoint-spfx-get-started/8-module-assessment",
         "/training/modules/sharepoint-spfx-get-started/9-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "41f57f10cd8c328f45d12d72dbcaa5dee9bb3cbc"
+      "lastModified": "2026-12-07T18:07:00+00:00",
+      "unitSig": "6f542a5a1f5a867706fdfd969e92faf104d6a973"
     },
     {
       "uid": "learn-m365.sharepoint-spfx-graph-3rd-party-apis",
@@ -44456,8 +44464,8 @@
         "Introduction",
         "Explore a SharePoint Framework project",
         "Exercise - Create a SharePoint Framework client-side web part",
-        "Test web parts in the hosted workbench",
-        "Exercise - Testing with the hosted SharePoint Workbench",
+        "Test web parts on SharePoint pages",
+        "Exercise - Test web parts on SharePoint pages",
         "Explore the SharePoint Framework API",
         "Exercise - Exploring the SharePoint Framework API",
         "Module assessment",
@@ -44474,8 +44482,8 @@
         "/training/modules/sharepoint-spfx-web-parts/8-module-assessment",
         "/training/modules/sharepoint-spfx-web-parts/9-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "d8dab31dff7382f9b8154673ca52c090976ee926"
+      "lastModified": "2026-12-07T18:07:00+00:00",
+      "unitSig": "a7d3d30d8b70f3b1f4a17b9aaad16dc3e4a25e13"
     },
     {
       "uid": "learn-m365.teams-toolkit-vsc-create-bot",
@@ -44718,7 +44726,7 @@
         "/training/modules/understand-ai-agents-prompting/summary"
       ],
       "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "dd29fe89a945faf828ebe87988f9e1a8e1cc6874"
+      "unitSig": "8d9f7c9c312236178bc3a970e14d65fe52d8bae6"
     },
     {
       "uid": "learn-m365.viva-connections-extend-with-adaptive-card-extensions",
@@ -45060,8 +45068,8 @@
         "/training/modules/what-generative-ai/5-knowledge-check",
         "/training/modules/what-generative-ai/6-summary"
       ],
-      "lastModified": "2026-11-05T00:10:00+00:00",
-      "unitSig": "b55d61db2605e1840c8ad2548adaee2b1a0800f5"
+      "lastModified": "2026-12-04T18:09:00+00:00",
+      "unitSig": "b46234b2f3afe2ca3dba78f3b4a914fc48484636"
     },
     {
       "uid": "learn-m365.wvd-intro",
@@ -45201,7 +45209,7 @@
         "Introduction",
         "Analyze data workflows in Excel  with Copilot",
         "Generate insights using the Analyst Agent",
-        "Exercise - Analyze and visualize data with Microsoft Copilot",
+        "Exercise (optional) - Analyze and visualize data with Microsoft Copilot",
         "Module assessment",
         "Summary"
       ],
@@ -45213,8 +45221,8 @@
         "/training/modules/analyze-visualize-data-copilot/4-knowledge-check",
         "/training/modules/analyze-visualize-data-copilot/5-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "583914a0989e5336d5c0750d1da5fb940da38b06"
+      "lastModified": "2026-12-04T18:09:00+00:00",
+      "unitSig": "d1dd26ec2c5530aa81a5ddac2d4667ad3e5f9ff5"
     },
     {
       "uid": "learn-m365.wwl.draft-refine-business-content.",
@@ -45237,7 +45245,7 @@
         "Introduction",
         "Draft your content using Microsoft Copilot",
         "Research and gather information using the Researcher Agent",
-        "Exercise - Draft and refine business content with Microsoft Copilot",
+        "Exercise (optional) - Draft and refine business content with Microsoft Copilot",
         "Module assessment",
         "Summary"
       ],
@@ -45249,8 +45257,8 @@
         "/training/modules/draft-refine-business-content/4-knowledge-check",
         "/training/modules/draft-refine-business-content/5-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "b5c56e72e5cc7ae616ea68602dd01113e3e3b1d4"
+      "lastModified": "2026-12-04T18:09:00+00:00",
+      "unitSig": "30c5414ecb70797884344274f94b0a6addfe9bb2"
     },
     {
       "uid": "learn-m365.wwl.manage-meetings-collaboration",
@@ -86526,8 +86534,8 @@
         "/training/modules/convert-oracle-schema-azure-database-postgresql-ai/7-knowledge-check",
         "/training/modules/convert-oracle-schema-azure-database-postgresql-ai/8-summary"
       ],
-      "lastModified": "2026-11-02T18:22:00+00:00",
-      "unitSig": "81fceb6b2e2f54ff132588b89d55429094f2b197"
+      "lastModified": "2026-12-04T23:11:00+00:00",
+      "unitSig": "047093538bfa2ee7005a1fd8459a062a12ac6086"
     },
     {
       "uid": "learn.wwl.copilot-app-modes",
@@ -98653,8 +98661,8 @@
         "/training/modules/evaluate-strategies-for-migrating-to-azure-sql/5-knowledge-check",
         "/training/modules/evaluate-strategies-for-migrating-to-azure-sql/6-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "4a35002e538a58cf3885ac721868540ec08cb865"
+      "lastModified": "2026-12-04T23:11:00+00:00",
+      "unitSig": "a6e15b99235ecfe365e8f39aad05237c51fc7841"
     },
     {
       "uid": "learn.wwl.event-driven-workflows-event-grid",
@@ -104099,8 +104107,8 @@
         "/training/modules/get-started-azure-horizondb/6-knowledge-check",
         "/training/modules/get-started-azure-horizondb/7-summary"
       ],
-      "lastModified": "2026-11-13T23:11:00+00:00",
-      "unitSig": "429b98b3670b6b5103a570c83c8c40465361893d"
+      "lastModified": "2026-12-04T23:11:00+00:00",
+      "unitSig": "f3f7de8b0a9c0b1b22c8344662bc09ffda1ea28e"
     },
     {
       "uid": "learn.wwl.get-started-classes-objects",
@@ -134809,8 +134817,8 @@
         "/training/modules/use-copilot-administer-azure-sql/7-knowledge-check",
         "/training/modules/use-copilot-administer-azure-sql/8-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "8f021c29b0a00b37965c4ba765264fbde5bc2bd2"
+      "lastModified": "2026-12-04T23:11:00+00:00",
+      "unitSig": "522c7a36a38489e06e377995c525b5e2bf96ce14"
     },
     {
       "uid": "learn.wwl.use-css-styles",
@@ -135937,7 +135945,7 @@
       ],
       "units": [
         "Introduction",
-        "Use Microsoft Copilot Chat for common tasks",
+        "Use Copilot Chat for common tasks",
         "Create and collaborate with Copilot Pages",
         "Get specialized help with agents in Copilot Chat",
         "Exercise (optional) - Plan a client summit with Microsoft Copilot Chat",
@@ -135953,8 +135961,8 @@
         "/training/modules/work-smarter-with-microsoft-365-copilot-chat/6-knowledge-check",
         "/training/modules/work-smarter-with-microsoft-365-copilot-chat/7-summary"
       ],
-      "lastModified": "2026-11-17T18:08:00+00:00",
-      "unitSig": "1e65ad46642f59ae03307fd2136819b5a2ea8c21"
+      "lastModified": "2026-12-04T18:09:00+00:00",
+      "unitSig": "06158d82ccc97e1ae70cdd48d5b0f150a18e45a5"
     },
     {
       "uid": "learn.wwl.work-with-data-kql",
