@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-04T07:20:49.999Z",
+  "lastChecked": "2026-12-07T23:17:49.928Z",
   "scope": "relevant",
   "tocs": [
     {
@@ -2495,9 +2495,9 @@
     },
     {
       "path": "/azure/ai-services/content-safety",
-      "since": "2026-10-26",
-      "sig": "ac463022e65e979b589764e186bbc6f2390cae80",
-      "pages": 48,
+      "since": "2026-12-07",
+      "sig": "f6c06f81e4c3ef0df3ad0cd01ad2f1a34954f12b",
+      "pages": 46,
       "groups": [
         {
           "title": [],
@@ -2530,8 +2530,7 @@
             "/azure/ai-services/content-safety/concepts/task-adherence",
             "/azure/ai-services/content-safety/concepts/custom-categories",
             "/azure/ai-services/content-safety/concepts/harm-categories",
-            "/azure/ai-foundry/ai-services/content-safety-overview",
-            "/azure/ai-services/content-safety/concepts/provenance-detection"
+            "/azure/ai-foundry/ai-services/content-safety-overview"
           ]
         },
         {
@@ -2573,7 +2572,6 @@
             "/azure/ai-services/content-safety/how-to/use-blocklist",
             "/azure/ai-services/content-safety/how-to/improve-performance",
             "/azure/ai-services/content-safety/how-to/foundry",
-            "/azure/ai-services/content-safety/how-to/how-to-provenance-detection",
             "/azure/ai-services/content-safety/how-to/embedded-content-safety",
             "/azure/ai-services/content-safety/how-to/encrypt-data-at-rest",
             "/azure/ai-services/content-moderator/content-moderator",
@@ -12222,8 +12220,8 @@
     },
     {
       "path": "/azure/architecture",
-      "since": "2026-12-04",
-      "sig": "f96415dbeb36bfc9c023429f556d46eb54681bdc",
+      "since": "2026-12-07",
+      "sig": "ac8a00ac3e1f3850ec23463b0cb806e4e2efea7a",
       "pages": 511,
       "groups": [
         {
@@ -12864,7 +12862,7 @@
           ],
           "landing": null,
           "pages": [
-            "/azure/architecture/ai-ml/openai/architecture/call-center-openai-analytics"
+            "/azure/architecture/ai-ml/architecture/call-center-openai-analytics"
           ]
         },
         {
@@ -20611,9 +20609,9 @@
     },
     {
       "path": "/azure/azure-local",
-      "since": "2026-11-23",
-      "sig": "ef9b04fe16edc7218cbbd358a9d90981f83959c0",
-      "pages": 460,
+      "since": "2026-12-07",
+      "sig": "f205f82556e196e5d432f07e66a0bec45b3ed9f0",
+      "pages": 461,
       "groups": [
         {
           "title": [],
@@ -22066,8 +22064,22 @@
             "/azure/azure-local/manage/confidential-vm-deploy-cluster-via-arm-template",
             "/azure/azure-local/manage/confidential-vm-create-deploy-integrity-protected-vm-image",
             "/azure/azure-local/manage/create-connect-confidential-vm",
-            "/azure/azure-local/manage/guest-attestation-confidential-vm",
-            "/azure/azure-local/manage/troubleshoot-confidential-vm"
+            "/azure/azure-local/manage/guest-attestation-confidential-vm"
+          ]
+        },
+        {
+          "title": [
+            "Connected environments",
+            "Workloads (hyperconverged and disaggregated)",
+            "Bring your own apps",
+            "Azure Local VMs",
+            "Confidential VMs",
+            "Troubleshooting"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/azure-local/manage/troubleshoot-confidential-vm",
+            "/azure/azure-local/manage/troubleshoot-confidential-vm-degraded-state"
           ]
         },
         {
@@ -29481,9 +29493,9 @@
     },
     {
       "path": "/azure/azure-sovereign-clouds",
-      "since": "2026-11-23",
-      "sig": "54925831b47626f9229a1d2e0e8153488c064f88",
-      "pages": 66,
+      "since": "2026-12-07",
+      "sig": "dde1bff827a99ba44cdd86620f41d973f6c36063",
+      "pages": 65,
       "groups": [
         {
           "title": [
@@ -29647,8 +29659,7 @@
           ],
           "landing": null,
           "pages": [
-            "/azure/azure-sovereign-clouds/public/sovereign-control-panel/troubleshoot",
-            "/azure/azure-sovereign-clouds/public/sovereign-control-panel/create-a-support-request"
+            "/azure/azure-sovereign-clouds/public/sovereign-control-panel/troubleshoot"
           ]
         },
         {
@@ -48608,9 +48619,9 @@
     },
     {
       "path": "/azure/data-api-builder",
-      "since": "2026-10-26",
-      "sig": "917b2f26350c677477112f67b4b50e33795dd998",
-      "pages": 136,
+      "since": "2026-12-07",
+      "sig": "7884f2dfc5e7b86b29077f2667e02cad7591bd3c",
+      "pages": 137,
       "groups": [
         {
           "title": [
@@ -48630,6 +48641,7 @@
           "landing": null,
           "pages": [
             "/azure/data-api-builder/whats-new",
+            "/azure/data-api-builder/whats-new/version-2-1",
             "/azure/data-api-builder/whats-new/version-2-0",
             "/azure/data-api-builder/whats-new/version-1-7",
             "/azure/data-api-builder/whats-new/version-1-6",
@@ -54983,9 +54995,9 @@
     },
     {
       "path": "/azure/databricks",
-      "since": "2026-12-04",
-      "sig": "27a2d70738325b9e55c792e2ed4c456fc945c28c",
-      "pages": 6212,
+      "since": "2026-12-07",
+      "sig": "a82df6f2fe3ef5ad7dba5811a0ff2da340b09a53",
+      "pages": 6259,
       "groups": [
         {
           "title": [],
@@ -57012,6 +57024,24 @@
             "Data engineering",
             "Lakeflow Connect",
             "SaaS connectors",
+            "TeamDesk"
+          ],
+          "landing": "/azure/databricks/ingestion/lakeflow-connect/teamdesk",
+          "pages": [
+            "/azure/databricks/ingestion/lakeflow-connect/teamdesk-source-setup",
+            "/azure/databricks/ingestion/lakeflow-connect/teamdesk-connection",
+            "/azure/databricks/ingestion/lakeflow-connect/teamdesk-pipeline",
+            "/azure/databricks/ingestion/lakeflow-connect/teamdesk-faq",
+            "/azure/databricks/ingestion/lakeflow-connect/teamdesk-limits",
+            "/azure/databricks/ingestion/lakeflow-connect/teamdesk-reference",
+            "/azure/databricks/ingestion/lakeflow-connect/teamdesk-troubleshoot"
+          ]
+        },
+        {
+          "title": [
+            "Data engineering",
+            "Lakeflow Connect",
+            "SaaS connectors",
             "TikTok Ads"
           ],
           "landing": "/azure/databricks/ingestion/lakeflow-connect/tiktok-ads",
@@ -57624,6 +57654,7 @@
           "landing": null,
           "pages": [
             "/azure/databricks/ingestion/zerobus-integrations/nifi",
+            "/azure/databricks/ingestion/zerobus-integrations/cribl-stream",
             "/azure/databricks/ingestion/zerobus-integrations/datadog-observability-pipelines",
             "/azure/databricks/ingestion/zerobus-integrations/debezium",
             "/azure/databricks/ingestion/zerobus-integrations/dlt",
@@ -57636,6 +57667,7 @@
             "/azure/databricks/ingestion/zerobus-integrations/mathworks-matlab",
             "/azure/databricks/ingestion/zerobus-integrations/mqtt-clients",
             "/azure/databricks/ingestion/zerobus-integrations/node-red",
+            "/azure/databricks/ingestion/zerobus-integrations/openlit",
             "/azure/databricks/ingestion/zerobus-integrations/otel-collector",
             "/azure/databricks/ingestion/zerobus-integrations/syslog-ng",
             "/azure/databricks/ingestion/zerobus-integrations/telegraf",
@@ -57695,6 +57727,7 @@
             "/azure/databricks/ingestion/lakeflow-connect/row-filtering",
             "/azure/databricks/ingestion/lakeflow-connect/run-as",
             "/azure/databricks/ingestion/lakeflow-connect/smart-closure",
+            "/azure/databricks/ingestion/lakeflow-connect/cdc-snapshot-cdc-status",
             "/azure/databricks/ingestion/lakeflow-connect/source-lineage",
             "/azure/databricks/ingestion/lakeflow-connect/tls-server-certificate-validation"
           ]
@@ -57869,6 +57902,7 @@
           "pages": [
             "/azure/databricks/ldp/configure-pipeline",
             "/azure/databricks/ldp/real-time",
+            "/azure/databricks/ldp/target-freshness",
             "/azure/databricks/ldp/workflows",
             "/azure/databricks/ldp/maintenance-windows",
             "/azure/databricks/ldp/updates",
@@ -57904,6 +57938,7 @@
           "pages": [
             "/azure/databricks/ldp/target-schema",
             "/azure/databricks/ldp/unity-catalog",
+            "/azure/databricks/ldp/managed-iceberg",
             "/azure/databricks/ldp/hive-metastore",
             "/azure/databricks/ldp/clone-hms-to-uc"
           ]
@@ -58222,7 +58257,6 @@
           "pages": [
             "/azure/databricks/jobs/configure-task",
             "/azure/databricks/jobs/tasks/notebook",
-            "/azure/databricks/jobs/tasks/lakeflow-integrations",
             "/azure/databricks/jobs/tasks/clean-room-notebook",
             "/azure/databricks/jobs/tasks/python-script",
             "/azure/databricks/jobs/tasks/python-wheel",
@@ -58238,6 +58272,19 @@
             "/azure/databricks/jobs/tasks/if-else",
             "/azure/databricks/jobs/run-if",
             "/azure/databricks/jobs/disabled-tasks"
+          ]
+        },
+        {
+          "title": [
+            "Data engineering",
+            "Lakeflow Jobs",
+            "Configure tasks",
+            "Lakeflow Integrations"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/databricks/jobs/tasks/lakeflow-integrations",
+            "/azure/databricks/jobs/tasks/lakeflow-integrations-reference"
           ]
         },
         {
@@ -58912,6 +58959,7 @@
           "landing": null,
           "pages": [
             "/azure/databricks/opensharing/create-share",
+            "/azure/databricks/opensharing/global-distribution",
             "/azure/databricks/opensharing/share-genie-agent",
             "/azure/databricks/opensharing/manage-share",
             "/azure/databricks/opensharing/grant-access"
@@ -59156,6 +59204,7 @@
             "/azure/databricks/genie-code/scheduled-tasks",
             "/azure/databricks/genie-code/sample-data-explorer",
             "/azure/databricks/genie-code/branch",
+            "/azure/databricks/genie-code/web-search",
             "/azure/databricks/notebooks/code-assistant",
             "/azure/databricks/notebooks/ds-agent",
             "/azure/databricks/ldp/de-agent",
@@ -59392,8 +59441,7 @@
           "pages": [
             "/azure/databricks/ai-gateway/configure-traffic-splitting",
             "/azure/databricks/ai-gateway/rate-limits",
-            "/azure/databricks/unity-gateway/scaling-throughput",
-            "/azure/databricks/ai-gateway/model-services"
+            "/azure/databricks/unity-gateway/scaling-throughput"
           ]
         },
         {
@@ -59501,7 +59549,8 @@
           "pages": [
             "/azure/databricks/ai-gateway/create-model-provider-services",
             "/azure/databricks/ai-gateway/claude-max-anthropic-enterprise-support",
-            "/azure/databricks/ai-gateway/chatgpt-subscription-support"
+            "/azure/databricks/ai-gateway/chatgpt-subscription-support",
+            "/azure/databricks/ai-gateway/github-copilot-subscription-support"
           ]
         },
         {
@@ -59515,6 +59564,17 @@
             "/azure/databricks/ai-gateway/govern-model-services",
             "/azure/databricks/ai-gateway/govern-model-provider-services",
             "/azure/databricks/ai-gateway/govern-access-to-models-with-grant-policies"
+          ]
+        },
+        {
+          "title": [
+            "Unity Gateway",
+            "Models and inference",
+            "Model services"
+          ],
+          "landing": "/azure/databricks/ai-gateway/model-services",
+          "pages": [
+            "/azure/databricks/ai-gateway/create-model-services"
           ]
         },
         {
@@ -59546,6 +59606,7 @@
             "/azure/databricks/agents/mcp-tools/custom-mcp",
             "/azure/databricks/agents/mcp-tools/authentication-networking",
             "/azure/databricks/agents/mcp-tools/networking",
+            "/azure/databricks/ai-gateway/mcp-protocol-support",
             "/azure/databricks/ai-gateway/govern-mcp-service"
           ]
         },
@@ -59586,6 +59647,7 @@
           "pages": [
             "/azure/databricks/agents/uc-skills/use-uc-skills",
             "/azure/databricks/agents/uc-skills/create-share-uc-skills",
+            "/azure/databricks/agents/uc-skills/my-skills",
             "/azure/databricks/ai-gateway/govern-skills",
             "/azure/databricks/ai-gateway/skill-reference"
           ]
@@ -59657,6 +59719,9 @@
           ],
           "landing": "/azure/databricks/ai-gateway/unified-trace-table",
           "pages": [
+            "/azure/databricks/ai-gateway/inspect-service-policy-decisions",
+            "/azure/databricks/ai-gateway/send-client-side-traces",
+            "/azure/databricks/ai-gateway/trace-claude-requests",
             "/azure/databricks/ai-gateway/unified-trace-table-reference",
             "/azure/databricks/ai-gateway/genie-traces"
           ]
@@ -59822,6 +59887,7 @@
           "landing": "/azure/databricks/ai-search/retrieval-quality",
           "pages": [
             "/azure/databricks/ai-search/retrieval-quality-eval",
+            "/azure/databricks/ai-search/ai-search-quality-mode",
             "/azure/databricks/ai-search/reranker-finetuning",
             "/azure/databricks/ai-search/custom-embedding-model"
           ]
@@ -61006,6 +61072,7 @@
           ],
           "landing": "/azure/databricks/machine-learning/model-serving",
           "pages": [
+            "/azure/databricks/machine-learning/model-serving/model-serving-quickstart",
             "/azure/databricks/machine-learning/model-serving/glossary"
           ]
         },
@@ -61019,7 +61086,7 @@
           "pages": [
             "/azure/databricks/machine-learning/model-serving/serve-custom-llms",
             "/azure/databricks/machine-learning/model-serving/serve-triton",
-            "/azure/databricks/machine-learning/model-serving/create-manage-serving-endpoints",
+            "/azure/databricks/machine-learning/model-serving/what-is-load-test",
             "/azure/databricks/machine-learning/model-serving/production-optimization"
           ]
         },
@@ -61043,6 +61110,18 @@
             "Machine learning",
             "Serving",
             "Deploy",
+            "Create a model serving endpoint"
+          ],
+          "landing": "/azure/databricks/machine-learning/model-serving/create-manage-serving-endpoints",
+          "pages": [
+            "/azure/databricks/machine-learning/model-serving/model-serving-cli-bundles"
+          ]
+        },
+        {
+          "title": [
+            "Machine learning",
+            "Serving",
+            "Deploy",
             "Configure a model serving endpoint"
           ],
           "landing": null,
@@ -61051,18 +61130,6 @@
             "/azure/databricks/machine-learning/model-serving/serve-multiple-models-to-serving-endpoint",
             "/azure/databricks/machine-learning/model-serving/route-optimization",
             "/azure/databricks/machine-learning/model-serving/express-deployments"
-          ]
-        },
-        {
-          "title": [
-            "Machine learning",
-            "Serving",
-            "Deploy",
-            "Load test custom model serving endpoints"
-          ],
-          "landing": "/azure/databricks/machine-learning/model-serving/what-is-load-test",
-          "pages": [
-            "/azure/databricks/machine-learning/model-serving/configure-load-test"
           ]
         },
         {
@@ -61153,7 +61220,8 @@
           "pages": [
             "/azure/databricks/machine-learning/model-serving/metrics-export-serving-endpoint",
             "/azure/databricks/machine-learning/model-serving/custom-model-serving-uc-logs",
-            "/azure/databricks/ai-gateway/inference-tables-serving-endpoints"
+            "/azure/databricks/machine-learning/model-serving/model-serving-requests-responses",
+            "/azure/databricks/machine-learning/model-serving/model-serving-traces"
           ]
         },
         {
@@ -61165,8 +61233,53 @@
           ],
           "landing": "/azure/databricks/machine-learning/model-serving/model-serving-debug",
           "pages": [
+            "/azure/databricks/machine-learning/model-serving/model-serving-deployment-failures",
             "/azure/databricks/machine-learning/model-serving/model-serving-timeouts",
+            "/azure/databricks/machine-learning/model-serving/model-serving-slow-requests",
             "/azure/databricks/machine-learning/model-serving/model-serving-genie-code"
+          ]
+        },
+        {
+          "title": [
+            "Machine learning",
+            "Serving",
+            "Guides"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/databricks/machine-learning/model-serving/model-serving-reduce-cost",
+            "/azure/databricks/machine-learning/model-serving/model-serving-promote-endpoints"
+          ]
+        },
+        {
+          "title": [
+            "Machine learning",
+            "Serving",
+            "Examples",
+            "CPU models"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/databricks/machine-learning/model-serving/model-serving-example-scikit-learn",
+            "/azure/databricks/machine-learning/model-serving/model-serving-example-xgboost",
+            "/azure/databricks/machine-learning/model-serving/model-serving-example-fraud-scoring",
+            "/azure/databricks/machine-learning/model-serving/model-serving-example-demand-forecast",
+            "/azure/databricks/machine-learning/model-serving/model-serving-example-two-tower"
+          ]
+        },
+        {
+          "title": [
+            "Machine learning",
+            "Serving",
+            "Examples",
+            "GPU deep learning models"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/databricks/machine-learning/model-serving/model-serving-example-reranker",
+            "/azure/databricks/machine-learning/model-serving/model-serving-example-image-classification",
+            "/azure/databricks/machine-learning/model-serving/model-serving-example-embeddings",
+            "/azure/databricks/machine-learning/model-serving/model-serving-example-bert-classifier"
           ]
         },
         {
@@ -62326,6 +62439,7 @@
           "pages": [
             "/azure/databricks/structured-streaming/checkpoints",
             "/azure/databricks/structured-streaming/batch-size",
+            "/azure/databricks/structured-streaming/streaming-batch-id",
             "/azure/databricks/structured-streaming/output-mode",
             "/azure/databricks/structured-streaming/triggers"
           ]
@@ -63838,7 +63952,8 @@
           "pages": [
             "/azure/databricks/admin/system-tables/billing",
             "/azure/databricks/admin/system-tables/attributed-cost",
-            "/azure/databricks/admin/system-tables/pricing"
+            "/azure/databricks/admin/system-tables/pricing",
+            "/azure/databricks/admin/system-tables/cost"
           ]
         },
         {
@@ -67292,6 +67407,7 @@
             "/azure/databricks/sql/language-manual/functions/stddev_pop",
             "/azure/databricks/sql/language-manual/functions/stddev_samp",
             "/azure/databricks/sql/language-manual/functions/str_to_map",
+            "/azure/databricks/sql/language-manual/functions/streaming_batch_id",
             "/azure/databricks/sql/language-manual/functions/string",
             "/azure/databricks/sql/language-manual/functions/string_agg",
             "/azure/databricks/sql/language-manual/functions/struct",
@@ -67729,6 +67845,8 @@
             "/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-set-tag",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-aux-sync",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-truncate-table",
+            "/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-undrop-catalog",
+            "/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-undrop-schema",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-undrop-table",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-undrop-volume",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-unset-tag"
@@ -67973,6 +68091,7 @@
             "/azure/databricks/sql/language-manual/sql-ref-syntax-aux-list",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-aux-show-all-in-share",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-aux-show-catalogs",
+            "/azure/databricks/sql/language-manual/sql-ref-syntax-aux-show-catalogs-dropped",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-aux-show-columns",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-aux-show-connections",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-aux-show-create-table",
@@ -67988,6 +68107,7 @@
             "/azure/databricks/sql/language-manual/sql-ref-syntax-aux-show-providers",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-aux-show-recipients",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-aux-show-schemas",
+            "/azure/databricks/sql/language-manual/sql-ref-syntax-aux-show-schemas-dropped",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-aux-show-shares",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-aux-show-shares-in-provider",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-aux-show-statistics",
@@ -73482,9 +73602,9 @@
     },
     {
       "path": "/azure/developer/intro",
-      "since": "2026-10-26",
-      "sig": "6f52a91ea7b97fd02847793ce025773646df81d3",
-      "pages": 22,
+      "since": "2026-12-07",
+      "sig": "217fb3c6a0630f8ddddec58a710019986c4d5351",
+      "pages": 23,
       "groups": [
         {
           "title": [],
@@ -73508,6 +73628,7 @@
             "/azure/developer/intro/azure-developer-key-services",
             "/azure/developer/intro/hosting-apps-on-azure",
             "/azure/developer/intro/connect-to-azure-services",
+            "/azure/developer/intro/passwordless-overview",
             "/azure/developer/intro/azure-developer-create-resources",
             "/azure/developer/intro/azure-developer-key-concepts",
             "/azure/developer/intro/azure-developer-billing"
@@ -85146,9 +85267,9 @@
     },
     {
       "path": "/azure/documentdb",
-      "since": "2026-12-04",
-      "sig": "90e9aff900b8f5b9493bce58f654f489017d52d9",
-      "pages": 400,
+      "since": "2026-12-07",
+      "sig": "4f0c0cedfabc3e9eeafcc9cc8318fb84d671ec9a",
+      "pages": 408,
       "groups": [
         {
           "title": [],
@@ -85484,8 +85605,7 @@
             "/azure/documentdb/how-to-connect-studio-3t",
             "/azure/documentdb/how-to-connect-visualeaf",
             "/azure/documentdb/how-to-connect-mongo-shell",
-            "/azure/documentdb/how-to-connect-cloud-shell",
-            "/azure/documentdb/how-to-connect-from-databricks"
+            "/azure/documentdb/how-to-connect-cloud-shell"
           ]
         },
         {
@@ -86072,6 +86192,44 @@
           "landing": null,
           "pages": [
             "/azure/documentdb/how-to-transactions"
+          ]
+        },
+        {
+          "title": [
+            "Integrations",
+            "Apache Spark"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/documentdb/spark",
+            "/azure/documentdb/spark-best-practices",
+            "/azure/documentdb/troubleshoot-spark"
+          ]
+        },
+        {
+          "title": [
+            "Integrations",
+            "Apache Spark",
+            "Connect"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/documentdb/how-to-connect-from-fabric",
+            "/azure/documentdb/how-to-connect-from-databricks",
+            "/azure/documentdb/how-to-connect-from-synapse",
+            "/azure/documentdb/how-to-connect-from-spark-docker"
+          ]
+        },
+        {
+          "title": [
+            "Integrations",
+            "Apache Spark",
+            "Develop"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/documentdb/how-to-use-apache-spark",
+            "/azure/documentdb/how-to-parallelize-reads-with-spark"
           ]
         },
         {
@@ -90222,9 +90380,9 @@
     },
     {
       "path": "/azure/foundry",
-      "since": "2026-12-04",
-      "sig": "dc42d5dbf3e1cfd9c8d6131e362d9a9f37f854aa",
-      "pages": 999,
+      "since": "2026-12-07",
+      "sig": "62b1135e762ea7a62b2d5c47e8a5edcbf16736a0",
+      "pages": 1003,
       "groups": [
         {
           "title": [],
@@ -92039,7 +92197,8 @@
           "pages": [
             "/azure/foundry/agents/quickstarts/prompt-agent",
             "/azure/foundry/agents/quickstarts/create-web-research-agent",
-            "/azure/foundry/agents/quickstarts/responses-api"
+            "/azure/foundry/agents/quickstarts/responses-api",
+            "/azure/foundry/agents/quickstarts/set-up-cicd-prompt-agent"
           ]
         },
         {
@@ -92289,9 +92448,11 @@
             "/azure/foundry/agents/how-to/add-hosted-agent-guardrails",
             "/azure/foundry/agents/how-to/configure-hosted-agent-secret-references",
             "/azure/foundry/agents/how-to/govern-hosted-agent-egress-azure-policy",
+            "/azure/foundry/agents/how-to/troubleshoot-hosted-agent-egress",
             "/azure/foundry/agents/how-to/manage-hosted-agent",
             "/azure/foundry/agents/how-to/manage-hosted-sessions",
-            "/azure/foundry/agents/how-to/manage-hosted-agent-compute"
+            "/azure/foundry/agents/how-to/manage-hosted-agent-compute",
+            "/azure/foundry/agents/how-to/manage-hosted-agent-costs"
           ]
         },
         {
@@ -93223,7 +93384,8 @@
           "landing": null,
           "pages": [
             "/azure/foundry/responsible-ai/content-safety/provenance-disclosure",
-            "/azure/foundry/responsible-ai/content-safety/enable-text-watermarking-gpt-models"
+            "/azure/foundry/responsible-ai/content-safety/enable-text-watermarking-gpt-models",
+            "/azure/foundry/responsible-ai/content-safety/how-to-provenance-detection"
           ]
         },
         {
@@ -96543,9 +96705,9 @@
     },
     {
       "path": "/azure/health-bot",
-      "since": "2026-10-26",
-      "sig": "7ee0cc6f78f0097ff0efe933ae1bcf786d2c0958",
-      "pages": 76,
+      "since": "2026-12-07",
+      "sig": "ce34eab6b4872bd70b4d528b13971d2a5103e130",
+      "pages": 75,
       "groups": [
         {
           "title": [],
@@ -96572,8 +96734,7 @@
           "landing": null,
           "pages": [
             "/azure/health-bot/quickstart-createyourhealthcarebot",
-            "/azure/health-bot/quickstart-generative-answers-on-your-data",
-            "/azure/health-bot/quickstart-generative-answers-on-your-public-data",
+            "/azure/health-bot/quickstart-web-iq",
             "/azure/health-bot/quickstart-copilot-studio-integration",
             "/azure/health-bot/quickstart-copilot-m365-integration",
             "/azure/health-bot/quickstart-createyourfirstscenario"
@@ -121272,9 +121433,9 @@
     },
     {
       "path": "/azure/storage-mover",
-      "since": "2026-11-23",
-      "sig": "993298136300e6a5f5770304f63549a9e216b913",
-      "pages": 37,
+      "since": "2026-12-07",
+      "sig": "58b11a9e94212bc77ba7d8a08d217d566d1d9d4b",
+      "pages": 38,
       "groups": [
         {
           "title": [],
@@ -121292,7 +121453,8 @@
             "/azure/storage-mover/service-overview",
             "/azure/storage-mover/migration-basics",
             "/azure/storage-mover/resource-hierarchy",
-            "/azure/storage-mover/billing"
+            "/azure/storage-mover/billing",
+            "/azure/storage-mover/data-residency"
           ]
         },
         {
@@ -138049,8 +138211,8 @@
     },
     {
       "path": "/azure/vpn-gateway",
-      "since": "2026-11-23",
-      "sig": "6c7e7beccdaf012625c2a6d56d3163fa5494d7b7",
+      "since": "2026-12-07",
+      "sig": "3cd9b62e272ff18937b6022701630009481cb2db",
       "pages": 131,
       "groups": [
         {
@@ -138405,7 +138567,7 @@
           "landing": null,
           "pages": [
             "/azure/vpn-gateway/point-to-site-entra-vpn-client",
-            "/azure/vpn-gateway/modern-authentication-methods-for-azure-vpn-client-macos",
+            "/azure/vpn-gateway/modern-authentication-methods-for-azure-vpn-client",
             "/azure/vpn-gateway/point-to-site-entra-vpn-client-windows-device-sso",
             "/azure/vpn-gateway/about-vpn-profile-download"
           ]
@@ -139813,9 +139975,9 @@
     },
     {
       "path": "/copilot",
-      "since": "2026-12-04",
-      "sig": "9157ae0f42d9c7d9d57c7cea31bd3a9141aa9f36",
-      "pages": 146,
+      "since": "2026-12-07",
+      "sig": "c0fbb3fcb0423d41f3ef9547eacf49ceae9c75e1",
+      "pages": 147,
       "groups": [
         {
           "title": [],
@@ -140049,7 +140211,8 @@
             "/copilot/cowork",
             "/copilot/code",
             "/copilot/autopilot",
-            "/copilot/manage/use-remote-browser-microsoft-copilot"
+            "/copilot/manage/use-remote-browser-microsoft-copilot",
+            "/copilot/manage/copilot-external-email"
           ]
         },
         {
@@ -153833,9 +153996,9 @@
     },
     {
       "path": "/dynamics365/business-central/dev-itpro",
-      "since": "2026-12-04",
-      "sig": "2a12b5407c29f7a188e3fce97f61429b7af3f2a8",
-      "pages": 1604,
+      "since": "2026-12-07",
+      "sig": "5627f93b654968b762088375ae11ebe1d3513ffb",
+      "pages": 1607,
       "groups": [
         {
           "title": [],
@@ -154134,6 +154297,290 @@
           "pages": [
             "/dynamics365/business-central/dev-itpro/help/help-aldoc-generate-help",
             "/dynamics365/business-central/dev-itpro/help/help-aldoc-overwrites"
+          ]
+        },
+        {
+          "title": [
+            "Implement Business Central online"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/business-central/dev-itpro/implement/apply-guidance",
+            "/dynamics365/business-central/dev-itpro/implement/overview",
+            "/dynamics365/business-central/dev-itpro/implement/business-processes"
+          ]
+        },
+        {
+          "title": [
+            "Implement Business Central online",
+            "Migrate to Business Central online"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/business-central/dev-itpro/administration/migrate-data",
+            "/dynamics365/business-central/dev-itpro/administration/cloud-migration-custom-migration",
+            "/dynamics365/business-central/dev-itpro/administration/faq-migrate-data",
+            "/dynamics365/business-central/dev-itpro/administration/migration-troubleshooting"
+          ]
+        },
+        {
+          "title": [
+            "Implement Business Central online",
+            "Migrate to Business Central online",
+            "Migrate from Business Central on-premises",
+            "Overview"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/business-central/dev-itpro/administration/migrate-business-central-on-premises",
+            "/dynamics365/business-central/dev-itpro/administration/migration-manage",
+            "/dynamics365/business-central/dev-itpro/administration/migrate-bc14-reimplementation"
+          ]
+        },
+        {
+          "title": [
+            "Implement Business Central online",
+            "Migrate to Business Central online",
+            "Migrate from Business Central on-premises",
+            "Prepare"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/business-central/dev-itpro/upgrade/upgrade-considerations",
+            "/dynamics365/business-central/dev-itpro/administration/cloud-migration-plan-prepare",
+            "/dynamics365/business-central/dev-itpro/administration/cloud-migration-estimate-compressed-data-size",
+            "/dynamics365/business-central/dev-itpro/administration/migration-align-table-definitions",
+            "/dynamics365/business-central/dev-itpro/administration/migration-clean-data",
+            "/dynamics365/business-central/dev-itpro/administration/migration-optimize-replication",
+            "/dynamics365/business-central/dev-itpro/administration/migrate-companies-live-tenant"
+          ]
+        },
+        {
+          "title": [
+            "Implement Business Central online",
+            "Migrate to Business Central online",
+            "Migrate from Business Central on-premises",
+            "Set up cloud migration"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/business-central/dev-itpro/administration/migration-setup-overview",
+            "/dynamics365/business-central/dev-itpro/administration/migration-table-mapping",
+            "/dynamics365/business-central/dev-itpro/administration/migration-retain-permissions",
+            "/dynamics365/business-central/dev-itpro/administration/migration-setup",
+            "/dynamics365/business-central/dev-itpro/administration/cloud-migration-change-replication"
+          ]
+        },
+        {
+          "title": [
+            "Implement Business Central online",
+            "Migrate to Business Central online",
+            "Migrate from Business Central on-premises",
+            "Replicate data"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/business-central/dev-itpro/administration/migration-data-replication",
+            "/dynamics365/business-central/dev-itpro/administration/migrate-data-replication-run"
+          ]
+        },
+        {
+          "title": [
+            "Implement Business Central online",
+            "Migrate to Business Central online",
+            "Migrate from Business Central on-premises",
+            "Upgrade data"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/business-central/dev-itpro/administration/migration-data-upgrade",
+            "/dynamics365/business-central/dev-itpro/administration/migration-skip-api-data-upgrade"
+          ]
+        },
+        {
+          "title": [
+            "Implement Business Central online",
+            "Migrate to Business Central online",
+            "Migrate from Business Central on-premises",
+            "Finish cloud migration"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/business-central/dev-itpro/administration/migration-finish"
+          ]
+        },
+        {
+          "title": [
+            "Implement Business Central online",
+            "Migrate to Business Central online",
+            "Migrate from Dynamics NAV"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/business-central/dev-itpro/administration/migrate-nav",
+            "/dynamics365/business-central/dev-itpro/administration/migrate-nav-customization-playbook"
+          ]
+        },
+        {
+          "title": [
+            "Implement Business Central online",
+            "Migrate to Business Central online",
+            "Migrate from Dynamics GP",
+            "Overview"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/business-central/dev-itpro/administration/migrate-gp-overview",
+            "/dynamics365/business-central/dev-itpro/administration/migrate-dynamics-gp",
+            "/dynamics365/business-central/dev-itpro/administration/migrate-dynamics-gp-videos",
+            "/dynamics365/business-central/dev-itpro/administration/migration-manage-gp"
+          ]
+        },
+        {
+          "title": [
+            "Implement Business Central online",
+            "Migrate to Business Central online",
+            "Migrate from Dynamics GP",
+            "Prepare"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/business-central/dev-itpro/administration/cloud-migration-plan-prepare-gp",
+            "/dynamics365/business-central/dev-itpro/administration/cloud-migration-azure-data-lake-gp",
+            "/dynamics365/business-central/dev-itpro/administration/cloud-migration-prerequisites-gp"
+          ]
+        },
+        {
+          "title": [
+            "Implement Business Central online",
+            "Migrate to Business Central online",
+            "Migrate from Dynamics GP",
+            "Set up cloud migration"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/business-central/dev-itpro/administration/migration-setup-overview",
+            "/dynamics365/business-central/dev-itpro/administration/migration-retain-permissions",
+            "/dynamics365/business-central/dev-itpro/administration/migration-setup-gp",
+            "/dynamics365/business-central/dev-itpro/administration/migrate-gp-configure-companies"
+          ]
+        },
+        {
+          "title": [
+            "Implement Business Central online",
+            "Migrate to Business Central online",
+            "Migrate from Dynamics GP",
+            "Replicate data"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/business-central/dev-itpro/administration/migration-data-replication",
+            "/dynamics365/business-central/dev-itpro/administration/migrate-data-replication-run",
+            "/dynamics365/business-central/dev-itpro/administration/migrate-gp-validation"
+          ]
+        },
+        {
+          "title": [
+            "Implement Business Central online",
+            "Migrate to Business Central online",
+            "Migrate from Dynamics GP",
+            "Upgrade data"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/business-central/dev-itpro/administration/migration-data-upgrade-gp"
+          ]
+        },
+        {
+          "title": [
+            "Implement Business Central online",
+            "Migrate to Business Central online",
+            "Migrate from Dynamics GP",
+            "Finish cloud migration"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/business-central/dev-itpro/administration/migration-finish-gp"
+          ]
+        },
+        {
+          "title": [
+            "Implement Business Central online",
+            "Migrate to Business Central online",
+            "Migrate from Dynamics SL",
+            "Overview"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/business-central/dev-itpro/administration/migrate-sl-overview",
+            "/dynamics365/business-central/dev-itpro/administration/migrate-dynamics-sl",
+            "/dynamics365/business-central/dev-itpro/administration/migrate-dynamics-sl-videos",
+            "/dynamics365/business-central/dev-itpro/administration/migration-manage-sl"
+          ]
+        },
+        {
+          "title": [
+            "Implement Business Central online",
+            "Migrate to Business Central online",
+            "Migrate from Dynamics SL",
+            "Prepare"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/business-central/dev-itpro/administration/cloud-migration-plan-prepare-sl",
+            "/dynamics365/business-central/dev-itpro/administration/cloud-migration-prerequisites-sl"
+          ]
+        },
+        {
+          "title": [
+            "Implement Business Central online",
+            "Migrate to Business Central online",
+            "Migrate from Dynamics SL",
+            "Set up cloud migration"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/business-central/dev-itpro/administration/migration-setup-overview",
+            "/dynamics365/business-central/dev-itpro/administration/migration-retain-permissions-sl",
+            "/dynamics365/business-central/dev-itpro/administration/migration-setup-sl",
+            "/dynamics365/business-central/dev-itpro/administration/migrate-sl-configure-companies"
+          ]
+        },
+        {
+          "title": [
+            "Implement Business Central online",
+            "Migrate to Business Central online",
+            "Migrate from Dynamics SL",
+            "Replicate data"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/business-central/dev-itpro/administration/migration-data-replication",
+            "/dynamics365/business-central/dev-itpro/administration/migrate-data-replication-run"
+          ]
+        },
+        {
+          "title": [
+            "Implement Business Central online",
+            "Migrate to Business Central online",
+            "Migrate from Dynamics SL",
+            "Upgrade data"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/business-central/dev-itpro/administration/migration-data-upgrade-sl"
+          ]
+        },
+        {
+          "title": [
+            "Implement Business Central online",
+            "Migrate to Business Central online",
+            "Migrate from Dynamics SL",
+            "Finish cloud migration"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/business-central/dev-itpro/administration/migration-finish-sl"
           ]
         },
         {
@@ -154727,279 +155174,6 @@
             "/dynamics365/business-central/dev-itpro/administration/cloudmigrationapi/api/dynamics_tablemapping_delete",
             "/dynamics365/business-central/dev-itpro/administration/cloudmigrationapi/api/dynamics_tablemapping_create",
             "/dynamics365/business-central/dev-itpro/administration/cloudmigrationapi/api/dynamics_tablemapping_update"
-          ]
-        },
-        {
-          "title": [
-            "Administration",
-            "Migrate to Business Central online"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/business-central/dev-itpro/administration/migrate-data",
-            "/dynamics365/business-central/dev-itpro/administration/cloud-migration-custom-migration",
-            "/dynamics365/business-central/dev-itpro/administration/faq-migrate-data",
-            "/dynamics365/business-central/dev-itpro/administration/migration-troubleshooting"
-          ]
-        },
-        {
-          "title": [
-            "Administration",
-            "Migrate to Business Central online",
-            "Migrate from Business Central on-premises",
-            "Overview"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/business-central/dev-itpro/administration/migrate-business-central-on-premises",
-            "/dynamics365/business-central/dev-itpro/administration/migration-manage",
-            "/dynamics365/business-central/dev-itpro/administration/migrate-bc14-reimplementation"
-          ]
-        },
-        {
-          "title": [
-            "Administration",
-            "Migrate to Business Central online",
-            "Migrate from Business Central on-premises",
-            "Prepare"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/business-central/dev-itpro/upgrade/upgrade-considerations",
-            "/dynamics365/business-central/dev-itpro/administration/cloud-migration-plan-prepare",
-            "/dynamics365/business-central/dev-itpro/administration/cloud-migration-estimate-compressed-data-size",
-            "/dynamics365/business-central/dev-itpro/administration/migration-align-table-definitions",
-            "/dynamics365/business-central/dev-itpro/administration/migration-clean-data",
-            "/dynamics365/business-central/dev-itpro/administration/migration-optimize-replication",
-            "/dynamics365/business-central/dev-itpro/administration/migrate-companies-live-tenant"
-          ]
-        },
-        {
-          "title": [
-            "Administration",
-            "Migrate to Business Central online",
-            "Migrate from Business Central on-premises",
-            "Set up cloud migration"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/business-central/dev-itpro/administration/migration-setup-overview",
-            "/dynamics365/business-central/dev-itpro/administration/migration-table-mapping",
-            "/dynamics365/business-central/dev-itpro/administration/migration-retain-permissions",
-            "/dynamics365/business-central/dev-itpro/administration/migration-setup",
-            "/dynamics365/business-central/dev-itpro/administration/cloud-migration-change-replication"
-          ]
-        },
-        {
-          "title": [
-            "Administration",
-            "Migrate to Business Central online",
-            "Migrate from Business Central on-premises",
-            "Replicate data"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/business-central/dev-itpro/administration/migration-data-replication",
-            "/dynamics365/business-central/dev-itpro/administration/migrate-data-replication-run"
-          ]
-        },
-        {
-          "title": [
-            "Administration",
-            "Migrate to Business Central online",
-            "Migrate from Business Central on-premises",
-            "Upgrade data"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/business-central/dev-itpro/administration/migration-data-upgrade",
-            "/dynamics365/business-central/dev-itpro/administration/migration-skip-api-data-upgrade"
-          ]
-        },
-        {
-          "title": [
-            "Administration",
-            "Migrate to Business Central online",
-            "Migrate from Business Central on-premises",
-            "Finish cloud migration"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/business-central/dev-itpro/administration/migration-finish"
-          ]
-        },
-        {
-          "title": [
-            "Administration",
-            "Migrate to Business Central online",
-            "Migrate from Dynamics NAV"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/business-central/dev-itpro/administration/migrate-nav",
-            "/dynamics365/business-central/dev-itpro/administration/migrate-nav-customization-playbook"
-          ]
-        },
-        {
-          "title": [
-            "Administration",
-            "Migrate to Business Central online",
-            "Migrate from Dynamics GP",
-            "Overview"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/business-central/dev-itpro/administration/migrate-gp-overview",
-            "/dynamics365/business-central/dev-itpro/administration/migrate-dynamics-gp",
-            "/dynamics365/business-central/dev-itpro/administration/migrate-dynamics-gp-videos",
-            "/dynamics365/business-central/dev-itpro/administration/migration-manage-gp"
-          ]
-        },
-        {
-          "title": [
-            "Administration",
-            "Migrate to Business Central online",
-            "Migrate from Dynamics GP",
-            "Prepare"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/business-central/dev-itpro/administration/cloud-migration-plan-prepare-gp",
-            "/dynamics365/business-central/dev-itpro/administration/cloud-migration-azure-data-lake-gp",
-            "/dynamics365/business-central/dev-itpro/administration/cloud-migration-prerequisites-gp"
-          ]
-        },
-        {
-          "title": [
-            "Administration",
-            "Migrate to Business Central online",
-            "Migrate from Dynamics GP",
-            "Set up cloud migration"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/business-central/dev-itpro/administration/migration-setup-overview",
-            "/dynamics365/business-central/dev-itpro/administration/migration-retain-permissions",
-            "/dynamics365/business-central/dev-itpro/administration/migration-setup-gp",
-            "/dynamics365/business-central/dev-itpro/administration/migrate-gp-configure-companies"
-          ]
-        },
-        {
-          "title": [
-            "Administration",
-            "Migrate to Business Central online",
-            "Migrate from Dynamics GP",
-            "Replicate data"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/business-central/dev-itpro/administration/migration-data-replication",
-            "/dynamics365/business-central/dev-itpro/administration/migrate-data-replication-run",
-            "/dynamics365/business-central/dev-itpro/administration/migrate-gp-validation"
-          ]
-        },
-        {
-          "title": [
-            "Administration",
-            "Migrate to Business Central online",
-            "Migrate from Dynamics GP",
-            "Upgrade data"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/business-central/dev-itpro/administration/migration-data-upgrade-gp"
-          ]
-        },
-        {
-          "title": [
-            "Administration",
-            "Migrate to Business Central online",
-            "Migrate from Dynamics GP",
-            "Finish cloud migration"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/business-central/dev-itpro/administration/migration-finish-gp"
-          ]
-        },
-        {
-          "title": [
-            "Administration",
-            "Migrate to Business Central online",
-            "Migrate from Dynamics SL",
-            "Overview"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/business-central/dev-itpro/administration/migrate-sl-overview",
-            "/dynamics365/business-central/dev-itpro/administration/migrate-dynamics-sl",
-            "/dynamics365/business-central/dev-itpro/administration/migrate-dynamics-sl-videos",
-            "/dynamics365/business-central/dev-itpro/administration/migration-manage-sl"
-          ]
-        },
-        {
-          "title": [
-            "Administration",
-            "Migrate to Business Central online",
-            "Migrate from Dynamics SL",
-            "Prepare"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/business-central/dev-itpro/administration/cloud-migration-plan-prepare-sl",
-            "/dynamics365/business-central/dev-itpro/administration/cloud-migration-prerequisites-sl"
-          ]
-        },
-        {
-          "title": [
-            "Administration",
-            "Migrate to Business Central online",
-            "Migrate from Dynamics SL",
-            "Set up cloud migration"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/business-central/dev-itpro/administration/migration-setup-overview",
-            "/dynamics365/business-central/dev-itpro/administration/migration-retain-permissions-sl",
-            "/dynamics365/business-central/dev-itpro/administration/migration-setup-sl",
-            "/dynamics365/business-central/dev-itpro/administration/migrate-sl-configure-companies"
-          ]
-        },
-        {
-          "title": [
-            "Administration",
-            "Migrate to Business Central online",
-            "Migrate from Dynamics SL",
-            "Replicate data"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/business-central/dev-itpro/administration/migration-data-replication",
-            "/dynamics365/business-central/dev-itpro/administration/migrate-data-replication-run"
-          ]
-        },
-        {
-          "title": [
-            "Administration",
-            "Migrate to Business Central online",
-            "Migrate from Dynamics SL",
-            "Upgrade data"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/business-central/dev-itpro/administration/migration-data-upgrade-sl"
-          ]
-        },
-        {
-          "title": [
-            "Administration",
-            "Migrate to Business Central online",
-            "Migrate from Dynamics SL",
-            "Finish cloud migration"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/business-central/dev-itpro/administration/migration-finish-sl"
           ]
         },
         {
@@ -172658,9 +172832,9 @@
     },
     {
       "path": "/dynamics365/contact-center/administer",
-      "since": "2026-11-30",
-      "sig": "c921e20672e29813434ea3dd869f4b59c1044c18",
-      "pages": 323,
+      "since": "2026-12-07",
+      "sig": "28c4981165c64ea9b9c36bb481cc7a6b37b92075",
+      "pages": 325,
       "groups": [
         {
           "title": [
@@ -172722,9 +172896,21 @@
           ],
           "landing": null,
           "pages": [
-            "/dynamics365/contact-center/administer/set-up-contact-center-workspace",
             "/dynamics365/contact-center/administer/set-up-embedded-experience-servicenow",
             "/dynamics365/contact-center/administer/set-up-embedded-experience"
+          ]
+        },
+        {
+          "title": [
+            "Dynamics 365 Contact Center",
+            "Administer your contact center",
+            "Contact Center workspace"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/contact-center/administer/set-up-contact-center-workspace",
+            "/dynamics365/contact-center/administer/set-up-embedded-contact-center-workspace",
+            "/dynamics365/contact-center/administer/set-up-contact-center-workspace-salesforce"
           ]
         },
         {
@@ -172742,7 +172928,6 @@
             "/dynamics365/contact-center/administer/manage-queue-profiles",
             "/dynamics365/customer-service/administer/model-tables-as-skills-ur",
             "/dynamics365/customer-service/administer/use-sentiment-prediction-for-routing",
-            "/dynamics365/customer-service/administer/use-effort-estimation-for-routing",
             "/dynamics365/customer-service/administer/unified-routing-faqs"
           ]
         },
@@ -172876,6 +173061,7 @@
           "pages": [
             "/dynamics365/contact-center/administer/workforce-management-package-installation",
             "/dynamics365/contact-center/administer/workforce-management-user-management",
+            "/dynamics365/contact-center/administer/workforce-management-set-up-work-hours",
             "/dynamics365/contact-center/administer/workforce-management-security-roles",
             "/dynamics365/customer-service/administer/configure-routing-on-agent-calendar"
           ]
@@ -174349,9 +174535,9 @@
     },
     {
       "path": "/dynamics365/contact-center/use",
-      "since": "2026-11-23",
-      "sig": "a76bf851978699a5a757abe4b7302604d2ab932f",
-      "pages": 234,
+      "since": "2026-12-07",
+      "sig": "64271d2903a51b1b64dc79fa0744f1d81262b2d9",
+      "pages": 249,
       "groups": [
         {
           "title": [
@@ -174388,7 +174574,6 @@
           ],
           "landing": null,
           "pages": [
-            "/dynamics365/contact-center/use/contact-center-workspace-overview",
             "/dynamics365/contact-center/use/ccw-overview",
             "/dynamics365/customer-service/use/use-inbox",
             "/dynamics365/contact-center/use/use-human-assist",
@@ -174414,6 +174599,51 @@
             "/dynamics365/customer-service/use/oc-view-customer-summary-incoming-conversation-request",
             "/dynamics365/customer-service/use/oc-real-time-translation",
             "/dynamics365/customer-service/use/markdown-formats-agents"
+          ]
+        },
+        {
+          "title": [
+            "Dynamics 365 Contact Center",
+            "Manage your contact center",
+            "Representative experience in Contact Center workspace"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/contact-center/use/contact-center-workspace-overview",
+            "/dynamics365/contact-center/use/contact-center-workspace-capabilities",
+            "/dynamics365/contact-center/use/use-contact-center-workspace",
+            "/dynamics365/contact-center/use/personalize-contact-center-workspace",
+            "/dynamics365/contact-center/use/diagnose-contact-center-workspace"
+          ]
+        },
+        {
+          "title": [
+            "Dynamics 365 Contact Center",
+            "Manage your contact center",
+            "Representative experience in Contact Center workspace",
+            "Conversation control"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/contact-center/use/manage-conversations",
+            "/dynamics365/contact-center/use/handle-chat-contact-center-workspace",
+            "/dynamics365/contact-center/use/handle-voice-contact-center-workspace",
+            "/dynamics365/contact-center/use/consult-transfer-contact-center-workspace",
+            "/dynamics365/contact-center/use/customer-information-contact-center-workspace"
+          ]
+        },
+        {
+          "title": [
+            "Dynamics 365 Contact Center",
+            "Manage your contact center",
+            "Representative experience in Contact Center workspace",
+            "Copilot"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/contact-center/use/use-copilot-contact-center-workspace",
+            "/dynamics365/contact-center/use/summarize-conversations-contact-center-workspace",
+            "/dynamics365/contact-center/use/use-copilot-suggestions-contact-center-workspace"
           ]
         },
         {
@@ -174936,7 +175166,10 @@
           ],
           "landing": null,
           "pages": [
-            "/dynamics365/contact-center/use/workforce-management-use-planning-groups"
+            "/dynamics365/contact-center/use/workforce-management-use-planning-groups",
+            "/dynamics365/contact-center/use/workforce-management-set-up-operating-calendars",
+            "/dynamics365/contact-center/administer/workforce-management-user-management",
+            "/dynamics365/contact-center/administer/workforce-management-set-up-work-hours"
           ]
         },
         {
@@ -175097,9 +175330,9 @@
     },
     {
       "path": "/dynamics365/customer-insights/data",
-      "since": "2026-11-30",
-      "sig": "a59e67e8b99bec3bf391d39d19551dfa2f25f97e",
-      "pages": 176,
+      "since": "2026-12-07",
+      "sig": "9dd5b373edc6b90d86682638849831d2cb959097",
+      "pages": 167,
       "groups": [
         {
           "title": [],
@@ -175276,19 +175509,6 @@
         },
         {
           "title": [
-            "Copilot in Customer Insights - Data"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/customer-insights/data/copilot-overview",
-            "/dynamics365/customer-insights/data/copilot-global-consent",
-            "/dynamics365/customer-insights/data/dialog-with-data",
-            "/dynamics365/customer-insights/data/help-pane-copilot",
-            "/dynamics365/customer-insights/data/segments-copilot"
-          ]
-        },
-        {
-          "title": [
             "Copilot in Customer Insights - Data",
             "Customer Insights MCP Server"
           ],
@@ -175378,7 +175598,6 @@
             "/dynamics365/customer-insights/data/segments-overview",
             "/dynamics365/customer-insights/data/segment-quick",
             "/dynamics365/customer-insights/data/segment-builder",
-            "/dynamics365/customer-insights/data/segments-copilot",
             "/dynamics365/customer-insights/data/segments",
             "/dynamics365/customer-insights/data/segment-insights",
             "/dynamics365/customer-insights/data/segments-schedule",
@@ -175497,18 +175716,6 @@
             "/dynamics365/customer-insights/data/apis",
             "/dynamics365/customer-insights/data/apis-manage",
             "/dynamics365/customer-insights/data/odata-examples"
-          ]
-        },
-        {
-          "title": [
-            "Responsible AI"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/customer-insights/data/responsible-ai-overview",
-            "/dynamics365/customer-insights/data/faqs-dialog-data",
-            "/dynamics365/customer-insights/data/faqs-docs-qna",
-            "/dynamics365/customer-insights/data/faqs-segment-creation"
           ]
         },
         {
@@ -176616,9 +176823,9 @@
     },
     {
       "path": "/dynamics365/customer-service/administer",
-      "since": "2026-11-30",
-      "sig": "2bbcc378afe05f2cb4cee1ca0ea3b45a5037cd88",
-      "pages": 433,
+      "since": "2026-12-07",
+      "sig": "fbc4ee39c9e0a4e1ac9931993ef9d757f94e8734",
+      "pages": 437,
       "groups": [
         {
           "title": [
@@ -176857,6 +177064,7 @@
           "pages": [
             "/dynamics365/contact-center/administer/workforce-management-package-installation",
             "/dynamics365/contact-center/administer/workforce-management-user-management",
+            "/dynamics365/contact-center/administer/workforce-management-set-up-work-hours",
             "/dynamics365/contact-center/administer/workforce-management-security-roles"
           ]
         },
@@ -177344,8 +177552,7 @@
           "pages": [
             "/dynamics365/customer-service/administer/set-up-customer-knowledge-management-agent",
             "/dynamics365/customer-service/administer/create-manage-article-automation-plan",
-            "/dynamics365/customer-service/administer/monitor-customer-knowledge-management-agent-activity",
-            "/dynamics365/customer-service/administer/admin-km-agent"
+            "/dynamics365/customer-service/administer/monitor-customer-knowledge-management-agent-activity"
           ]
         },
         {
@@ -177570,6 +177777,7 @@
           "title": [
             "Dynamics 365 Customer Service",
             "Administer Dynamics 365 Customer Service",
+            "Service Agent",
             "Service in Microsoft Copilot"
           ],
           "landing": null,
@@ -177582,6 +177790,7 @@
           "title": [
             "Dynamics 365 Customer Service",
             "Administer Dynamics 365 Customer Service",
+            "Service Agent",
             "Service in Microsoft Copilot",
             "Extensibility"
           ],
@@ -177589,6 +177798,20 @@
           "pages": [
             "/dynamics365/customer-service/administer/configure-service-agent-mcp-servers",
             "/dynamics365/customer-service/administer/configure-service-agent-copilot-studio-agents"
+          ]
+        },
+        {
+          "title": [
+            "Dynamics 365 Customer Service",
+            "Administer Dynamics 365 Customer Service",
+            "Service Agent",
+            "Service Agent in Microsoft 365 (preview)"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/customer-service/administer/service-agent-microsoft-365-apps-overview",
+            "/dynamics365/customer-service/administer/activate-service-agent-microsoft-365-apps",
+            "/dynamics365/customer-service/administer/integrate-with-customerservice"
           ]
         },
         {
@@ -177940,7 +178163,8 @@
           "landing": null,
           "pages": [
             "/dynamics365/contact-center/implement/transparency-note-real-time-voice-agents",
-            "/dynamics365/contact-center/implement/transparency-note"
+            "/dynamics365/contact-center/implement/transparency-note",
+            "/dynamics365/customer-service/administer/service-agent-microsoft-365-apps-transparency-note"
           ]
         },
         {
@@ -179420,9 +179644,9 @@
     },
     {
       "path": "/dynamics365/customer-service/use",
-      "since": "2026-11-23",
-      "sig": "ba8df9a39157a0e447bce38e350772258c22ee94",
-      "pages": 276,
+      "since": "2026-12-07",
+      "sig": "9fa04dac21e337cb4466ef435416bd1b1724bf24",
+      "pages": 283,
       "groups": [
         {
           "title": [
@@ -179814,7 +180038,10 @@
           ],
           "landing": null,
           "pages": [
-            "/dynamics365/contact-center/use/workforce-management-use-planning-groups"
+            "/dynamics365/contact-center/administer/workforce-management-user-management",
+            "/dynamics365/contact-center/administer/workforce-management-set-up-work-hours",
+            "/dynamics365/contact-center/use/workforce-management-use-planning-groups",
+            "/dynamics365/contact-center/use/workforce-management-set-up-operating-calendars"
           ]
         },
         {
@@ -179957,7 +180184,8 @@
           "title": [
             "Dynamics 365 Customer Service",
             "Use Dynamics 365 Customer Service",
-            "Service Agent"
+            "Service Agent",
+            "Service Agent in Microsoft Copilot"
           ],
           "landing": null,
           "pages": [
@@ -179971,6 +180199,20 @@
             "/dynamics365/customer-service/use/use-service-agent-outlook",
             "/dynamics365/customer-service/use/service-agent-return-conversation",
             "/dynamics365/customer-service/use/service-agent-faq"
+          ]
+        },
+        {
+          "title": [
+            "Dynamics 365 Customer Service",
+            "Use Dynamics 365 Customer Service",
+            "Service Agent",
+            "Service Agent in Microsoft 365 (preview)"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/customer-service/use/use-service-agent-microsoft-365-apps",
+            "/dynamics365/customer-service/use/review-service-agent-daily-reports",
+            "/dynamics365/customer-service/use/manage-service-agent-microsoft365"
           ]
         },
         {
@@ -180262,7 +180504,8 @@
           "landing": null,
           "pages": [
             "/dynamics365/contact-center/implement/transparency-note-real-time-voice-agents",
-            "/dynamics365/contact-center/implement/transparency-note"
+            "/dynamics365/contact-center/implement/transparency-note",
+            "/dynamics365/customer-service/administer/service-agent-microsoft-365-apps-transparency-note"
           ]
         },
         {
@@ -185374,9 +185617,9 @@
     },
     {
       "path": "/dynamics365/finance",
-      "since": "2026-11-30",
-      "sig": "bf5ea5746b0f8e0a09ac6b9b962bfde56b1c290d",
-      "pages": 2538,
+      "since": "2026-12-07",
+      "sig": "ad79cff1d7a371a95d23e6db0ac42c693dfa2b0c",
+      "pages": 2541,
       "groups": [
         {
           "title": [
@@ -185607,6 +185850,7 @@
           "pages": [
             "/dynamics365/finance/accounts-payable/accounts-payable",
             "/dynamics365/finance/accounts-payable/vendor-invoices-overview",
+            "/dynamics365/finance/accounts-payable/iris-1099",
             "/dynamics365/finance/accounts-payable/invoice-matching-intercompany-purchase-orders",
             "/dynamics365/finance/accounts-receivable/tasks/set-up-vendor-invoice-policies",
             "/dynamics365/finance/accounts-payable/vendor-ship-from-address",
@@ -186827,6 +187071,7 @@
           "pages": [
             "/dynamics365/finance/general-ledger/financial-reporting-getting-started",
             "/dynamics365/fin-ops-core/fin-ops/analytics/financial-reporting-intro",
+            "/dynamics365/fin-ops-core/fin-ops/analytics/ifrs18-reporting-docs",
             "/dynamics365/finance/general-ledger/configure-power",
             "/dynamics365/finance/general-ledger/fin-reports-best",
             "/dynamics365/finance/general-ledger/postings-audit-report",
@@ -189747,7 +189992,8 @@
             "/dynamics365/finance/localizations/poland/emea-pol-turnover-balances-statement",
             "/dynamics365/finance/localizations/poland/emea-pol-split-ap-ar-exchange-difference",
             "/dynamics365/finance/localizations/poland/emea-pol-pkwiu-code",
-            "/dynamics365/finance/localizations/poland/emea-pol-payment-terms-report"
+            "/dynamics365/finance/localizations/poland/emea-pol-payment-terms-report",
+            "/dynamics365/finance/localizations/poland/emea-pol-vendor-payments-kseft"
           ]
         },
         {
@@ -199498,9 +199744,9 @@
     },
     {
       "path": "/dynamics365/supply-chain",
-      "since": "2026-11-30",
-      "sig": "b0d213680b8fda4112a827ee47d9c26732c54436",
-      "pages": 1967,
+      "since": "2026-12-07",
+      "sig": "16ed43127cfa1dda4779e8adbf8fa683c480b36c",
+      "pages": 1968,
       "groups": [
         {
           "title": [
@@ -204827,159 +205073,6 @@
             "Dynamics 365 Supply Chain Management",
             "Dynamics 365 Supply Chain Management",
             "Warehouse management",
-            "The Warehouse Management mobile app",
-            "App news, versions, and release schedule"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/supply-chain/warehousing/warehouse-app-whats-new",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-control-updates",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-support-info",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-migrating-from-v3-v4"
-          ]
-        },
-        {
-          "title": [
-            "Dynamics 365 Supply Chain Management",
-            "Dynamics 365 Supply Chain Management",
-            "Warehouse management",
-            "The Warehouse Management mobile app",
-            "Install, set up, and connect mobile devices"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/supply-chain/warehousing/install-configure-warehouse-management-app",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-connection-settings",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-client-settings",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-authenticate-user-based",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-user-based-auth-faq",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-custom-app-registration",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-conditional-access-enable",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-qr-code",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-intune-user-based",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-authenticate-qr-code",
-            "/dynamics365/supply-chain/warehousing/mobile-device-work-users"
-          ]
-        },
-        {
-          "title": [
-            "Dynamics 365 Supply Chain Management",
-            "Dynamics 365 Supply Chain Management",
-            "Warehouse management",
-            "The Warehouse Management mobile app",
-            "Install, set up, and connect mobile devices",
-            "Set up bar code scanning"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/supply-chain/warehousing/mobile-barcode-support",
-            "/dynamics365/supply-chain/warehousing/scan-bar-codes-using-a-camera",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-adv-scanner-config"
-          ]
-        },
-        {
-          "title": [
-            "Dynamics 365 Supply Chain Management",
-            "Dynamics 365 Supply Chain Management",
-            "Warehouse management",
-            "The Warehouse Management mobile app",
-            "Set up fields and menus for mobile devices"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/supply-chain/warehousing/configure-app-field-names-priorities-warehouse",
-            "/dynamics365/supply-chain/warehousing/configure-mobile-devices-warehouse",
-            "/dynamics365/supply-chain/warehousing/display-older-batches-within-warehouses",
-            "/dynamics365/supply-chain/warehousing/pick-oldest-batch",
-            "/dynamics365/supply-chain/warehousing/warehousing-mobile-device-app-license-plate-receiving",
-            "/dynamics365/supply-chain/warehousing/mixed-license-plate-receiving",
-            "/dynamics365/supply-chain/warehousing/mobile-app-titles-instructions",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-promoted-fields",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-item-inquiry",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-detours",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-data-inquiry",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-media-capture",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-company-logo"
-          ]
-        },
-        {
-          "title": [
-            "Dynamics 365 Supply Chain Management",
-            "Dynamics 365 Supply Chain Management",
-            "Warehouse management",
-            "The Warehouse Management mobile app",
-            "Set up fields and menus for mobile devices",
-            "Examples of mobile device menu item configurations"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/supply-chain/warehousing/license-plate-build",
-            "/dynamics365/supply-chain/warehousing/mobile-device-movement-menu",
-            "/dynamics365/supply-chain/warehousing/mobile-device-move-by-template-menu",
-            "/dynamics365/supply-chain/warehousing/tasks/set-up-mobile-device-menu-item-purchase-order-putaway",
-            "/dynamics365/supply-chain/warehousing/tasks/set-up-mobile-device-menu-item-register-received-items",
-            "/dynamics365/supply-chain/warehousing/pick-line-overview",
-            "/dynamics365/supply-chain/warehousing/tasks/create-mobile-device-license-plate-consolidation",
-            "/dynamics365/supply-chain/warehousing/mobile-device-complete-mixed-lp-menu"
-          ]
-        },
-        {
-          "title": [
-            "Dynamics 365 Supply Chain Management",
-            "Dynamics 365 Supply Chain Management",
-            "Warehouse management",
-            "The Warehouse Management mobile app",
-            "Manage mobile devices and sessions from Supply Chain Management"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/supply-chain/warehousing/mobile-device-parameters",
-            "/dynamics365/supply-chain/warehousing/mobile-device-workspace",
-            "/dynamics365/supply-chain/warehousing/mobile-device-user-settings",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-events",
-            "/dynamics365/supply-chain/warehousing/work-user-sessions"
-          ]
-        },
-        {
-          "title": [
-            "Dynamics 365 Supply Chain Management",
-            "Dynamics 365 Supply Chain Management",
-            "Warehouse management",
-            "The Warehouse Management mobile app",
-            "Extend and customize the Warehouse Management mobile app"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/supply-chain/warehousing/warehouse-app-hardware-integration",
-            "/dynamics365/supply-chain/supply-chain-dev/process-guide-framework",
-            "/dynamics365/supply-chain/warehousing/step-icons-titles"
-          ]
-        },
-        {
-          "title": [
-            "Dynamics 365 Supply Chain Management",
-            "Dynamics 365 Supply Chain Management",
-            "Warehouse management",
-            "The Warehouse Management mobile app",
-            "Work with the Warehouse Management mobile app"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/supply-chain/warehousing/warehouse-app-user-settings",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-autosubmit-behavior",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-calculator",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-haptic-feedback",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-accessibility",
-            "/dynamics365/supply-chain/warehousing/warehouse-management-mobile-app-insights",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-log-view",
-            "/dynamics365/supply-chain/warehousing/warehouse-app-network-diagnostics"
-          ]
-        },
-        {
-          "title": [
-            "Dynamics 365 Supply Chain Management",
-            "Dynamics 365 Supply Chain Management",
-            "Warehouse management",
             "Warehouse configuration"
           ],
           "landing": null,
@@ -205118,6 +205211,152 @@
             "/dynamics365/supply-chain/warehousing/wms-only-mode-shared-and-external-detail-use",
             "/dynamics365/supply-chain/warehousing/wms-only-mode-example",
             "/dynamics365/supply-chain/warehousing/wms-only-mode-faq"
+          ]
+        },
+        {
+          "title": [
+            "Dynamics 365 Supply Chain Management",
+            "Dynamics 365 Supply Chain Management",
+            "The Warehouse Management mobile app",
+            "App news, versions, and release schedule"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/whats-new",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/app-renamed-version-5",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/control-updates",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/support-info",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/migrating-from-v3-v4"
+          ]
+        },
+        {
+          "title": [
+            "Dynamics 365 Supply Chain Management",
+            "Dynamics 365 Supply Chain Management",
+            "The Warehouse Management mobile app",
+            "Install, set up, and connect mobile devices"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/install-configure-mobile-app",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/connection-settings",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/client-settings",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/authenticate-user-based",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/user-based-auth-faq",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/custom-app-registration",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/conditional-access-enable",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/qr-code",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/intune-user-based",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/authenticate-qr-code",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-work-users"
+          ]
+        },
+        {
+          "title": [
+            "Dynamics 365 Supply Chain Management",
+            "Dynamics 365 Supply Chain Management",
+            "The Warehouse Management mobile app",
+            "Install, set up, and connect mobile devices",
+            "Set up bar code scanning"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-barcode-support",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/scan-bar-codes-using-a-camera",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/adv-scanner-config"
+          ]
+        },
+        {
+          "title": [
+            "Dynamics 365 Supply Chain Management",
+            "Dynamics 365 Supply Chain Management",
+            "The Warehouse Management mobile app",
+            "Set up fields and menus for mobile devices"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/configure-field-names-priorities",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-menu-items",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/display-older-batches-within-warehouses",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/pick-oldest-batch",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/license-plate-receiving",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/mixed-license-plate-receiving",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-app-titles-instructions",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/promoted-fields",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/item-inquiry",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/detours",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/data-inquiry",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/media-capture",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/company-logo"
+          ]
+        },
+        {
+          "title": [
+            "Dynamics 365 Supply Chain Management",
+            "Dynamics 365 Supply Chain Management",
+            "The Warehouse Management mobile app",
+            "Set up fields and menus for mobile devices",
+            "Examples of mobile device menu item configurations"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/license-plate-build",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-movement-menu",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-move-by-template-menu",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/set-up-mobile-device-menu-item-purchase-order-putaway",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/set-up-mobile-device-menu-item-register-received-items",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/pick-line-overview",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/create-mobile-device-license-plate-consolidation",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-complete-mixed-lp-menu"
+          ]
+        },
+        {
+          "title": [
+            "Dynamics 365 Supply Chain Management",
+            "Dynamics 365 Supply Chain Management",
+            "The Warehouse Management mobile app",
+            "Manage mobile devices and sessions from Supply Chain Management"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-parameters",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-workspace",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-user-settings",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/events",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/work-user-sessions"
+          ]
+        },
+        {
+          "title": [
+            "Dynamics 365 Supply Chain Management",
+            "Dynamics 365 Supply Chain Management",
+            "The Warehouse Management mobile app",
+            "Extend and customize the Warehouse Management mobile app"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/hardware-integration",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/process-guide-framework",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/step-icons-titles"
+          ]
+        },
+        {
+          "title": [
+            "Dynamics 365 Supply Chain Management",
+            "Dynamics 365 Supply Chain Management",
+            "The Warehouse Management mobile app",
+            "Work with the Warehouse Management mobile app"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/user-settings",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/autosubmit-behavior",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/calculator",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/haptic-feedback",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/accessibility",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-app-insights",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/log-view",
+            "/dynamics365/supply-chain/supply-chain-management-mobile-app/network-diagnostics"
           ]
         },
         {
@@ -209662,9 +209901,9 @@
     },
     {
       "path": "/entra/global-secure-access",
-      "since": "2026-12-04",
-      "sig": "c431bddc3fa4aa031dd73605f0d2893fe0dabb8d",
-      "pages": 211,
+      "since": "2026-12-07",
+      "sig": "2f15be5dc8fa7b68d5ce2cbcf8a522d1e2bfa631",
+      "pages": 212,
       "groups": [
         {
           "title": [],
@@ -209819,6 +210058,7 @@
           ],
           "landing": null,
           "pages": [
+            "/entra/global-secure-access/concept-resilient-access",
             "/entra/global-secure-access/concept-clients",
             "/entra/global-secure-access/concept-secure-enterprise-browser",
             "/entra/global-secure-access/concept-bring-your-own-device",
@@ -211376,9 +211616,9 @@
     },
     {
       "path": "/entra/identity-platform",
-      "since": "2026-11-23",
-      "sig": "a6a9526328fc26cebab526d6d96a601a408567f2",
-      "pages": 302,
+      "since": "2026-12-07",
+      "sig": "23338dd61d7f318e4ed74b1431c0fe2a01bc5f33",
+      "pages": 303,
       "groups": [
         {
           "title": [],
@@ -211491,6 +211731,7 @@
           "pages": [
             "/entra/identity-platform/security-best-practices-for-app-registration",
             "/entra/identity-platform/identifier-uri-restrictions",
+            "/entra/identity-platform/service-principal-credential-restrictions",
             "/entra/identity-platform/secure-least-privileged-access",
             "/entra/identity-platform/secure-group-access-control",
             "/entra/identity-platform/content-security-policy",
@@ -226290,8 +226531,8 @@
     },
     {
       "path": "/fabric/data-engineering",
-      "since": "2026-11-23",
-      "sig": "8c5e03f60232678605eaec0b2a6bfd94bfbddffa",
+      "since": "2026-12-07",
+      "sig": "aca0f9a25b1e964e51adb8333ef7a7280d7b0755",
       "pages": 321,
       "groups": [
         {
@@ -227379,13 +227620,13 @@
           "landing": null,
           "pages": [
             "/fabric/data-engineering/user-data-functions/connect-to-data-sources",
+            "/fabric/data-warehouse/fabric-user-data-functions",
             "/fabric/data-engineering/user-data-functions/generate-invocation-code",
             "/fabric/data-engineering/user-data-functions/create-functions-activity-data-pipelines",
             "/fabric/data-engineering/user-data-functions/activator-action-function",
             "/fabric/data-engineering/notebookutils/notebookutils-user-data-function",
             "/fabric/real-time-hub/business-events/tutorial-business-events-user-data-function-activation-email",
-            "/fabric/data-engineering/user-data-functions/tutorial-invoke-from-python-app",
-            "/fabric/data-warehouse/fabric-user-data-functions"
+            "/fabric/data-engineering/user-data-functions/tutorial-invoke-from-python-app"
           ]
         },
         {
@@ -227524,9 +227765,9 @@
     },
     {
       "path": "/fabric/data-factory",
-      "since": "2026-12-04",
-      "sig": "4e43635444c8424521ce3500cdf7f90da40fbf0b",
-      "pages": 556,
+      "since": "2026-12-07",
+      "sig": "f3ffa46ab32c5289162e47ac8eb120ba39b7470f",
+      "pages": 557,
       "groups": [
         {
           "title": [],
@@ -229216,6 +229457,7 @@
             "/fabric/data-factory/incremental-copy-job",
             "/fabric/data-factory/cdc-copy-job",
             "/fabric/data-factory/audit-columns-copy-job",
+            "/fabric/data-factory/copy-job-eventstream",
             "/fabric/data-factory/copy-job-activity",
             "/fabric/data-factory/copy-job-with-virtual-network-data-gateway",
             "/fabric/data-factory/cicd-copy-job",
@@ -230368,9 +230610,9 @@
     },
     {
       "path": "/fabric/data-warehouse",
-      "since": "2026-12-04",
-      "sig": "d252dd4baf5102b2c4c065df7f2a2ac70f011ad2",
-      "pages": 176,
+      "since": "2026-12-07",
+      "sig": "09c995ae2acbdce424a6c66bd8a69bb955bb2ada",
+      "pages": 177,
       "groups": [
         {
           "title": [],
@@ -230516,7 +230758,8 @@
             "/fabric/data-warehouse/cross-warehouse-development-database-projects",
             "/fabric/data-warehouse/troubleshoot-git-integration",
             "/fabric/data-warehouse/upgrade-warehouse",
-            "/fabric/data-warehouse/deployment-scripts"
+            "/fabric/data-warehouse/deployment-scripts",
+            "/fabric/data-warehouse/deployment-configurations"
           ]
         },
         {
@@ -233079,9 +233322,9 @@
     },
     {
       "path": "/fabric/real-time-intelligence",
-      "since": "2026-12-04",
-      "sig": "1c2a1ec9ada2901d27268fec6f11747cb4c789cf",
-      "pages": 1639,
+      "since": "2026-12-07",
+      "sig": "3f28299175647c938ecf17d2d35c93afeaaa03c2",
+      "pages": 1640,
       "groups": [
         {
           "title": [],
@@ -235229,6 +235472,7 @@
           ],
           "landing": null,
           "pages": [
+            "/fabric/real-time-intelligence/data-activator/activator-trigger-driven-agents",
             "/fabric/real-time-intelligence/data-activator/combine-multiple-streams",
             "/fabric/real-time-intelligence/data-activator/alert-stop-events"
           ]
@@ -248924,9 +249168,9 @@
     },
     {
       "path": "/microsoft-copilot-studio",
-      "since": "2026-12-04",
-      "sig": "7de659d6779da223855888ed02e526de149b0e41",
-      "pages": 491,
+      "since": "2026-12-07",
+      "sig": "fc31c76fca22b873dfe9e86ccc820667c1ec468f",
+      "pages": 494,
       "groups": [
         {
           "title": [],
@@ -249026,6 +249270,7 @@
           "landing": null,
           "pages": [
             "/microsoft-copilot-studio/agents-experience/authoring-instructions",
+            "/microsoft-copilot-studio/agents-experience/computer-use-overview",
             "/microsoft-copilot-studio/agents-experience/task-agents-overview",
             "/microsoft-copilot-studio/agents-experience/authoring-agent-account",
             "/microsoft-copilot-studio/agents-experience/authoring-agent-status"
@@ -250135,8 +250380,10 @@
             "/microsoft-copilot-studio/workflows-experience/microsoft-365-copilot-node-workflow",
             "/microsoft-copilot-studio/workflows-experience/classify-node-workflow",
             "/microsoft-copilot-studio/workflows-experience/extract-node-workflow",
+            "/microsoft-copilot-studio/workflows-experience/code-node-workflow",
             "/microsoft-copilot-studio/workflows-experience/flows-request-for-information",
             "/microsoft-copilot-studio/workflows-experience/flow-agent",
+            "/microsoft-copilot-studio/workflows-experience/manage-connections-workflow",
             "/microsoft-copilot-studio/workflows-experience/faq-workflows"
           ]
         },
@@ -251460,9 +251707,9 @@
     },
     {
       "path": "/microsoftteams",
-      "since": "2026-12-04",
-      "sig": "b8cb747803955bb3d889f278c0e16694c9f2f51a",
-      "pages": 1156,
+      "since": "2026-12-07",
+      "sig": "c8c620bd22083f0ad408f28c7a5a30b4ed21c965",
+      "pages": 1160,
       "groups": [
         {
           "title": [],
@@ -252878,6 +253125,20 @@
             "/microsoftteams/configure-call-spam-filtering",
             "/microsoftteams/music-on-hold",
             "/microsoftteams/call-park-and-retrieve"
+          ]
+        },
+        {
+          "title": [
+            "Voice - Teams Calling, Phone, and PSTN connectivity",
+            "Voice policies and settings",
+            "Call delegation for resource accounts"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoftteams/call-delegation-resource-accounts",
+            "/microsoftteams/call-delegation-resource-accounts-setup",
+            "/microsoftteams/call-delegation-resource-accounts-routing",
+            "/microsoftteams/phones/shared-line-keys-resource-accounts"
           ]
         },
         {
@@ -254677,9 +254938,9 @@
     },
     {
       "path": "/microsoftteams/platform",
-      "since": "2026-12-04",
-      "sig": "2ab2002ba0c573a795bd1a1184b26ca52d45f8c2",
-      "pages": 343,
+      "since": "2026-12-07",
+      "sig": "338656384e26278c25f6d1ed1580240526bd91df",
+      "pages": 365,
       "groups": [
         {
           "title": [],
@@ -255683,6 +255944,110 @@
         },
         {
           "title": [
+            "Reference",
+            "Teams Developer CLI"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoftteams/platform/reference/teams-developer-cli",
+            "/microsoftteams/platform/reference/teams-developer-cli/command-reference",
+            "/microsoftteams/platform/reference/teams-developer-cli/login",
+            "/microsoftteams/platform/reference/teams-developer-cli/logout",
+            "/microsoftteams/platform/reference/teams-developer-cli/status",
+            "/microsoftteams/platform/reference/teams-developer-cli/feedback",
+            "/microsoftteams/platform/reference/teams-developer-cli/self-update"
+          ]
+        },
+        {
+          "title": [
+            "Reference",
+            "Teams Developer CLI",
+            "teams app"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoftteams/platform/reference/teams-developer-cli/app",
+            "/microsoftteams/platform/reference/teams-developer-cli/app-manifest",
+            "/microsoftteams/platform/reference/teams-developer-cli/app-package",
+            "/microsoftteams/platform/reference/teams-developer-cli/app-bot",
+            "/microsoftteams/platform/reference/teams-developer-cli/app-rsc"
+          ]
+        },
+        {
+          "title": [
+            "Reference",
+            "Teams Developer CLI",
+            "teams app",
+            "auth"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoftteams/platform/reference/teams-developer-cli/app-auth",
+            "/microsoftteams/platform/reference/teams-developer-cli/app-auth-secret"
+          ]
+        },
+        {
+          "title": [
+            "Reference",
+            "Teams Developer CLI",
+            "teams agent"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoftteams/platform/reference/teams-developer-cli/agent"
+          ]
+        },
+        {
+          "title": [
+            "Reference",
+            "Teams Developer CLI",
+            "teams agent",
+            "blueprint"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoftteams/platform/reference/teams-developer-cli/agent-blueprint",
+            "/microsoftteams/platform/reference/teams-developer-cli/agent-blueprint-permissions"
+          ]
+        },
+        {
+          "title": [
+            "Reference",
+            "Teams Developer CLI",
+            "teams agent",
+            "user"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoftteams/platform/reference/teams-developer-cli/agent-user",
+            "/microsoftteams/platform/reference/teams-developer-cli/agent-user-permissions"
+          ]
+        },
+        {
+          "title": [
+            "Reference",
+            "Teams Developer CLI",
+            "teams project"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoftteams/platform/reference/teams-developer-cli/project",
+            "/microsoftteams/platform/reference/teams-developer-cli/project-new"
+          ]
+        },
+        {
+          "title": [
+            "Reference",
+            "Teams Developer CLI",
+            "teams config"
+          ],
+          "landing": null,
+          "pages": [
+            "/microsoftteams/platform/reference/teams-developer-cli/config"
+          ]
+        },
+        {
+          "title": [
             "Additional resources"
           ],
           "landing": null,
@@ -255698,9 +256063,9 @@
     },
     {
       "path": "/partner-center",
-      "since": "2026-12-04",
-      "sig": "94f1dd66593d9a2ae309a751b8cd6eb27e408fc6",
-      "pages": 1185,
+      "since": "2026-12-07",
+      "sig": "1b96f73f631a4dbb8e7c2c2eb6517c3f25cc1897",
+      "pages": 1186,
       "groups": [
         {
           "title": [],
@@ -255859,7 +256224,8 @@
             "/partner-center/account-settings/account-settings-overview",
             "/partner-center/account-settings/partner-center-account-setup",
             "/partner-center/account-settings/account-structure",
-            "/partner-center/account-settings/check-direct-bill-authorization-status"
+            "/partner-center/account-settings/check-direct-bill-authorization-status",
+            "/partner-center/account-settings/check-indirect-reseller-authorization-status"
           ]
         },
         {
@@ -273440,9 +273806,9 @@
     },
     {
       "path": "/power-platform/admin",
-      "since": "2026-12-04",
-      "sig": "775045ba5c65f8b6f232536f34d2e33f62121698",
-      "pages": 546,
+      "since": "2026-12-07",
+      "sig": "3ca73b718c9f7fe86a53cc06659c0d4f983211c3",
+      "pages": 547,
       "groups": [
         {
           "title": [
@@ -274072,6 +274438,7 @@
           "pages": [
             "/power-platform/admin/monitoring/monitor-power-apps",
             "/power-platform/admin/monitoring/monitor-power-automate",
+            "/power-platform/admin/monitoring/monitor-power-pages",
             "/power-platform/admin/monitoring/monitor-copilot-studio"
           ]
         },
@@ -283373,9 +283740,9 @@
     },
     {
       "path": "/sharepoint",
-      "since": "2026-12-04",
-      "sig": "a59c9ee2b6c29ec3daa6194452d1098d90d577d3",
-      "pages": 356,
+      "since": "2026-12-07",
+      "sig": "aad39cbc4de7e7dbf82545f3e1b3df2ac9048f73",
+      "pages": 357,
       "groups": [
         {
           "title": [
@@ -283662,6 +284029,7 @@
             "/sharepoint/data-access-governance-sensitivity-label-report",
             "/sharepoint/data-access-governance-sharing-links-report",
             "/sharepoint/data-access-governance-everyone-except-external-user-report",
+            "/sharepoint/access-denied-report-for-sharepoint-policies",
             "/sharepoint/site-access-review",
             "/sharepoint/powershell-for-data-access-governance"
           ]
@@ -330028,7 +330396,7 @@
     "/azure/azure-signalr/swagger": "2026-11-23",
     "/azure/azure-sovereign-clouds/private/azure-local": "2026-11-23",
     "/azure/azure-sovereign-clouds/private/foundry-local/disconnected-operations": "2026-11-23",
-    "/azure/azure-sovereign-clouds/private/foundry-local/guardrails": "2026-11-09",
+    "/azure/azure-sovereign-clouds/private/foundry-local/guardrails": "2026-12-07",
     "/azure/azure-sovereign-clouds/public": "2026-11-23",
     "/azure/azure-sovereign-clouds/public/sovereign-control-panel": "2026-11-23",
     "/azure/azure-sovereign-clouds/sovereign-business-continuity": "2026-11-23",
@@ -331228,7 +331596,7 @@
     "/cli/azure/workload-orchestration": "2026-11-23",
     "/cli/azure/workload-orchestration-preview": "2026-11-23",
     "/cli/azure/workloads": "2026-11-23",
-    "/copilot/adopt": "2026-11-09",
+    "/copilot/adopt": "2026-12-07",
     "/copilot/cowork/guidance": "2026-11-30",
     "/copilot/finance/agent-in-copilot-chat": "2026-11-23",
     "/copilot/finance/collections": "2026-11-23",
@@ -331239,9 +331607,9 @@
     "/copilot/finance/responsible-ai": "2026-11-23",
     "/copilot/finance/variance": "2026-11-23",
     "/copilot/finance/whats-new": "2026-11-23",
-    "/copilot/implement": "2026-11-09",
-    "/copilot/manage": "2026-11-09",
-    "/copilot/plan": "2026-11-09",
+    "/copilot/implement": "2026-12-07",
+    "/copilot/manage": "2026-12-07",
+    "/copilot/plan": "2026-12-07",
     "/defender-cloud-apps/ops-guide": "2026-11-23",
     "/defender-endpoint/api": "2026-11-23",
     "/defender-endpoint/malware": "2026-11-23",
@@ -331496,7 +331864,7 @@
     "/dynamics365/commerce/responsible-ai": "2026-11-23",
     "/dynamics365/commerce/tasks": "2026-11-23",
     "/dynamics365/common-scheduler/developer": "2026-11-23",
-    "/dynamics365/contact-center/extend/analytics": "2026-11-09",
+    "/dynamics365/contact-center/extend/analytics": "2026-12-07",
     "/dynamics365/contact-center/extend/api": "2026-11-23",
     "/dynamics365/customer-insights": "2026-11-23",
     "/dynamics365/customer-insights/journeys/developer": "2026-11-23",
@@ -331738,6 +332106,7 @@
     "/dynamics365/supply-chain/service-management": "2026-11-23",
     "/dynamics365/supply-chain/supplier-engagement": "2026-11-23",
     "/dynamics365/supply-chain/supply-chain-dev": "2026-11-23",
+    "/dynamics365/supply-chain/supply-chain-management-mobile-app": "2026-12-07",
     "/dynamics365/supply-chain/traceability": "2026-11-23",
     "/dynamics365/supply-chain/traceability/developer": "2026-11-23",
     "/dynamics365/supply-chain/transportation": "2026-11-23",
@@ -332141,7 +332510,7 @@
     "/microsoft-365/commerce/licenses": "2026-11-23",
     "/microsoft-365/commerce/services": "2026-11-23",
     "/microsoft-365/commerce/subscriptions": "2026-11-23",
-    "/microsoft-365/copilot": "2026-11-09",
+    "/microsoft-365/copilot": "2026-12-07",
     "/microsoft-365/copilot-managed-runtime/developer/agents/cli": "2026-11-30",
     "/microsoft-365/copilot-managed-runtime/developer/apps": "2026-11-16",
     "/microsoft-365/copilot-managed-runtime/guidance/admin-playbook": "2026-11-30",
@@ -332223,6 +332592,7 @@
     "/microsoftteams/platform/messaging-extensions/how-to": "2026-11-23",
     "/microsoftteams/platform/messaging-extensions/how-to/action-commands": "2026-11-23",
     "/microsoftteams/platform/messaging-extensions/how-to/search-commands": "2026-11-23",
+    "/microsoftteams/platform/reference/teams-developer-cli": "2026-12-07",
     "/microsoftteams/platform/resources": "2026-11-23",
     "/microsoftteams/platform/samples": "2026-11-23",
     "/microsoftteams/platform/tabs": "2026-11-23",
@@ -332471,16 +332841,16 @@
     "/security/zero-trust/develop": "2026-11-23",
     "/security/zero-trust/integrate": "2026-11-23",
     "/security/zero-trust/sfi": "2026-11-23",
-    "/services-hub/microsoft-engage-center": "2026-12-04",
-    "/services-hub/microsoft-engage-center/features": "2026-11-23",
-    "/services-hub/microsoft-engage-center/get-started": "2026-11-23",
-    "/services-hub/microsoft-engage-center/health": "2026-11-23",
-    "/services-hub/microsoft-engage-center/health/incident-readiness": "2026-11-23",
-    "/services-hub/microsoft-engage-center/health/remediation-steps-ad": "2026-11-23",
-    "/services-hub/microsoft-engage-center/roles": "2026-11-23",
-    "/services-hub/microsoft-engage-center/support": "2026-11-23",
-    "/services-hub/microsoft-engage-center/user-management": "2026-11-23",
+    "/services-hub/administration": "2026-12-07",
+    "/services-hub/get-started": "2026-12-07",
+    "/services-hub/health": "2026-12-07",
+    "/services-hub/health/remediation-steps-ad": "2026-12-07",
+    "/services-hub/incident-response": "2026-12-07",
     "/services-hub/release-notes/services-hub-news": "2026-11-23",
+    "/services-hub/resources": "2026-12-07",
+    "/services-hub/settings": "2026-12-07",
+    "/services-hub/support": "2026-12-07",
+    "/services-hub/user-management": "2026-12-07",
     "/sharepoint/administration": "2026-11-23",
     "/sharepoint/dev/apis": "2026-11-23",
     "/sharepoint/dev/apis/syntex": "2026-11-23",
@@ -333073,6 +333443,7 @@
     "/troubleshoot/microsoft-365/purview/sensitivity-labels": "2026-11-23",
     "/troubleshoot/microsoft-edge/development": "2026-11-23",
     "/troubleshoot/microsoft-edge/experience": "2026-11-23",
+    "/troubleshoot/microsoft-edge/manageability": "2026-12-07",
     "/troubleshoot/microsoft-edge/security": "2026-11-23",
     "/troubleshoot/microsoftteams/files": "2026-11-23",
     "/troubleshoot/microsoftteams/meetings": "2026-11-23",
