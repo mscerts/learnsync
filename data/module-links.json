@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-11-30T21:39:12.303Z",
+  "lastChecked": "2026-12-07T22:06:21.716Z",
   "scope": "courses",
   "fullRefreshAt": "2026-11-16",
   "modules": [
@@ -719,14 +719,6 @@
       "links": []
     },
     {
-      "path": "/training/modules/add-domain-microsoft-365",
-      "unitSig": "35249dfe6015116c0a2d46e325083521e15ad85c",
-      "unit": "/training/modules/add-domain-microsoft-365/7-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
       "path": "/training/modules/add-human-loop-workflows-copilot-studio",
       "unitSig": "3e3cf286f988ac35dc2db82950b8df0c1dcc5327",
       "unit": "/training/modules/add-human-loop-workflows-copilot-studio/6-summary",
@@ -891,10 +883,10 @@
     },
     {
       "path": "/training/modules/agent-365-govern",
-      "unitSig": "6772d935c52889ba54c6d4191a501c31e4210a15",
+      "unitSig": "bcd84c1523f5d0d8c3098f49f9816c59e4e77564",
       "unit": "/training/modules/agent-365-govern/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -1322,14 +1314,6 @@
       "links": []
     },
     {
-      "path": "/training/modules/analyze-microsoft-365-workplace-data-use-microsoft-viva-insights",
-      "unitSig": "4f6a19c2dff5dcd3a63a670eecaa7950ae453d51",
-      "unit": "/training/modules/analyze-microsoft-365-workplace-data-use-microsoft-viva-insights/8-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
       "path": "/training/modules/analyze-monitor-tune-ai-powered-business-solutions",
       "unitSig": "11d4f7feda00a2c660d3b26f883867b5095fd500",
       "unit": "/training/modules/analyze-monitor-tune-ai-powered-business-solutions/8-module-summary",
@@ -1469,10 +1453,10 @@
     },
     {
       "path": "/training/modules/analyze-visualize-data-copilot",
-      "unitSig": "583914a0989e5336d5c0750d1da5fb940da38b06",
+      "unitSig": "d1dd26ec2c5530aa81a5ddac2d4667ad3e5f9ff5",
       "unit": "/training/modules/analyze-visualize-data-copilot/5-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -1849,24 +1833,26 @@
     },
     {
       "path": "/training/modules/automate-inspection-health",
-      "unitSig": "f1f62a4ca4ad7489499abaca2c26be8908babdec",
+      "unitSig": "b33596eac5d2337ac90823be67dbff917509d2dd",
       "unit": "/training/modules/automate-inspection-health/12-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
           "path": "/azure/well-architected/operational-excellence/devops-culture",
           "text": "DevOps checklist - Azure Design Review Framework | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/architecture/checklist/dev-ops"
+          "was": "/azure/architecture/checklist/dev-ops",
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
           "path": "/azure/devops/organizations/notifications/about-notifications",
           "text": "Events, subscriptions, and notifications - Azure DevOps | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/devops/notifications/concepts-events-and-notifications"
+          "was": "/azure/devops/notifications/concepts-events-and-notifications",
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -2253,10 +2239,10 @@
     },
     {
       "path": "/training/modules/backup-restore-databases",
-      "unitSig": "170113fdf387d00a9f8d681df0cc7333f9e222dc",
+      "unitSig": "258d6e30eb03e9f1d82ecc8b0c44c34820c308d4",
       "unit": "/training/modules/backup-restore-databases/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -2574,10 +2560,10 @@
     },
     {
       "path": "/training/modules/build-edt-enums-finance-operations",
-      "unitSig": "3aa1abceb92e5e067b709383d176bfc8111f5d5a",
+      "unitSig": "db97f2f9cf6d8006bc3eb170df57acb5ec24e8be",
       "unit": "/training/modules/build-edt-enums-finance-operations/6-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -3040,12 +3026,6 @@
           "section": "Learn more"
         },
         {
-          "kind": "docs",
-          "path": "/microsoftteams/platform/toolkit/overview-agents-toolkit",
-          "text": "Microsoft 365 Agents Toolkit overview",
-          "section": "Learn more"
-        },
-        {
           "kind": "external",
           "url": "https://github.com/microsoft/agent-framework",
           "text": "Microsoft Agent Framework",
@@ -3138,11 +3118,44 @@
     },
     {
       "path": "/training/modules/build-tables-finance-operations",
-      "unitSig": "f3b0868e7f0af71475ae274d2c3ebf7dced47ac9",
+      "unitSig": "4420ecee37feae9b1ffc44838d996685d6b43a19",
       "unit": "/training/modules/build-tables-finance-operations/6-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
+    },
+    {
+      "path": "/training/modules/build-validate-pipelines-containers-artifacts-ai-assistance",
+      "unitSig": "feac9c9c619e5b8509630d532ec7e6e998bb2b07",
+      "unit": "/training/modules/build-validate-pipelines-containers-artifacts-ai-assistance/8-summary",
+      "unitTitle": "Summary",
+      "harvestedAt": "2026-12-07",
+      "links": [
+        {
+          "kind": "docs",
+          "path": "/azure/devops/pipelines/process/stages",
+          "text": "Azure Pipelines stages",
+          "section": "Learn more"
+        },
+        {
+          "kind": "external",
+          "url": "https://docs.docker.com/build/building/multi-stage/",
+          "text": "Docker multi-stage builds",
+          "section": "Learn more"
+        },
+        {
+          "kind": "docs",
+          "path": "/azure/devops/artifacts/feeds/views",
+          "text": "Azure Artifacts feed views",
+          "section": "Learn more"
+        },
+        {
+          "kind": "external",
+          "url": "https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry",
+          "text": "GitHub Container registry",
+          "section": "Learn more"
+        }
+      ]
     },
     {
       "path": "/training/modules/build-workspaces-finance-operations",
@@ -3164,7 +3177,8 @@
           "path": "/plugins/overview-declarative-agent",
           "text": "Declarative agents for Microsoft 365 Copilot overview",
           "section": "Learn more",
-          "was": "/microsoft-365-copilot/extensibility/overview-declarative-agent"
+          "was": "/microsoft-365-copilot/extensibility/overview-declarative-agent",
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -3199,10 +3213,10 @@
     },
     {
       "path": "/training/modules/business-central-teams-integration",
-      "unitSig": "247fcc527d6ff9a76ec4c126ca7283f8e7f136de",
+      "unitSig": "dfa7fb79d95948528cce615323d63fd0012386dc",
       "unit": "/training/modules/business-central-teams-integration/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -4246,10 +4260,10 @@
     },
     {
       "path": "/training/modules/configure-automatic-deployment-azure-sql-database",
-      "unitSig": "c3e806861d1b8ee625233f0b5fd3d8d50a896d7c",
+      "unitSig": "7f09b9b964a671d8367166aa92ac37fcba93418f",
       "unit": "/training/modules/configure-automatic-deployment-azure-sql-database/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -4717,14 +4731,6 @@
       ]
     },
     {
-      "path": "/training/modules/configure-client-connectivity-microsoft-365",
-      "unitSig": "3c48e7d1fbf85d8af86092b1efb89bea14ced5a1",
-      "unit": "/training/modules/configure-client-connectivity-microsoft-365/7-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
       "path": "/training/modules/configure-code-scanning",
       "unitSig": "178f739e467ced739504cb66e6f8d318c944b7ee",
       "unit": "/training/modules/configure-code-scanning/7-summary",
@@ -4882,26 +4888,26 @@
     },
     {
       "path": "/training/modules/configure-currencies-dyn365-finance",
-      "unitSig": "df5ed8dee072d8e6a6b25ee20c517351bdcf1994",
+      "unitSig": "9df1321b014c514809d1fb0e7122031cd9af5898",
       "unit": "/training/modules/configure-currencies-dyn365-finance/6-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
       "path": "/training/modules/configure-database-authentication-authorization",
-      "unitSig": "915c2850855f78027e2e53c6a541734b732b6261",
+      "unitSig": "f2c3cf0e87ecf6b1ed7f0a668c337590c7337851",
       "unit": "/training/modules/configure-database-authentication-authorization/9-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
       "path": "/training/modules/configure-databases-for-optimal-performance",
-      "unitSig": "709ad51459e90078d83502cf0c3f8ba381d94472",
+      "unitSig": "add2b2f4c3523d7b142f5fa1997b3a12f27e86a9",
       "unit": "/training/modules/configure-databases-for-optimal-performance/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -5280,9 +5286,10 @@
       "links": [
         {
           "kind": "docs",
-          "path": "/microsoftteams/devices/device-management",
+          "path": "/microsoftteams/rooms/inventory",
           "text": "Manage your devices in Microsoft Teams",
-          "section": "Resources"
+          "section": "Resources",
+          "was": "/microsoftteams/devices/device-management"
         },
         {
           "kind": "docs",
@@ -5299,9 +5306,10 @@
         },
         {
           "kind": "docs",
-          "path": "/microsoftteams/rooms/rooms-manage",
+          "path": "/microsoftteams/rooms/rooms-pro-management",
           "text": "Manage Microsoft Teams Rooms",
-          "section": "Resources"
+          "section": "Resources",
+          "was": "/microsoftteams/rooms/rooms-manage"
         },
         {
           "kind": "docs",
@@ -5366,10 +5374,10 @@
     },
     {
       "path": "/training/modules/configure-electronic-reporting-finance-operations",
-      "unitSig": "14cc3e5ef478c00a28c17ca31e7f7f60d348f7ea",
+      "unitSig": "9f8aa03d9a2f7264ea782546eaf46660cc3b4089",
       "unit": "/training/modules/configure-electronic-reporting-finance-operations/6-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -5734,14 +5742,6 @@
       ]
     },
     {
-      "path": "/training/modules/configure-microsoft-365-experience",
-      "unitSig": "e47c8b4ce52e4fa5f68ea1ab87667d593c7d185d",
-      "unit": "/training/modules/configure-microsoft-365-experience/11-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
       "path": "/training/modules/configure-model-driven-apps-customer-engagement-apps",
       "unitSig": "2994258ca9543592544458b9a7f4d95882b5a163",
       "unit": "/training/modules/configure-model-driven-apps-customer-engagement-apps/12-summary",
@@ -5927,10 +5927,10 @@
     },
     {
       "path": "/training/modules/configure-provision-environments",
-      "unitSig": "96aae23bf26c5ee6d1f3d54c753cec38d039b3ba",
+      "unitSig": "252d43578d6c3ee6072c68b2415dae9f1876affe",
       "unit": "/training/modules/configure-provision-environments/10-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
@@ -5955,14 +5955,16 @@
           "path": "/azure/devops/pipelines/tasks/reference/run-visual-studio-testsusing-test-agent-v1",
           "text": "Run Functional Tests task - Azure Pipelines | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/devops/pipelines/tasks/test/run-functional-tests"
+          "was": "/azure/devops/pipelines/tasks/test/run-functional-tests",
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
           "path": "/azure/azure-monitor/app/availability",
           "text": "Monitor availability with URL ping tests - Azure Monitor | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/azure-monitor/app/monitor-web-app-availability"
+          "was": "/azure/azure-monitor/app/monitor-web-app-availability",
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -6223,10 +6225,10 @@
     },
     {
       "path": "/training/modules/configure-sql-server-resources-optimal-performance",
-      "unitSig": "5942dbf363f1690b5d053f857bac9b60699ead53",
+      "unitSig": "71c84eb4d8b1e6dc48e3a90fa911a557569993d4",
       "unit": "/training/modules/configure-sql-server-resources-optimal-performance/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -6479,10 +6481,10 @@
     },
     {
       "path": "/training/modules/configure-use-budget-planning-dyn365-finance",
-      "unitSig": "3c92e4244f11d0fb2434ed31b2a3681b4afab219",
+      "unitSig": "dcd15c76f14b25011826a381b3a13f6442a6971b",
       "unit": "/training/modules/configure-use-budget-planning-dyn365-finance/5-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -7127,10 +7129,10 @@
     },
     {
       "path": "/training/modules/connect-intelligent-cloud-dynamics-365-business-central",
-      "unitSig": "f8131d497fc5b6a4d2958444e1d5b7985c020320",
+      "unitSig": "63a7645e8a05040c697120a439994d83324fd38a",
       "unit": "/training/modules/connect-intelligent-cloud-dynamics-365-business-central/5-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -7233,8 +7235,7 @@
           "path": "/training/paths/automate-process-power-automate",
           "text": "Automate a business process using Power Automate",
           "section": "Links to related modules (and sites) for specific topics",
-          "was": "/training/paths/automate-process-using-flow",
-          "checked": "2026-11-30"
+          "was": "/training/paths/automate-process-using-flow"
         },
         {
           "kind": "training",
@@ -7630,10 +7631,10 @@
     },
     {
       "path": "/training/modules/create-azure-resources-by-using-azure-cli",
-      "unitSig": "5035a9ef957b58736a7349272156252c3a21a744",
+      "unitSig": "9b3c14c55ce2947f38acddd2f35265f8c03d029f",
       "unit": "/training/modules/create-azure-resources-by-using-azure-cli/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
@@ -7744,10 +7745,10 @@
     },
     {
       "path": "/training/modules/create-classes-finance-operations",
-      "unitSig": "21fac53e6aee1df8b1226204c2e2f60e3e5a2ecf",
+      "unitSig": "55bb3c8aeb843428fc87bacf899bd5c638c45dba",
       "unit": "/training/modules/create-classes-finance-operations/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
@@ -7988,14 +7989,6 @@
       "path": "/training/modules/create-fiscal-calendars-years-periods-dyn365-finance",
       "unitSig": "9f02064665d7eb9475f6fef5b207f73d7f370fe4",
       "unit": "/training/modules/create-fiscal-calendars-years-periods-dyn365-finance/11-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
-      "path": "/training/modules/create-information-barriers",
-      "unitSig": "0de8c4a3ea65bb58eda94e4e525af302c171904c",
-      "unit": "/training/modules/create-information-barriers/8-summary",
       "unitTitle": "Summary",
       "harvestedAt": "2026-11-16",
       "links": []
@@ -8340,10 +8333,10 @@
     },
     {
       "path": "/training/modules/create-release-pipeline-devops",
-      "unitSig": "4888a30d23f8557e23a1544dddb7c969c33f7580",
+      "unitSig": "9191667f15e18f2c15d62416aa175e3101ba0f85",
       "unit": "/training/modules/create-release-pipeline-devops/13-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
@@ -8664,10 +8657,10 @@
     },
     {
       "path": "/training/modules/customize-dynamics-365-business-central",
-      "unitSig": "dba2bf93733c9be7bd6bd77fe0d4ebf2e45bf487",
+      "unitSig": "0102a27c20392ccc2f7251cc603f46e338c85f52",
       "unit": "/training/modules/customize-dynamics-365-business-central/4-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -9355,10 +9348,10 @@
     },
     {
       "path": "/training/modules/deploy-iaas-solutions-with-azure-sql",
-      "unitSig": "77a1da5db83a10e63591ec32e54769cbd556e559",
+      "unitSig": "3e49fe8918c54054cd1ff29a1145063250ae1114",
       "unit": "/training/modules/deploy-iaas-solutions-with-azure-sql/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-23",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -9542,14 +9535,6 @@
       ]
     },
     {
-      "path": "/training/modules/deploy-microsoft-365-apps-enterprise",
-      "unitSig": "416b9f38018f8a9a53e5d43ffdae3b76a27e8c56",
-      "unit": "/training/modules/deploy-microsoft-365-apps-enterprise/13-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
       "path": "/training/modules/deploy-microsoft-defender-for-endpoints-environment",
       "unitSig": "a43ad62b2931832b6255be166e735c2c0f58831c",
       "unit": "/training/modules/deploy-microsoft-defender-for-endpoints-environment/10-summary-resources",
@@ -9676,10 +9661,10 @@
     },
     {
       "path": "/training/modules/deploy-paas-solutions-with-azure-sql",
-      "unitSig": "93920bd77186eaa35d51c4b22f1c8cbde8b22404",
+      "unitSig": "d24a4af81ab4889efe832cbd9a2bf8cdf253c407",
       "unit": "/training/modules/deploy-paas-solutions-with-azure-sql/9-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-23",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -10766,10 +10751,10 @@
     },
     {
       "path": "/training/modules/describe-high-availability-disaster-recovery-strategies",
-      "unitSig": "cf31c9f5d41ef75959b6c6f7d1e887b2c8126e3e",
+      "unitSig": "bfc9faa1506017ccb3b6af26b60b2e34854ce4ab",
       "unit": "/training/modules/describe-high-availability-disaster-recovery-strategies/9-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -10814,10 +10799,10 @@
     },
     {
       "path": "/training/modules/describe-identity-protection-governance-capabilities",
-      "unitSig": "b6d18851f3999813871910751315d8cc7d7e9fd7",
+      "unitSig": "fe4ea8b74d5567b66e88c1efbb2562bba69be43f",
       "unit": "/training/modules/describe-identity-protection-governance-capabilities/7-summary-resources",
       "unitTitle": "Summary & resources",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
@@ -11174,10 +11159,10 @@
     },
     {
       "path": "/training/modules/describe-performance-monitoring",
-      "unitSig": "f2c794b35b89c86b3b073b52d519cdeb4504d18a",
+      "unitSig": "69878d38d8b984227f54c0ba367b4ca6adc0e6ec",
       "unit": "/training/modules/describe-performance-monitoring/10-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -11717,10 +11702,10 @@
     },
     {
       "path": "/training/modules/describe-security-capabilities-of-azure-sentinel",
-      "unitSig": "790b1d36b71ec93dbe7ba054c2de998ed1ee3e43",
+      "unitSig": "9ff7eb8ac10cbafb02ad77555894f98638d263fd",
       "unit": "/training/modules/describe-security-capabilities-of-azure-sentinel/6-summary-resources",
       "unitTitle": "Summary and resources",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
@@ -11745,14 +11730,16 @@
           "path": "/azure/sentinel/microsoft-sentinel-onboard",
           "text": "Connect Microsoft Sentinel to Microsoft Defender XDR",
           "section": "lead",
-          "was": "/defender-xdr/microsoft-sentinel-onboard"
+          "was": "/defender-xdr/microsoft-sentinel-onboard",
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
           "path": "/azure/sentinel/threat-detection",
           "text": "Threat detection in Microsoft Sentinel",
           "section": "lead",
-          "was": "/azure/sentinel/detect-threats-built-in"
+          "was": "/azure/sentinel/detect-threats-built-in",
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -11765,7 +11752,8 @@
           "path": "/defender-xdr/isoc-overview",
           "text": "What are unified security operations in the Microsoft Defender portal?",
           "section": "lead",
-          "was": "/unified-secops-platform/overview-unified-security"
+          "was": "/unified-secops-platform/overview-unified-security",
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -12597,10 +12585,10 @@
     },
     {
       "path": "/training/modules/design-container-build-strategy",
-      "unitSig": "d5407ca22aee6ae7c6411e21b441bd0b3d01c789",
+      "unitSig": "410258dad319f999ab36d761a955d96af277e62f",
       "unit": "/training/modules/design-container-build-strategy/10-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
@@ -12631,7 +12619,7 @@
           "path": "/devops/deliver/what-are-microservices",
           "text": "What are Microservices?",
           "section": "Learn more",
-          "checked": "2026-11-16"
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -13778,6 +13766,14 @@
       ]
     },
     {
+      "path": "/training/modules/design-observability-feedback-agentic-devops",
+      "unitSig": "e0e3ed1059b49b24be75cc4b1b8e0160e58d8c75",
+      "unit": "/training/modules/design-observability-feedback-agentic-devops/9-summary",
+      "unitTitle": "Summary and incident-investigation handoff",
+      "harvestedAt": "2026-12-07",
+      "links": []
+    },
+    {
       "path": "/training/modules/design-optimize-indexing-strategy-azure-cosmos-db-nosql",
       "unitSig": "17f566e40ec5f1f883433127ec601f47672f24f7",
       "unit": "/training/modules/design-optimize-indexing-strategy-azure-cosmos-db-nosql/9-summary",
@@ -13956,6 +13952,14 @@
           "was": "/azure/azure-monitor/platform/itsmc-overview"
         }
       ]
+    },
+    {
+      "path": "/training/modules/design-release-strategies-ai-assisted-deployment-pipelines",
+      "unitSig": "266b8a2bf183c2d771fcf933bb4645b133f61eed",
+      "unit": "/training/modules/design-release-strategies-ai-assisted-deployment-pipelines/9-summary",
+      "unitTitle": "Summary",
+      "harvestedAt": "2026-12-07",
+      "links": []
     },
     {
       "path": "/training/modules/design-resiliency-strategy-common-cyberthreats-like-ransomware",
@@ -17207,16 +17211,17 @@
           "path": "/microsoft-agent-365/admin/manage-copilot-agents-integrated-apps",
           "text": "Writing Coach agent",
           "section": "Additional reading",
-          "was": "/microsoft-365/copilot/agent-essentials/m365-agents-admin-guide"
+          "was": "/microsoft-365/copilot/agent-essentials/m365-agents-admin-guide",
+          "checked": "2026-12-07"
         }
       ]
     },
     {
       "path": "/training/modules/draft-refine-business-content",
-      "unitSig": "b5c56e72e5cc7ae616ea68602dd01113e3e3b1d4",
+      "unitSig": "30c5414ecb70797884344274f94b0a6addfe9bb2",
       "unit": "/training/modules/draft-refine-business-content/5-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -18931,10 +18936,10 @@
     },
     {
       "path": "/training/modules/evaluate-performance-improvements",
-      "unitSig": "1dbba9eabdf02b99189079082831f718b1ad7730",
+      "unitSig": "273c2ffcc2ab41a6db4d6cbdb7dcbc20eb1b0e9e",
       "unit": "/training/modules/evaluate-performance-improvements/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
@@ -19044,14 +19049,6 @@
       "links": []
     },
     {
-      "path": "/training/modules/examine-azure-identity-protection",
-      "unitSig": "97bc8c9e7540ac764a585e149db6e6a9c2659640",
-      "unit": "/training/modules/examine-azure-identity-protection/7-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
       "path": "/training/modules/examine-components-of-modern-data-warehouse",
       "unitSig": "4281e672ca154208676d61856dd34936f77d6532",
       "unit": "/training/modules/examine-components-of-modern-data-warehouse/7-summary",
@@ -19065,46 +19062,6 @@
           "section": "Next steps"
         }
       ]
-    },
-    {
-      "path": "/training/modules/examine-data-governance-solutions-microsoft-purview",
-      "unitSig": "86e668f1c6b5e73bc4bda854860c9822eed8ca13",
-      "unit": "/training/modules/examine-data-governance-solutions-microsoft-purview/8-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
-      "path": "/training/modules/examine-exchange-online-protection",
-      "unitSig": "1c85a0157bac30750ef6b218418e6511af43ec31",
-      "unit": "/training/modules/examine-exchange-online-protection/9-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
-      "path": "/training/modules/examine-microsoft-defender-office-365",
-      "unitSig": "ff18155fce38984a636344e6c496c7a53c5d122f",
-      "unit": "/training/modules/examine-microsoft-defender-office-365/9-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
-      "path": "/training/modules/examine-microsoft-secure-score",
-      "unitSig": "82115c1d35c4b34752316eec001069102293ae1f",
-      "unit": "/training/modules/examine-microsoft-secure-score/7-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
-      "path": "/training/modules/examine-privileged-identity-management",
-      "unitSig": "3f2df7907722dfeed92e7cd687dfd70c571e517c",
-      "unit": "/training/modules/examine-privileged-identity-management/6-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
     },
     {
       "path": "/training/modules/examine-sap-netweaver-anydb",
@@ -19137,14 +19094,6 @@
           "was": "/azure/architecture/reference-architectures/sap/sap-s4hana"
         }
       ]
-    },
-    {
-      "path": "/training/modules/examine-threat-vectors-data-breaches",
-      "unitSig": "939428621194775c0eeb525583f269c4bc1e6df0",
-      "unit": "/training/modules/examine-threat-vectors-data-breaches/13-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
     },
     {
       "path": "/training/modules/execute-across-warehouse-supply-chain-management",
@@ -19379,10 +19328,10 @@
     },
     {
       "path": "/training/modules/explore-azure-automation-devops",
-      "unitSig": "7e854f6adc73dfc0099295401c509e35b27664d1",
+      "unitSig": "b78cab02188c313a31fcd4e53abb48e010b62407",
       "unit": "/training/modules/explore-azure-automation-devops/13-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
@@ -19696,10 +19645,10 @@
     },
     {
       "path": "/training/modules/explore-azure-databricks",
-      "unitSig": "2c2dab24f51c54b47a642e7b130a227056e8570c",
+      "unitSig": "d4edf0a30100321fbc273f672af4c114714f5a8f",
       "unit": "/training/modules/explore-azure-databricks/08-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
@@ -20022,10 +19971,10 @@
     },
     {
       "path": "/training/modules/explore-azure-pipelines",
-      "unitSig": "a4d192c7b3ad9627283824a0e124f57af6e6cc52",
+      "unitSig": "43a785bdc1e504ee481548b69bbdabedf4c1f272",
       "unit": "/training/modules/explore-azure-pipelines/6-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
@@ -20553,38 +20502,42 @@
     },
     {
       "path": "/training/modules/explore-data-for-data-science-microsoft-fabric",
-      "unitSig": "be016e68462766aceadacdb5d20b178ed002881b",
+      "unitSig": "1d1c344c3148cb4c6fed7388ae56517ea29f0012",
       "unit": "/training/modules/explore-data-for-data-science-microsoft-fabric/10-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
-          "path": "/fabric/data-engineering/how-to-use-notebook",
-          "text": "How to use Microsoft Fabric notebooks",
-          "section": "lead"
+          "path": "/fabric/data-engineering/fabric-notebook-selection-guide",
+          "text": "Choose a notebook kernel",
+          "section": "Learn more"
         },
         {
           "kind": "docs",
-          "path": "/fabric/data-engineering/author-execute-notebook",
-          "text": "Develop, execute, and manage Microsoft Fabric notebooks",
-          "section": "lead"
+          "path": "/fabric/data-engineering/create-and-use-environment",
+          "text": "Create and use a Fabric environment",
+          "section": "Learn more"
+        },
+        {
+          "kind": "docs",
+          "path": "/fabric/data-science/read-write-pandas",
+          "text": "Read and write data with pandas",
+          "section": "Learn more"
         },
         {
           "kind": "docs",
           "path": "/fabric/data-engineering/notebook-visualization",
           "text": "Notebook visualization in Microsoft Fabric",
-          "section": "lead"
+          "section": "Learn more"
+        },
+        {
+          "kind": "docs",
+          "path": "/fabric/data-engineering/notebookutils/notebookutils-power-query",
+          "text": "Power Query in notebooks (preview)",
+          "section": "Learn more"
         }
       ]
-    },
-    {
-      "path": "/training/modules/explore-data-management-practices",
-      "unitSig": "37732fb2eea5afc8104798c2d3753e8266469448",
-      "unit": "/training/modules/explore-data-management-practices/7-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
     },
     {
       "path": "/training/modules/explore-dynamics-365-contact-center",
@@ -20606,16 +20559,14 @@
           "path": "/power-apps/maker/data-platform/data-platform-intro",
           "text": "What is Dataverse?",
           "section": "Links to related modules (and sites) for specific topics",
-          "was": "/power-apps/maker/common-data-service/data-platform-intro",
-          "checked": "2026-11-30"
+          "was": "/power-apps/maker/common-data-service/data-platform-intro"
         },
         {
           "kind": "docs",
           "path": "/dynamics365/fin-ops-core/dev-itpro/organization-administration/architecture-overview",
           "text": "finance and operations apps application architecture",
           "section": "Links to related modules (and sites) for specific topics",
-          "was": "/dynamics365/fin-ops-core/fin-ops/imp-lifecycle/architecture-overview",
-          "checked": "2026-11-30"
+          "was": "/dynamics365/fin-ops-core/fin-ops/imp-lifecycle/architecture-overview"
         },
         {
           "kind": "docs",
@@ -20628,8 +20579,7 @@
           "path": "/dynamics365/fin-ops-core/dev-itpro/get-started/cloud-prem-comparison",
           "text": "Comparison of cloud and on-premises features",
           "section": "Links to related modules (and sites) for specific topics",
-          "was": "/dynamics365/fin-ops-core/fin-ops/get-started/cloud-prem-comparison",
-          "checked": "2026-11-30"
+          "was": "/dynamics365/fin-ops-core/fin-ops/get-started/cloud-prem-comparison"
         },
         {
           "kind": "docs",
@@ -20671,14 +20621,6 @@
           "section": "lead"
         }
       ]
-    },
-    {
-      "path": "/training/modules/explore-examine-data-loss-prevention-microsoft-365",
-      "unitSig": "4e482c4fa6bbbc1a92f08f5079d7dcb04b39fa00",
-      "unit": "/training/modules/explore-examine-data-loss-prevention-microsoft-365/8-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
     },
     {
       "path": "/training/modules/explore-extensions-framework-finance-operations",
@@ -20811,10 +20753,10 @@
     },
     {
       "path": "/training/modules/explore-iaas-paas-platform-tools-for-high-availability-disaster-recovery",
-      "unitSig": "8ee81206cec8b8b41ebf6dad76a0c0407f2bf5fe",
+      "unitSig": "db2b20e8c4376349c956b6d8d3f4f6bd9daf3fbb",
       "unit": "/training/modules/explore-iaas-paas-platform-tools-for-high-availability-disaster-recovery/9-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -20918,19 +20860,11 @@
       ]
     },
     {
-      "path": "/training/modules/explore-identity-synchronization",
-      "unitSig": "c61264d0c5894cc172832d7b6be79185a9a7b262",
-      "unit": "/training/modules/explore-identity-synchronization/6-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
       "path": "/training/modules/explore-infrastructure-code-configuration-management",
-      "unitSig": "a3d60d41e331d1c59d9304c67f0460cc9fc8b599",
+      "unitSig": "56df19792da90d2443bbe7adec036476c0778ffd",
       "unit": "/training/modules/explore-infrastructure-code-configuration-management/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
@@ -20943,21 +20877,22 @@
           "path": "/devops/deliver/what-is-infrastructure-as-code",
           "text": "What is Infrastructure as Code? - Azure DevOps | Microsoft Learn",
           "section": "Learn more",
-          "checked": "2026-11-16"
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
           "path": "/azure/well-architected/operational-excellence/infrastructure-as-code-design",
           "text": "Repeatable Infrastructure - Azure Architecture Center | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/architecture/framework/devops/automation-infrastructure"
+          "was": "/azure/architecture/framework/devops/automation-infrastructure",
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
           "path": "/dotnet/architecture/cloud-native/infrastructure-as-code",
           "text": "Infrastructure as code | Microsoft Learn",
           "section": "Learn more",
-          "checked": "2026-11-16"
+          "checked": "2026-12-07"
         }
       ]
     },
@@ -21519,10 +21454,10 @@
     },
     {
       "path": "/training/modules/explore-performance-based-design",
-      "unitSig": "2e1b448a6e6f0414f99f4d7bda2780313d2eae52",
+      "unitSig": "1289d4ed0bd6a2dd382d330b2991982978469408",
       "unit": "/training/modules/explore-performance-based-design/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
@@ -21543,14 +21478,6 @@
           "section": "Additional reading"
         }
       ]
-    },
-    {
-      "path": "/training/modules/explore-plan-compliance-microsoft-365",
-      "unitSig": "bd2052cc187448ea2d304b590f00258e0b6155fb",
-      "unit": "/training/modules/explore-plan-compliance-microsoft-365/8-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
     },
     {
       "path": "/training/modules/explore-prebuilt-microsoft-365-copilot-agents",
@@ -21592,10 +21519,10 @@
     },
     {
       "path": "/training/modules/explore-query-performance-optimization",
-      "unitSig": "46b902d15b2c5be7faf6b273ca3c5cb18034b6fe",
+      "unitSig": "27ee00f0bd0b014d879b40a8545e12b3064b3f35",
       "unit": "/training/modules/explore-query-performance-optimization/10-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
@@ -21689,14 +21616,6 @@
       "links": []
     },
     {
-      "path": "/training/modules/explore-retention-policies-labels-microsoft-365",
-      "unitSig": "fdbe998feb0211b8316784991b78fc3719529212",
-      "unit": "/training/modules/explore-retention-policies-labels-microsoft-365/9-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
       "path": "/training/modules/explore-roles-responsibilities-world-of-data",
       "unitSig": "f391d75b0d29d1868a68462d15e8bc16bdce3865",
       "unit": "/training/modules/explore-roles-responsibilities-world-of-data/5-summary",
@@ -21710,14 +21629,6 @@
           "section": "Next steps"
         }
       ]
-    },
-    {
-      "path": "/training/modules/explore-security-solutions-microsoft-365-defender",
-      "unitSig": "b7084d2dd49a0c0a8bced6782e8301e28ed2db16",
-      "unit": "/training/modules/explore-security-solutions-microsoft-365-defender/9-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
     },
     {
       "path": "/training/modules/explore-self-service-capabilities",
@@ -21783,14 +21694,6 @@
       ]
     },
     {
-      "path": "/training/modules/explore-sensitivity-labels-microsoft-365",
-      "unitSig": "c90d51090f2d49b8758c5aa1c13cf9f3317b01b4",
-      "unit": "/training/modules/explore-sensitivity-labels-microsoft-365/8-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
       "path": "/training/modules/explore-teams",
       "unitSig": "4372627ea825132103001718df21d76b879c72c4",
       "unit": "/training/modules/explore-teams/11-summary",
@@ -21810,8 +21713,7 @@
           "path": "/dynamics365/fin-ops-core/dev-itpro/get-started/cloud-prem-comparison",
           "text": "Comparison of cloud and on-premises features",
           "section": "Links to related modules (and sites) for specific topics",
-          "was": "/dynamics365/fin-ops-core/fin-ops/get-started/cloud-prem-comparison",
-          "checked": "2026-11-30"
+          "was": "/dynamics365/fin-ops-core/fin-ops/get-started/cloud-prem-comparison"
         }
       ]
     },
@@ -21829,14 +21731,6 @@
           "section": "Links to related modules (and sites) for specific topics"
         }
       ]
-    },
-    {
-      "path": "/training/modules/explore-threat-intelligence-microsoft-365-defender",
-      "unitSig": "4d4891e3da53c03cedd55e2076a8287448f83b94",
-      "unit": "/training/modules/explore-threat-intelligence-microsoft-365-defender/10-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
     },
     {
       "path": "/training/modules/explore-windows-365-intune",
@@ -21887,14 +21781,6 @@
           "section": "lead"
         }
       ]
-    },
-    {
-      "path": "/training/modules/explore-zero-trust-security-model",
-      "unitSig": "cec60b5a40e144a26451599174337ab9ab244561",
-      "unit": "/training/modules/explore-zero-trust-security-model/7-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
     },
     {
       "path": "/training/modules/extend-agents-tools-github-copilot",
@@ -22021,10 +21907,10 @@
     },
     {
       "path": "/training/modules/extend-elements-finance-operations",
-      "unitSig": "6ec4a52ba88cfda6efd636518f2561707a4d3382",
+      "unitSig": "ad44e55544a4a5773070365aaf63d32574af780e",
       "unit": "/training/modules/extend-elements-finance-operations/6-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
@@ -22344,10 +22230,10 @@
     },
     {
       "path": "/training/modules/fixed-asset-deprecation-disposal-finance",
-      "unitSig": "d8ed345c5e99f11919a7f71f5daa2828a6432644",
+      "unitSig": "2fa66893bba5effdd8be799240f497df99b98b0b",
       "unit": "/training/modules/fixed-asset-deprecation-disposal-finance/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -22531,7 +22417,8 @@
           "path": "/plugins/agent-template-writing-coach",
           "text": "Writing Coach agent template",
           "section": "Additional reading",
-          "was": "/microsoft-365/copilot/extensibility/agent-template-writing-coach"
+          "was": "/microsoft-365/copilot/extensibility/agent-template-writing-coach",
+          "checked": "2026-12-07"
         }
       ]
     },
@@ -22596,11 +22483,24 @@
     },
     {
       "path": "/training/modules/generate-batch-predictions-fabric",
-      "unitSig": "739a45a47698e18d72d742e6214cedc8dd0801c7",
+      "unitSig": "ffae217e3b10dc71225aa6c3bddf0a52dbddc95f",
       "unit": "/training/modules/generate-batch-predictions-fabric/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
+      "harvestedAt": "2026-12-07",
+      "links": [
+        {
+          "kind": "docs",
+          "path": "/fabric/data-science/model-scoring-predict",
+          "text": "Model scoring with PREDICT",
+          "section": "lead"
+        },
+        {
+          "kind": "docs",
+          "path": "/fabric/data-science/machine-learning-model",
+          "text": "Machine learning models in Microsoft Fabric",
+          "section": "lead"
+        }
+      ]
     },
     {
       "path": "/training/modules/generate-images-azure-openai",
@@ -22687,10 +22587,10 @@
     },
     {
       "path": "/training/modules/get-started-chart-accounts-finance",
-      "unitSig": "cc83f5f762416a4f143580925484935f63ebe7d6",
+      "unitSig": "cb4b2ed515d1c420fd4fd69caad2f442da7a89ba",
       "unit": "/training/modules/get-started-chart-accounts-finance/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -22731,10 +22631,10 @@
     },
     {
       "path": "/training/modules/get-started-data-science-fabric",
-      "unitSig": "8de5b96a1231d9af7d20d8d2f21b370cbeafefc5",
+      "unitSig": "f74b20fc62fe3d55d56deeb681a7adf840f69eff",
       "unit": "/training/modules/get-started-data-science-fabric/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -22774,10 +22674,10 @@
     },
     {
       "path": "/training/modules/get-started-expense-management",
-      "unitSig": "e4e69aa60ac0ebbb2ba1f4d50bb363803a4e8d46",
+      "unitSig": "3fb50cc5c24f1c2b875108d167eeb2c5b3914502",
       "unit": "/training/modules/get-started-expense-management/11-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
@@ -24773,9 +24673,10 @@
         },
         {
           "kind": "docs",
-          "path": "/power-automate/create-cloud-flow-using-copilot",
+          "path": "/power-platform/important-changes-coming",
           "text": "Create a cloud flow using Copilot",
-          "section": "Further resources"
+          "section": "Further resources",
+          "was": "/power-automate/create-cloud-flow-using-copilot"
         },
         {
           "kind": "docs",
@@ -24941,10 +24842,10 @@
     },
     {
       "path": "/training/modules/identify-table-types",
-      "unitSig": "bcc66107713910c8c56007d868020872640bd08d",
+      "unitSig": "c7a3e18272b3228711b2749f9af0cc6081d68eac",
       "unit": "/training/modules/identify-table-types/12-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -25129,14 +25030,6 @@
           "section": "Learn more"
         }
       ]
-    },
-    {
-      "path": "/training/modules/implement-app-protection-use-microsoft-defender-cloud-apps",
-      "unitSig": "cdceb903371cb216d2a395909e342b35b9c54925",
-      "unit": "/training/modules/implement-app-protection-use-microsoft-defender-cloud-apps/9-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
     },
     {
       "path": "/training/modules/implement-app-registration",
@@ -25377,10 +25270,10 @@
     },
     {
       "path": "/training/modules/implement-bicep",
-      "unitSig": "36611bdf09b11f746ced4a0d8a2aef520cca2dcb",
+      "unitSig": "f074d7bbe2b50aa1c081115bf060cdba4bf19fe9",
       "unit": "/training/modules/implement-bicep/10-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
@@ -25563,10 +25456,10 @@
     },
     {
       "path": "/training/modules/implement-compliance-controls-sensitive-data",
-      "unitSig": "806eeca4c598b248c8136192260a222eaa875d8a",
+      "unitSig": "214a878fc738ee0128fbe5d7abdb658a6e5ef44c",
       "unit": "/training/modules/implement-compliance-controls-sensitive-data/11-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -25587,10 +25480,10 @@
     },
     {
       "path": "/training/modules/implement-cost-management",
-      "unitSig": "4b8afe0f074043709aed70640de2b99664e76a65",
+      "unitSig": "2b988870b630956dc9dda9241e66dcd11681c9df",
       "unit": "/training/modules/implement-cost-management/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
@@ -25617,22 +25510,6 @@
           "section": "lead"
         }
       ]
-    },
-    {
-      "path": "/training/modules/implement-data-classification-sensitive-information",
-      "unitSig": "46d921becbfb6a34ded357952c0c3b8b9c5e21e2",
-      "unit": "/training/modules/implement-data-classification-sensitive-information/9-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
-      "path": "/training/modules/implement-data-loss-prevention-policies-microsoft-365",
-      "unitSig": "7ca723262ce2beb729fb0acacfe2616a43d69615",
-      "unit": "/training/modules/implement-data-loss-prevention-policies-microsoft-365/9-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
     },
     {
       "path": "/training/modules/implement-data-operations-azure-managed-redis",
@@ -25807,17 +25684,18 @@
     },
     {
       "path": "/training/modules/implement-desired-state-configuration-dsc",
-      "unitSig": "2528a5337272d3459370a2615869067d101973b9",
+      "unitSig": "f463c1727385eed9dea7a92c538826c150f6a114",
       "unit": "/training/modules/implement-desired-state-configuration-dsc/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
           "path": "/azure/devops/pipelines/release/define-multistage-release-process",
           "text": "Building a pipeline with DSC - Azure Pipelines",
           "section": "Additional resources",
-          "was": "/azure/devops/pipelines/release/dsc-cicd"
+          "was": "/azure/devops/pipelines/release/dsc-cicd",
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -26020,14 +25898,6 @@
           "section": "Learn more"
         }
       ]
-    },
-    {
-      "path": "/training/modules/implement-endpoint-protection-use-microsoft-defender-endpoint",
-      "unitSig": "e68a9fb64826620b1d9d9dbe809e1f231abd7492",
-      "unit": "/training/modules/implement-endpoint-protection-use-microsoft-defender-endpoint/9-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
     },
     {
       "path": "/training/modules/implement-event-messaging-azure-managed-redis",
@@ -26675,14 +26545,6 @@
       ]
     },
     {
-      "path": "/training/modules/implement-insider-risk-management",
-      "unitSig": "1c11110d4a821873d1354653a68c5da6967c5410",
-      "unit": "/training/modules/implement-insider-risk-management/9-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
       "path": "/training/modules/implement-integrated-cache",
       "unitSig": "a72bd024d6e9e70848df32dd830baf565ea12737",
       "unit": "/training/modules/implement-integrated-cache/6-summary",
@@ -27034,10 +26896,10 @@
     },
     {
       "path": "/training/modules/implement-open-source-software-azure",
-      "unitSig": "6c1fbe18790185043ee83906ec30dd2ed632fc0c",
+      "unitSig": "b79a001d73671d3c150f958fe74cf0aed63ca7e2",
       "unit": "/training/modules/implement-open-source-software-azure/9-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "external",
@@ -27546,14 +27408,6 @@
       ]
     },
     {
-      "path": "/training/modules/implement-sensitivity-labels-microsoft-365",
-      "unitSig": "801fe8cbae9f024d9eab72e52d6739f2ec3713a9",
-      "unit": "/training/modules/implement-sensitivity-labels-microsoft-365/9-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
       "path": "/training/modules/implement-storage-account-security",
       "unitSig": "4a0ca778ebdbfb5d9908c1137ee5fd8038162109",
       "unit": "/training/modules/implement-storage-account-security/7-summary",
@@ -27608,64 +27462,51 @@
       ]
     },
     {
-      "path": "/training/modules/implement-synchronization-tools",
-      "unitSig": "32ec5ea6e4141c44a6da81bf3924aab6d324c953",
-      "unit": "/training/modules/implement-synchronization-tools/8-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
       "path": "/training/modules/implement-test-progressive-exposure-deployment",
-      "unitSig": "c0ce5e8c201503abb7c92b6a41f0adf3fb552f7b",
+      "unitSig": "4aca2d2933a9f33afa7c908223aa908e43ecbdab",
       "unit": "/training/modules/implement-test-progressive-exposure-deployment/5-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
           "path": "/azure/devops/pipelines/release",
           "text": "Progressively expose your releases using deployment rings - Azure DevOps | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/devops/migrate/phase-rollout-with-rings"
+          "was": "/azure/devops/migrate/phase-rollout-with-rings",
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
           "path": "/devops/deliver/what-is-continuous-delivery",
           "text": "What is Continuous Delivery? - Azure DevOps | Microsoft Learn",
           "section": "Learn more",
-          "checked": "2026-11-16"
+          "checked": "2026-12-07"
         }
       ]
     },
     {
-      "path": "/training/modules/implement-threat-protection-use-microsoft-defender-office-365",
-      "unitSig": "ac569c4e7bd61953b0708f2a9f94d4638e341a8a",
-      "unit": "/training/modules/implement-threat-protection-use-microsoft-defender-office-365/8-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
       "path": "/training/modules/implement-tools-track-usage-flow",
-      "unitSig": "6188dd9a6f4c3ed2abf3fb1aa3b628f86beabca0",
+      "unitSig": "3554c408eef5e7b47e085057a1c9129eb98f9f76",
       "unit": "/training/modules/implement-tools-track-usage-flow/11-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
           "path": "/azure/cloud-adoption-framework/manage/monitor",
           "text": "Continuous monitoring with Azure Monitor - Azure Monitor | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/azure-monitor/continuous-monitoring"
+          "was": "/azure/azure-monitor/continuous-monitoring",
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
           "path": "/azure/azure-monitor/fundamentals/overview",
           "text": "Azure Monitor overview - Azure Monitor | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/azure-monitor/overview"
+          "was": "/azure/azure-monitor/overview",
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -27678,7 +27519,8 @@
           "path": "/azure/azure-monitor/fundamentals/monitor-azure-resource",
           "text": "Azure Monitor best practices - Azure Monitor | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/azure-monitor/best-practices"
+          "was": "/azure/azure-monitor/best-practices",
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -27691,7 +27533,8 @@
           "path": "/azure/azure-monitor/app/javascript-sdk",
           "text": "Application Insights for JavaScript web apps - Azure Monitor | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/azure-monitor/app/javascript"
+          "was": "/azure/azure-monitor/app/javascript",
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -27699,7 +27542,7 @@
           "text": "KQL quick reference | Microsoft Learn",
           "section": "Learn more",
           "was": "/azure/data-explorer/kql-quick-reference",
-          "checked": "2026-11-16"
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -27707,7 +27550,7 @@
           "text": "Tutorial: Use Kusto queries in Azure Data Explorer and Azure Monitor | Microsoft Learn",
           "section": "Learn more",
           "was": "/azure/data-explorer/kusto/query/tutorial",
-          "checked": "2026-11-16"
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -27715,7 +27558,7 @@
           "text": "Kusto Query Language (KQL) overview | Microsoft Learn",
           "section": "Learn more",
           "was": "/azure/data-explorer/kusto/query",
-          "checked": "2026-11-16"
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -27723,7 +27566,7 @@
           "text": "Time series analysis in Azure Data Explorer | Microsoft Learn",
           "section": "Learn more",
           "was": "/azure/data-explorer/time-series-analysis",
-          "checked": "2026-11-16"
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -27731,35 +27574,39 @@
           "text": "KQL best practices | Microsoft Learn",
           "section": "Learn more",
           "was": "/azure/data-explorer/kusto/query/best-practices",
-          "checked": "2026-11-16"
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
           "path": "/azure/app-testing/load-testing/overview-what-is-azure-load-testing",
           "text": "What is Azure Load Testing? | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/load-testing/overview-what-is-azure-load-testing"
+          "was": "/azure/load-testing/overview-what-is-azure-load-testing",
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
           "path": "/azure/app-testing/load-testing/quickstart-create-and-run-load-test",
           "text": "Create a load test with Azure Load Testing | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/load-testing/quickstart-create-and-run-load-test"
+          "was": "/azure/load-testing/quickstart-create-and-run-load-test",
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
           "path": "/azure/app-testing/load-testing/how-to-create-and-run-load-test-with-jmeter-script",
           "text": "Use a JMeter script with Azure Load Testing | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/load-testing/how-to-create-and-run-load-test-with-jmeter-script"
+          "was": "/azure/load-testing/how-to-create-and-run-load-test-with-jmeter-script",
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
           "path": "/azure/app-testing/load-testing/tutorial-identify-bottlenecks-azure-portal",
           "text": "Identify performance bottlenecks with Azure Load Testing | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/load-testing/tutorial-identify-bottlenecks-azure-portal"
+          "was": "/azure/load-testing/tutorial-identify-bottlenecks-azure-portal",
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -27790,7 +27637,8 @@
           "path": "/azure/azure-monitor/logs/log-powerbi",
           "text": "Power BI integration with Application Insights | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/azure-monitor/app/export-power-bi"
+          "was": "/azure/azure-monitor/app/export-power-bi",
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -27803,7 +27651,8 @@
           "path": "/azure/azure-monitor/fundamentals/best-practices-security",
           "text": "Data security and privacy in Azure Monitor | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/azure-monitor/logs/data-security"
+          "was": "/azure/azure-monitor/logs/data-security",
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -27923,10 +27772,10 @@
     },
     {
       "path": "/training/modules/implement-versioning-strategy",
-      "unitSig": "f8e6a92612428387c125eface93da7928c5f330a",
+      "unitSig": "b442d18e2fc224fd61cbc962ae1e2694eeae8ea3",
       "unit": "/training/modules/implement-versioning-strategy/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
@@ -27981,7 +27830,7 @@
           "path": "/nuget/concepts/package-versioning",
           "text": "NuGet package versioning",
           "section": "Learn more",
-          "checked": "2026-11-16"
+          "checked": "2026-12-07"
         },
         {
           "kind": "external",
@@ -28642,10 +28491,10 @@
     },
     {
       "path": "/training/modules/integrate-azure-finance-operations",
-      "unitSig": "8abf43ebd64d71af743fc7ab18bd72cf5ab13814",
+      "unitSig": "5669ee7361a359ef55073ced18349c1b696f9824",
       "unit": "/training/modules/integrate-azure-finance-operations/10-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "training",
@@ -28782,12 +28631,6 @@
         },
         {
           "kind": "docs",
-          "path": "/microsoftteams/platform/toolkit/overview-agents-toolkit",
-          "text": "Microsoft 365 Agents Toolkit overview",
-          "section": "Learn more"
-        },
-        {
-          "kind": "docs",
           "path": "/azure/foundry/agents/concepts/agent-identity",
           "text": "Agent identity concepts in Microsoft Foundry",
           "section": "Learn more",
@@ -28913,10 +28756,10 @@
     },
     {
       "path": "/training/modules/intercompany-accounting-dyn365-finance",
-      "unitSig": "8999197386111c056e24d8cb8433538ab75c4999",
+      "unitSig": "2883772cbc51356b77eeae70f1dee95c9f5d284b",
       "unit": "/training/modules/intercompany-accounting-dyn365-finance/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -29438,6 +29281,45 @@
       "links": []
     },
     {
+      "path": "/training/modules/introduction-agentic-devops-microsoft-tools-azure",
+      "unitSig": "f900461ff2283fe6859149da6fbccab97f22bf91",
+      "unit": "/training/modules/introduction-agentic-devops-microsoft-tools-azure/7-summary",
+      "unitTitle": "Summary",
+      "harvestedAt": "2026-12-07",
+      "links": [
+        {
+          "kind": "docs",
+          "path": "/azure/copilot/overview",
+          "text": "Microsoft Azure Copilot overview",
+          "section": "Learn more"
+        },
+        {
+          "kind": "external",
+          "url": "https://docs.github.com/copilot",
+          "text": "GitHub Copilot documentation",
+          "section": "Learn more"
+        },
+        {
+          "kind": "training",
+          "path": "/training/modules/introduction-azure-copilot-agents",
+          "text": "Introduction to Azure Copilot agents",
+          "section": "Learn more"
+        },
+        {
+          "kind": "docs",
+          "path": "/azure/devops",
+          "text": "Azure DevOps product documentation",
+          "section": "Learn more"
+        },
+        {
+          "kind": "docs",
+          "path": "/azure/well-architected/operational-excellence",
+          "text": "Azure Well-Architected Framework—Operational Excellence",
+          "section": "Learn more"
+        }
+      ]
+    },
+    {
       "path": "/training/modules/introduction-ai-speech",
       "unitSig": "e2f4c3b886143b732c00c619bd2733728713a113",
       "unit": "/training/modules/introduction-ai-speech/7-summary",
@@ -29648,7 +29530,8 @@
           "path": "/plugins/orchestrator",
           "text": "Overview of the Microsoft Copilot orchestrator",
           "section": "Learn more",
-          "was": "/microsoft-365-copilot/extensibility/orchestrator"
+          "was": "/microsoft-365-copilot/extensibility/orchestrator",
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -29754,10 +29637,10 @@
     },
     {
       "path": "/training/modules/introduction-github-packages",
-      "unitSig": "0567d20ff08253429329a8c20ce5066fdd05710e",
+      "unitSig": "2d6c64fbb185c4e43d903794706d0789608a34ec",
       "unit": "/training/modules/introduction-github-packages/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "external",
@@ -30084,10 +29967,10 @@
     },
     {
       "path": "/training/modules/introduction-to-deployment-patterns",
-      "unitSig": "4cd3bb15633a2283fd536fb1cc9b4dc42e43ab83",
+      "unitSig": "136a78930e628491a5b7cb31fbdacadb53515f85",
       "unit": "/training/modules/introduction-to-deployment-patterns/6-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
@@ -30100,23 +29983,24 @@
           "path": "/devops/deliver/what-are-microservices",
           "text": "What are Microservices? - Azure DevOps | Microsoft Learn",
           "section": "Learn more",
-          "checked": "2026-11-16"
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
           "path": "/azure/devops/pipelines/architectures/devops-pipelines-baseline-architecture",
           "text": "Design a CI/CD pipeline-using Azure DevOps - Azure Example Scenarios | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/architecture/example-scenario/apps/devops-dotnet-webapp"
+          "was": "/azure/architecture/example-scenario/apps/devops-dotnet-webapp",
+          "checked": "2026-12-07"
         }
       ]
     },
     {
       "path": "/training/modules/introduction-to-devops",
-      "unitSig": "a5d46c548bd29ce2a5b406fba322bd639a30bd33",
+      "unitSig": "8a9e52916c826719cc728aa5b4fb1ada3d6c022c",
       "unit": "/training/modules/introduction-to-devops/15-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "external",
@@ -30129,7 +30013,7 @@
           "path": "/devops/what-is-devops",
           "text": "What is DevOps? - Azure DevOps | Microsoft Learn",
           "section": "Learn more",
-          "checked": "2026-11-16"
+          "checked": "2026-12-07"
         },
         {
           "kind": "external",
@@ -30240,10 +30124,10 @@
     },
     {
       "path": "/training/modules/introduction-to-github-actions",
-      "unitSig": "37a91a09596154a7465980bd4287dfc341f5c8cd",
+      "unitSig": "1bb61b7810901f189604f9528a522a3d131131ee",
       "unit": "/training/modules/introduction-to-github-actions/11-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "external",
@@ -30267,10 +30151,10 @@
     },
     {
       "path": "/training/modules/introduction-to-github-copilot",
-      "unitSig": "face3731394c8518a42b01cd08142d2f41dde8cc",
+      "unitSig": "2260716f51922c64f87374e6780d887cc0eb2fb2",
       "unit": "/training/modules/introduction-to-github-copilot/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-30",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "external",
@@ -30304,20 +30188,38 @@
         },
         {
           "kind": "external",
-          "url": "https://docs.github.com/copilot/using-github-copilot/getting-code-suggestions-in-your-ide-with-github-copilot?tool=jetbrains",
-          "text": "Using GitHub Copilot with JetBrains Integrated Development Environments (IDEs)",
+          "url": "https://code.visualstudio.com/docs/setup/copilot",
+          "text": "Setting up GitHub Copilot in Visual Studio Code",
           "section": "References"
         },
         {
           "kind": "external",
-          "url": "https://docs.github.com/copilot/using-github-copilot/getting-code-suggestions-in-your-ide-with-github-copilot?tool=vimneovim",
-          "text": "Using GitHub Copilot with Vim/Neovim",
+          "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/set-up-copilot/install-copilot-extension?tool=visualstudio",
+          "text": "Installing GitHub Copilot in Visual Studio",
           "section": "References"
         },
         {
           "kind": "external",
-          "url": "https://docs.github.com/copilot/using-github-copilot/getting-code-suggestions-in-your-ide-with-github-copilot?tool=visualstudio",
-          "text": "Using GitHub Copilot with Visual Studio",
+          "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/set-up-copilot/install-copilot-extension?tool=jetbrains",
+          "text": "Installing GitHub Copilot in JetBrains IDEs",
+          "section": "References"
+        },
+        {
+          "kind": "external",
+          "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/set-up-copilot/install-copilot-extension?tool=eclipse",
+          "text": "Installing GitHub Copilot in Eclipse",
+          "section": "References"
+        },
+        {
+          "kind": "external",
+          "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/set-up-copilot/install-copilot-extension?tool=xcode",
+          "text": "Installing GitHub Copilot for Xcode",
+          "section": "References"
+        },
+        {
+          "kind": "external",
+          "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/set-up-copilot/install-copilot-extension?tool=vimneovim",
+          "text": "Installing GitHub Copilot in Vim/Neovim",
           "section": "References"
         },
         {
@@ -30336,10 +30238,10 @@
     },
     {
       "path": "/training/modules/introduction-to-secure-devops",
-      "unitSig": "110e19366ea9cc9f63b6a0de4f2aacb4a7cfbb66",
+      "unitSig": "75c63e427407c902dfd04d75d36bf2c75adb9752",
       "unit": "/training/modules/introduction-to-secure-devops/10-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "external",
@@ -30353,7 +30255,7 @@
           "text": "Enable DevSecOps with Azure and GitHub - DevSecOps | Microsoft Learn",
           "section": "Learn more",
           "was": "/azure/devops/devsecops",
-          "checked": "2026-11-16"
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -30389,17 +30291,17 @@
     },
     {
       "path": "/training/modules/introduction-to-transact-sql",
-      "unitSig": "e08f3789d1033a8b4192fe67fe539746f4ef2d95",
+      "unitSig": "b4ab8f42cd096d5a56844d6aa10dbb7b73089440",
       "unit": "/training/modules/introduction-to-transact-sql/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "learn-other",
           "path": "/shows/programming-databases-with-t-sql-for-beginners/introduction-to-transact-sql-2-of-7-programming-databases-with-t-sql-for-beginners",
           "text": "video tutorial",
           "section": "lead",
-          "checked": "2026-11-16"
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -30519,10 +30421,10 @@
     },
     {
       "path": "/training/modules/learn-continuous-integration-github-actions",
-      "unitSig": "ff70b7dae8a015ccc7dd7e22a5972ea522d443d7",
+      "unitSig": "c465331a9245d09367b2d42118ab6a7c0f5de0f9",
       "unit": "/training/modules/learn-continuous-integration-github-actions/12-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "external",
@@ -31041,14 +30943,6 @@
       "links": []
     },
     {
-      "path": "/training/modules/manage-accounts-licenses-microsoft-365",
-      "unitSig": "fc3f8ade1020aef77727d8aa6277a80cad2be052",
-      "unit": "/training/modules/manage-accounts-licenses-microsoft-365/12-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
       "path": "/training/modules/manage-active-directory-domain-services-flexible-single-master-operation-roles",
       "unitSig": "4c16a4709454b47acb4d0e7a3039f756f3a05240",
       "unit": "/training/modules/manage-active-directory-domain-services-flexible-single-master-operation-roles/8-summary",
@@ -31095,6 +30989,51 @@
           "text": "PowerShell 7 Module Compatibility",
           "section": "Additional reading",
           "checked": "2026-11-16"
+        }
+      ]
+    },
+    {
+      "path": "/training/modules/manage-ado-mcp-server",
+      "unitSig": "f9c6ec00104713bac6b6439f8f4a5cbba1cc0e42",
+      "unit": "/training/modules/manage-ado-mcp-server/14-summary",
+      "unitTitle": "Summary",
+      "harvestedAt": "2026-12-07",
+      "links": [
+        {
+          "kind": "docs",
+          "path": "/azure/devops",
+          "text": "Azure DevOps documentation",
+          "section": "Continue learning"
+        },
+        {
+          "kind": "docs",
+          "path": "/azure/devops/boards/get-started/what-is-azure-boards",
+          "text": "Get started with Azure Boards",
+          "section": "Continue learning"
+        },
+        {
+          "kind": "docs",
+          "path": "/azure/devops/pipelines/get-started/what-is-azure-pipelines",
+          "text": "Azure Pipelines overview",
+          "section": "Continue learning"
+        },
+        {
+          "kind": "docs",
+          "path": "/azure/devops/repos/git/pull-requests",
+          "text": "Azure Repos and pull requests",
+          "section": "Continue learning"
+        },
+        {
+          "kind": "external",
+          "url": "https://docs.github.com/copilot",
+          "text": "GitHub Copilot documentation",
+          "section": "Continue learning"
+        },
+        {
+          "kind": "external",
+          "url": "https://github.com/microsoft/azure-devops-mcp",
+          "text": "Azure DevOps MCP Server repository",
+          "section": "Continue learning"
         }
       ]
     },
@@ -31340,6 +31279,45 @@
       ]
     },
     {
+      "path": "/training/modules/manage-azure-boards-using-github-copilot",
+      "unitSig": "56b1f072b98261eef4ff6e5482b7a0ca26eae1f5",
+      "unit": "/training/modules/manage-azure-boards-using-github-copilot/15-summary",
+      "unitTitle": "Summary",
+      "harvestedAt": "2026-12-07",
+      "links": [
+        {
+          "kind": "docs",
+          "path": "/azure/devops/boards/get-started/what-is-azure-boards",
+          "text": "What is Azure Boards?",
+          "section": "Learn more"
+        },
+        {
+          "kind": "docs",
+          "path": "/azure/devops/boards/github",
+          "text": "Azure Boards and GitHub integration",
+          "section": "Learn more"
+        },
+        {
+          "kind": "docs",
+          "path": "/azure/devops/boards/github/link-to-from-github",
+          "text": "Link GitHub commits, pull requests, and issues to work items",
+          "section": "Learn more"
+        },
+        {
+          "kind": "external",
+          "url": "https://docs.github.com/copilot",
+          "text": "GitHub Copilot documentation",
+          "section": "Learn more"
+        },
+        {
+          "kind": "external",
+          "url": "https://docs.github.com/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews",
+          "text": "About pull request reviews",
+          "section": "Learn more"
+        }
+      ]
+    },
+    {
       "path": "/training/modules/manage-azure-cosmos-db-fleets",
       "unitSig": "2b02ce9e45ff11f2e5b5075997a2d57e31e7a15d",
       "unit": "/training/modules/manage-azure-cosmos-db-fleets/8-summary",
@@ -31392,10 +31370,10 @@
     },
     {
       "path": "/training/modules/manage-azure-paas-resources-using-automated-methods",
-      "unitSig": "0e3b6e1789b45cbc7ea7384e36dfd2dde997e7ac",
+      "unitSig": "864d31fc7be15caa71cfe40a9471d6043c3aa1a3",
       "unit": "/training/modules/manage-azure-paas-resources-using-automated-methods/9-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -31752,18 +31730,18 @@
     },
     {
       "path": "/training/modules/manage-fixed-assets-finance",
-      "unitSig": "b849304e8e63dc469405550b0be39076576075dc",
+      "unitSig": "3df3837f62edc69593e5d11e37ce4387a63b8d7b",
       "unit": "/training/modules/manage-fixed-assets-finance/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
       "path": "/training/modules/manage-git-branches-workflows",
-      "unitSig": "49b240d35f28d2cd6adebd9690ac2a06d136d508",
+      "unitSig": "523d481d8839b971decbea0e3ebeed1ceef2c901",
       "unit": "/training/modules/manage-git-branches-workflows/10-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
@@ -31781,8 +31759,7 @@
           "kind": "docs",
           "path": "/devops/develop/how-microsoft-develops-devops",
           "text": "How Microsoft develops modern software with DevOps - Azure DevOps | Microsoft Learn",
-          "section": "Learn more",
-          "checked": "2026-11-16"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -32117,10 +32094,10 @@
     },
     {
       "path": "/training/modules/manage-lifecycle-services-finance-operations",
-      "unitSig": "b4ab0a95538dbae0b751521a9cd27eadd1a9ccf5",
+      "unitSig": "7bc3ebdabfc4d58e017aa91015dd80227bdcb0cf",
       "unit": "/training/modules/manage-lifecycle-services-finance-operations/07-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-30",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "training",
@@ -32175,14 +32152,6 @@
       "path": "/training/modules/manage-meetings-virtual-events-experiences",
       "unitSig": "f3ddbbb8115e03bfff534f7f26b2c2f785a8e5c5",
       "unit": "/training/modules/manage-meetings-virtual-events-experiences/10-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
-      "path": "/training/modules/manage-microsoft-365",
-      "unitSig": "77a19e06d3a9f327fd3245443763c1035501922c",
-      "unit": "/training/modules/manage-microsoft-365/8-summary",
       "unitTitle": "Summary",
       "harvestedAt": "2026-11-16",
       "links": []
@@ -32490,41 +32459,9 @@
       ]
     },
     {
-      "path": "/training/modules/manage-roles-groups-microsoft-365",
-      "unitSig": "6a083b133c65007782c93217f4a329e74d61af46",
-      "unit": "/training/modules/manage-roles-groups-microsoft-365/13-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
-      "path": "/training/modules/manage-safe-attachments-microsoft-365",
-      "unitSig": "55012a51269060be6a97dce81e7aa2a496b1e544",
-      "unit": "/training/modules/manage-safe-attachments-microsoft-365/9-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
-      "path": "/training/modules/manage-safe-links-microsoft-365",
-      "unitSig": "be7279f085842ea127bd46d2577ae14e68b7d187",
-      "unit": "/training/modules/manage-safe-links-microsoft-365/9-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
       "path": "/training/modules/manage-sales-prices-dynamics-365-business-central",
       "unitSig": "4309fe1d73c22540561225d28f907b9bd4ac35f2",
       "unit": "/training/modules/manage-sales-prices-dynamics-365-business-central/8-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
-      "path": "/training/modules/manage-secure-access-microsoft-365",
-      "unitSig": "91bede87bfdbb82da9a668f33429de2a397c2b8a",
-      "unit": "/training/modules/manage-secure-access-microsoft-365/13-summary",
       "unitTitle": "Summary",
       "harvestedAt": "2026-11-16",
       "links": []
@@ -32861,20 +32798,31 @@
       "links": []
     },
     {
-      "path": "/training/modules/manage-synchronized",
-      "unitSig": "aadb5f8df30501e1b6420c1bb643e41c23ecd72f",
-      "unit": "/training/modules/manage-synchronized/9-summary",
+      "path": "/training/modules/manage-source-control-code-review-github-copilot",
+      "unitSig": "b5f93124b1dc35b47fb037cca5d7cf9c6581b4ac",
+      "unit": "/training/modules/manage-source-control-code-review-github-copilot/9-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
-      "path": "/training/modules/manage-tenant-services-microsoft-365",
-      "unitSig": "697d00afb5072fbf5f72f34281d0c1120b4e62b2",
-      "unit": "/training/modules/manage-tenant-services-microsoft-365/10-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
+      "harvestedAt": "2026-12-07",
+      "links": [
+        {
+          "kind": "external",
+          "url": "https://docs.github.com/en/get-started/using-github/github-flow",
+          "text": "GitHub flow",
+          "section": "Learn more"
+        },
+        {
+          "kind": "docs",
+          "path": "/azure/devops/repos/git/copilot-code-reviews",
+          "text": "Copilot review in Azure Repos",
+          "section": "Learn more"
+        },
+        {
+          "kind": "external",
+          "url": "https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review",
+          "text": "GitHub Copilot code review",
+          "section": "Learn more"
+        }
+      ]
     },
     {
       "path": "/training/modules/manage-testing-ai-powered-business-solutions",
@@ -33559,17 +33507,18 @@
     },
     {
       "path": "/training/modules/migrate-sql-workloads-azure-managed-instances",
-      "unitSig": "ad8b8e221b199f6b60a1aab18883da312ca8aac1",
+      "unitSig": "a83ca414b30a03c3802d0c69a23ab69f611a05ef",
       "unit": "/training/modules/migrate-sql-workloads-azure-managed-instances/9-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-23",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
           "path": "/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview",
           "text": "What is Azure SQL Managed Instance?",
           "section": "lead",
-          "was": "/azure/sql-database/sql-database-managed-instance"
+          "was": "/azure/sql-database/sql-database-managed-instance",
+          "checked": "2026-12-07"
         },
         {
           "kind": "training",
@@ -33579,19 +33528,18 @@
         },
         {
           "kind": "docs",
-          "path": "/azure/dms/dms-overview",
-          "text": "Tutorial: Migrate SQL Server to an Azure SQL Managed Instance online using DMS (classic)",
-          "section": "lead",
-          "was": "/azure/dms/tutorial-sql-server-managed-instance-online"
+          "path": "/azure/azure-sql/managed-instance/log-replay-service-migrate",
+          "text": "Migrate to Azure SQL Managed Instance using Log Replay Service",
+          "section": "lead"
         }
       ]
     },
     {
       "path": "/training/modules/migrate-sql-workloads-azure-sql-databases",
-      "unitSig": "a1b26f6a1ea5226810854370342336ae8c62fc75",
+      "unitSig": "dcdf30f70c5a5b25634859e8129723777e4098a0",
       "unit": "/training/modules/migrate-sql-workloads-azure-sql-databases/10-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-23",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
@@ -33599,7 +33547,7 @@
           "text": "Migration overview: SQL Server to Azure SQL Database",
           "section": "lead",
           "was": "/azure/azure-sql/migration-guides/database/sql-server-to-sql-database-overview",
-          "checked": "2026-11-23"
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -33609,10 +33557,9 @@
         },
         {
           "kind": "docs",
-          "path": "/azure/azure-sql/managed-instance/replication-transactional-overview",
-          "text": "Transactional Replication with Azure SQL Database",
-          "section": "lead",
-          "was": "/azure/sql-database/sql-database-managed-instance-transactional-replication"
+          "path": "/azure/azure-sql/database/replication-to-sql-database",
+          "text": "Replication to Azure SQL Database",
+          "section": "lead"
         }
       ]
     },
@@ -33701,17 +33648,17 @@
     },
     {
       "path": "/training/modules/modify-data-with-transact-sql",
-      "unitSig": "ddef4a016f9052d17219c0807189cdf41f7f8e4a",
+      "unitSig": "39a02d9b16350a8e38b31cf0ee06169e94a6494b",
       "unit": "/training/modules/modify-data-with-transact-sql/9-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "learn-other",
           "path": "/shows/programming-databases-with-t-sql-for-beginners/modify-data-with-transact-sql-7-of-7-programming-databases-with-t-sql-for-beginners",
           "text": "video tutorial",
           "section": "lead",
-          "checked": "2026-11-16"
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -34384,9 +34331,10 @@
         },
         {
           "kind": "docs",
-          "path": "/microsoftteams/alerts/device-health-status",
+          "path": "/microsoftteams/rooms/signals",
           "text": "Microsoft Teams devices Monitoring and Alerting - Microsoft Teams | Microsoft Docs",
-          "section": "Resources"
+          "section": "Resources",
+          "was": "/microsoftteams/alerts/device-health-status"
         },
         {
           "kind": "docs",
@@ -34614,10 +34562,10 @@
     },
     {
       "path": "/training/modules/ocr-vendor-invoices-finance",
-      "unitSig": "b625536ff1cf9500d4a24f3f5a434c501fe44906",
+      "unitSig": "e25cd2c110da665c4b797a323f632c188e04d6fc",
       "unit": "/training/modules/ocr-vendor-invoices-finance/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -34698,6 +34646,14 @@
       "unit": "/training/modules/operate-with-devops/10-summary",
       "unitTitle": "Summary",
       "harvestedAt": "2026-11-16",
+      "links": []
+    },
+    {
+      "path": "/training/modules/optimize-azure-reliability-with-sre-agent",
+      "unitSig": "0177bcb450aeb2c8294357f6122a5d39a1c4907a",
+      "unit": "/training/modules/optimize-azure-reliability-with-sre-agent/9-summary",
+      "unitTitle": "Summary and next steps",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -35487,10 +35443,10 @@
     },
     {
       "path": "/training/modules/plan-agile-github-projects-azure-boards",
-      "unitSig": "5862e96e59fac883df304ed23798b81d9e3e0463",
+      "unitSig": "e7f9cd4f92634851376e81500609e497854e20e4",
       "unit": "/training/modules/plan-agile-github-projects-azure-boards/14-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "external",
@@ -36466,14 +36422,6 @@
       ]
     },
     {
-      "path": "/training/modules/prepare-synchronization-microsoft-365",
-      "unitSig": "8b848e6c2896290aa8aec0abdca8c3245f6253cc",
-      "unit": "/training/modules/prepare-synchronization-microsoft-365/8-summary",
-      "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
-    },
-    {
       "path": "/training/modules/prepayment-invoices-dynamics-365-business-central",
       "unitSig": "f7034cc8300914a88f4b0769849fb71934f1647a",
       "unit": "/training/modules/prepayment-invoices-dynamics-365-business-central/8-summary",
@@ -36483,28 +36431,35 @@
     },
     {
       "path": "/training/modules/preprocess-data-with-data-wrangler-microsoft-fabric",
-      "unitSig": "7e9db39923da09313512f214075fa05b8279f4b7",
+      "unitSig": "d26d8e1491b073faa5419ad7fb4adae989409e77",
       "unit": "/training/modules/preprocess-data-with-data-wrangler-microsoft-fabric/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
           "path": "/fabric/data-science/data-wrangler",
-          "text": "How to accelerate data preparation with Data Wrangler in Microsoft Fabric",
-          "section": "lead"
+          "text": "Data Wrangler in Microsoft Fabric",
+          "section": "Learn more"
+        },
+        {
+          "kind": "docs",
+          "path": "/fabric/data-science/data-wrangler-spark",
+          "text": "Use Data Wrangler on Spark DataFrames",
+          "section": "Learn more"
         },
         {
           "kind": "training",
           "path": "/training/modules/explore-data-for-data-science-microsoft-fabric",
-          "text": "Explore data for data science with notebooks in Microsoft Fabric",
-          "section": "lead"
+          "text": "Explore data for data science with notebooks",
+          "section": "Learn more"
         },
         {
           "kind": "docs",
-          "path": "/fabric/data-engineering/notebook-visualization",
-          "text": "Notebook visualization in Microsoft Fabric",
-          "section": "lead"
+          "path": "/dotnet/machine-learning/how-to-guides/prepare-data-ml-net",
+          "text": "Prepare data for building a model",
+          "section": "Learn more",
+          "checked": "2026-12-07"
         }
       ]
     },
@@ -36520,7 +36475,8 @@
           "path": "/plugins/agent-template-idea-coach",
           "text": "Plan your presentation with Idea Coach",
           "section": "Additional reading",
-          "was": "/microsoft-365/copilot/extensibility/agent-template-idea-coach"
+          "was": "/microsoft-365/copilot/extensibility/agent-template-idea-coach",
+          "checked": "2026-12-07"
         },
         {
           "kind": "external",
@@ -36846,10 +36802,10 @@
     },
     {
       "path": "/training/modules/protect-data-transit-rest",
-      "unitSig": "e9151022d65eb03e5b855b45cbebecf0792f7184",
+      "unitSig": "97da1657b405076bca28bdff5997a99610b51834",
       "unit": "/training/modules/protect-data-transit-rest/10-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -38131,17 +38087,17 @@
     },
     {
       "path": "/training/modules/query-multiple-tables-with-joins",
-      "unitSig": "8e5126692c731ee45413b11c9efb270b36d2cf8a",
+      "unitSig": "c397b28b0310a4ee35693731197425baf9a7045d",
       "unit": "/training/modules/query-multiple-tables-with-joins/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "learn-other",
           "path": "/shows/programming-databases-with-t-sql-for-beginners/combining-multiple-tables-with-joins-in-transact-sql-4-of-7-programming-databases-with-t-sql-for-beginners",
           "text": "video tutorial",
           "section": "lead",
-          "checked": "2026-11-16"
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -38635,10 +38591,10 @@
     },
     {
       "path": "/training/modules/run-end-to-end-work-copilot",
-      "unitSig": "c0ec0d643f2ef783d8d05b9e4b15aeebb435f380",
+      "unitSig": "3c640b8c037b38cdc12a434e205689b9aa732442",
       "unit": "/training/modules/run-end-to-end-work-copilot/10-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-23",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "training",
@@ -38816,10 +38772,10 @@
     },
     {
       "path": "/training/modules/schedule-tasks-using-sql-server-agent",
-      "unitSig": "9def64be9e1b731ddc6b77895bc970e8ebe0c54d",
+      "unitSig": "6047cd47bfa60fa900ab756b2c0bf8638182fc97",
       "unit": "/training/modules/schedule-tasks-using-sql-server-agent/6-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -39792,31 +39748,34 @@
     },
     {
       "path": "/training/modules/security-copilot-getting-started",
-      "unitSig": "c72af1ebc418c635fef65e6d48b048a6d7939487",
+      "unitSig": "681428480e76d1c249b71439b3e4758251d2c25c",
       "unit": "/training/modules/security-copilot-getting-started/8-summary",
       "unitTitle": "Summary and resources",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
           "path": "/copilot/security/microsoft-security-copilot",
           "text": "What is Microsoft Security Copilot?",
           "section": "lead",
-          "was": "/security-copilot/microsoft-security-copilot"
+          "was": "/security-copilot/microsoft-security-copilot",
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
           "path": "/copilot/security/experiences-security-copilot",
           "text": "Microsoft Security Copilot experiences",
           "section": "lead",
-          "was": "/security-copilot/experiences-security-copilot"
+          "was": "/security-copilot/experiences-security-copilot",
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
           "path": "/copilot/security/authentication",
           "text": "Understand authentication in Microsoft Security Copilot",
           "section": "lead",
-          "was": "/security-copilot/authentication"
+          "was": "/security-copilot/authentication",
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -40024,18 +39983,18 @@
     },
     {
       "path": "/training/modules/set-up-acquire-fixed-assets-finance",
-      "unitSig": "b110be4d9463205fe043e5ffcdb67ef3aa68485b",
+      "unitSig": "bc28a814eed3f9533e8f1ea8d6634b534e1b774a",
       "unit": "/training/modules/set-up-acquire-fixed-assets-finance/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
       "path": "/training/modules/set-up-chart-accounts-finance",
-      "unitSig": "0b57f38a199345ccacbfbe6990ce1fd3561eef86",
+      "unitSig": "8cac2528136a3a11bf9b64067469b58d4fc6eb2b",
       "unit": "/training/modules/set-up-chart-accounts-finance/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -40064,10 +40023,10 @@
     },
     {
       "path": "/training/modules/set-up-financial-dimensions-finance",
-      "unitSig": "4a9776c906e8ba7c697a0f78236424ceecad64a4",
+      "unitSig": "5543f09cd5aa8b7f34b65c18de1a6fa2b276b66c",
       "unit": "/training/modules/set-up-financial-dimensions-finance/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -40118,10 +40077,10 @@
     },
     {
       "path": "/training/modules/set-up-onboarding-experiences",
-      "unitSig": "90f7dbb59d6982de4557ef2a75949c311259a6a9",
+      "unitSig": "d464090eb5ab9850bd059075d95ce41a1f3c6765",
       "unit": "/training/modules/set-up-onboarding-experiences/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -40190,18 +40149,18 @@
     },
     {
       "path": "/training/modules/setup-use-basic-budgeting-finance",
-      "unitSig": "bd886d240aed7b4a203ed4840c9847010cad2ebb",
+      "unitSig": "045f0caad5aeb429c18d9dc04c59589daceb12cb",
       "unit": "/training/modules/setup-use-basic-budgeting-finance/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
       "path": "/training/modules/setup-use-budget-control-finance",
-      "unitSig": "504da32200206a950e732ae9d4844bb258ba54be",
+      "unitSig": "40ec89b66dcd8c404018723fc051ed54004debec",
       "unit": "/training/modules/setup-use-budget-control-finance/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -40295,10 +40254,10 @@
     },
     {
       "path": "/training/modules/ship-invoice-items-dynamics-365-business-central",
-      "unitSig": "44b2c495b9a29d17f57f87e8c3c52eaf4389a16a",
+      "unitSig": "12f8f135ba3b7ea92b10f504db5b82ddb120210f",
       "unit": "/training/modules/ship-invoice-items-dynamics-365-business-central/5-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -40354,17 +40313,17 @@
     },
     {
       "path": "/training/modules/sort-filter-queries",
-      "unitSig": "89dd7cee71d7bee2d0a15f0b2cc6bd902f26f2b1",
+      "unitSig": "72bec04b3f28a6b83e1e4604296a30a2a8c884c4",
       "unit": "/training/modules/sort-filter-queries/9-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "learn-other",
           "path": "/shows/programming-databases-with-t-sql-for-beginners/sort-and-filter-results-in-transact-sql-3-of-7-programming-databases-with-t-sql-for-beginners",
           "text": "video tutorial",
           "section": "lead",
-          "checked": "2026-11-16"
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -40798,11 +40757,30 @@
     },
     {
       "path": "/training/modules/train-track-model-fabric",
-      "unitSig": "3ed097912696b5e15a6ade3c9c56f7f4a4ff43f1",
+      "unitSig": "5a885d09392318fb4f6b55493e172b6b607d3b3d",
       "unit": "/training/modules/train-track-model-fabric/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
+      "harvestedAt": "2026-12-07",
+      "links": [
+        {
+          "kind": "docs",
+          "path": "/fabric/data-science/machine-learning-experiment",
+          "text": "Machine learning experiments",
+          "section": "lead"
+        },
+        {
+          "kind": "docs",
+          "path": "/fabric/data-science/machine-learning-model",
+          "text": "Machine learning models",
+          "section": "lead"
+        },
+        {
+          "kind": "docs",
+          "path": "/fabric/data-science/mlflow-3-overview",
+          "text": "MLflow 3 in Fabric",
+          "section": "lead"
+        }
+      ]
     },
     {
       "path": "/training/modules/transfer-items",
@@ -40894,6 +40872,33 @@
           "path": "/training/modules/ransomware-extortion-based-threats/types-attack",
           "text": "Types of attack - Training (Microsoft Learn)",
           "section": "lead"
+        }
+      ]
+    },
+    {
+      "path": "/training/modules/transition-traditional-ops-agent-automation",
+      "unitSig": "4077c2b5ca684f625cc353360cf1e4e1c80a4ccc",
+      "unit": "/training/modules/transition-traditional-ops-agent-automation/8-summary",
+      "unitTitle": "Summary",
+      "harvestedAt": "2026-12-07",
+      "links": [
+        {
+          "kind": "training",
+          "path": "/training/modules/github-copilot-agent-mode/2-what-is-agent-mode",
+          "text": "GitHub Copilot agent mode documentation",
+          "section": "Learn more"
+        },
+        {
+          "kind": "docs",
+          "path": "/azure/developer/azure-developer-cli/overview",
+          "text": "Azure Developer CLI (azd) overview",
+          "section": "Learn more"
+        },
+        {
+          "kind": "docs",
+          "path": "/azure/azure-resource-manager/bicep/overview",
+          "text": "Infrastructure as Code with Bicep",
+          "section": "Learn more"
         }
       ]
     },
@@ -41310,19 +41315,32 @@
     },
     {
       "path": "/training/modules/understand-azure-databricks-architecture",
-      "unitSig": "878cb2be9943d8ed523f4f742ac9882329102e6e",
+      "unitSig": "67596710d1b2572348bb4b464c5cf853c02af472",
       "unit": "/training/modules/understand-azure-databricks-architecture/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
       "path": "/training/modules/understand-azure-databricks-integrations",
-      "unitSig": "5f046e837b01a6e1c3241e06d6ff6069e148ec08",
+      "unitSig": "f1719e1c6b7c360b017a2300de7e5ebfab73f825",
       "unit": "/training/modules/understand-azure-databricks-integrations/10-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
-      "links": []
+      "harvestedAt": "2026-12-07",
+      "links": [
+        {
+          "kind": "training",
+          "path": "/training/modules/use-azure-databricks-genie-teams-m365-copilot",
+          "text": "Use Azure Databricks Genie in Microsoft Teams and Microsoft 365 Copilot",
+          "section": "Where can you learn more about Genie?"
+        },
+        {
+          "kind": "training",
+          "path": "/training/modules/configure-azure-databricks-genie-teams-microsoft-copilot",
+          "text": "Configure Azure Databricks Genie for Microsoft Teams and Microsoft Copilot",
+          "section": "Where can you learn more about Genie?"
+        }
+      ]
     },
     {
       "path": "/training/modules/understand-azure-defender-cloud-workload-protection",
@@ -41510,10 +41528,10 @@
     },
     {
       "path": "/training/modules/understand-package-management",
-      "unitSig": "95593bf93dfd2378efeadd6a5b10c84aba9eadd0",
+      "unitSig": "6ed0b3c7d54576ae777ca4f4f684545b383eeda1",
       "unit": "/training/modules/understand-package-management/12-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
@@ -41567,8 +41585,7 @@
           "kind": "docs",
           "path": "/nuget",
           "text": "NuGet documentation | Microsoft Learn",
-          "section": "Learn more",
-          "checked": "2026-11-16"
+          "section": "Learn more"
         },
         {
           "kind": "external",
@@ -41682,7 +41699,7 @@
         },
         {
           "kind": "docs",
-          "path": "/copilot/manage-agents-copilot-chat",
+          "path": "/copilot/manage/manage-agents-copilot-chat",
           "text": "Additional materials",
           "section": "Resources for further learning",
           "was": "/copilot/agents"
@@ -41861,17 +41878,17 @@
     },
     {
       "path": "/training/modules/use-built-functions-transact-sql",
-      "unitSig": "3e0fba7c745cabbb2a6f125ef6feb954ac4c4397",
+      "unitSig": "931815dd7beed1326e6463421a88168bce6337bb",
       "unit": "/training/modules/use-built-functions-transact-sql/10-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "learn-other",
           "path": "/shows/programming-databases-with-t-sql-for-beginners/use-functions-and-group-by-in-transact-sql-6-of-7-programming-databases-with-t-sql-for-beginners",
           "text": "video tutorial",
           "section": "lead",
-          "checked": "2026-11-16"
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
@@ -41898,10 +41915,10 @@
     },
     {
       "path": "/training/modules/use-data-factory-pipelines-fabric",
-      "unitSig": "1c33972c1d21f66dba90deab1ed18ceff8c46ea1",
+      "unitSig": "63d406b620e4a8abc1e61b228afb405901923270",
       "unit": "/training/modules/use-data-factory-pipelines-fabric/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "docs",
@@ -42051,6 +42068,46 @@
       ]
     },
     {
+      "path": "/training/modules/use-github-copilot-cloud-operations",
+      "unitSig": "13945ec0bdcd8da516cd705f775597d3436f591e",
+      "unit": "/training/modules/use-github-copilot-cloud-operations/11-summary",
+      "unitTitle": "Summary",
+      "harvestedAt": "2026-12-07",
+      "links": [
+        {
+          "kind": "external",
+          "url": "https://code.visualstudio.com/docs/copilot/overview",
+          "text": "GitHub Copilot in Visual Studio Code",
+          "section": "Learn more"
+        },
+        {
+          "kind": "docs",
+          "path": "/azure/azure-resource-manager/bicep/overview",
+          "text": "What is Bicep?",
+          "section": "Learn more"
+        },
+        {
+          "kind": "docs",
+          "path": "/cli/azure",
+          "text": "Azure CLI documentation",
+          "section": "Learn more"
+        },
+        {
+          "kind": "docs",
+          "path": "/powershell/azure",
+          "text": "Azure PowerShell documentation",
+          "section": "Learn more",
+          "checked": "2026-12-07"
+        },
+        {
+          "kind": "docs",
+          "path": "/azure/azure-resource-manager/bicep/bicep-mcp-server",
+          "text": "Bicep MCP server",
+          "section": "Learn more"
+        }
+      ]
+    },
+    {
       "path": "/training/modules/use-master-planning",
       "unitSig": "8b5c1f28515f2ba07ca7af97821e05d82036a7df",
       "unit": "/training/modules/use-master-planning/summary",
@@ -42117,6 +42174,33 @@
       "unitTitle": "Summary",
       "harvestedAt": "2026-11-16",
       "links": []
+    },
+    {
+      "path": "/training/modules/use-plan-mode-cloud-ops",
+      "unitSig": "9b119be67f159c52326348179927d03a92144f44",
+      "unit": "/training/modules/use-plan-mode-cloud-ops/8-summary",
+      "unitTitle": "Summary",
+      "harvestedAt": "2026-12-07",
+      "links": [
+        {
+          "kind": "external",
+          "url": "https://code.visualstudio.com/docs/copilot/agents/planning",
+          "text": "Planning with agents in VS Code",
+          "section": "Learn more"
+        },
+        {
+          "kind": "external",
+          "url": "https://code.visualstudio.com/docs/copilot/agents/overview",
+          "text": "Using agents in Visual Studio Code",
+          "section": "Learn more"
+        },
+        {
+          "kind": "external",
+          "url": "https://docs.github.com/en/copilot/using-github-copilot/using-copilot-coding-agent-to-work-on-tasks/best-practices-for-using-copilot-to-work-on-tasks",
+          "text": "Best practices for using GitHub Copilot to work on tasks",
+          "section": "Learn more"
+        }
+      ]
     },
     {
       "path": "/training/modules/use-power-automate",
@@ -42451,10 +42535,10 @@
     },
     {
       "path": "/training/modules/what-generative-ai",
-      "unitSig": "b55d61db2605e1840c8ad2548adaee2b1a0800f5",
+      "unitSig": "b46234b2f3afe2ca3dba78f3b4a914fc48484636",
       "unit": "/training/modules/what-generative-ai/6-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": []
     },
     {
@@ -42726,10 +42810,10 @@
     },
     {
       "path": "/training/modules/work-smarter-with-microsoft-365-copilot-chat",
-      "unitSig": "1e65ad46642f59ae03307fd2136819b5a2ea8c21",
+      "unitSig": "06158d82ccc97e1ae70cdd48d5b0f150a18e45a5",
       "unit": "/training/modules/work-smarter-with-microsoft-365-copilot-chat/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-23",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "training",
@@ -42954,17 +43038,17 @@
     },
     {
       "path": "/training/modules/write-subqueries",
-      "unitSig": "cf0c84b8577bb5eae89fdbe92d5b946fa7bf9002",
+      "unitSig": "33d120ea4b7a80f534d31240e63b4e9d502feb7a",
       "unit": "/training/modules/write-subqueries/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-07",
       "links": [
         {
           "kind": "learn-other",
           "path": "/shows/programming-databases-with-t-sql-for-beginners/write-subqueries-in-transact-sql-5-of-7-programming-databases-with-t-sql-for-beginners",
           "text": "video tutorial",
           "section": "lead",
-          "checked": "2026-11-16"
+          "checked": "2026-12-07"
         },
         {
           "kind": "docs",
