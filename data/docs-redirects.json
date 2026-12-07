@@ -200,6 +200,22 @@
     "lastSeen": "2026-10-12"
   },
   {
+    "from": "/azure/ai-services/content-safety/concepts/provenance-detection",
+    "to": "/azure/foundry/responsible-ai/content-safety/how-to-provenance-detection",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/azure/ai-services/content-safety/how-to/how-to-provenance-detection",
+    "to": "/azure/foundry/responsible-ai/content-safety/how-to-provenance-detection",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
     "from": "/azure/aks/configure-kueue-with-cluster-autoscaler",
     "to": "/azure/aks/use-managed-kueue-extension-with-the-cluster-autoscaler-on-aks",
     "kind": "moved",
@@ -4878,6 +4894,78 @@
     "status": 301,
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-11-30"
+  },
+  {
+    "from": "/dynamics365/customer-insights/data/copilot-global-consent",
+    "to": "/dynamics365/customer-insights/data/removed-deprecated-features-customer-insights",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/customer-insights/data/copilot-overview",
+    "to": "/dynamics365/customer-insights/data/mcp-server-tools",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/customer-insights/data/dialog-with-data",
+    "to": "/dynamics365/customer-insights/data/removed-deprecated-features-customer-insights",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/customer-insights/data/faqs-dialog-data",
+    "to": "/dynamics365/customer-insights/data/removed-deprecated-features-customer-insights",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/customer-insights/data/faqs-docs-qna",
+    "to": "/dynamics365/customer-insights/data/removed-deprecated-features-customer-insights",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/customer-insights/data/faqs-segment-creation",
+    "to": "/dynamics365/customer-insights/data/removed-deprecated-features-customer-insights",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/customer-insights/data/help-pane-copilot",
+    "to": "/dynamics365/customer-insights/data/removed-deprecated-features-customer-insights",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/customer-insights/data/responsible-ai-overview",
+    "to": "/dynamics365/customer-insights/data/removed-deprecated-features-customer-insights",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/customer-insights/data/segments-copilot",
+    "to": "/dynamics365/customer-insights/data/removed-deprecated-features-customer-insights",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
   },
   {
     "from": "/dynamics365/customer-insights/journeys/mcp-server-consent",
@@ -18112,12 +18200,180 @@
     "lastSeen": "2026-11-16"
   },
   {
+    "from": "/dynamics365/supply-chain/supply-chain-dev/process-guide-framework",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/process-guide-framework",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/configure-app-field-names-priorities-warehouse",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/configure-field-names-priorities",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/configure-mobile-devices-warehouse",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-menu-items",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/display-older-batches-within-warehouses",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/display-older-batches-within-warehouses",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/install-configure-warehouse-management-app",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/install-configure-mobile-app",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/license-plate-build",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/license-plate-build",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/mixed-license-plate-receiving",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mixed-license-plate-receiving",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/mobile-app-titles-instructions",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-app-titles-instructions",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/mobile-barcode-support",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-barcode-support",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/mobile-device-complete-mixed-lp-menu",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-complete-mixed-lp-menu",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/mobile-device-move-by-template-menu",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-move-by-template-menu",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/mobile-device-movement-menu",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-movement-menu",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/mobile-device-parameters",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-parameters",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/mobile-device-user-settings",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-user-settings",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/mobile-device-work-users",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-work-users",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/mobile-device-workspace",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-device-workspace",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/pick-line-overview",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/pick-line-overview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/pick-oldest-batch",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/pick-oldest-batch",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/scan-bar-codes-using-a-camera",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/scan-bar-codes-using-a-camera",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/step-icons-titles",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/step-icons-titles",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
     "from": "/dynamics365/supply-chain/warehousing/tasks/configure-wave-processing",
     "to": "/dynamics365/supply-chain/warehousing/wave-templates",
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-10-12",
     "lastSeen": "2026-10-12"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/tasks/create-mobile-device-license-plate-consolidation",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/create-mobile-device-license-plate-consolidation",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
   },
   {
     "from": "/dynamics365/supply-chain/warehousing/tasks/cross-dock-products-receiving-warehouse-stores",
@@ -18152,6 +18408,22 @@
     "lastSeen": "2026-10-12"
   },
   {
+    "from": "/dynamics365/supply-chain/warehousing/tasks/set-up-mobile-device-menu-item-purchase-order-putaway",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/set-up-mobile-device-menu-item-purchase-order-putaway",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/tasks/set-up-mobile-device-menu-item-register-received-items",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/set-up-mobile-device-menu-item-register-received-items",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
     "from": "/dynamics365/supply-chain/warehousing/tasks/use-load-planning-workbench-plan-loads-shipments",
     "to": "/dynamics365/supply-chain/transportation/use-load-planning-workbench-plan-loads-shipments",
     "kind": "moved",
@@ -18160,12 +18432,276 @@
     "lastSeen": "2026-10-12"
   },
   {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-accessibility",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/accessibility",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-adv-scanner-config",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/adv-scanner-config",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-authenticate-qr-code",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/authenticate-qr-code",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-authenticate-user-based",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/authenticate-user-based",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-autosubmit-behavior",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/autosubmit-behavior",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-calculator",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/calculator",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-client-settings",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/client-settings",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-company-logo",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/company-logo",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-conditional-access-enable",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/conditional-access-enable",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-connection-settings",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/connection-settings",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-control-updates",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/control-updates",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-custom-app-registration",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/custom-app-registration",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-data-inquiry",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/data-inquiry",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-detours",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/detours",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-events",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/events",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-haptic-feedback",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/haptic-feedback",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-hardware-integration",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/hardware-integration",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-intune-user-based",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/intune-user-based",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-item-inquiry",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/item-inquiry",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-log-view",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/log-view",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-media-capture",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/media-capture",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-migrating-from-v3-v4",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/migrating-from-v3-v4",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-network-diagnostics",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/network-diagnostics",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-promoted-fields",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/promoted-fields",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-qr-code",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/qr-code",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-support-info",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/support-info",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-user-based-auth-faq",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/user-based-auth-faq",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-user-settings",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/user-settings",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
     "from": "/dynamics365/supply-chain/warehousing/warehouse-app-user-settings-themes",
     "to": "/dynamics365/supply-chain/warehousing/warehouse-app-user-settings",
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-11-17",
     "lastSeen": "2026-11-30"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-whats-new",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/whats-new",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-app-whats-new-archive",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/whats-new-archive",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehouse-management-mobile-app-insights",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/mobile-app-insights",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/warehousing-mobile-device-app-license-plate-receiving",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/license-plate-receiving",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/dynamics365/supply-chain/warehousing/work-user-sessions",
+    "to": "/dynamics365/supply-chain/supply-chain-management-mobile-app/work-user-sessions",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
   },
   {
     "from": "/entra/agent-id/autonomous-agent-authentication-authorization-flow",
@@ -18886,6 +19422,14 @@
     "status": 301,
     "firstSeen": "2026-10-12",
     "lastSeen": "2026-10-12"
+  },
+  {
+    "from": "/fabric/iq/plan/planning-concept-row-level-security",
+    "to": "/fabric/iq/plan/core-capabilities/how-to-configure-row-level-security",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
   },
   {
     "from": "/fabric/iq/plan/planning-how-to-create-semantic-model-connection",
@@ -23816,6 +24360,14 @@
     "lastSeen": "2026-11-02"
   },
   {
+    "from": "/microsoftteams/platform/graph-api/proactive-bots-and-messages/graph-proactive-bots-and-messages",
+    "to": "/microsoftteams/install-teams-apps",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
     "from": "/microsoftteams/platform/graph-api/proactive-bots-and-messages/send-personal-welcome-message",
     "to": "/microsoftteams/platform/bots/how-to/conversations/send-proactive-messages",
     "kind": "moved",
@@ -23830,6 +24382,14 @@
     "status": 301,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-09"
+  },
+  {
+    "from": "/microsoftteams/platform/graph-api/rsc/preapproval-instruction-docs",
+    "to": "/microsoftteams/preapproval-rsc-permissions",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
   },
   {
     "from": "/microsoftteams/platform/legacy-tools-sdks",
@@ -30208,12 +30768,204 @@
     "lastSeen": "2026-10-12"
   },
   {
+    "from": "/services-hub/microsoft-engage-center/customer-health/mirp",
+    "to": "/services-hub/incident-response/mirp",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/features/engage-center-architecture",
+    "to": "/services-hub/administration/engage-center-architecture",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
     "from": "/services-hub/microsoft-engage-center/features/executive-review",
     "to": "/services-hub/microsoft-engage-center",
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-11-16",
     "lastSeen": "2026-11-16"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/features/external-resources",
+    "to": "/services-hub/settings/external-resources",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/get-started",
+    "to": "/services-hub/overview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/get-started/features",
+    "to": "/services-hub/overview/features",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/get-started/migration",
+    "to": "/services-hub",
+    "kind": "landing",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/get-started/quickstart-admins",
+    "to": "/services-hub/get-started/quickstart-admins",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/get-started/quickstart-csm",
+    "to": "/services-hub/get-started/quickstart-csm",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/get-started/quickstart-gen-user",
+    "to": "/services-hub/get-started/quickstart-gen-user",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/get-started/what-to-expect",
+    "to": "/services-hub",
+    "kind": "landing",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/get-started/workspaces",
+    "to": "/services-hub/administration/workspaces",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health",
+    "to": "/services-hub/health",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/add-users-azure-log-analytics",
+    "to": "/services-hub/health/add-users-azure-log-analytics",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/ads-assessment-prerequisites",
+    "to": "/services-hub/health/ads-assessment-prerequisites",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/assessment-prereq-docs",
+    "to": "/services-hub/health/assessment-prereq-docs",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/assessments-faq",
+    "to": "/services-hub/health/assessments-faq",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/authenticating-managed-services-account",
+    "to": "/services-hub/health/authenticating-managed-services-account",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/average-assessment-consumption",
+    "to": "/services-hub/health/average-assessment-consumption",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/azure-pricing",
+    "to": "/services-hub/health/azure-pricing",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/azure-subscription",
+    "to": "/services-hub/health/azure-subscription",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/config-oda",
+    "to": "/services-hub/health/config-oda",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/connector-cross-tenant",
+    "to": "/services-hub/health/connector-cross-tenant",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/connector-features-guide",
+    "to": "/services-hub/health/connector-features-guide",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/connector-get-started",
+    "to": "/services-hub/health/connector-get-started",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
   },
   {
     "from": "/services-hub/microsoft-engage-center/health/connector-migration",
@@ -30224,6 +30976,126 @@
     "lastSeen": "2026-11-02"
   },
   {
+    "from": "/services-hub/microsoft-engage-center/health/connector-overview",
+    "to": "/services-hub/health/connector-overview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/create-alert-data-collection-higher-expected",
+    "to": "/services-hub/health/create-alert-data-collection-higher-expected",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/disconnected-environment",
+    "to": "/services-hub/health/disconnected-environment",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/download-recommendations-excel",
+    "to": "/services-hub/health/download-recommendations-excel",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/entra-permission-requirements",
+    "to": "/services-hub/health/entra-permission-requirements",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/eu-data-boundary",
+    "to": "/services-hub/administration/eu-data-boundary",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/executive-summary",
+    "to": "/services-hub/health/executive-summary",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/extensions",
+    "to": "/services-hub/health/extensions",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/get-started-with-on-demand-assessments",
+    "to": "/services-hub/health/get-started-with-on-demand-assessments",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/getting-started-ad",
+    "to": "/services-hub/health/getting-started-ad",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/getting-started-adsecurity",
+    "to": "/services-hub/health/getting-started-adsecurity",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/getting-started-azuread",
+    "to": "/services-hub/health/getting-started-azuread",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/getting-started-entra-id",
+    "to": "/services-hub/health/getting-started-entra-id",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/getting-started-exchange",
+    "to": "/services-hub/health/getting-started-exchange",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/getting-started-exo",
+    "to": "/services-hub/health/getting-started-exo",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
     "from": "/services-hub/microsoft-engage-center/health/getting-started-microsoftassessmentapplication",
     "to": "/services-hub/health/get-started-with-on-demand-assessments",
     "kind": "moved",
@@ -30232,12 +31104,684 @@
     "lastSeen": "2026-12-04"
   },
   {
+    "from": "/services-hub/microsoft-engage-center/health/getting-started-offline-assessments",
+    "to": "/services-hub/health/getting-started-offline-assessments",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/getting-started-sccm",
+    "to": "/services-hub/health/getting-started-sccm",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/getting-started-scom",
+    "to": "/services-hub/health/getting-started-scom",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/getting-started-sharepoint",
+    "to": "/services-hub/health/getting-started-sharepoint",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/getting-started-skype-for-business",
+    "to": "/services-hub/health/getting-started-skype-for-business",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/getting-started-spo",
+    "to": "/services-hub/health/getting-started-spo",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/getting-started-sql",
+    "to": "/services-hub/health/getting-started-sql",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/getting-started-windows-client",
+    "to": "/services-hub/health/getting-started-windows-client",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/getting-started-windows-server",
+    "to": "/services-hub/health/getting-started-windows-server",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/incident-readiness/incident-readiness",
+    "to": "/services-hub/incident-response/incident-readiness",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/incident-readiness/ir-azure",
+    "to": "/services-hub/incident-response/ir-azure",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/incident-readiness/ir-m365",
+    "to": "/services-hub/incident-response/ir-m365",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/kb/kb-importing-azure-into-windows-2012-data-collection-machine",
+    "to": "/services-hub/health/kb/kb-importing-azure-into-windows-2012-data-collection-machine",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/kb/kb-running-assessments-with-msas",
+    "to": "/services-hub/health/kb/kb-running-assessments-with-msas",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/log-analytics-query-language",
+    "to": "/services-hub/health/log-analytics-query-language",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/log-analytics-workspace",
+    "to": "/services-hub/health/log-analytics-workspace",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/manage-assessments",
+    "to": "/services-hub/health/manage-assessments",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/manage-log-analytics",
+    "to": "/services-hub/health/manage-log-analytics",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/manually-running-assessment",
+    "to": "/services-hub/health/manually-running-assessment",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/migrate-assessment-application",
+    "to": "/services-hub/health/migrate-assessment-application",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/minimum-azure-rbac-permissions-oda-setup",
+    "to": "/services-hub/health/minimum-azure-rbac-permissions-oda-setup",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/modify-and-remove-assessment-tasks",
+    "to": "/services-hub/health/modify-and-remove-assessment-tasks",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/offline-assessments",
+    "to": "/services-hub/health/offline-assessments",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/partner-scenarios",
+    "to": "/services-hub/health/partner-scenarios",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/pdfs/getting-started-office365exchange/app-auth",
+    "to": "/services-hub/health/pdfs/getting-started-office365exchange/app-auth",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/pdfs/getting-started-office365exchange/prereq-exo",
+    "to": "/services-hub/health/pdfs/getting-started-office365exchange/prereq-exo",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/prerequisites-offline-sharepoint",
+    "to": "/services-hub/health/prerequisites-offline-sharepoint",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/prerequisites-sharepoint",
+    "to": "/services-hub/health/prerequisites-sharepoint",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/rap-mapping",
+    "to": "/services-hub/health/rap-mapping",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/remediation-steps-ad/configure-all-dns-zones-only-to-allow-zone-transfers-to-specified-ip-addresses",
+    "to": "/services-hub/health/remediation-steps-ad/configure-all-dns-zones-only-to-allow-zone-transfers-to-specified-ip-addresses",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/remediation-steps-ad/configure-the-active-directory-web-services-adws-to-start-automatically-on-all-servers",
+    "to": "/services-hub/health/remediation-steps-ad/configure-the-active-directory-web-services-adws-to-start-automatically-on-all-servers",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/remediation-steps-ad/configure-the-root-pdc-with-an-authoritative-time-source-and-avoid-widespread-time-skew",
+    "to": "/services-hub/health/remediation-steps-ad/configure-the-root-pdc-with-an-authoritative-time-source-and-avoid-widespread-time-skew",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/remediation-steps-ad/consider-removing-orphaned-group-policy-containers-from-active-directory",
+    "to": "/services-hub/health/remediation-steps-ad/consider-removing-orphaned-group-policy-containers-from-active-directory",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/remediation-steps-ad/disable-or-remove-the-dhcp-server-service-installed-on-any-domain-controllers",
+    "to": "/services-hub/health/remediation-steps-ad/disable-or-remove-the-dhcp-server-service-installed-on-any-domain-controllers",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/remediation-steps-ad/disable-the-allownt4crypto-setting-on-all-affected-domain-controllers",
+    "to": "/services-hub/health/remediation-steps-ad/disable-the-allownt4crypto-setting-on-all-affected-domain-controllers",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/remediation-steps-ad/ensure-the-windows-firewall-service-is-started-and-configured-for-auto-start",
+    "to": "/services-hub/health/remediation-steps-ad/ensure-the-windows-firewall-service-is-started-and-configured-for-auto-start",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/remediation-steps-ad/investigate-a-serious-error-in-the-disk-subsystem",
+    "to": "/services-hub/health/remediation-steps-ad/investigate-a-serious-error-in-the-disk-subsystem",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/remediation-steps-ad/investigate-file-replication-service-frs-journal-wrap-conditions-on-domain-controllers",
+    "to": "/services-hub/health/remediation-steps-ad/investigate-file-replication-service-frs-journal-wrap-conditions-on-domain-controllers",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/remediation-steps-ad/investigate-why-active-directory-directory-partitions-are-not-backed-up-for-longer-than-half-the-tom",
+    "to": "/services-hub/health/remediation-steps-ad/investigate-why-active-directory-directory-partitions-are-not-backed-up-for-longer-than-half-the-tom",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/remediation-steps-ad/migrate-sysvol-to-dfs-replication",
+    "to": "/services-hub/health/remediation-steps-ad/migrate-sysvol-to-dfs-replication",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/remediation-steps-ad/prevent-degraded-performance-by-defining-missing-subnets",
+    "to": "/services-hub/health/remediation-steps-ad/prevent-degraded-performance-by-defining-missing-subnets",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/remediation-steps-ad/prevent-storage-of-lan-manager-password-hashes",
+    "to": "/services-hub/health/remediation-steps-ad/prevent-storage-of-lan-manager-password-hashes",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/remediation-steps-ad/regularly-check-for-and-remove-inactive-user-accounts-in-active-directory",
+    "to": "/services-hub/health/remediation-steps-ad/regularly-check-for-and-remove-inactive-user-accounts-in-active-directory",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/remediation-steps-ad/remediation-steps-active-directory",
+    "to": "/services-hub/health/remediation-steps-ad/remediation-steps-active-directory",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/remediation-steps-ad/remove-all-members-from-the-schema-admins-group-unless-you-are-actively-changing-the-schema",
+    "to": "/services-hub/health/remediation-steps-ad/remove-all-members-from-the-schema-admins-group-unless-you-are-actively-changing-the-schema",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/remediation-steps-ad/remove-the-highly-insecure-des-encryption-from-user-accounts",
+    "to": "/services-hub/health/remediation-steps-ad/remove-the-highly-insecure-des-encryption-from-user-accounts",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/remediation-steps-ad/review-accounts-whose-attribute-pwdlastset-has-a-zero-value",
+    "to": "/services-hub/health/remediation-steps-ad/review-accounts-whose-attribute-pwdlastset-has-a-zero-value",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/remediation-steps-ad/review-and-reduce-the-number-of-accounts-in-highly-privileged-administrative-groups",
+    "to": "/services-hub/health/remediation-steps-ad/review-and-reduce-the-number-of-accounts-in-highly-privileged-administrative-groups",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/remediation-steps-ad/review-the-removal-of-default-members-from-the-denied-rodc-password-replication-group",
+    "to": "/services-hub/health/remediation-steps-ad/review-the-removal-of-default-members-from-the-denied-rodc-password-replication-group",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/remediation-steps-ad/set-the-account-lockout-threshold-to-the-recommended-value",
+    "to": "/services-hub/health/remediation-steps-ad/set-the-account-lockout-threshold-to-the-recommended-value",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/remediation-steps-ad/upgrade-computers-running-an-unsupported-operating-system",
+    "to": "/services-hub/health/remediation-steps-ad/upgrade-computers-running-an-unsupported-operating-system",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/remediation-steps-configmgr",
+    "to": "/services-hub/health/remediation-steps-configmgr",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/remove-graph-module",
+    "to": "/services-hub/health/remove-graph-module",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
     "from": "/services-hub/microsoft-engage-center/health/requirements-oda",
     "to": "/services-hub/health/get-started-with-on-demand-assessments",
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-12-04",
     "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/successfailure",
+    "to": "/services-hub/health/successfailure",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/health/work-with-results",
+    "to": "/services-hub/health/work-with-results",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/learning",
+    "to": "/services-hub/learning",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/learning/unlock-workshop-plus-lab",
+    "to": "/services-hub/learning/unlock-workshop-plus-lab",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/learning/workshop-plus",
+    "to": "/services-hub/learning/workshop-plus",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/resources/customer-activity",
+    "to": "/services-hub/resources/customer-activity",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/resources/newsletter-subscription-management",
+    "to": "/services-hub/resources/newsletter-subscription-management",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/roles",
+    "to": "/services-hub/administration",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/roles/21vianet-msa-access-options",
+    "to": "/services-hub/administration/21vianet-msa-access-options",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/roles/guest-users",
+    "to": "/services-hub/administration/guest-users",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/roles/manage-agreements",
+    "to": "/services-hub/settings/manage-agreements",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/roles/manage-workspaces",
+    "to": "/services-hub/settings/manage-workspaces",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/roles/microsoft-account-users",
+    "to": "/services-hub/administration/microsoft-account-users",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/settings/features-page",
+    "to": "/services-hub/settings/features-page",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/settings/my-profile",
+    "to": "/services-hub/settings/my-profile",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/support",
+    "to": "/services-hub/support",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/support/access-id",
+    "to": "/services-hub/support/access-id",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/support/assign-support-requests",
+    "to": "/services-hub/support/assign-support-requests",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/support/cloud-portals-self-help",
+    "to": "/services-hub/support/cloud-portals-self-help",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/support/create-new-support-case",
+    "to": "/services-hub/support/create-new-support-case",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/support/engage-center-connectivity",
+    "to": "/services-hub/administration/engage-center-connectivity",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/support/faq",
+    "to": "/services-hub/support/faq",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/support/feedback",
+    "to": "/services-hub/support/feedback",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/support/localization",
+    "to": "/services-hub/support/localization",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/support/provision-service-principal",
+    "to": "/services-hub/administration/provision-service-principal",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/support/support-insights",
+    "to": "/services-hub/support/support-insights",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/support/support-requests",
+    "to": "/services-hub/support/support-requests",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/user-management/group-management",
+    "to": "/services-hub/user-management/group-management",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/user-management/msa-retirement",
+    "to": "/services-hub/administration/msa-retirement",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/user-management/services",
+    "to": "/services-hub/user-management/services",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/services-hub/microsoft-engage-center/user-management/user-management",
+    "to": "/services-hub/user-management/user-management",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
   },
   {
     "from": "/sharepoint/home-sites-improvements",
@@ -30390,6 +31934,30 @@
     "status": 301,
     "firstSeen": "2026-10-19",
     "lastSeen": "2026-10-19"
+  },
+  {
+    "from": "/troubleshoot/dynamics-365/supply-chain/costing/aging-report-discrepancies",
+    "to": "/dynamics365/supply-chain/cost-management/inventory-aging-report",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/troubleshoot/dynamics-365/supply-chain/costing/check-open-quantities-not-show-physically-received-purchase-orders",
+    "to": "/dynamics365/supply-chain/cost-management/inventory-close",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/troubleshoot/dynamics-365/supply-chain/costing/indirect-costs-process-report-has-deleted-orders",
+    "to": "/previous-versions/troubleshoot/dynamics-365/supply-chain/costing/indirect-costs-process-report-has-deleted-orders",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
   },
   {
     "from": "/troubleshoot/dynamics-365/supply-chain/inventory/last-tested-date-not-updated",
@@ -30566,6 +32134,22 @@
     "status": 301,
     "firstSeen": "2026-11-16",
     "lastSeen": "2026-11-16"
+  },
+  {
+    "from": "/troubleshoot/dynamics-365/supply-chain/production/late-selection-not-respected-reset-status-recurring-batch-job",
+    "to": "/dynamics365/supply-chain/production-control/reverse-production-order-status",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
+    "from": "/troubleshoot/dynamics-365/supply-chain/production/unpick-raw-material-lines-for-reported-as-finished-products",
+    "to": "/dynamics365/supply-chain/production-control/tasks/end-production-order",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
   },
   {
     "from": "/troubleshoot/dynamics-365/supply-chain/warehousing/cant-move-license-plate",
