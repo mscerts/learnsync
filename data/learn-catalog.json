@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastChecked": "2026-12-07T20:50:13.229Z",
+  "lastChecked": "2026-12-11T00:16:56.525Z",
   "sourceApi": "https://learn.microsoft.com/api/catalog/?type=modules,units,products,subjects",
   "categoryFilter": [
     "azure",
@@ -54,9 +54,9 @@
     "windows-server",
     "office-word"
   ],
-  "totalModules": 3443,
-  "totalApiModules": 3515,
-  "unitUrlsRefreshedAt": "2026-11-09",
+  "totalModules": 3460,
+  "totalApiModules": 3532,
+  "unitUrlsRefreshedAt": "2026-12-11",
   "modules": [
     {
       "uid": "azure.query-data-sentinel",
@@ -643,7 +643,7 @@
         "Exercise - Create a grounded prompt in AI Builder",
         "Use a grounded prompt in a cloud flow",
         "Use a grounded prompt in a canvas app",
-        "Use a grounded prompt in a custom copilot",
+        "Exercise - Use Dataverse knowledge and a skill in an agent",
         "Check your knowledge",
         "Summary"
       ],
@@ -656,8 +656,8 @@
         "/training/modules/ai-builder-grounded-prompts/check",
         "/training/modules/ai-builder-grounded-prompts/summary"
       ],
-      "lastModified": "2026-10-27T17:09:00+00:00",
-      "unitSig": "81e0861fc6a79676802661567b0867d7ae09f858"
+      "lastModified": "2026-12-08T00:10:00+00:00",
+      "unitSig": "d01249ab1a503f2422f9b294e9bb6a8605bbd14a"
     },
     {
       "uid": "learn-bizapps.ai-builder-invoice-processing",
@@ -3750,7 +3750,7 @@
         "/training/modules/data-visualization-reports-power-bi/summary"
       ],
       "lastModified": "2026-10-27T17:09:00+00:00",
-      "unitSig": "3c90b81dc203c4580a39ccb57fe2599dface800d"
+      "unitSig": "f0fdf9286af101a07c31680ee488cd93f630139b"
     },
     {
       "uid": "learn-bizapps.dataverse-lab-manual-online-workshop",
@@ -5742,8 +5742,8 @@
         "/training/modules/get-started-flows/10-knowledge-check",
         "/training/modules/get-started-flows/11-summary-cleanup"
       ],
-      "lastModified": "2026-10-27T17:09:00+00:00",
-      "unitSig": "306989bf5fbb1fc70fed6a4a845f978a61520375"
+      "lastModified": "2026-12-08T18:11:00+00:00",
+      "unitSig": "d15aa60c50b74c47322cea265079f917a5ea4873"
     },
     {
       "uid": "learn-bizapps.flow-unattended-mode",
@@ -10918,8 +10918,8 @@
         "/training/modules/power-bi-effective-requirements/7-check",
         "/training/modules/power-bi-effective-requirements/8-summary"
       ],
-      "lastModified": "2026-10-27T17:09:00+00:00",
-      "unitSig": "be20c26b5f17bc69928b2527cc8f1cad0aee6a86"
+      "lastModified": "2026-12-09T06:08:00+00:00",
+      "unitSig": "097ff30aacfbf1ac7fa4558e5d9f80f049118eec"
     },
     {
       "uid": "learn-bizapps.power-bi-effective-user-experience",
@@ -12021,8 +12021,8 @@
         "/training/modules/customize-apps-in-powerapps/knowledge-check",
         "/training/modules/customize-apps-in-powerapps/5-summary"
       ],
-      "lastModified": "2026-10-27T17:09:00+00:00",
-      "unitSig": "23c88aa335812f49a29e4af8f67aec36eb5236ba"
+      "lastModified": "2026-12-08T18:11:00+00:00",
+      "unitSig": "dc74f326e4f5922f24b5be037ea91ce5a90128e0"
     },
     {
       "uid": "learn-bizapps.powerapps-design-model-driven-apps",
@@ -12088,9 +12088,10 @@
         "Custom app development"
       ],
       "units": [
-        "Introduction to Power Apps",
+        "Introduction",
         "Start Power Apps",
-        "Exercise - Create your first app in Power Apps",
+        "Exercise - Generate a canvas app from Excel",
+        "Exercise - Build a canvas app from a blank canvas",
         "Power Apps data sources",
         "Exercise - Create an app from Excel using Copilot",
         "Use Power Apps with Power Automate and Power BI",
@@ -12102,6 +12103,7 @@
         "/training/modules/get-started-with-powerapps/1-powerapps-introduction",
         "/training/modules/get-started-with-powerapps/2-powerapps-building-blocks",
         "/training/modules/get-started-with-powerapps/5-powerapps-create-first",
+        "/training/modules/get-started-with-powerapps/build-blank-canvas-app",
         "/training/modules/get-started-with-powerapps/4-powerapps-ways-to-build",
         "/training/modules/get-started-with-powerapps/create-app-copilot",
         "/training/modules/get-started-with-powerapps/3-powerapps-related-technologies",
@@ -12109,8 +12111,8 @@
         "/training/modules/get-started-with-powerapps/knowledge-check",
         "/training/modules/get-started-with-powerapps/7-summary-cleanup"
       ],
-      "lastModified": "2026-10-27T17:09:00+00:00",
-      "unitSig": "3f5f8ef2e68a7092e22fb098d56fad42f41f4578"
+      "lastModified": "2026-12-08T18:11:00+00:00",
+      "unitSig": "3b2c2aa659780dfdc51e0622ef8b50ab7750f109"
     },
     {
       "uid": "learn-bizapps.powerapps-manage",
@@ -15524,8 +15526,8 @@
         "/training/modules/accounting-distributions-invoice-validation-dyn365-finance/14-quiz",
         "/training/modules/accounting-distributions-invoice-validation-dyn365-finance/15-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "c391fc3f7e20b2eaaac06149c40e26e1e4dd3333"
+      "lastModified": "2026-12-09T17:09:00+00:00",
+      "unitSig": "63a3183260ca0041dc9bff7e4f1aa8d7abd9a3d9"
     },
     {
       "uid": "learn-dynamics.accounts-receivable-daily-procedures-in-dynamics-365-finance-ops",
@@ -15792,8 +15794,8 @@
         "/training/modules/adjust-inventory/6-check",
         "/training/modules/adjust-inventory/7-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "bec25002cb12c8121a05f150155a392be7c8e6f6"
+      "lastModified": "2026-12-10T23:06:00+00:00",
+      "unitSig": "4a8d47539714e37e300db7ed0f2f5aef44b905b6"
     },
     {
       "uid": "learn-dynamics.admin-online-dynamics-365-business-central",
@@ -16481,8 +16483,8 @@
         "/training/modules/analyze-list-data/check",
         "/training/modules/analyze-list-data/summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "be6bee4e0aa33555ebb1b0aee6451647fa74a7d5"
+      "lastModified": "2026-12-10T23:06:00+00:00",
+      "unitSig": "572f5ad56fbb4a7b29588ea039b4bbe82864814b"
     },
     {
       "uid": "learn-dynamics.analyze-sales-data",
@@ -17746,8 +17748,8 @@
         "/training/modules/build-workspaces-finance-operations/6-check",
         "/training/modules/build-workspaces-finance-operations/7-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "c0f60d9e4d948fe511967d48e7d5a544cfb87baf"
+      "lastModified": "2026-12-08T17:12:00+00:00",
+      "unitSig": "c30e9544e9285f2e793710157f1148accad6456c"
     },
     {
       "uid": "learn-dynamics.business-central-configure-general-ledger-setup",
@@ -17940,8 +17942,8 @@
         "/training/modules/business-events-finance-operations/4-check",
         "/training/modules/business-events-finance-operations/5-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "4d7abf9fcbf6042b4502a0ac28b427f955e3b9de"
+      "lastModified": "2026-12-07T23:02:00+00:00",
+      "unitSig": "b0b84507f8c4e9b5fbb0d831c48878de0e1fd822"
     },
     {
       "uid": "learn-dynamics.business-process-mapping-dynamics-365",
@@ -18293,8 +18295,8 @@
         "/training/modules/class-extensions-finance-operations/check",
         "/training/modules/class-extensions-finance-operations/summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "51029f0d2cbb5b425b006f9938676bd72dd43db2"
+      "lastModified": "2026-12-07T23:02:00+00:00",
+      "unitSig": "2d55045eeea2fe196fe94c230c35b6ffa6a29e6b"
     },
     {
       "uid": "learn-dynamics.close-deals-using-ai-agents-dynamics-365-sales",
@@ -18482,8 +18484,8 @@
         "/training/modules/configure-accounts-payable-dyn365-finance/13-quiz",
         "/training/modules/configure-accounts-payable-dyn365-finance/14-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "8ea46fbf895e1cf5deab2da4b99a41d1e7b89ea4"
+      "lastModified": "2026-12-07T23:02:00+00:00",
+      "unitSig": "ed7daa17c23d43d1c7241af52bd68ceb11311876"
     },
     {
       "uid": "learn-dynamics.configure-accounts-receivable-in-dynamics-365-finance-ops",
@@ -18533,8 +18535,8 @@
         "/training/modules/configure-accounts-receivable-dyn365-finance/13-quiz",
         "/training/modules/configure-accounts-receivable-dyn365-finance/14-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "c77f588a14f398bd2885fc5c8246b54655c4dd4a"
+      "lastModified": "2026-12-08T17:12:00+00:00",
+      "unitSig": "b7695720053a42d64d20d68a61df4441c83994ef"
     },
     {
       "uid": "learn-dynamics.configure-activity-based-subcontracting-production-flow-costing-dynamics-365-finance-ops",
@@ -18803,8 +18805,8 @@
         "/training/modules/configure-cash-bank-management-dyn365-finance/13-quiz",
         "/training/modules/configure-cash-bank-management-dyn365-finance/14-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "4b211e3656f46272bb2a82b4b64904ef06ec1abb"
+      "lastModified": "2026-12-07T23:02:00+00:00",
+      "unitSig": "4125fd92c5c7048f4a05d1ba561cab6333b8e898"
     },
     {
       "uid": "learn-dynamics.configure-chat-digital-channels-contact-center",
@@ -19002,8 +19004,8 @@
         "/training/modules/configure-credit-collections-dyn365-finance/9-quiz",
         "/training/modules/configure-credit-collections-dyn365-finance/10-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "047375abd2e9279397de35de18f9837ffcaba7c2"
+      "lastModified": "2026-12-07T23:02:00+00:00",
+      "unitSig": "57d65f150c1b06cab456af0ccbbde672d870bcd1"
     },
     {
       "uid": "learn-dynamics.configure-currencies-in-dynamics-365-finance-ops",
@@ -19409,8 +19411,8 @@
         "/training/modules/configure-fixed-assets-mgmt-dyn365-finance/13-quiz",
         "/training/modules/configure-fixed-assets-mgmt-dyn365-finance/14-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "c59ea1046aea33504cf1e3ce3adbf3560a5a4318"
+      "lastModified": "2026-12-07T23:02:00+00:00",
+      "unitSig": "3515db5bf0711b852b5ef5d66f1337058e37c1d0"
     },
     {
       "uid": "learn-dynamics.configure-formulas-process-manufacturing",
@@ -19533,8 +19535,8 @@
         "/training/modules/configure-ledger-allocations-accruals-dyn365-finance/6-quiz",
         "/training/modules/configure-ledger-allocations-accruals-dyn365-finance/7-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "1e3456e911c3a8021f6657c70442b09b0ff42fc7"
+      "lastModified": "2026-12-07T23:02:00+00:00",
+      "unitSig": "270c656f2eb3884b3e4fb2f50c158850f86dedd4"
     },
     {
       "uid": "learn-dynamics.configure-ledgers-journals-in-dynamics-365-finance-ops",
@@ -19583,8 +19585,8 @@
         "/training/modules/configure-ledgers-journals-dyn365-finance/6-quiz",
         "/training/modules/configure-ledgers-journals-dyn365-finance/7-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "2d50c3cd0e54d137742a0edef36328cdf587a5c9"
+      "lastModified": "2026-12-08T17:12:00+00:00",
+      "unitSig": "e71be995114eb698770fbd17e5094bf7efe7b4c9"
     },
     {
       "uid": "learn-dynamics.configure-letters-of-credit-guarantees-in-dynamics-365-finance-ops",
@@ -19901,8 +19903,8 @@
         "/training/modules/configure-periodic-processes-dyn365-finance/09-quiz",
         "/training/modules/configure-periodic-processes-dyn365-finance/10-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "0ecb181c2e02e05e94c3ecb6782bc4a24f3c3841"
+      "lastModified": "2026-12-07T23:02:00+00:00",
+      "unitSig": "f86bbea902c90bae9c65258f23228db24e0a07a1"
     },
     {
       "uid": "learn-dynamics.configure-powerbi-excel-dynamics-365-business-central",
@@ -21411,8 +21413,8 @@
         "/training/modules/create-fiscal-calendars-years-periods-dyn365-finance/10-quiz",
         "/training/modules/create-fiscal-calendars-years-periods-dyn365-finance/11-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "9f02064665d7eb9475f6fef5b207f73d7f370fe4"
+      "lastModified": "2026-12-09T17:09:00+00:00",
+      "unitSig": "ec5ce48bd01552e030146d2814adfc9c25199b5b"
     },
     {
       "uid": "learn-dynamics.create-forms-customer-insights-journeys",
@@ -21987,8 +21989,8 @@
         "/training/modules/create-process-expense-reports/14-check",
         "/training/modules/create-process-expense-reports/15-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "1754c3e70f3848a5b6c178d6d4946291e2f7f39b"
+      "lastModified": "2026-12-07T23:02:00+00:00",
+      "unitSig": "d0c805853e76511547de3e88e1bc488f9c640926"
     },
     {
       "uid": "learn-dynamics.create-process-fixed-kanbans",
@@ -22124,7 +22126,7 @@
         "Finance and accounting"
       ],
       "units": [
-        "Configure Purchases and Payables Setup",
+        "Configure purchases and payables setup",
         "Set up payment journals",
         "Introduction - Create a purchase quote",
         "Create a blanket order",
@@ -22149,8 +22151,8 @@
         "/training/modules/create-purchase-documents-dynamics-365-business-central/5-check",
         "/training/modules/create-purchase-documents-dynamics-365-business-central/6-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "f50a192c35e8b529edb877d0f2c1f260f500b1e2"
+      "lastModified": "2026-12-10T23:06:00+00:00",
+      "unitSig": "5a706f354aed2a3c61cf29f17054f95d0db6987c"
     },
     {
       "uid": "learn-dynamics.create-relationship-between-cds-entities",
@@ -22903,8 +22905,8 @@
         "/training/modules/data-integrations-finance-operations/7-check",
         "/training/modules/data-integrations-finance-operations/8-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "f8cd6fbf96bbf645f4eb0fda5ecfc3826e9b9216"
+      "lastModified": "2026-12-07T23:02:00+00:00",
+      "unitSig": "e9a3c52784b68585d950d95e80481bd3c497ca2e"
     },
     {
       "uid": "learn-dynamics.data-migration",
@@ -23031,8 +23033,8 @@
         "/training/modules/data-package-api-finance-operations/6-check",
         "/training/modules/data-package-api-finance-operations/7-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "e77d5d84c74cc6ebf420f80505a4e3d8296cd560"
+      "lastModified": "2026-12-08T17:12:00+00:00",
+      "unitSig": "4024185e33db011b5e7b13bfe8092c4d7b11d599"
     },
     {
       "uid": "learn-dynamics.debug-deploy-extension",
@@ -23329,8 +23331,8 @@
         "/training/modules/design-accessibility-dynamics-365/check",
         "/training/modules/design-accessibility-dynamics-365/summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "b87c03bdb76f62afab2aa8c24109405a5e02ef61"
+      "lastModified": "2026-12-10T23:06:00+00:00",
+      "unitSig": "fe497f421e25802bc1be21559190d3b1dc21a8ca"
     },
     {
       "uid": "learn-dynamics.design-data-model-report",
@@ -23460,8 +23462,8 @@
         "/training/modules/design-dynamics-365-deployment/check",
         "/training/modules/design-dynamics-365-deployment/summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "909bc3aecaeeed9bbd0cef24106ad80ea68744ee"
+      "lastModified": "2026-12-10T23:06:00+00:00",
+      "unitSig": "6a41cdf0ce1581276fde650eb477612ba1d285ea"
     },
     {
       "uid": "learn-dynamics.designing-power-platform-deployments",
@@ -23550,8 +23552,8 @@
         "/training/modules/determine-implementation-approach-dynamics-365/check",
         "/training/modules/determine-implementation-approach-dynamics-365/summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "c8937f2cac75f5388eca77caea91633b88d49e34"
+      "lastModified": "2026-12-09T23:08:00+00:00",
+      "unitSig": "be64de8a542412e6d2061b5ecead4fa6b75d1ad8"
     },
     {
       "uid": "learn-dynamics.develop-codeunits",
@@ -23939,8 +23941,8 @@
         "/training/modules/document-dynamics-365-solution-customer/check",
         "/training/modules/document-dynamics-365-solution-customer/summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "7c5dee35ac2cd717b43cc85f569bd0dbd4aeeef2"
+      "lastModified": "2026-12-08T17:12:00+00:00",
+      "unitSig": "5ee473e93292237fbe620cd59198fff98cb11fcf"
     },
     {
       "uid": "learn-dynamics.dyn365-contact-center.analytics-reporting-contact-center",
@@ -24589,8 +24591,8 @@
         "/training/modules/explore-ecosystem-main-components-finance-operations/6-check",
         "/training/modules/explore-ecosystem-main-components-finance-operations/7-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "2d4b8bc45c6fe20d0cd8b51c20e8a156c508c5d3"
+      "lastModified": "2026-12-10T23:06:00+00:00",
+      "unitSig": "b147b1eee6cdd71fdc017508146a3d0c71250125"
     },
     {
       "uid": "learn-dynamics.explore-extensions-framework-dynamics-365-finance-operations",
@@ -24634,8 +24636,8 @@
         "/training/modules/explore-extensions-framework-finance-operations/6-check",
         "/training/modules/explore-extensions-framework-finance-operations/7-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "4b2b1906ac80918ee82997cde0c6e039bb66639d"
+      "lastModified": "2026-12-10T23:06:00+00:00",
+      "unitSig": "f8f8ddca3379bf55c1bd0d5ead48fca930cc36b5"
     },
     {
       "uid": "learn-dynamics.explore-finance-operations-apps-integration-concepts",
@@ -24778,8 +24780,8 @@
         "/training/modules/explore-reporting-tools-finance-operations/06-check",
         "/training/modules/explore-reporting-tools-finance-operations/07-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "c9a8e1e3fff1c194151dc8d282026a7e52a68337"
+      "lastModified": "2026-12-08T17:12:00+00:00",
+      "unitSig": "19c57ac0feb41d31f22e0f289ff57bf5090a7f86"
     },
     {
       "uid": "learn-dynamics.explore-technical-architecture-dynamics-365-finance-operations",
@@ -24824,8 +24826,8 @@
         "/training/modules/explore-technical-architecture-finance-operations/7-check",
         "/training/modules/explore-technical-architecture-finance-operations/8-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "40c3a6b73e10bb3da16814325adb7d706ddfce1d"
+      "lastModified": "2026-12-09T17:09:00+00:00",
+      "unitSig": "71a8e1c3015ee6aec09c23732eb5f155a20a32c6"
     },
     {
       "uid": "learn-dynamics.explore-test-framework-tools-dynamics-365-finance-operations",
@@ -25279,8 +25281,8 @@
         "/training/modules/external-data-sources-finance-operations/6-check",
         "/training/modules/external-data-sources-finance-operations/7-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "f4a558d1a552f37ed649fb1aab8c348ed638050d"
+      "lastModified": "2026-12-09T17:09:00+00:00",
+      "unitSig": "b7f336871d8f4061e6d0cb0acc552353cf7c6cee"
     },
     {
       "uid": "learn-dynamics.fast-track-security",
@@ -25430,8 +25432,8 @@
         "/training/modules/finance-operations-developer-environment/check",
         "/training/modules/finance-operations-developer-environment/summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "19ca3cc0e195d0ed78a07c9e6cd416abfa54d858"
+      "lastModified": "2026-12-07T23:02:00+00:00",
+      "unitSig": "a84b19a8669627cf2c504d9d54272bf009bfdbf3"
     },
     {
       "uid": "learn-dynamics.fit-gap-analysis",
@@ -25792,8 +25794,8 @@
         "/training/modules/general-ledger-daily-procedures-dyn365-finance/9-quiz",
         "/training/modules/general-ledger-daily-procedures-dyn365-finance/10-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "61d17c50e5eb8365abc1f2a6918c2b3cabac6a03"
+      "lastModified": "2026-12-07T23:02:00+00:00",
+      "unitSig": "1e6dba3b97160c82ca39e3f2e729096f4fe5a36f"
     },
     {
       "uid": "learn-dynamics.get-help-with-f-and-o",
@@ -25883,8 +25885,8 @@
         "/training/modules/get-know-dynamics-365-customers/check",
         "/training/modules/get-know-dynamics-365-customers/summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "fe64f981bebc3d243d8817b620e016791b164b9e"
+      "lastModified": "2026-12-08T17:12:00+00:00",
+      "unitSig": "84048cdf7104cc522196efae8d406d462ae27dbe"
     },
     {
       "uid": "learn-dynamics.get-started-asset-management",
@@ -26574,8 +26576,8 @@
         "/training/modules/get-started-financial-management-dyn365-finance/13-quiz",
         "/training/modules/get-started-financial-management-dyn365-finance/14-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "276107ea163ace536457854dad444f81285264a6"
+      "lastModified": "2026-12-08T17:12:00+00:00",
+      "unitSig": "8d28fd9f046d1ccb3f577d011213471e8c34c5ff"
     },
     {
       "uid": "learn-dynamics.get-started-implement-intelligent-order-management",
@@ -27602,8 +27604,8 @@
         "/training/modules/get-started-cost-accounting-dyn365-finance/5-quiz",
         "/training/modules/get-started-cost-accounting-dyn365-finance/6-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "bd978eecbe53562ff4df07fd9c055be90b17ac73"
+      "lastModified": "2026-12-07T23:02:00+00:00",
+      "unitSig": "fc5607c15e207e35cf06a8c7401024a574c3d95f"
     },
     {
       "uid": "learn-dynamics.get-started-with-form-processing",
@@ -28745,8 +28747,8 @@
         "/training/modules/integration-concepts-finance-operations/11-check",
         "/training/modules/integration-concepts-finance-operations/12-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "a628945c3417ef04a4a32e961d1096cedf62a40c"
+      "lastModified": "2026-12-08T17:12:00+00:00",
+      "unitSig": "7832cb3f99c746680d7a8d2d93f23ca2dec3b13e"
     },
     {
       "uid": "learn-dynamics.integration-patterns-dynamics-365-finance-operations",
@@ -28781,8 +28783,8 @@
         "/training/modules/integration-patterns-finance-operations/5-check",
         "/training/modules/integration-patterns-finance-operations/6-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "a97a8e32a0f888df0ead75e09aa657296b888345"
+      "lastModified": "2026-12-07T23:02:00+00:00",
+      "unitSig": "d84673372411dfd338cac6c4020d05f7bd7e270d"
     },
     {
       "uid": "learn-dynamics.intelligent-budget-proposal-finance",
@@ -29195,8 +29197,8 @@
         "/training/modules/introduction-business-applications-professional/check",
         "/training/modules/introduction-business-applications-professional/summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "1e5abf07a57a80ef795d86b65ea1c28d7d1c90a6"
+      "lastModified": "2026-12-09T17:09:00+00:00",
+      "unitSig": "1f60c5fb46c04c07a5aafdb4f9cbea5e2c720e2a"
     },
     {
       "uid": "learn-dynamics.introduction-dataverse-integrate",
@@ -31322,8 +31324,8 @@
         "/training/modules/perform-uat-finance-operations/8-quiz",
         "/training/modules/perform-uat-finance-operations/9-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "663c772aad027c9f9fe418b7f250bfe1ebc8be0b"
+      "lastModified": "2026-12-07T23:02:00+00:00",
+      "unitSig": "9e6497fce81845f9300e352b18d721aad723a004"
     },
     {
       "uid": "learn-dynamics.performance-monitoring-dynamics-365-finance-operations",
@@ -31364,8 +31366,8 @@
         "/training/modules/performance-monitoring-finance-operations/7-check",
         "/training/modules/performance-monitoring-finance-operations/8-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "b306eb86eb494ea75bbca8b0ecd8e7348fd84407"
+      "lastModified": "2026-12-07T23:02:00+00:00",
+      "unitSig": "578b86fb92f917c973afa970c502ba9dddd36e06"
     },
     {
       "uid": "learn-dynamics.performance-testing-intelligent-order-management",
@@ -31917,8 +31919,8 @@
         "/training/modules/prepare-data-migration-finance-operations/6-quiz",
         "/training/modules/prepare-data-migration-finance-operations/7-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "a83cdeb972fd9741571cb7ea122f94accaa17ba4"
+      "lastModified": "2026-12-09T17:09:00+00:00",
+      "unitSig": "54d60116e2d5ae77022e17f4aa95472e233fa8ee"
     },
     {
       "uid": "learn-dynamics.prepare-go-live-in-dynamics-365-finance-ops",
@@ -32086,8 +32088,8 @@
         "/training/modules/present-business-applications-designs/check",
         "/training/modules/present-business-applications-designs/summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "fa06efc41e5a71e5477393ce3d3b1e7dd24aa472"
+      "lastModified": "2026-12-09T17:09:00+00:00",
+      "unitSig": "48ad94767d11708b245f9d710e13db910d87fa1f"
     },
     {
       "uid": "learn-dynamics.preventive-reactive-asset-management",
@@ -32207,8 +32209,8 @@
         "/training/modules/process-credit-collections-dyn365-finance/8-quiz",
         "/training/modules/process-credit-collections-dyn365-finance/9-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "417814326cf433b48cf89ecb9b30dd06526e311b"
+      "lastModified": "2026-12-07T23:02:00+00:00",
+      "unitSig": "fd38645f54ff5bf6fdba9b47e288419c1104ee48"
     },
     {
       "uid": "learn-dynamics.process-foreign-currency-payments-dynamics-365-business-central",
@@ -33511,7 +33513,7 @@
       "units": [
         "Introduction",
         "Create and modify duties, privileges, and permissions",
-        "Enforce permissions policy",
+        "Enforce data security policies",
         "Extensible data security framework",
         "Apply security permissions",
         "Monitor user licensing with user security governance",
@@ -33532,8 +33534,8 @@
         "/training/modules/role-security-finance-operations/7-check",
         "/training/modules/role-security-finance-operations/8-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "2f44d8532c24d6e3be06d136e38773156a3128a9"
+      "lastModified": "2026-12-07T23:02:00+00:00",
+      "unitSig": "eab623be519a609a7e8ae48dc7f2a3ffcf6b4b52"
     },
     {
       "uid": "learn-dynamics.route-distribute-work",
@@ -34470,8 +34472,8 @@
         "/training/modules/set-up-configure-expense-management/10-check",
         "/training/modules/set-up-configure-expense-management/11-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "2e34684eefacf37b6fdc710ec7f8059f1886b253"
+      "lastModified": "2026-12-07T23:02:00+00:00",
+      "unitSig": "6a55bd46f7f55d803737114642e9e9589c3bfb3b"
     },
     {
       "uid": "learn-dynamics.set-up-cost-sales-price",
@@ -35696,8 +35698,8 @@
         "/training/modules/set-up-taxes-finance/check",
         "/training/modules/set-up-taxes-finance/summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "2e36fffe8b547bc3fc3f2bab0be22a64b85674e6"
+      "lastModified": "2026-12-10T23:06:00+00:00",
+      "unitSig": "3885aedf42948dc1fa6fdb015c226f4767a21c3c"
     },
     {
       "uid": "learn-dynamics.set-up-timesheets",
@@ -37145,7 +37147,7 @@
     },
     {
       "uid": "learn-dynamics.trade-set-up-dynamics-365-business-central",
-      "title": "Set up Trade in Microsoft Dynamics 365 Business Central",
+      "title": "Set up trade in Microsoft Dynamics 365 Business Central",
       "url": "https://learn.microsoft.com/training/modules/trade-set-up-dynamics-365-business-central/?WT.mc_id=studentamb_165290",
       "path": "/training/modules/trade-set-up-dynamics-365-business-central",
       "categories": [
@@ -37176,8 +37178,8 @@
         "/training/modules/trade-set-up-dynamics-365-business-central/5-check",
         "/training/modules/trade-set-up-dynamics-365-business-central/6-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "d6fb9d2d8f334b0de207df5e50c777000e5211e1"
+      "lastModified": "2026-12-10T23:06:00+00:00",
+      "unitSig": "748a85d68ae68cb615474b7561dc1290796bb098"
     },
     {
       "uid": "learn-dynamics.transfer-gl-entries-dynamics-365-business-central",
@@ -37973,8 +37975,8 @@
         "/training/modules/use-document-standards-business-central/5-check",
         "/training/modules/use-document-standards-business-central/6-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "795866669d98c7c5a6ce9e214d00dd2f04148772"
+      "lastModified": "2026-12-09T17:09:00+00:00",
+      "unitSig": "0552fed3026d289b16240567ee532d193e78f977"
     },
     {
       "uid": "learn-dynamics.use-field-service",
@@ -38561,7 +38563,7 @@
         "Introduction to the user interface - The app bar",
         "App launcher",
         "Business Central main pages",
-        "Search for Page or the Tell Me icon",
+        "Search with Tell Me",
         "Search for a record in your data",
         "My settings",
         "Get help",
@@ -38570,7 +38572,7 @@
         "Different types of pages in the user interface",
         "Use the Role Explorer",
         "More user interface features",
-        "Exercise - Assign another role center, use the search for page icon, and find and use keyboard shortcuts",
+        "Exercise - Assign another role center, use Tell Me, and find and use keyboard shortcuts",
         "Module assessment",
         "Summary"
       ],
@@ -38591,8 +38593,8 @@
         "/training/modules/user-interface-dynamics-365-business-central/9-check",
         "/training/modules/user-interface-dynamics-365-business-central/10-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "a84b58e1aa34769d8f32a02726d32b0d95f5a886"
+      "lastModified": "2026-12-10T23:06:00+00:00",
+      "unitSig": "e68a2d3247fc38d92bdbf31aebe48e0b67e492b8"
     },
     {
       "uid": "learn-dynamics.users-security-dynamics-365-business-central",
@@ -38801,8 +38803,8 @@
         "/training/modules/work-accounts-payable-daily-finance/check",
         "/training/modules/work-accounts-payable-daily-finance/summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "fa9d4ed1b8d91cce9e0bc4b39189e2a5cc4c0af8"
+      "lastModified": "2026-12-07T23:02:00+00:00",
+      "unitSig": "af19afc2b2951188b035670d0d7803f7b1a435dd"
     },
     {
       "uid": "learn-dynamics.work-asset-leasing-finance",
@@ -39889,7 +39891,7 @@
         "Data management concepts",
         "Use data entities for data management and integration",
         "Work with the Data management workspace",
-        "Using Standard and Enhanced views for tiles",
+        "Using standard and enhanced views for tiles",
         "Use templates in data management",
         "Export, import, and copy data into a legal entity",
         "Exercise - Explore the Data management workspace",
@@ -39914,8 +39916,8 @@
         "/training/modules/work-data-management-finance-operations/10-quiz",
         "/training/modules/work-data-management-finance-operations/11-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "4fec3dcd909577e8aa445399b86ce2f722b18066"
+      "lastModified": "2026-12-09T17:09:00+00:00",
+      "unitSig": "127eaf1c4a0b6f517c003629503a1e59b81c0768"
     },
     {
       "uid": "learn-dynamics.work-with-export-control-supply-chain-management",
@@ -44142,8 +44144,8 @@
         "Exercise - Create a SPFx Image Card ACE displaying image carousel",
         "Viva Connections Actions for media selection and locations",
         "Exercise - Create a SPFx ACE with geo-location capabilities",
-        "Summary",
-        "Module assessment"
+        "Module Assessment",
+        "Summary"
       ],
       "unitUrls": [
         "/training/modules/sharepoint-spfx-adaptive-card-extension-card-types/1-introduction",
@@ -44153,11 +44155,11 @@
         "/training/modules/sharepoint-spfx-adaptive-card-extension-card-types/5-exercise-ace-image-card",
         "/training/modules/sharepoint-spfx-adaptive-card-extension-card-types/6-viva-connections-media-location-actions",
         "/training/modules/sharepoint-spfx-adaptive-card-extension-card-types/7-exercise-ace-geo-location-actions",
-        "/training/modules/sharepoint-spfx-adaptive-card-extension-card-types/8-summary",
-        "/training/modules/sharepoint-spfx-adaptive-card-extension-card-types/module-assessment"
+        "/training/modules/sharepoint-spfx-adaptive-card-extension-card-types/module-assessment",
+        "/training/modules/sharepoint-spfx-adaptive-card-extension-card-types/8-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "acf32089087e869bf313d6e22a9b85eb648a745e"
+      "lastModified": "2026-12-08T18:08:00+00:00",
+      "unitSig": "a4332fd879703ca07e77cfa9a7ce64ec9dc549d6"
     },
     {
       "uid": "learn-m365.sharepoint-spfx-deployment",
@@ -44197,8 +44199,8 @@
         "/training/modules/sharepoint-spfx-deployment/module-assessment",
         "/training/modules/sharepoint-spfx-deployment/8-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "82685e3fdb651f6d562b7e068ab1da671b115edd"
+      "lastModified": "2026-12-08T18:08:00+00:00",
+      "unitSig": "445f15ee7f2e1f130b6590013f584c671db76e50"
     },
     {
       "uid": "learn-m365.sharepoint-spfx-extensions",
@@ -44239,8 +44241,8 @@
         "/training/modules/sharepoint-spfx-extensions/module-assessment",
         "/training/modules/sharepoint-spfx-extensions/8-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "2caeef85fd27c913f8a82addb8f7be3a455bcc61"
+      "lastModified": "2026-12-08T18:08:00+00:00",
+      "unitSig": "f0ff2ba0daebc5213d2cab7c13c8b18127038380"
     },
     {
       "uid": "learn-m365.sharepoint-spfx-get-started",
@@ -44305,8 +44307,8 @@
         "Exercise - Call Microsoft Entra ID secured REST APIs",
         "Call Microsoft Graph in SharePoint Framework solutions",
         "Exercise - Call Microsoft Graph from SharePoint Framework components",
-        "Summary",
-        "Module assessment"
+        "Module Assessment",
+        "Summary"
       ],
       "unitUrls": [
         "/training/modules/sharepoint-spfx-graph-3rd-party-apis/1-introduction",
@@ -44316,11 +44318,11 @@
         "/training/modules/sharepoint-spfx-graph-3rd-party-apis/5-exercise-azure-ad-apis",
         "/training/modules/sharepoint-spfx-graph-3rd-party-apis/6-microsoft-graph-api",
         "/training/modules/sharepoint-spfx-graph-3rd-party-apis/7-exercise-graph-api",
-        "/training/modules/sharepoint-spfx-graph-3rd-party-apis/8-summary",
-        "/training/modules/sharepoint-spfx-graph-3rd-party-apis/module-assessment"
+        "/training/modules/sharepoint-spfx-graph-3rd-party-apis/module-assessment",
+        "/training/modules/sharepoint-spfx-graph-3rd-party-apis/8-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "b2cb440f9567b5b48bcc0a2ab93f4123386b4bef"
+      "lastModified": "2026-12-08T18:08:00+00:00",
+      "unitSig": "0d552c856ffbc89858e87d3d76586d7d67e3843f"
     },
     {
       "uid": "learn-m365.sharepoint-spfx-spcontent",
@@ -44360,8 +44362,8 @@
         "/training/modules/sharepoint-spfx-spcontent/module-assessment",
         "/training/modules/sharepoint-spfx-spcontent/8-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "9d62482ee53201f7804a6180252f93f1ae372677"
+      "lastModified": "2026-12-08T18:08:00+00:00",
+      "unitSig": "3e70c7c920d6e844b38bcfbe226b8a8b239a4890"
     },
     {
       "uid": "learn-m365.sharepoint-spfx-teams-dev",
@@ -44383,12 +44385,12 @@
         "Introduction",
         "Microsoft Teams and SharePoint Framework development overview",
         "Exercise - Deploy SharePoint Framework solutions to Microsoft Teams",
-        "Create web parts for SharePoint Online and Microsoft Teams",
+        "Create web parts for SharePoint and Microsoft Teams",
         "Exercise - Add conditional logic for SharePoint or Microsoft Teams",
         "Client-side Web part settings in Microsoft Teams tabs",
         "Exercise - Update configuration settings",
-        "Summary",
-        "Module assessment"
+        "Module assessment",
+        "Summary"
       ],
       "unitUrls": [
         "/training/modules/sharepoint-spfx-teams-dev/1-introduction",
@@ -44398,11 +44400,11 @@
         "/training/modules/sharepoint-spfx-teams-dev/5-exercise-conditional-logic",
         "/training/modules/sharepoint-spfx-teams-dev/6-tab-configuration",
         "/training/modules/sharepoint-spfx-teams-dev/7-exercise-update-configuration-settings",
-        "/training/modules/sharepoint-spfx-teams-dev/8-summary",
-        "/training/modules/sharepoint-spfx-teams-dev/module-assessment"
+        "/training/modules/sharepoint-spfx-teams-dev/module-assessment",
+        "/training/modules/sharepoint-spfx-teams-dev/8-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "d8288c82751150a2f5c819d91959f944c46abe2d"
+      "lastModified": "2026-12-09T18:07:00+00:00",
+      "unitSig": "0fd9a503a1adb2d0b2276a619dd5e7440d14c5c1"
     },
     {
       "uid": "learn-m365.sharepoint-spfx-web-part-property-pane",
@@ -44440,8 +44442,8 @@
         "/training/modules/sharepoint-spfx-web-part-property-pane/8-module-assessment",
         "/training/modules/sharepoint-spfx-web-part-property-pane/9-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "358cadfa3cbf98845b361009a4bde98900a7a989"
+      "lastModified": "2026-12-08T18:08:00+00:00",
+      "unitSig": "503d84046f698484d32f38aa588b536c2554159e"
     },
     {
       "uid": "learn-m365.sharepoint-spfx-web-parts",
@@ -56047,6 +56049,114 @@
       "unitSig": "aec325bfd20518f145ccb40ba1005acd1a122cb7"
     },
     {
+      "uid": "learn.devrel.certificate-services-post-quantum-certificate-chain",
+      "title": "Select an ML-DSA parameter set in an Active Directory Certificate Services deployment",
+      "url": "https://learn.microsoft.com/training/modules/certificate-services-post-quantum-certificate-chain/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/certificate-services-post-quantum-certificate-chain",
+      "categories": [
+        "Windows Server"
+      ],
+      "products": [
+        "Windows Server"
+      ],
+      "subjects": [
+        "Security"
+      ],
+      "units": [
+        "Introduction",
+        "Compare fixed parameter sets",
+        "Match each signing operation to its key",
+        "Issuer and subject algorithms",
+        "Choose signing keys for Friday's payroll update",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/certificate-services-post-quantum-certificate-chain/1-introduction",
+        "/training/modules/certificate-services-post-quantum-certificate-chain/2-compare-parameter-sets",
+        "/training/modules/certificate-services-post-quantum-certificate-chain/3-identify-signature-roles",
+        "/training/modules/certificate-services-post-quantum-certificate-chain/4-interpret-certificate-fields",
+        "/training/modules/certificate-services-post-quantum-certificate-chain/5-select-payroll-signature-parameters",
+        "/training/modules/certificate-services-post-quantum-certificate-chain/6-knowledge-check",
+        "/training/modules/certificate-services-post-quantum-certificate-chain/7-summary"
+      ],
+      "lastModified": "2026-12-09T17:17:00+00:00",
+      "unitSig": "e301b21deef50d7c170559d63d9e5b7230663a62"
+    },
+    {
+      "uid": "learn.devrel.certificate-services-post-quantum-heirarchy",
+      "title": "Configure and verify a two-tier post-quantum hierarchy with Active Directory Certificate Services",
+      "url": "https://learn.microsoft.com/training/modules/certificate-services-post-quantum-heirarchy/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/certificate-services-post-quantum-heirarchy",
+      "categories": [
+        "Windows Server"
+      ],
+      "products": [
+        "Windows Server"
+      ],
+      "subjects": [
+        "Infrastructure",
+        "Security"
+      ],
+      "units": [
+        "Introduction",
+        "Topology and signing providers",
+        "Configure the root CA",
+        "Obtain the subordinate CA certificate",
+        "Verify the certificates and the CRL",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/certificate-services-post-quantum-heirarchy/1-introduction",
+        "/training/modules/certificate-services-post-quantum-heirarchy/2-topology-cryptographic-providers",
+        "/training/modules/certificate-services-post-quantum-heirarchy/3-configure-root-certificate-authority",
+        "/training/modules/certificate-services-post-quantum-heirarchy/4-obtain-subordinate-certificate",
+        "/training/modules/certificate-services-post-quantum-heirarchy/5-verify-certificates-revocation-lists",
+        "/training/modules/certificate-services-post-quantum-heirarchy/6-knowledge-check",
+        "/training/modules/certificate-services-post-quantum-heirarchy/7-summary"
+      ],
+      "lastModified": "2026-12-10T08:10:00+00:00",
+      "unitSig": "a9f33974a8f10cda40c67a6cbcbdc05171e0ecfb"
+    },
+    {
+      "uid": "learn.devrel.certificate-services-post-quantum-readiness",
+      "title": "Determine Active Directory Certificate Services post-quantum readiness",
+      "url": "https://learn.microsoft.com/training/modules/certificate-services-post-quantum-readiness/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/certificate-services-post-quantum-readiness",
+      "categories": [
+        "Windows Server"
+      ],
+      "products": [
+        "Windows Server"
+      ],
+      "subjects": [
+        "Security"
+      ],
+      "units": [
+        "Introduction",
+        "Post-quantum cryptography",
+        "ML-DSA and existing AD CS deployments",
+        "Certificate formats and AD CS support",
+        "Workloads and trust",
+        "Determining the answers to the pilot",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/certificate-services-post-quantum-readiness/1-introduction",
+        "/training/modules/certificate-services-post-quantum-readiness/2-post-quantum-cryptography",
+        "/training/modules/certificate-services-post-quantum-readiness/3-parallel-certificate-hierarchies",
+        "/training/modules/certificate-services-post-quantum-readiness/4-certificate-format-support",
+        "/training/modules/certificate-services-post-quantum-readiness/5-workload-trust",
+        "/training/modules/certificate-services-post-quantum-readiness/6-assess-pilot-readiness",
+        "/training/modules/certificate-services-post-quantum-readiness/7-knowledge-check",
+        "/training/modules/certificate-services-post-quantum-readiness/8-summary"
+      ],
+      "lastModified": "2026-12-08T12:26:00+00:00",
+      "unitSig": "671ca75e0c70279a9bf2aa0de871d1d50929b062"
+    },
+    {
       "uid": "learn.devrel.deploy-configure-internet-information-services",
       "title": "Deploy and configure Internet Information Services",
       "url": "https://learn.microsoft.com/training/modules/deploy-configure-internet-information-services/?WT.mc_id=studentamb_165290",
@@ -59320,6 +59430,47 @@
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
       "unitSig": "c57713ccefdaca86dfe0768a68939981d562938c"
+    },
+    {
+      "uid": "learn.dpu.microsoft-agent-365",
+      "title": "Get started with Microsoft Agent 365",
+      "url": "https://learn.microsoft.com/training/modules/microsoft-agent-365/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/microsoft-agent-365",
+      "categories": [
+        "Windows"
+      ],
+      "products": [
+        "windows-11"
+      ],
+      "subjects": [],
+      "units": [
+        "Introduction",
+        "Introduction to Microsoft Agent 365",
+        "Manage and understand agent activity",
+        "Govern AI agents across the organization",
+        "Secure agents and organizational data",
+        "Use Microsoft Agent 365 with familiar management tools",
+        "Manage AI costs and measure business value",
+        "Apply Microsoft Agent 365 to a business scenario",
+        "Assess readiness for AI agents",
+        "Knowledge check",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/microsoft-agent-365/1-introduction",
+        "/training/modules/microsoft-agent-365/2-introduction-to-microsoft-agent-365",
+        "/training/modules/microsoft-agent-365/3-manage-and-understand-agent-activity",
+        "/training/modules/microsoft-agent-365/4-govern-ai-agents-across-the-organization",
+        "/training/modules/microsoft-agent-365/5-secure-agents-and-organizational-data",
+        "/training/modules/microsoft-agent-365/6-use-microsoft-agent-365-with-familiar-management-tools",
+        "/training/modules/microsoft-agent-365/7-manage-ai-costs-and-measure-business-value",
+        "/training/modules/microsoft-agent-365/8-apply-microsoft-agent-365-to-a-business-scenario",
+        "/training/modules/microsoft-agent-365/9-assess-readiness-for-ai-agents",
+        "/training/modules/microsoft-agent-365/10-knowledge-check",
+        "/training/modules/microsoft-agent-365/11-summary"
+      ],
+      "lastModified": "2026-12-07T23:10:00+00:00",
+      "unitSig": "a6eaf768fd6ea58ab8f6c7add3ac6cb3b9758465"
     },
     {
       "uid": "learn.dpu.microsoft-education-ai-learning",
@@ -64580,6 +64731,44 @@
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
       "unitSig": "0260c17c83372b7681a9668e76f6aa182d6d3196"
+    },
+    {
+      "uid": "learn.intro-azure-ai-gateway",
+      "title": "Introduction to Azure AI Gateway",
+      "url": "https://learn.microsoft.com/training/modules/intro-azure-ai-gateway/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/intro-azure-ai-gateway",
+      "categories": [
+        "Azure"
+      ],
+      "products": [
+        "Azure"
+      ],
+      "subjects": [
+        "Artificial intelligence",
+        "Cloud computing"
+      ],
+      "units": [
+        "Introduction",
+        "What is Azure AI Gateway?",
+        "Explore model connections and routing",
+        "Explore tool federation",
+        "Evaluate governance controls",
+        "When to use Azure AI Gateway",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/intro-azure-ai-gateway/1-introduction",
+        "/training/modules/intro-azure-ai-gateway/2-what-is-azure-ai-gateway",
+        "/training/modules/intro-azure-ai-gateway/3-explore-model-routing",
+        "/training/modules/intro-azure-ai-gateway/4-explore-tool-federation",
+        "/training/modules/intro-azure-ai-gateway/5-evaluate-governance-controls",
+        "/training/modules/intro-azure-ai-gateway/6-when-to-use-azure-ai-gateway",
+        "/training/modules/intro-azure-ai-gateway/7-knowledge-check",
+        "/training/modules/intro-azure-ai-gateway/8-summary"
+      ],
+      "lastModified": "2026-12-08T18:40:00+00:00",
+      "unitSig": "826228eb36411efba887c23d6c2b41af4f856d40"
     },
     {
       "uid": "learn.intro-azure-openai-managed-identity-auth-java",
@@ -74385,6 +74574,44 @@
       "unitSig": "5038c56aa5cfef0d224d74d60352c47aab7ceb58"
     },
     {
+      "uid": "learn.quantum.explain-foundations-quantum-computing",
+      "title": "Explain the basics of quantum computing",
+      "url": "https://learn.microsoft.com/training/modules/explain-foundations-quantum-computing/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/explain-foundations-quantum-computing",
+      "categories": [
+        "Azure"
+      ],
+      "products": [
+        "Quantum",
+        "Quantum Development Kit"
+      ],
+      "subjects": [],
+      "units": [
+        "Introduction",
+        "Explain why researchers study quantum computing",
+        "Compare bits and qubits",
+        "Explain superposition and interference",
+        "Explain entanglement with a Bell pair",
+        "Connect physics, hardware, and software",
+        "Explore potential applications and current limitations",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/explain-foundations-quantum-computing/1-introduction",
+        "/training/modules/explain-foundations-quantum-computing/2-why-quantum-computing",
+        "/training/modules/explain-foundations-quantum-computing/3-quantum-information",
+        "/training/modules/explain-foundations-quantum-computing/4-superposition-interference",
+        "/training/modules/explain-foundations-quantum-computing/5-entanglement-correlations",
+        "/training/modules/explain-foundations-quantum-computing/5b-connect-physics-software",
+        "/training/modules/explain-foundations-quantum-computing/6-quantum-problem-types",
+        "/training/modules/explain-foundations-quantum-computing/7-knowledge-check",
+        "/training/modules/explain-foundations-quantum-computing/8-summary"
+      ],
+      "lastModified": "2026-12-10T23:10:00+00:00",
+      "unitSig": "2bcd785c6e2c20cc9a3804640f6e7cdb9c4e47e0"
+    },
+    {
       "uid": "learn.quantum.explore-entanglement",
       "title": "Teleport entangled qubits with Q#",
       "url": "https://learn.microsoft.com/training/modules/explore-entanglement/?WT.mc_id=studentamb_165290",
@@ -77503,8 +77730,8 @@
         "/training/modules/ai-agent-fundamentals/6-knowledge-check",
         "/training/modules/ai-agent-fundamentals/7-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "4f80e9e1ac10ba1998bf894b69599384373a2248"
+      "lastModified": "2026-12-09T23:39:00+00:00",
+      "unitSig": "c1322566080648ceb3480e9384ddca7f5b80b3e9"
     },
     {
       "uid": "learn.wwl.ai-basics-for-job-coaches",
@@ -77583,8 +77810,8 @@
         "/training/modules/ai-knowldge-mining/8-knowledge-check",
         "/training/modules/ai-knowldge-mining/9-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "9cbf5234d2999fd48360a968b0a212f80020fb9c"
+      "lastModified": "2026-12-09T23:39:00+00:00",
+      "unitSig": "f66a6ab3835edf0f25590698f376536edb026c37"
     },
     {
       "uid": "learn.wwl.analyze-advanced-device-signals",
@@ -77733,8 +77960,8 @@
         "/training/modules/analyze-content-ai/06-knowledge-check",
         "/training/modules/analyze-content-ai/07-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "c6d559d0c3ad086359a88a3b6c654e6aceaa2550"
+      "lastModified": "2026-12-09T23:39:00+00:00",
+      "unitSig": "a8ad12ba259a93d095da387c9cab3bd219eb8821"
     },
     {
       "uid": "learn.wwl.analyze-content-ai-api",
@@ -77769,8 +77996,8 @@
         "/training/modules/analyze-content-ai-api/06-knowledge-check",
         "/training/modules/analyze-content-ai-api/07-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "908ce675036f8546821abfb597d9285caf2e8ca0"
+      "lastModified": "2026-12-09T23:39:00+00:00",
+      "unitSig": "1cf8f600dfaad5578eacbcb7f56328088d7feffe"
     },
     {
       "uid": "learn.wwl.analyze-devops-continuous-planning-intergration",
@@ -78039,8 +78266,8 @@
         "/training/modules/analyze-text-ai-language/9-knowledge-check",
         "/training/modules/analyze-text-ai-language/10-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "c92d814b3b212459668a6a6e7346ab2f9cb1ff83"
+      "lastModified": "2026-12-09T23:39:00+00:00",
+      "unitSig": "02a0485730815c6721c9dfae29d468e7dd7fa7c7"
     },
     {
       "uid": "learn.wwl.analyze-tune-query-performance-azure-cosmos-db-nosql",
@@ -79563,8 +79790,8 @@
         "/training/modules/build-agent-with-custom-tools/6-knowledge-check",
         "/training/modules/build-agent-with-custom-tools/7-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "54ebf995870863fcbfa00f359eb7c46cadac6576"
+      "lastModified": "2026-12-09T23:39:00+00:00",
+      "unitSig": "0487971395a5e65ea4a3318ff4e3bd2e5851441b"
     },
     {
       "uid": "learn.wwl.build-agent-workflows-microsoft-foundry",
@@ -79643,6 +79870,40 @@
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
       "unitSig": "68adaef605050510c443cd3abd94e8f961ae5746"
+    },
+    {
+      "uid": "learn.wwl.build-apps-copilot-studio",
+      "title": "Build apps with Microsoft Copilot Studio",
+      "url": "https://learn.microsoft.com/training/modules/build-apps-copilot-studio/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/build-apps-copilot-studio",
+      "categories": [
+        "ms-copilot"
+      ],
+      "products": [
+        "microsoft-copilot-studio"
+      ],
+      "subjects": [
+        "Artificial intelligence",
+        "app-development"
+      ],
+      "units": [
+        "Introduction",
+        "Choose between an app, agent, and workflow",
+        "Describe and refine an app",
+        "Exercise - build an equipment request tracker",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/build-apps-copilot-studio/1-introduction",
+        "/training/modules/build-apps-copilot-studio/2-choose-solution-type",
+        "/training/modules/build-apps-copilot-studio/3-describe-refine-app",
+        "/training/modules/build-apps-copilot-studio/4-exercise-build-app",
+        "/training/modules/build-apps-copilot-studio/5-knowledge-check",
+        "/training/modules/build-apps-copilot-studio/6-summary"
+      ],
+      "lastModified": "2026-12-09T00:16:00+00:00",
+      "unitSig": "97e7b9fe3a86b9a3bc8d9da9de75cd2ea4306eb0"
     },
     {
       "uid": "learn.wwl.build-auto-suggest-engine-copilot",
@@ -81887,6 +82148,7 @@
         "Claude models in Microsoft Foundry",
         "Deploy Claude models in Microsoft Foundry",
         "Use a Claude model in code",
+        "Lab - Use Claude in Microsoft Foundry",
         "Module assessment",
         "Summary"
       ],
@@ -81896,11 +82158,12 @@
         "/training/modules/claude-in-foundry/03-claude-models",
         "/training/modules/claude-in-foundry/04-deploy-claude",
         "/training/modules/claude-in-foundry/05-code-claude",
+        "/training/modules/claude-in-foundry/06-exercise",
         "/training/modules/claude-in-foundry/06-knowledge-check",
         "/training/modules/claude-in-foundry/07-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "c99781053c2147313feb8b474f46859caf976735"
+      "lastModified": "2026-12-07T23:10:00+00:00",
+      "unitSig": "981900de1f2dcf7cd7433b890f2bd6bbf6414dc4"
     },
     {
       "uid": "learn.wwl.cleanse-transform-load-data-into-unity-catalog",
@@ -86482,6 +86745,7 @@
         "Manage credit requests",
         "Assign admin roles and decision rights",
         "Govern agents with Agent 365",
+        "Exercise - Configure, monitor and manage AI spend with Agent 365",
         "Module assessment",
         "Summary"
       ],
@@ -86492,11 +86756,12 @@
         "/training/modules/control-usage-based-ai-consumption-spending/4-manage-credit-requests",
         "/training/modules/control-usage-based-ai-consumption-spending/5-assign-admin-roles-decision-rights",
         "/training/modules/control-usage-based-ai-consumption-spending/6-govern-agents-with-agent-365",
+        "/training/modules/control-usage-based-ai-consumption-spending/6a-exercise-configure-ai-spend-agent-365",
         "/training/modules/control-usage-based-ai-consumption-spending/7-knowledge-check",
         "/training/modules/control-usage-based-ai-consumption-spending/8-summary"
       ],
-      "lastModified": "2026-11-13T00:11:00+00:00",
-      "unitSig": "d785629376bcc09219211cbdbaf27db5540915f4"
+      "lastModified": "2026-12-10T18:13:00+00:00",
+      "unitSig": "9e813e44541a5037965c5e40073cc75597c605c5"
     },
     {
       "uid": "learn.wwl.convert-oracle-schema-azure-database-postgresql-ai",
@@ -88003,8 +88268,8 @@
         "/training/modules/create-speech-enabled-apps/8-knowledge-check",
         "/training/modules/create-speech-enabled-apps/9-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "63eeaaccdca8401e999831ae3ece2468d9341094"
+      "lastModified": "2026-12-09T23:39:00+00:00",
+      "unitSig": "968a49107dd7590104aa66e78c44e00a918d54e2"
     },
     {
       "uid": "learn.wwl.create-stored-procedures-table-valued-functions",
@@ -95996,8 +96261,8 @@
         "/training/modules/develop-ai-agents-azure-vs-code/10-knowledge-check",
         "/training/modules/develop-ai-agents-azure-vs-code/11-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "ba5df96ea99f13c0f23606861e45e95d661f9ebf"
+      "lastModified": "2026-12-09T23:39:00+00:00",
+      "unitSig": "84a01d0486dca028a487c80dd672cdeb6e5f3361"
     },
     {
       "uid": "learn.wwl.develop-ai-enabled-apps-using-github-copilot-sdk",
@@ -96234,8 +96499,8 @@
         "/training/modules/develop-speech-agent-speech-mcp/05-knowledge-check",
         "/training/modules/develop-speech-agent-speech-mcp/06-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "c1fd37643af16376683339ec2289a9640edffc77"
+      "lastModified": "2026-12-09T23:39:00+00:00",
+      "unitSig": "211978c8c2bd0683def18ba10e976e8e49fe453f"
     },
     {
       "uid": "learn.wwl.develop-text-analysis-agent-language-mcp",
@@ -96269,8 +96534,8 @@
         "/training/modules/develop-text-analysis-agent-language-mcp/05-knowledge-check",
         "/training/modules/develop-text-analysis-agent-language-mcp/06-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "6a5efd5d5cafac9a948dbfa7020aa8598f091c23"
+      "lastModified": "2026-12-09T23:39:00+00:00",
+      "unitSig": "b11069ad16d0905fcdf2b6ef36cd9557bcbdf028"
     },
     {
       "uid": "learn.wwl.develop-unit-tests-using-github-copilot-tools",
@@ -98623,46 +98888,6 @@
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
       "unitSig": "0386d9425d5bd015c7caa7824e22d254ce0ecef6"
-    },
-    {
-      "uid": "learn.wwl.evaluate-strategies-for-migrating-to-azure-sql",
-      "title": "Evaluate strategies for migrating to Azure SQL",
-      "url": "https://learn.microsoft.com/training/modules/evaluate-strategies-for-migrating-to-azure-sql/?WT.mc_id=studentamb_165290",
-      "path": "/training/modules/evaluate-strategies-for-migrating-to-azure-sql",
-      "categories": [
-        "Azure",
-        "SQL Server"
-      ],
-      "products": [
-        "Azure",
-        "SQL Database",
-        "SQL Managed Instance",
-        "SQL Server",
-        "SQL Server on Virtual Machines"
-      ],
-      "subjects": [
-        "Cloud computing",
-        "Migration",
-        "databases"
-      ],
-      "units": [
-        "Introduction",
-        "Understand compatibility level",
-        "Understand Azure preview features",
-        "Describe Azure database migration options",
-        "Module assessment",
-        "Summary"
-      ],
-      "unitUrls": [
-        "/training/modules/evaluate-strategies-for-migrating-to-azure-sql/1-introduction",
-        "/training/modules/evaluate-strategies-for-migrating-to-azure-sql/2-understand-compatibility-level",
-        "/training/modules/evaluate-strategies-for-migrating-to-azure-sql/3-understand-azure-preview-features",
-        "/training/modules/evaluate-strategies-for-migrating-to-azure-sql/4-describe-azure-database-migration-options",
-        "/training/modules/evaluate-strategies-for-migrating-to-azure-sql/5-knowledge-check",
-        "/training/modules/evaluate-strategies-for-migrating-to-azure-sql/6-summary"
-      ],
-      "lastModified": "2026-12-04T23:11:00+00:00",
-      "unitSig": "a6e15b99235ecfe365e8f39aad05237c51fc7841"
     },
     {
       "uid": "learn.wwl.event-driven-workflows-event-grid",
@@ -101579,6 +101804,43 @@
       "unitSig": "acb659a128ce9e2f5d3c79b8f28632deed87a75f"
     },
     {
+      "uid": "learn.wwl.explore-microsoft-sovereign-cloud",
+      "title": "Explore Microsoft Sovereign Cloud",
+      "url": "https://learn.microsoft.com/training/modules/explore-microsoft-sovereign-cloud/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/explore-microsoft-sovereign-cloud",
+      "categories": [
+        "Azure"
+      ],
+      "products": [
+        "Azure"
+      ],
+      "subjects": [
+        "Compliance",
+        "Information protection and governance",
+        "Security"
+      ],
+      "units": [
+        "Introduction",
+        "Understand Microsoft Sovereign Cloud capabilities and core components",
+        "Understand operational sovereignty",
+        "Explore AI sovereignty",
+        "Design data residency controls",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/explore-microsoft-sovereign-cloud/01-introduction",
+        "/training/modules/explore-microsoft-sovereign-cloud/02-understand-microsoft-sovereign-cloud-capabilities-core-components",
+        "/training/modules/explore-microsoft-sovereign-cloud/03-introduction-operational-sovereignty",
+        "/training/modules/explore-microsoft-sovereign-cloud/04-introduction-ai-sovereignty",
+        "/training/modules/explore-microsoft-sovereign-cloud/05-data-residency-design-controls",
+        "/training/modules/explore-microsoft-sovereign-cloud/06-knowledge-check",
+        "/training/modules/explore-microsoft-sovereign-cloud/07-summary"
+      ],
+      "lastModified": "2026-12-08T18:40:00+00:00",
+      "unitSig": "12a03cd785076a571cc9b2cda8718392badb4508"
+    },
+    {
       "uid": "learn.wwl.explore-migration-options",
       "title": "Explore migration options for SAP on Azure",
       "url": "https://learn.microsoft.com/training/modules/explore-migration-options/?WT.mc_id=studentamb_165290",
@@ -102483,6 +102745,129 @@
       "unitSig": "c90d51090f2d49b8758c5aa1c13cf9f3317b01b4"
     },
     {
+      "uid": "learn.wwl.explore-sovereign-landing-zone",
+      "title": "Explore Sovereign Landing Zone",
+      "url": "https://learn.microsoft.com/training/modules/explore-sovereign-landing-zone/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/explore-sovereign-landing-zone",
+      "categories": [
+        "Azure"
+      ],
+      "products": [
+        "Azure"
+      ],
+      "subjects": [
+        "Compliance",
+        "Information protection and governance",
+        "Security"
+      ],
+      "units": [
+        "Introduction",
+        "Understand Sovereign Landing Zone",
+        "Understand SLZ controls and principles",
+        "Explain how Sovereign Control Panel and SLZ work together",
+        "Explore SLZ implementation options",
+        "Understand the Azure landing zone library",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/explore-sovereign-landing-zone/01-introduction",
+        "/training/modules/explore-sovereign-landing-zone/02-understand-sovereign-landing-zone",
+        "/training/modules/explore-sovereign-landing-zone/03-understand-slz-controls-principles",
+        "/training/modules/explore-sovereign-landing-zone/04-sovereign-control-panel-slz",
+        "/training/modules/explore-sovereign-landing-zone/05-slz-implementation-options",
+        "/training/modules/explore-sovereign-landing-zone/06-azure-landing-zone-library",
+        "/training/modules/explore-sovereign-landing-zone/07-knowledge-check",
+        "/training/modules/explore-sovereign-landing-zone/08-summary"
+      ],
+      "lastModified": "2026-12-08T23:10:00+00:00",
+      "unitSig": "4952301b53d505ec3ed361f64d91e5bea1047e7d"
+    },
+    {
+      "uid": "learn.wwl.explore-sovereign-private-cloud",
+      "title": "Explore Microsoft Sovereign Private Cloud",
+      "url": "https://learn.microsoft.com/training/modules/explore-sovereign-private-cloud/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/explore-sovereign-private-cloud",
+      "categories": [
+        "Azure"
+      ],
+      "products": [
+        "Arc",
+        "Azure"
+      ],
+      "subjects": [
+        "Infrastructure",
+        "Security"
+      ],
+      "units": [
+        "Introduction",
+        "Introduction to Sovereign Private Cloud",
+        "Understand the Sovereign Private Cloud capabilities",
+        "Deployment scenarios in Sovereign Private Cloud",
+        "Air-gapped and disconnected architecture patterns",
+        "Cross-boundary data transfer and guardrails",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/explore-sovereign-private-cloud/01-introduction",
+        "/training/modules/explore-sovereign-private-cloud/02-introduction-sovereign-private-cloud",
+        "/training/modules/explore-sovereign-private-cloud/03-understand-sovereign-private-cloud-capabilities",
+        "/training/modules/explore-sovereign-private-cloud/04-deployment-scenarios-sovereign-private-cloud",
+        "/training/modules/explore-sovereign-private-cloud/05-air-gapped-disconnected-architecture-patterns",
+        "/training/modules/explore-sovereign-private-cloud/06-cross-boundary-data-transfer-guardrails",
+        "/training/modules/explore-sovereign-private-cloud/07-knowledge-check",
+        "/training/modules/explore-sovereign-private-cloud/08-summary"
+      ],
+      "lastModified": "2026-12-08T23:10:00+00:00",
+      "unitSig": "993b433e3d15c77bab81ca6d2666cee6f1539590"
+    },
+    {
+      "uid": "learn.wwl.explore-sovereign-public-cloud",
+      "title": "Explore Microsoft Sovereign Public Cloud",
+      "url": "https://learn.microsoft.com/training/modules/explore-sovereign-public-cloud/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/explore-sovereign-public-cloud",
+      "categories": [
+        "Azure"
+      ],
+      "products": [
+        "Azure"
+      ],
+      "subjects": [
+        "Compliance",
+        "Information protection and governance",
+        "Security"
+      ],
+      "units": [
+        "Introduction",
+        "Use Microsoft Sovereign Public Cloud with guardrails",
+        "Understand foundational controls and principles",
+        "Understand the Sovereign Public Cloud capabilities",
+        "Implement workloads in the Sovereign Public Cloud",
+        "Exercise: Implement a workload in Sovereign Public Cloud",
+        "Introduction to Sovereign Landing Zone",
+        "Explore Data Guardian",
+        "Understand external key management in Sovereign Cloud",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/explore-sovereign-public-cloud/01-introduction",
+        "/training/modules/explore-sovereign-public-cloud/02-use-public-sovereign-cloud-guardrails",
+        "/training/modules/explore-sovereign-public-cloud/03-foundational-controls-principles",
+        "/training/modules/explore-sovereign-public-cloud/04-sovereign-public-cloud-capabilities",
+        "/training/modules/explore-sovereign-public-cloud/05-implement-workloads",
+        "/training/modules/explore-sovereign-public-cloud/06-exercise-implement-workload",
+        "/training/modules/explore-sovereign-public-cloud/07-introduction-sovereign-landing-zone",
+        "/training/modules/explore-sovereign-public-cloud/08-explore-data-guardian",
+        "/training/modules/explore-sovereign-public-cloud/09-external-key-management",
+        "/training/modules/explore-sovereign-public-cloud/10-module-assessment",
+        "/training/modules/explore-sovereign-public-cloud/11-summary"
+      ],
+      "lastModified": "2026-12-10T12:12:00+00:00",
+      "unitSig": "81408d48b9154308fa8ea48dafedc3af710f3d8c"
+    },
+    {
       "uid": "learn.wwl.explore-teams",
       "title": "Explore Microsoft Teams",
       "url": "https://learn.microsoft.com/training/modules/explore-teams/?WT.mc_id=studentamb_165290",
@@ -103072,8 +103457,8 @@
         "/training/modules/extract-data-with-document-intelligence/7-knowledge-check",
         "/training/modules/extract-data-with-document-intelligence/8-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "b4d7c333d8cbf1d2c04324a2292172ba3af2a9f6"
+      "lastModified": "2026-12-09T23:39:00+00:00",
+      "unitSig": "b3ddf39bdb517d65b96eb59e31fb28bb3ebf9d8e"
     },
     {
       "uid": "learn.wwl.extract-insights-using-azure-ai-language-azure-database-postgresql",
@@ -103558,8 +103943,8 @@
         "/training/modules/foundry-sdk/07-knowledge-check",
         "/training/modules/foundry-sdk/08-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "8116b46dfa90debed3a04e05f952a009353ecbd3"
+      "lastModified": "2026-12-09T23:39:00+00:00",
+      "unitSig": "52b8e1c696b5434be0e0daad898ffcacf5d2ebb0"
     },
     {
       "uid": "learn.wwl.from-inbox-impact-improve-your-email-workflows-ai",
@@ -103917,8 +104302,8 @@
         "/training/modules/generate-images-azure-openai/6-knowledge-check",
         "/training/modules/generate-images-azure-openai/7-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "2345bdad6b594ef3419588cceb5ca1d7d5da65d1"
+      "lastModified": "2026-12-09T23:39:00+00:00",
+      "unitSig": "5af2cfff071beb0a9b87a3a29ee2410182f989c2"
     },
     {
       "uid": "learn.wwl.generate-video-with-foundry",
@@ -114474,8 +114859,8 @@
         "/training/modules/integrate-foundry-agent-with-m365/8-knowledge-check",
         "/training/modules/integrate-foundry-agent-with-m365/9-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "bd527cabeb9483d7ebcbdb634bd942a42fb6c1d4"
+      "lastModified": "2026-12-09T23:39:00+00:00",
+      "unitSig": "b85e8843fe25608c2fea86982d42a07e62a088af"
     },
     {
       "uid": "learn.wwl.integrate-identity-management-systems",
@@ -120674,7 +121059,7 @@
         "/training/modules/manage-users-groups-licenses-azure-active-directory-use-windows-powershell/9-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "3172974e3ab337881aae8a28eae350c914b98137"
+      "unitSig": "bb9cd9f34a75de5ddfc20aa90fcec04b8e78be79"
     },
     {
       "uid": "learn.wwl.manage-variables-windows-powershell-scripts",
@@ -122029,8 +122414,8 @@
         "/training/modules/model-catalog-evaluate/7-knowledge-check",
         "/training/modules/model-catalog-evaluate/8-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "ffdf5635587509dfb47cf6bd543e1b2a19936ed4"
+      "lastModified": "2026-12-09T23:39:00+00:00",
+      "unitSig": "7b2dda173aec728eb329efd9fb3d7a3107ddd31d"
     },
     {
       "uid": "learn.wwl.model-data-relationships-azure-documentdb",
@@ -123357,8 +123742,8 @@
         "/training/modules/optimize-generative-ai-model-performance/7-knowledge-check",
         "/training/modules/optimize-generative-ai-model-performance/8-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "bd7e55fbe7100f5017242dd3e2d320139a4e9765"
+      "lastModified": "2026-12-09T23:39:00+00:00",
+      "unitSig": "46e0215c65691a31509670a6918e7e67f330945a"
     },
     {
       "uid": "learn.wwl.optimize-multi-agent-performance-cost-azure",
@@ -128870,8 +129255,8 @@
         "/training/modules/responsible-content-safety/6-knowledge-check",
         "/training/modules/responsible-content-safety/7-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "410e18ca39e9da2a11b3e09dbe8c682371a6f9f3"
+      "lastModified": "2026-12-09T23:39:00+00:00",
+      "unitSig": "7a1700bd3b88e50f67ee4d063e6670c9da314db2"
     },
     {
       "uid": "learn.wwl.responsible-ai-studio",
@@ -128909,8 +129294,8 @@
         "/training/modules/responsible-ai-studio/8-knowledge-check",
         "/training/modules/responsible-ai-studio/9-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "bc5edd351b03ca7b2b7a6baee8a6340fb3dc07ea"
+      "lastModified": "2026-12-09T23:39:00+00:00",
+      "unitSig": "3d4d40e4de6b91a4d710fba07fcdc344d8562d15"
     },
     {
       "uid": "learn.wwl.review-azure-powershell-module",
@@ -131068,6 +131453,48 @@
       "unitSig": "eef57537b9fedc8445ec52676a47aa0aa34483cf"
     },
     {
+      "uid": "learn.wwl.sovereignty-ai-emerging-requirements",
+      "title": "AI sovereignty and emerging requirements",
+      "url": "https://learn.microsoft.com/training/modules/sovereignty-ai-emerging-requirements/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/sovereignty-ai-emerging-requirements",
+      "categories": [
+        "Azure"
+      ],
+      "products": [
+        "Azure"
+      ],
+      "subjects": [
+        "Artificial intelligence",
+        "Compliance",
+        "Information protection and governance",
+        "Security"
+      ],
+      "units": [
+        "Introduction",
+        "Sovereign AI fundamentals",
+        "AI data boundaries and governance",
+        "Sovereign controls for AI systems",
+        "AI productivity scenarios",
+        "US federal and regulated AI sovereignty patterns",
+        "Advanced topics including quantum/post-quantum concerns",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/sovereignty-ai-emerging-requirements/01-introduction",
+        "/training/modules/sovereignty-ai-emerging-requirements/02-sovereign-ai-fundamentals",
+        "/training/modules/sovereignty-ai-emerging-requirements/03-ai-data-boundaries-governance",
+        "/training/modules/sovereignty-ai-emerging-requirements/04-sovereign-controls-ai-systems",
+        "/training/modules/sovereignty-ai-emerging-requirements/05-ai-productivity-scenarios",
+        "/training/modules/sovereignty-ai-emerging-requirements/06-us-federal-regulated-ai-sovereignty-patterns",
+        "/training/modules/sovereignty-ai-emerging-requirements/07-advanced-quantum-post-quantum-concerns",
+        "/training/modules/sovereignty-ai-emerging-requirements/08-knowledge-check",
+        "/training/modules/sovereignty-ai-emerging-requirements/09-summary"
+      ],
+      "lastModified": "2026-12-08T23:10:00+00:00",
+      "unitSig": "9fec5ff387cf380bd76a8a824c3638720d4495e0"
+    },
+    {
       "uid": "learn.wwl.sovereignty-confidential-computing",
       "title": "Azure confidential computing",
       "url": "https://learn.microsoft.com/training/modules/sovereignty-confidential-computing/?WT.mc_id=studentamb_165290",
@@ -131146,6 +131573,84 @@
       "unitSig": "f623f44ea2ed63c4efefc43e728b01a7f317d70c"
     },
     {
+      "uid": "learn.wwl.sovereignty-dimensions",
+      "title": "Assess sovereignty requirements for cloud workloads",
+      "url": "https://learn.microsoft.com/training/modules/sovereignty-dimensions/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/sovereignty-dimensions",
+      "categories": [
+        "Azure"
+      ],
+      "products": [
+        "Azure"
+      ],
+      "subjects": [
+        "Compliance",
+        "Information protection and governance",
+        "Security"
+      ],
+      "units": [
+        "Introduction",
+        "Explore data residency and data sovereignty",
+        "Evaluate data sovereignty controls",
+        "Explore operational sovereignty",
+        "Explore technical and infrastructure sovereignty",
+        "Map public sector and regulated industry scenarios",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/sovereignty-dimensions/01-introduction",
+        "/training/modules/sovereignty-dimensions/02-data-residency",
+        "/training/modules/sovereignty-dimensions/03-data-sovereignty",
+        "/training/modules/sovereignty-dimensions/04-operational-sovereignty",
+        "/training/modules/sovereignty-dimensions/05-technical-infrastructure-sovereignty",
+        "/training/modules/sovereignty-dimensions/06-scenario-mapping",
+        "/training/modules/sovereignty-dimensions/07-knowledge-check",
+        "/training/modules/sovereignty-dimensions/08-summary"
+      ],
+      "lastModified": "2026-12-09T18:09:00+00:00",
+      "unitSig": "98c732651bc203929abd782a5cae3cc68bfebac2"
+    },
+    {
+      "uid": "learn.wwl.sovereignty-encryption-confidential-computing",
+      "title": "Understand key management, encryption, and confidential computing",
+      "url": "https://learn.microsoft.com/training/modules/sovereignty-encryption-confidential-computing/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/sovereignty-encryption-confidential-computing",
+      "categories": [
+        "Azure"
+      ],
+      "products": [
+        "Azure",
+        "Key Vault"
+      ],
+      "subjects": [
+        "Security",
+        "key-management"
+      ],
+      "units": [
+        "Introduction",
+        "Azure key management solutions",
+        "Customer-managed keys and External Key Management",
+        "Certificate management",
+        "Confidential computing overview",
+        "Confidential analytics and secrets management",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/sovereignty-encryption-confidential-computing/01-introduction",
+        "/training/modules/sovereignty-encryption-confidential-computing/02-azure-key-management-solutions",
+        "/training/modules/sovereignty-encryption-confidential-computing/03-customer-managed-keys-external-key-management",
+        "/training/modules/sovereignty-encryption-confidential-computing/04-certificate-management",
+        "/training/modules/sovereignty-encryption-confidential-computing/05-confidential-computing-overview",
+        "/training/modules/sovereignty-encryption-confidential-computing/06-confidential-analytics-secrets-management",
+        "/training/modules/sovereignty-encryption-confidential-computing/07-module-assessment",
+        "/training/modules/sovereignty-encryption-confidential-computing/08-summary"
+      ],
+      "lastModified": "2026-12-08T23:10:00+00:00",
+      "unitSig": "2e7f43909dd33a60e77b39bc9583a886c61c74fe"
+    },
+    {
       "uid": "learn.wwl.sovereignty-key-management",
       "title": "Azure key and certificate management",
       "url": "https://learn.microsoft.com/training/modules/sovereignty-key-management/?WT.mc_id=studentamb_165290",
@@ -131181,6 +131686,92 @@
       ],
       "lastModified": "2026-11-03T18:11:00+00:00",
       "unitSig": "3a71d075730df9342d30e70656550e62657d804e"
+    },
+    {
+      "uid": "learn.wwl.sovereignty-open-source-portability",
+      "title": "Open source & portability",
+      "url": "https://learn.microsoft.com/training/modules/sovereignty-open-source-portability/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/sovereignty-open-source-portability",
+      "categories": [
+        "Azure"
+      ],
+      "products": [
+        "Azure"
+      ],
+      "subjects": [
+        "Compliance",
+        "Information protection and governance",
+        "Security"
+      ],
+      "units": [
+        "Introduction",
+        "Why open source and portability matter for sovereignty",
+        "Portability-by-design principles",
+        "Open source in sovereign architectures",
+        "Workload portability across sovereign models",
+        "Data and AI portability",
+        "Operational portability and continuity testing",
+        "Applied exercise: Build a portability plan for one regulated workload",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/sovereignty-open-source-portability/01-introduction",
+        "/training/modules/sovereignty-open-source-portability/02-why-open-source-portability-matter",
+        "/training/modules/sovereignty-open-source-portability/03-portability-by-design-principles",
+        "/training/modules/sovereignty-open-source-portability/04-open-source-sovereign-architectures",
+        "/training/modules/sovereignty-open-source-portability/05-workload-portability-sovereign-models",
+        "/training/modules/sovereignty-open-source-portability/06-data-ai-portability",
+        "/training/modules/sovereignty-open-source-portability/07-operational-portability-continuity-testing",
+        "/training/modules/sovereignty-open-source-portability/08-exercise-build-portability-plan",
+        "/training/modules/sovereignty-open-source-portability/09-module-assessment",
+        "/training/modules/sovereignty-open-source-portability/10-summary"
+      ],
+      "lastModified": "2026-12-08T23:10:00+00:00",
+      "unitSig": "beaa3f9a483c120c97322a5121a7fe54f4e11265"
+    },
+    {
+      "uid": "learn.wwl.sovereignty-operational-resilience",
+      "title": "Operational resilience, security, and capacity",
+      "url": "https://learn.microsoft.com/training/modules/sovereignty-operational-resilience/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/sovereignty-operational-resilience",
+      "categories": [
+        "Azure"
+      ],
+      "products": [
+        "Azure"
+      ],
+      "subjects": [
+        "Compliance",
+        "Information protection and governance",
+        "Security"
+      ],
+      "units": [
+        "Introduction",
+        "Operational sovereignty in practice",
+        "Operator access governance and auditability",
+        "Security operations under sovereign requirements",
+        "Incident response considerations",
+        "Operational resilience in disconnected environments",
+        "Business continuity and resilience",
+        "Capacity planning and capacity risk management",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/sovereignty-operational-resilience/01-introduction",
+        "/training/modules/sovereignty-operational-resilience/02-operational-sovereignty-practice",
+        "/training/modules/sovereignty-operational-resilience/03-operator-access-governance-auditability",
+        "/training/modules/sovereignty-operational-resilience/04-security-operations-sovereign-requirements",
+        "/training/modules/sovereignty-operational-resilience/05-incident-response-considerations",
+        "/training/modules/sovereignty-operational-resilience/06-disconnected-operational-resilience",
+        "/training/modules/sovereignty-operational-resilience/07-business-continuity-resilience",
+        "/training/modules/sovereignty-operational-resilience/08-capacity-planning-risk-management",
+        "/training/modules/sovereignty-operational-resilience/09-module-assessment",
+        "/training/modules/sovereignty-operational-resilience/10-summary"
+      ],
+      "lastModified": "2026-12-09T23:39:00+00:00",
+      "unitSig": "dc124aa7639d38a39846511450197ea06ff278c9"
     },
     {
       "uid": "learn.wwl.sovereignty-overview",
@@ -131222,6 +131813,48 @@
       "unitSig": "eaeb53451bbb8a5359222d1347074d65b7543ace"
     },
     {
+      "uid": "learn.wwl.sovereignty-policy-compliance-mapping",
+      "title": "Discuss Azure Policy, Sovereign CAF, and compliance mapping",
+      "url": "https://learn.microsoft.com/training/modules/sovereignty-policy-compliance-mapping/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/sovereignty-policy-compliance-mapping",
+      "categories": [
+        "Azure"
+      ],
+      "products": [
+        "Azure"
+      ],
+      "subjects": [
+        "Compliance",
+        "Information protection and governance"
+      ],
+      "units": [
+        "Introduction",
+        "Sovereign Cloud Adoption Framework guidance",
+        "Azure Policy initiatives",
+        "Enforcing sovereign controls with policy",
+        "Microsoft Purview Compliance Manager",
+        "Regulatory and data classification mapping",
+        "Compliance dashboards and remediation planning",
+        "US compliance overlays in workload decisions",
+        "Check your knowledge",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/sovereignty-policy-compliance-mapping/01-introduction",
+        "/training/modules/sovereignty-policy-compliance-mapping/02-sovereign-cloud-adoption-framework-guidance",
+        "/training/modules/sovereignty-policy-compliance-mapping/03-azure-policy-initiatives",
+        "/training/modules/sovereignty-policy-compliance-mapping/04-enforcing-sovereign-controls-with-policy",
+        "/training/modules/sovereignty-policy-compliance-mapping/05-microsoft-purview-compliance-manager",
+        "/training/modules/sovereignty-policy-compliance-mapping/06-regulatory-and-data-classification-mapping",
+        "/training/modules/sovereignty-policy-compliance-mapping/07-compliance-dashboards-and-remediation-planning",
+        "/training/modules/sovereignty-policy-compliance-mapping/08-us-compliance-overlays-in-workload-decisions",
+        "/training/modules/sovereignty-policy-compliance-mapping/09-knowledge-check",
+        "/training/modules/sovereignty-policy-compliance-mapping/10-summary"
+      ],
+      "lastModified": "2026-12-08T18:40:00+00:00",
+      "unitSig": "df525659de12992d6f26210b0f7b63029d053cbd"
+    },
+    {
       "uid": "learn.wwl.sovereignty-policy-initiatives",
       "title": "Azure Policy initiatives",
       "url": "https://learn.microsoft.com/training/modules/sovereignty-policy-initiatives/?WT.mc_id=studentamb_165290",
@@ -131258,6 +131891,53 @@
       ],
       "lastModified": "2026-11-02T23:19:00+00:00",
       "unitSig": "032ba156855eebd663f0d08507aa99ac2ad309ca"
+    },
+    {
+      "uid": "learn.wwl.sovereignty-risk-resilience-framework",
+      "title": "Sovereignty risk & resilience framework",
+      "url": "https://learn.microsoft.com/training/modules/sovereignty-risk-resilience-framework/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/sovereignty-risk-resilience-framework",
+      "categories": [
+        "Azure"
+      ],
+      "products": [
+        "Azure"
+      ],
+      "subjects": [
+        "Compliance",
+        "Information protection and governance",
+        "Security"
+      ],
+      "units": [
+        "Introduction",
+        "Introduction to the sovereignty risk & resilience framework",
+        "Define sovereignty risk scenarios and workload impact",
+        "Map risks to the sovereignty control stack",
+        "Dependency, concentration, and continuity design",
+        "Operational response, evidence, and assurance",
+        "Risk posture, tiering, and decision framework",
+        "Sovereignty continuum and deployment choice",
+        "Risk and resilience domains",
+        "Applied risk workshop",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/sovereignty-risk-resilience-framework/01-introduction",
+        "/training/modules/sovereignty-risk-resilience-framework/02-introduction-framework",
+        "/training/modules/sovereignty-risk-resilience-framework/03-risk-scenarios-workload-impact",
+        "/training/modules/sovereignty-risk-resilience-framework/04-map-risks-control-stack",
+        "/training/modules/sovereignty-risk-resilience-framework/05-dependency-concentration-continuity",
+        "/training/modules/sovereignty-risk-resilience-framework/06-operational-response-evidence-assurance",
+        "/training/modules/sovereignty-risk-resilience-framework/07-risk-posture-tiering-decisions",
+        "/training/modules/sovereignty-risk-resilience-framework/08-sovereignty-continuum-deployment-choice",
+        "/training/modules/sovereignty-risk-resilience-framework/09-risk-resilience-domains",
+        "/training/modules/sovereignty-risk-resilience-framework/10-applied-risk-workshop",
+        "/training/modules/sovereignty-risk-resilience-framework/11-knowledge-check",
+        "/training/modules/sovereignty-risk-resilience-framework/12-summary"
+      ],
+      "lastModified": "2026-12-08T23:10:00+00:00",
+      "unitSig": "c35fccc744903dcc2919b873feeecb10fbc47eef"
     },
     {
       "uid": "learn.wwl.spec-driven-development-github-spec-kit-greenfield-intro",
@@ -133287,8 +133967,8 @@
         "/training/modules/turn-business-ideas-power-platform-solutions-plans/7-knowledge-check",
         "/training/modules/turn-business-ideas-power-platform-solutions-plans/8-summary"
       ],
-      "lastModified": "2026-10-27T17:09:00+00:00",
-      "unitSig": "71535456e501fe3b1239367ffaf1ac53b11b9546"
+      "lastModified": "2026-12-08T00:10:00+00:00",
+      "unitSig": "6e33cbff2076e9de9a9b344b8d9c5f88963fbc71"
     },
     {
       "uid": "learn.wwl.turn-insight-into-action-combine-sap-other-data",
@@ -136544,6 +137224,13 @@
       "title": "Evaluate language models with Azure Databricks",
       "lastSeen": "2026-11-02",
       "removedOn": "2026-11-09"
+    },
+    {
+      "uid": "learn.wwl.evaluate-strategies-for-migrating-to-azure-sql",
+      "path": "/training/modules/evaluate-strategies-for-migrating-to-azure-sql",
+      "title": "Evaluate strategies for migrating to Azure SQL",
+      "lastSeen": "2026-12-07",
+      "removedOn": "2026-12-11"
     },
     {
       "uid": "learn.wwl.explore-concepts-of-data-analytics",
