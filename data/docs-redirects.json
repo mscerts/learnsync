@@ -205,7 +205,7 @@
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-07"
+    "lastSeen": "2026-12-11"
   },
   {
     "from": "/azure/ai-services/content-safety/how-to/how-to-provenance-detection",
@@ -213,7 +213,7 @@
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-07"
+    "lastSeen": "2026-12-11"
   },
   {
     "from": "/azure/aks/configure-kueue-with-cluster-autoscaler",
@@ -238,6 +238,14 @@
     "status": 301,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-09"
+  },
+  {
+    "from": "/azure/aks/deploy-periscope-aks",
+    "to": "/azure/aks/aks-diagnostics",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
   },
   {
     "from": "/azure/aks/kueue-overview",
@@ -320,6 +328,14 @@
     "lastSeen": "2026-10-12"
   },
   {
+    "from": "/azure/application-gateway/for-containers/migrate-from-agic-to-agc",
+    "to": "/azure/application-gateway/for-containers/migrate-from-agic-to-application-gateway-for-containers",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
     "from": "/azure/architecture/ai-ml/guide/azure-openai-gateway-custom-authentication",
     "to": "/azure/architecture/ai-ml/guide/generative-ai-gateway-custom-authentication",
     "kind": "moved",
@@ -350,6 +366,14 @@
     "status": 301,
     "firstSeen": "2026-10-14",
     "lastSeen": "2026-10-19"
+  },
+  {
+    "from": "/azure/architecture/ai-ml/openai/architecture/call-center-openai-analytics",
+    "to": "/azure/architecture/ai-ml/architecture/call-center-openai-analytics",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
   },
   {
     "from": "/azure/architecture/best-practices/data-partitioning",
@@ -646,6 +670,22 @@
     "status": 301,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-11-02"
+  },
+  {
+    "from": "/azure/azure-resource-manager/bicep/bicep-retryon",
+    "to": "/azure/azure-resource-manager/bicep/resource-declaration",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/azure/azure-sovereign-clouds/public/sovereign-control-panel/create-a-support-request",
+    "to": null,
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
   },
   {
     "from": "/azure/azure-sql/azure-sql-decision-tree",
@@ -2381,7 +2421,7 @@
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-10-06",
-    "lastSeen": "2026-11-09"
+    "lastSeen": "2026-12-11"
   },
   {
     "from": "/azure/cosmos-db/gen-ai/multi-vector-search",
@@ -2397,7 +2437,7 @@
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-10-06",
-    "lastSeen": "2026-11-09"
+    "lastSeen": "2026-12-11"
   },
   {
     "from": "/azure/cosmos-db/table",
@@ -2405,7 +2445,15 @@
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-10-06",
-    "lastSeen": "2026-11-09"
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/azure/data-explorer/start-for-free-upgrade",
+    "to": "/azure/data-explorer/start-for-free-move-to-paid",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
   },
   {
     "from": "/azure/databricks/agents/agent-system-design-patterns",
@@ -2504,12 +2552,12 @@
     "lastSeen": "2026-10-12"
   },
   {
-    "from": "/azure/databricks/ai-gateway/create-model-services",
-    "to": "/azure/databricks/ai-gateway/model-services",
+    "from": "/azure/databricks/ai-gateway/inspect-service-policy-decisions",
+    "to": "/azure/databricks/ai-gateway/inspect-guardrail-decisions",
     "kind": "moved",
     "status": 301,
-    "firstSeen": "2026-10-05",
-    "lastSeen": "2026-10-12"
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
   },
   {
     "from": "/azure/databricks/ai-gateway/smart-routing",
@@ -2598,6 +2646,14 @@
     "status": 301,
     "firstSeen": "2026-11-26",
     "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/databricks/lakewatch/ingest-data/supported-logs/netskope",
+    "to": "/azure/databricks/lakewatch/ingest-data/supported-logs",
+    "kind": "landing",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
   },
   {
     "from": "/azure/databricks/lakewatch/system-health/system-events",
@@ -2912,6 +2968,22 @@
     "lastSeen": "2026-11-02"
   },
   {
+    "from": "/azure/databricks/machine-learning/model-serving/configure-load-test",
+    "to": "/azure/databricks/machine-learning/model-serving/what-is-load-test",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/azure/databricks/machine-learning/model-serving/model-serving-custom-artifacts",
+    "to": "/azure/databricks/machine-learning/model-serving/deploy-custom-python-code",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
     "from": "/azure/databricks/migration/agentic-code-converter",
     "to": "/azure/databricks/migration/genie-migrate/convert",
     "kind": "moved",
@@ -2997,7 +3069,7 @@
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-10-05",
-    "lastSeen": "2026-11-09"
+    "lastSeen": "2026-12-11"
   },
   {
     "from": "/azure/databricks/security/network/front-end/manage-ingress-policies",
@@ -3037,7 +3109,7 @@
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-10-06",
-    "lastSeen": "2026-11-09"
+    "lastSeen": "2026-12-11"
   },
   {
     "from": "/azure/databricks/volumes/content-search",
@@ -4064,6 +4136,14 @@
     "lastSeen": "2026-10-26"
   },
   {
+    "from": "/azure/reliability/reliability-bot",
+    "to": "/azure/reliability/reliability-ai-bot-service",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
     "from": "/azure/reliability/reliability-image-builder",
     "to": "/azure/reliability/reliability-vm-image-builder",
     "kind": "moved",
@@ -4560,6 +4640,14 @@
     "lastSeen": "2026-12-04"
   },
   {
+    "from": "/azure/vpn-gateway/modern-authentication-methods-for-azure-vpn-client-macos",
+    "to": "/azure/vpn-gateway/modern-authentication-methods-for-azure-vpn-client",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
     "from": "/cli/azure/install-azure-cli-macos-preview",
     "to": "/cli/azure/install-azure-cli-macos",
     "kind": "moved",
@@ -4606,6 +4694,14 @@
     "status": 301,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-11-02"
+  },
+  {
+    "from": "/copilot/implement/spacexai-subprocessor",
+    "to": "/copilot/implement/spacexsi-subprocessor",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
   },
   {
     "from": "/copilot/manage",
@@ -4678,6 +4774,14 @@
     "status": 301,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-09"
+  },
+  {
+    "from": "/copilot/plan/multiple-account-access",
+    "to": "/copilot/plan/copilot-overview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
   },
   {
     "from": "/copilot/privacy-and-protections",
@@ -4974,6 +5078,14 @@
     "status": 301,
     "firstSeen": "2026-10-12",
     "lastSeen": "2026-10-12"
+  },
+  {
+    "from": "/dynamics365/customer-service/administer/admin-km-agent",
+    "to": "/previous-versions/dynamics365/customer-service/administer/admin-km-agent",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
   },
   {
     "from": "/dynamics365/customer-service/administer/enable-ask-summarize-cases",
@@ -19424,6 +19536,14 @@
     "lastSeen": "2026-10-12"
   },
   {
+    "from": "/fabric/iq/plan/overview-roles",
+    "to": "/fabric/iq/plan/resources/user-sessions-planning",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
     "from": "/fabric/iq/plan/planning-concept-row-level-security",
     "to": "/fabric/iq/plan/core-capabilities/how-to-configure-row-level-security",
     "kind": "moved",
@@ -19656,6 +19776,118 @@
     "lastSeen": "2026-11-02"
   },
   {
+    "from": "/microsoft-365/admin/manage/apps",
+    "to": "/copilot/managed-runtime/admin/apps",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/apps/alerts",
+    "to": "/copilot/managed-runtime/admin/apps/alerts",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/apps/configure-lovable",
+    "to": "/copilot/managed-runtime/admin/apps/configure-lovable",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/apps/faq-about-apps",
+    "to": "/copilot/managed-runtime/admin/apps/faq-about-apps",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/apps/governance",
+    "to": "/copilot/managed-runtime/admin/apps/governance",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/apps/inventory",
+    "to": "/copilot/managed-runtime/admin/apps/inventory",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/apps/licensing-credits",
+    "to": "/copilot/managed-runtime/admin/apps/licensing-credits",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/apps/licensing-faq",
+    "to": "/copilot/managed-runtime/admin/apps/licensing-faq",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/apps/monitor-export-metrics",
+    "to": "/copilot/managed-runtime/admin/apps/monitor-export-metrics",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/apps/personal-environments-lifecycle-copilot-managed-runtime",
+    "to": "/copilot/managed-runtime/admin/apps/personal-environments-lifecycle-copilot-managed-runtime",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/apps/reassign-app-owners",
+    "to": "/copilot/managed-runtime/admin/apps/reassign-app-owners",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/apps/roles-responsibilities",
+    "to": "/copilot/managed-runtime/admin/apps/roles-responsibilities",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/apps/security-compliance",
+    "to": "/copilot/managed-runtime/admin/apps/security-compliance",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/apps/visibility-monitoring",
+    "to": "/copilot/managed-runtime/admin/apps/visibility-monitoring",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
     "from": "/microsoft-365/admin/manage/create-agentic-user-instances",
     "to": "/microsoft-agent-365/admin/create-agentic-user-instances",
     "kind": "moved",
@@ -19752,12 +19984,428 @@
     "lastSeen": "2026-11-09"
   },
   {
+    "from": "/microsoft-365/copilot-managed-runtime",
+    "to": "/copilot/managed-runtime",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/architecture",
+    "to": "/copilot/managed-runtime/architecture",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/backend-integration/fabric-integration",
+    "to": "/copilot/managed-runtime/backend-integration/fabric-integration",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/agents/cli",
+    "to": "/copilot/managed-runtime/developer/agents/cli",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/agents/cli/authenticate",
+    "to": "/copilot/managed-runtime/developer/agents/cli/authenticate",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/agents/cli/command-reference",
+    "to": "/copilot/managed-runtime/developer/agents/cli/command-reference",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/agents/cli/connections",
+    "to": "/copilot/managed-runtime/developer/agents/cli/connections",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/agents/cli/create-agent",
+    "to": "/copilot/managed-runtime/developer/agents/cli/create-agent",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/agents/cli/deploy",
+    "to": "/copilot/managed-runtime/developer/agents/cli/deploy",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/agents/cli/edit-agent",
+    "to": "/copilot/managed-runtime/developer/agents/cli/edit-agent",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/agents/cli/evaluate",
+    "to": "/copilot/managed-runtime/developer/agents/cli/evaluate",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/agents/cli/live-testing",
+    "to": "/copilot/managed-runtime/developer/agents/cli/live-testing",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/agents/cli/open-existing-agent",
+    "to": "/copilot/managed-runtime/developer/agents/cli/open-existing-agent",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/agents/cli/playground",
+    "to": "/copilot/managed-runtime/developer/agents/cli/playground",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/agents/cli/quickstart",
+    "to": "/copilot/managed-runtime/developer/agents/cli/quickstart",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/agents/cli/source-control",
+    "to": "/copilot/managed-runtime/developer/agents/cli/source-control",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/agents/cli/standalone-workflows",
+    "to": "/copilot/managed-runtime/developer/agents/cli/standalone-workflows",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/agents/cli/troubleshoot",
+    "to": "/copilot/managed-runtime/developer/agents/cli/troubleshoot",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/apps",
+    "to": "/copilot/managed-runtime/developer/apps",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
     "from": "/microsoft-365/copilot-managed-runtime/developer/apps/architecture",
     "to": "/microsoft-365/copilot-managed-runtime/architecture",
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-11-30"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/apps/collaborate-on-app",
+    "to": "/copilot/managed-runtime/developer/apps/collaborate-on-app",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/apps/configure-app-settings",
+    "to": "/copilot/managed-runtime/developer/apps/configure-app-settings",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/apps/connect-to-data",
+    "to": "/copilot/managed-runtime/developer/apps/connect-to-data",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/apps/content-security-policy",
+    "to": "/copilot/managed-runtime/developer/apps/content-security-policy",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/apps/deploy-managed-apps-github-actions",
+    "to": "/copilot/managed-runtime/developer/apps/deploy-managed-apps-github-actions",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/apps/dev-inner-loop",
+    "to": "/copilot/managed-runtime/developer/apps/dev-inner-loop",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/apps/github-integration",
+    "to": "/copilot/managed-runtime/developer/apps/github-integration",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/apps/monitor-apps",
+    "to": "/copilot/managed-runtime/developer/apps/monitor-apps",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/apps/ms-cli-command-reference",
+    "to": "/copilot/managed-runtime/developer/apps/ms-cli-command-reference",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/apps/quickstart-github-copilot",
+    "to": "/copilot/managed-runtime/developer/apps/quickstart-github-copilot",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/apps/quickstart-managed-apps-cli",
+    "to": "/copilot/managed-runtime/developer/apps/quickstart-managed-apps-cli",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/apps/secret-scanning",
+    "to": "/copilot/managed-runtime/developer/apps/secret-scanning",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/apps/share-app",
+    "to": "/copilot/managed-runtime/developer/apps/share-app",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/developer/apps/shared-connections",
+    "to": "/copilot/managed-runtime/developer/apps/shared-connections",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/guidance/admin-playbook/before-start",
+    "to": "/copilot/managed-runtime/guidance/admin-playbook/before-start",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/guidance/admin-playbook/day-zero",
+    "to": "/copilot/managed-runtime/guidance/admin-playbook/day-zero",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/guidance/admin-playbook/first-ninety-days",
+    "to": "/copilot/managed-runtime/guidance/admin-playbook/first-ninety-days",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/guidance/admin-playbook/overview",
+    "to": "/copilot/managed-runtime/guidance/admin-playbook/overview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/guidance/admin-playbook/reference",
+    "to": "/copilot/managed-runtime/guidance/admin-playbook/reference",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/guidance/admin-playbook/review-defaults",
+    "to": "/copilot/managed-runtime/guidance/admin-playbook/review-defaults",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/managed-runtime-security-governance",
+    "to": "/copilot/managed-runtime/managed-runtime-security-governance",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/overview",
+    "to": "/copilot/managed-runtime/overview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/partner-integration",
+    "to": "/copilot/managed-runtime/partner-integration",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/partner-integration/architecture",
+    "to": "/copilot/managed-runtime/partner-integration/architecture",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/partner-integration/connect-to-data",
+    "to": "/copilot/managed-runtime/partner-integration/connect-to-data",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/partner-integration/deploy-app",
+    "to": "/copilot/managed-runtime/partner-integration/deploy-app",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/partner-integration/initialize-app",
+    "to": "/copilot/managed-runtime/partner-integration/initialize-app",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/partner-integration/integration",
+    "to": "/copilot/managed-runtime/partner-integration/integration",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/partner-integration/local-preview",
+    "to": "/copilot/managed-runtime/partner-integration/local-preview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/partner-integration/prerequisites",
+    "to": "/copilot/managed-runtime/partner-integration/prerequisites",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/partner-integration/share-run-apps",
+    "to": "/copilot/managed-runtime/partner-integration/share-run-apps",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/partner-integration/test",
+    "to": "/copilot/managed-runtime/partner-integration/test",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot-managed-runtime/publish-from-lovable",
+    "to": "/copilot/managed-runtime/publish-from-lovable",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
   },
   {
     "from": "/microsoft-365/copilot/add-copilot-endpoints-allowlist",
@@ -23038,6 +23686,30 @@
     "status": 301,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-09"
+  },
+  {
+    "from": "/microsoft-365/copilot/previous-year-release-notes",
+    "to": "/copilot/improve/previous-year-release-notes",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot/release-notes",
+    "to": "/copilot/improve/release-notes",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/microsoft-365/copilot/release-notes-archive",
+    "to": "/copilot/improve/release-notes-archive",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
   },
   {
     "from": "/microsoft-365/copilot/researcher-agent",
@@ -31934,6 +32606,30 @@
     "status": 301,
     "firstSeen": "2026-10-19",
     "lastSeen": "2026-10-19"
+  },
+  {
+    "from": "/troubleshoot/azure/logic-apps/common-error-deploy-logic-apps-private-storage-account",
+    "to": "/troubleshoot/azure/logic-apps/troubleshoot-storage-private-endpoints",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/troubleshoot/azure/logic-apps/troubleshoot-logic-app-standard-connectivity",
+    "to": "/troubleshoot/azure/logic-apps/troubleshoot-storage-private-endpoints",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "from": "/troubleshoot/azure/logic-apps/troubleshoot-logic-apps-setup-connectivity",
+    "to": "/troubleshoot/azure/logic-apps/troubleshoot-storage-private-endpoints",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
   },
   {
     "from": "/troubleshoot/dynamics-365/supply-chain/costing/aging-report-discrepancies",

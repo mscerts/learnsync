@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T00:29:58.757Z",
+  "generatedAt": "2026-12-11T00:57:02.345Z",
   "sources": {
     "learn": "2026-12-11T00:29:58.757Z",
-    "docs": "2026-12-07T21:16:53.442Z"
+    "docs": "2026-12-11T00:57:02.345Z"
   },
   "entries": [
     {
@@ -327,7 +327,7 @@
       "title": "Enable Federal Information Processing Standard (FIPS) for Azure Kubernetes Service (AKS) clusters (preview) - Azure Kubernetes Service",
       "parent": null,
       "firstSeen": "2026-11-17",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -340,7 +340,7 @@
       "title": "Configure private networking for AI Gateway tier (preview)",
       "parent": null,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -353,7 +353,7 @@
       "title": "Get started with the AI Gateway tier (preview) setup wizard",
       "parent": null,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -366,7 +366,7 @@
       "title": "Quickstart: Create an AI Gateway tier (preview) instance",
       "parent": null,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -418,7 +418,7 @@
       "title": "Configure proxy settings for Azure Local, version 23H2 - Azure Local",
       "parent": null,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -431,7 +431,7 @@
       "title": "Convert System Center Operations Manager management packs into data collection rules",
       "parent": null,
       "firstSeen": "2026-10-12",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -618,6 +618,19 @@
       "status": 301
     },
     {
+      "path": "/azure/databricks/lakewatch/ingest-data/supported-logs/netskope",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "landing",
+      "to": "/azure/databricks/lakewatch/ingest-data/supported-logs",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-11",
+      "lastVerified": "2026-12-11",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
       "path": "/azure/databricks/machine-learning/ai-runtime/guides/migrate-from-slurm",
       "kind": "docs",
       "family": "docs",
@@ -639,7 +652,7 @@
       "title": "LLMOps workflows on Azure Databricks - Azure Databricks",
       "parent": null,
       "firstSeen": "2026-10-12",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -678,7 +691,7 @@
       "title": "Configure a credential in Azure Device Registry",
       "parent": null,
       "firstSeen": "2026-10-12",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -691,7 +704,7 @@
       "title": "Revoke Certificates and Delete Policies in Azure Device Registry",
       "parent": null,
       "firstSeen": "2026-10-12",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -1302,7 +1315,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-11-16",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -1315,7 +1328,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-11-16",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -1328,7 +1341,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-11-16",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -1341,7 +1354,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-10-12",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -1367,7 +1380,7 @@
       "title": "Compare authentication methods for the voice channel (preview)",
       "parent": null,
       "firstSeen": "2026-11-30",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -1380,9 +1393,22 @@
       "title": "Connect to storage accounts behind firewalls (preview) - Dynamics 365 Customer Insights",
       "parent": null,
       "firstSeen": "2026-11-30",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
+    },
+    {
+      "path": "/dynamics365/customer-service/administer/admin-km-agent",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "retired",
+      "to": "/previous-versions/dynamics365/customer-service/administer/admin-km-agent",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-11",
+      "lastVerified": "2026-12-11",
+      "evidence": "docs-redirect",
+      "status": 301
     },
     {
       "path": "/dynamics365/finance/general-ledger/configure-default-dimensions",
@@ -1393,7 +1419,7 @@
       "title": "Default dimensions",
       "parent": null,
       "firstSeen": "2026-09-28",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -1406,7 +1432,7 @@
       "title": "Change order management",
       "parent": null,
       "firstSeen": "2026-12-04",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -22843,7 +22869,7 @@
       "title": "January 2023 Update for Microsoft Dynamics 365 Knowledge Management - Release Notes",
       "parent": null,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -22856,7 +22882,7 @@
       "title": "Define cycle counting - Supply Chain Management | Dynamics 365",
       "parent": null,
       "firstSeen": "2026-10-12",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -22973,7 +22999,7 @@
       "title": "Name of article",
       "parent": null,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -22986,7 +23012,7 @@
       "title": "Maturity Model for Microsoft 365",
       "parent": null,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -23233,7 +23259,7 @@
       "title": "Manage active content in Office documents for IT admins",
       "parent": null,
       "firstSeen": "2026-09-01",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -24078,7 +24104,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-11-23",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -24091,7 +24117,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-11-23",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -24104,7 +24130,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-11-23",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -24117,7 +24143,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-11-23",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -24130,7 +24156,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-11-23",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -24143,7 +24169,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-11-23",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -24156,7 +24182,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-11-23",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -24169,7 +24195,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-11-23",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -24182,7 +24208,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-11-23",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -24195,7 +24221,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-11-23",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -24208,7 +24234,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-11-23",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -24221,7 +24247,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-11-23",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -24234,7 +24260,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-11-23",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -31605,7 +31631,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-12-07",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -31631,7 +31657,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-12-07",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -31670,7 +31696,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-12-04",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -33373,7 +33399,7 @@
       "title": "Troubleshoot cluster-level FIPS errors in AKS (preview) - Azure",
       "parent": null,
       "firstSeen": "2026-11-17",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -33464,7 +33490,7 @@
       "title": "Can't View Another User's free/busy information in Exchange Online - Exchange",
       "parent": null,
       "firstSeen": "2026-12-04",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -33477,7 +33503,7 @@
       "title": "Collect a browser trace for free/busy lookups in Outlook on the web - Exchange",
       "parent": null,
       "firstSeen": "2026-12-04",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -33490,7 +33516,7 @@
       "title": "Resolve cross-tenant free/busy fails with \"The caller does not have access\" error - Exchange",
       "parent": null,
       "firstSeen": "2026-12-04",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -33503,7 +33529,7 @@
       "title": "Cross-tenant free/busy fails with an Autodiscover call failed error - Exchange",
       "parent": null,
       "firstSeen": "2026-12-04",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -33516,7 +33542,7 @@
       "title": "Cross-tenant free/busy fails with a federated proxy address error - Exchange",
       "parent": null,
       "firstSeen": "2026-12-04",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -33529,7 +33555,7 @@
       "title": "Delegate only sees free/busy if manager in another forest",
       "parent": null,
       "firstSeen": "2026-12-04",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -33542,7 +33568,7 @@
       "title": "Diagnose free/busy unavailability issues in Exchange Online - Exchange",
       "parent": null,
       "firstSeen": "2026-12-04",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -33555,7 +33581,7 @@
       "title": "Same-tenant free/busy fails with \"The caller does not have access\" error - Exchange",
       "parent": null,
       "firstSeen": "2026-12-04",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -33568,7 +33594,7 @@
       "title": "Room-list free/busy lookup fails with an invalid work hours error - Exchange",
       "parent": null,
       "firstSeen": "2026-12-04",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -33581,7 +33607,7 @@
       "title": "Google attendee availability fails when the availability address space is incorrect - Exchange",
       "parent": null,
       "firstSeen": "2026-12-04",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -33594,7 +33620,7 @@
       "title": "Google attendee availability isn't displayed when the mail contact is missing - Exchange",
       "parent": null,
       "firstSeen": "2026-12-04",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -33607,7 +33633,7 @@
       "title": "ErrorMailRecipientNotFound when viewing free/busy information",
       "parent": null,
       "firstSeen": "2026-12-04",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -33620,7 +33646,7 @@
       "title": "Resolve Outlook delegate failures in Exchange hybrid - Exchange",
       "parent": null,
       "firstSeen": "2026-12-04",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -33633,7 +33659,7 @@
       "title": "Free/busy information is unavailable between users in the same Exchange Online tenant - Exchange",
       "parent": null,
       "firstSeen": "2026-12-04",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
@@ -33646,7 +33672,7 @@
       "title": "Only see basic free/busy mailbox information",
       "parent": null,
       "firstSeen": "2026-12-04",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-11",
       "evidence": "quarantine",
       "status": 404
     },
