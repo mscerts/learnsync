@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-11T01:58:22.503Z",
+  "lastChecked": "2026-12-15T05:38:00.709Z",
   "scope": "courses",
   "fullRefreshAt": "2026-11-16",
   "modules": [
@@ -2318,8 +2318,7 @@
           "path": "/azure/foundry/agents/how-to/tools/function-calling",
           "text": "Microsoft Foundry Agent Service function calling",
           "section": "Further reading",
-          "was": "/azure/ai-services/agents/how-to/tools/function-calling",
-          "checked": "2026-12-11"
+          "was": "/azure/ai-services/agents/how-to/tools/function-calling"
         },
         {
           "kind": "docs",
@@ -4674,9 +4673,10 @@
         },
         {
           "kind": "docs",
-          "path": "/azure/storage/blobs/scalability-targets",
+          "path": "/azure/storage/common/scalability-targets-standard-account",
           "text": "Azure Blob Storage Performance and Scalability",
-          "section": "Learn more with Azure documentation"
+          "section": "Learn more with Azure documentation",
+          "was": "/azure/storage/blobs/scalability-targets"
         },
         {
           "kind": "docs",
@@ -7766,10 +7766,10 @@
     },
     {
       "path": "/training/modules/create-canvas-app",
-      "unitSig": "bcfba8d9ea11792f71b8383a2ec4305460233a65",
+      "unitSig": "befa6956654978b1a9f44d8d601f74907ec29e90",
       "unit": "/training/modules/create-canvas-app/9-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-15",
       "links": []
     },
     {
@@ -7928,10 +7928,10 @@
     },
     {
       "path": "/training/modules/create-custom-connector-power-platform",
-      "unitSig": "e5e0f6837942b733def97cebd02142b77ef92d35",
+      "unitSig": "0014c970f48e72c5335dae0b602f6e2027cfb34a",
       "unit": "/training/modules/create-custom-connector-power-platform/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-15",
       "links": []
     },
     {
@@ -8465,10 +8465,10 @@
     },
     {
       "path": "/training/modules/create-sales-documents-dynamics-365-business-central",
-      "unitSig": "be8ea968c73baec4df91369228a265c1235089c9",
+      "unitSig": "0838bd7c22d6a8ea48b0b478fb99004210daa72c",
       "unit": "/training/modules/create-sales-documents-dynamics-365-business-central/11-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-15",
       "links": []
     },
     {
@@ -8650,8 +8650,7 @@
           "path": "/power-platform/power-fx/formula-reference-canvas-apps",
           "text": "formula reference for Power Apps",
           "section": "References",
-          "was": "/power-apps/maker/canvas-apps/formula-reference",
-          "checked": "2026-12-11"
+          "was": "/power-apps/maker/canvas-apps/formula-reference"
         },
         {
           "kind": "training",
@@ -9116,10 +9115,10 @@
     },
     {
       "path": "/training/modules/delegate-work-copilot-cowork",
-      "unitSig": "55ce8004175af0d9a3c4d490f8a8294e24d51957",
+      "unitSig": "5f9fd18aeaacd02ad3746ea3154e9499c9e3a8c6",
       "unit": "/training/modules/delegate-work-copilot-cowork/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-23",
+      "harvestedAt": "2026-12-15",
       "links": [
         {
           "kind": "docs",
@@ -16503,8 +16502,7 @@
           "path": "/azure/foundry",
           "text": "Microsoft Foundry documentation",
           "section": "Next steps",
-          "was": "/azure/ai-foundry",
-          "checked": "2026-12-11"
+          "was": "/azure/ai-foundry"
         },
         {
           "kind": "training",
@@ -17072,10 +17070,10 @@
     },
     {
       "path": "/training/modules/digital-citizenship-prepare-todays-learners",
-      "unitSig": "e8264dc8b1c6721c7ad852b8375e82577bf89c5f",
+      "unitSig": "69749c644b1ce9569efc9645d145bd641611f90b",
       "unit": "/training/modules/digital-citizenship-prepare-todays-learners/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-15",
       "links": [
         {
           "kind": "external",
@@ -20581,16 +20579,14 @@
           "path": "/power-apps/maker/data-platform/data-platform-intro",
           "text": "What is Dataverse?",
           "section": "Links to related modules (and sites) for specific topics",
-          "was": "/power-apps/maker/common-data-service/data-platform-intro",
-          "checked": "2026-12-11"
+          "was": "/power-apps/maker/common-data-service/data-platform-intro"
         },
         {
           "kind": "docs",
           "path": "/dynamics365/fin-ops-core/dev-itpro/organization-administration/architecture-overview",
           "text": "finance and operations apps application architecture",
           "section": "Links to related modules (and sites) for specific topics",
-          "was": "/dynamics365/fin-ops-core/fin-ops/imp-lifecycle/architecture-overview",
-          "checked": "2026-12-11"
+          "was": "/dynamics365/fin-ops-core/fin-ops/imp-lifecycle/architecture-overview"
         },
         {
           "kind": "docs",
@@ -20603,8 +20599,7 @@
           "path": "/dynamics365/fin-ops-core/dev-itpro/get-started/cloud-prem-comparison",
           "text": "Comparison of cloud and on-premises features",
           "section": "Links to related modules (and sites) for specific topics",
-          "was": "/dynamics365/fin-ops-core/fin-ops/get-started/cloud-prem-comparison",
-          "checked": "2026-12-11"
+          "was": "/dynamics365/fin-ops-core/fin-ops/get-started/cloud-prem-comparison"
         },
         {
           "kind": "docs",
@@ -21731,8 +21726,7 @@
           "path": "/dynamics365/fin-ops-core/dev-itpro/get-started/cloud-prem-comparison",
           "text": "Comparison of cloud and on-premises features",
           "section": "Links to related modules (and sites) for specific topics",
-          "was": "/dynamics365/fin-ops-core/fin-ops/get-started/cloud-prem-comparison",
-          "checked": "2026-12-11"
+          "was": "/dynamics365/fin-ops-core/fin-ops/get-started/cloud-prem-comparison"
         }
       ]
     },
@@ -22069,8 +22063,7 @@
           "path": "/azure/ai-services/document-intelligence/language-support/ocr",
           "text": "Language support for Azure Document Intelligence",
           "section": "Learn more",
-          "was": "/azure/ai-services/document-intelligence/language-support",
-          "checked": "2026-12-11"
+          "was": "/azure/ai-services/document-intelligence/language-support"
         }
       ]
     },
@@ -23329,8 +23322,7 @@
           "path": "/power-apps/maker/plan-designer/plan-designer",
           "text": "Planning a Power Apps project",
           "section": "References",
-          "was": "/power-apps/guidance/planning/introduction",
-          "checked": "2026-12-11"
+          "was": "/power-apps/guidance/planning/introduction"
         }
       ]
     },
@@ -28630,8 +28622,7 @@
           "path": "/azure/foundry/agents/how-to/publish-copilot",
           "text": "Publish agents to Microsoft 365 Copilot and Microsoft Teams",
           "section": "Learn more",
-          "was": "/azure/ai-foundry/agents/how-to/publish-copilot",
-          "checked": "2026-12-11"
+          "was": "/azure/ai-foundry/agents/how-to/publish-copilot"
         },
         {
           "kind": "docs",
@@ -28644,8 +28635,7 @@
           "path": "/azure/foundry/agents/concepts/agent-identity",
           "text": "Agent identity concepts in Microsoft Foundry",
           "section": "Learn more",
-          "was": "/azure/ai-foundry/agents/concepts/agent-identity",
-          "checked": "2026-12-11"
+          "was": "/azure/ai-foundry/agents/concepts/agent-identity"
         }
       ]
     },
@@ -38328,8 +38318,7 @@
           "path": "/azure/foundry/responsible-ai/openai/overview",
           "text": "Overview of Responsible AI practices for Azure OpenAI models",
           "section": "Further reading",
-          "was": "/legal/cognitive-services/openai/overview",
-          "checked": "2026-12-11"
+          "was": "/legal/cognitive-services/openai/overview"
         },
         {
           "kind": "external",
@@ -38860,10 +38849,10 @@
     },
     {
       "path": "/training/modules/search-filter-sort-data-dynamics-365-business-central",
-      "unitSig": "0401ead9e58bea8b437ad632fe825998934b2a06",
+      "unitSig": "5360ea2e9bc3ac38bfcb9913cfce6ed4cdceab85",
       "unit": "/training/modules/search-filter-sort-data-dynamics-365-business-central/6-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-15",
       "links": []
     },
     {
@@ -40595,10 +40584,10 @@
     },
     {
       "path": "/training/modules/support-reading-fluency-practice-with-reading-progress",
-      "unitSig": "536553b474f4f6e14b654f63797f9f39b2dd15de",
+      "unitSig": "8f07cc5547d3e43fc587bb5e41ff46af26bad6e3",
       "unit": "/training/modules/support-reading-fluency-practice-with-reading-progress/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-15",
       "links": [
         {
           "kind": "external",
@@ -40767,10 +40756,10 @@
     },
     {
       "path": "/training/modules/trade-master-data-dynamics-365-business-central",
-      "unitSig": "43e7df34245f4e4d48084a3797592de10917d0d4",
+      "unitSig": "61d02db1150802e6cda5888d1307831eebce7833",
       "unit": "/training/modules/trade-master-data-dynamics-365-business-central/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-15",
       "links": []
     },
     {
@@ -40857,17 +40846,18 @@
     },
     {
       "path": "/training/modules/transition-prepare-fundamentals-level-security-compliance-identity",
-      "unitSig": "6f9fcba28fcb813f0b328c8e8b377c3e68d6cdfe",
+      "unitSig": "92b783b4195248d799c30b66c99e844fd0ae9d76",
       "unit": "/training/modules/transition-prepare-fundamentals-level-security-compliance-identity/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-15",
       "links": [
         {
           "kind": "learn-other",
           "path": "/credentials/certifications/security-compliance-and-identity-fundamentals",
           "text": "Exam SC-900: Microsoft Security, Compliance, and Identity Fundamentals - Certifications (Microsoft Learn)",
           "section": "lead",
-          "was": "/certifications/exams/sc-900"
+          "was": "/certifications/exams/sc-900",
+          "checked": "2026-12-15"
         },
         {
           "kind": "training",
@@ -41880,18 +41870,18 @@
     },
     {
       "path": "/training/modules/use-azure-functions",
-      "unitSig": "9ba2ad0c41d44cd3408d8dc03988cd5f7935475f",
+      "unitSig": "08f869501f0b35a59f8a681f621b5aba3e42bd37",
       "unit": "/training/modules/use-azure-functions/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-15",
       "links": []
     },
     {
       "path": "/training/modules/use-azure-pipelines",
-      "unitSig": "92ce88aaca88153f42e430a61e03683de03b63e5",
+      "unitSig": "c0bf37ce6484f69cce7ca0703efdb45445d9e4ea",
       "unit": "/training/modules/use-azure-pipelines/9-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-15",
       "links": []
     },
     {
@@ -42230,10 +42220,10 @@
     },
     {
       "path": "/training/modules/use-power-automate",
-      "unitSig": "364546f88237dd714d3587920f6e19256bbade05",
+      "unitSig": "5dcf9491c26339b3ea743fa528c468e2333e3506",
       "unit": "/training/modules/use-power-automate/13-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-15",
       "links": []
     },
     {
@@ -42688,16 +42678,34 @@
     },
     {
       "path": "/training/modules/work-delta-lake-tables-fabric",
-      "unitSig": "f8f6a04091de36a08afc666118e60a80b0347129",
+      "unitSig": "dafbdf594821815d681ea0d406ed7e73e676ec04",
       "unit": "/training/modules/work-delta-lake-tables-fabric/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-11-16",
+      "harvestedAt": "2026-12-15",
       "links": [
         {
-          "kind": "external",
-          "url": "https://docs.delta.io/latest/index.html?azure-portal=true",
-          "text": "Delta Lake documentation",
-          "section": "lead"
+          "kind": "docs",
+          "path": "/fabric/data-engineering/tune-file-size",
+          "text": "Tune the size of Delta table data files",
+          "section": "Further reading"
+        },
+        {
+          "kind": "docs",
+          "path": "/fabric/data-engineering/table-compaction",
+          "text": "Table compaction",
+          "section": "Further reading"
+        },
+        {
+          "kind": "docs",
+          "path": "/fabric/data-engineering/delta-optimization-and-v-order",
+          "text": "Optimize Delta Lake tables with V-Order in Fabric",
+          "section": "Further reading"
+        },
+        {
+          "kind": "docs",
+          "path": "/fabric/data-engineering/lakehouse-table-maintenance",
+          "text": "Delta table maintenance in Microsoft Fabric",
+          "section": "Further reading"
         }
       ]
     },
