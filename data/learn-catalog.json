@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastChecked": "2026-12-11T00:16:56.525Z",
+  "lastChecked": "2026-12-15T03:44:31.655Z",
   "sourceApi": "https://learn.microsoft.com/api/catalog/?type=modules,units,products,subjects",
   "categoryFilter": [
     "azure",
@@ -54,8 +54,8 @@
     "windows-server",
     "office-word"
   ],
-  "totalModules": 3460,
-  "totalApiModules": 3532,
+  "totalModules": 3463,
+  "totalApiModules": 3535,
   "unitUrlsRefreshedAt": "2026-12-11",
   "modules": [
     {
@@ -4744,8 +4744,8 @@
         "/training/modules/dragon-nurse-leaders-essentials/check",
         "/training/modules/dragon-nurse-leaders-essentials/summary"
       ],
-      "lastModified": "2026-11-14T00:11:00+00:00",
-      "unitSig": "1f176446f3091f5b071e112080cf2c896ae0a3a5"
+      "lastModified": "2026-12-12T00:12:00+00:00",
+      "unitSig": "e5d1b4c91dc39a0d74371f70f5af31b66da89d3e"
     },
     {
       "uid": "learn-bizapps.dragon-nurse-leaders-welcome",
@@ -4775,8 +4775,8 @@
         "/training/modules/dragon-nurse-leaders-welcome/check",
         "/training/modules/dragon-nurse-leaders-welcome/summary"
       ],
-      "lastModified": "2026-11-14T00:11:00+00:00",
-      "unitSig": "44a7a1aa2d25ab5f59826cee4f0bcc8aa374da6f"
+      "lastModified": "2026-12-12T00:12:00+00:00",
+      "unitSig": "ff9fd0bbb2fc3f92bb8a8b6233ae58ff7245d38c"
     },
     {
       "uid": "learn-bizapps.dragon-nurses-advance-skills",
@@ -4796,7 +4796,7 @@
         "Positioning advanced functionality in the nursing workflow",
         "Coach transcript review across a shift",
         "Coach how to generate nurse notes",
-        "Query, summarize transcript, and Information Assist",
+        "Query, summarize transcript, and Copilot chat",
         "Practice scenarios",
         "Check your knowledge",
         "Summary"
@@ -4810,8 +4810,8 @@
         "/training/modules/dragon-nurses-advance-skills/check",
         "/training/modules/dragon-nurses-advance-skills/summary"
       ],
-      "lastModified": "2026-10-27T17:09:00+00:00",
-      "unitSig": "cf78c3cc2adaabfb05baee6fc710e99340b2e2f9"
+      "lastModified": "2026-12-12T00:12:00+00:00",
+      "unitSig": "962777d62f631816da82c159435f9e4e4e76f56a"
     },
     {
       "uid": "learn-bizapps.dragon-nurses-coach-and-support-advanced-use",
@@ -4847,8 +4847,8 @@
         "/training/modules/dragon-nurses-coach-and-support-advanced-use/check",
         "/training/modules/dragon-nurses-coach-and-support-advanced-use/summary"
       ],
-      "lastModified": "2026-10-27T17:09:00+00:00",
-      "unitSig": "e1b66f7f741e343408560326c51904a35d2167af"
+      "lastModified": "2026-12-12T00:12:00+00:00",
+      "unitSig": "148a487a32fe43a18afd42b240dc648ffd0c5e20"
     },
     {
       "uid": "learn-bizapps.dragon-nurses-coach-basic-skills",
@@ -4900,11 +4900,11 @@
         "Business applications"
       ],
       "units": [
-        "Why care out loud matters",
-        "When and where to care out loud",
+        "Why \"care out loud\" matters",
+        "When and where to \"care out loud\"",
         "How to coach privacy, consent, and safe use",
-        "What “good” care out loud sounds like",
-        "Coach common care out loud challenges",
+        "What effective \"care out loud\" sounds like",
+        "Coach nursing staff through common \"care out loud\" challenges",
         "Practice verbalization with simulation mode",
         "Run a SIM Lab role-play session (trainer-led exercise)",
         "Check your knowledge",
@@ -4921,8 +4921,8 @@
         "/training/modules/dragon-nurses-coach-care-out-loud/check",
         "/training/modules/dragon-nurses-coach-care-out-loud/summary"
       ],
-      "lastModified": "2026-11-14T00:11:00+00:00",
-      "unitSig": "586f32c91a157ba2a70b4f2e5cf30bfcce375555"
+      "lastModified": "2026-12-12T00:12:00+00:00",
+      "unitSig": "95bb0313a99d688eddef40406a216fe08d5d6ece"
     },
     {
       "uid": "learn-bizapps.dragon-nurses-coach-care-out-loud-as-a-champion",
@@ -4940,10 +4940,10 @@
       ],
       "units": [
         "Introduction",
-        "Understand why care out loud matters",
+        "Understand why \"caring out loud\" matters",
         "Use care out loud in the workflow",
         "Support privacy, consent, and safe use",
-        "Model effective care out loud",
+        "Model effective \"care out loud\"",
         "Coach through common challenges",
         "Support peer practice",
         "Check your knowledge",
@@ -4960,8 +4960,8 @@
         "/training/modules/dragon-nurses-coach-care-out-loud-as-a-champion/check",
         "/training/modules/dragon-nurses-coach-care-out-loud-as-a-champion/summary"
       ],
-      "lastModified": "2026-10-27T17:09:00+00:00",
-      "unitSig": "d298fe83f7bcb1f7ca43653c67c3c585f265293d"
+      "lastModified": "2026-12-12T00:12:00+00:00",
+      "unitSig": "c1535b01513617c1fe13b71c0c5fe07425fc2572"
     },
     {
       "uid": "learn-bizapps.dragon-nurses-essentials-to-support-adoption",
@@ -5225,7 +5225,7 @@
         "/training/modules/dragon-nurses-welcome-to-nurse-champion/summary"
       ],
       "lastModified": "2026-10-27T17:09:00+00:00",
-      "unitSig": "24b29f928a96b0ca25ef9c5cbcbdc9236804d59b"
+      "unitSig": "bdf3f3cdefa23f00f6f9e5e845d0078a81f085aa"
     },
     {
       "uid": "learn-bizapps.dragon-radiologists-basics",
@@ -16614,8 +16614,8 @@
         "/training/modules/application-lifecycle-management-dynamics-365/check",
         "/training/modules/application-lifecycle-management-dynamics-365/summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "480dd6e54c275538c88b8febbec765e84be3c336"
+      "lastModified": "2026-12-14T17:16:00+00:00",
+      "unitSig": "8724224e11da1a8be4d37f77f8cdbe60469adb76"
     },
     {
       "uid": "learn-dynamics.application-monetization",
@@ -17992,8 +17992,8 @@
         "/training/modules/business-process-mapping-dynamics-365/check",
         "/training/modules/business-process-mapping-dynamics-365/summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "bee03102cae5107e1d3a8a8187c22535c3bcf127"
+      "lastModified": "2026-12-14T17:16:00+00:00",
+      "unitSig": "7a90760ff2b3d09abc7238d05a153b8f7cc98caa"
     },
     {
       "uid": "learn-dynamics.calculate-job-wip",
@@ -21051,8 +21051,8 @@
         "/training/modules/create-canvas-app/8-check",
         "/training/modules/create-canvas-app/9-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "bcfba8d9ea11792f71b8383a2ec4305460233a65"
+      "lastModified": "2026-12-11T17:08:00+00:00",
+      "unitSig": "befa6956654978b1a9f44d8d601f74907ec29e90"
     },
     {
       "uid": "learn-dynamics.create-classes-dynamics-365-finance-operations",
@@ -21202,8 +21202,8 @@
         "/training/modules/create-custom-connector-power-platform/7-check",
         "/training/modules/create-custom-connector-power-platform/8-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "e5e0f6837942b733def97cebd02142b77ef92d35"
+      "lastModified": "2026-12-11T17:08:00+00:00",
+      "unitSig": "0014c970f48e72c5335dae0b602f6e2027cfb34a"
     },
     {
       "uid": "learn-dynamics.create-custom-functions",
@@ -21756,8 +21756,8 @@
         "/training/modules/create-manage-queries/knowledge-check",
         "/training/modules/create-manage-queries/summary"
       ],
-      "lastModified": "2026-11-13T17:07:00+00:00",
-      "unitSig": "8b2614fc2d46ecc859b2372c37cf6a2563e87988"
+      "lastModified": "2026-12-14T17:16:00+00:00",
+      "unitSig": "619bddf3c19bd3b6f8c02cfb2d7fb92b6e9d2579"
     },
     {
       "uid": "learn-dynamics.create-new-bins",
@@ -22247,7 +22247,7 @@
         "Marketing and sales"
       ],
       "units": [
-        "Configure Sales and Receivables Setup",
+        "Configure sales and receivables setup",
         "Set up cash receipt journals",
         "Introduction - Create a sales quote",
         "Create a blanket order",
@@ -22280,8 +22280,8 @@
         "/training/modules/create-sales-documents-dynamics-365-business-central/10-check",
         "/training/modules/create-sales-documents-dynamics-365-business-central/11-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "be8ea968c73baec4df91369228a265c1235089c9"
+      "lastModified": "2026-12-11T17:08:00+00:00",
+      "unitSig": "0838bd7c22d6a8ea48b0b478fb99004210daa72c"
     },
     {
       "uid": "learn-dynamics.create-use-workflows-in-dynamics-365-finance-ops",
@@ -23732,8 +23732,8 @@
         "/training/modules/digitally-transform-with-dynamics-365/check",
         "/training/modules/digitally-transform-with-dynamics-365/summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "832599d8646fbc114196e08a81743278ce107406"
+      "lastModified": "2026-12-14T17:16:00+00:00",
+      "unitSig": "e7e49d6f5f4ef6ee6c950cfed5f2c342391942d0"
     },
     {
       "uid": "learn-dynamics.dimensions-dynamics-365-business-central",
@@ -23893,8 +23893,8 @@
         "/training/modules/discover-dynamics-365-landscape/check",
         "/training/modules/discover-dynamics-365-landscape/summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "619f75c9b41a725bc89870955eb9dd2dc0ab15dd"
+      "lastModified": "2026-12-14T17:16:00+00:00",
+      "unitSig": "b140fef91d874fdd1b8e2d5b3c77e5caeaf32a8e"
     },
     {
       "uid": "learn-dynamics.document-dynamics-365-solution-customer",
@@ -24123,8 +24123,8 @@
         "/training/modules/electronic-documents-dynamics-365-business-central/4-check",
         "/training/modules/electronic-documents-dynamics-365-business-central/5-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "5f72d9600f98ae76be38c1b65b8f316e79616220"
+      "lastModified": "2026-12-14T17:16:00+00:00",
+      "unitSig": "81084029e50a1b5cc45d4fa02fb296ab2b8c6cba"
     },
     {
       "uid": "learn-dynamics.email-integration-dynamics-365-business-central",
@@ -24437,8 +24437,8 @@
         "/training/modules/evaluate-requirements-dynamics-365-projects/check",
         "/training/modules/evaluate-requirements-dynamics-365-projects/summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "3a22c1952e52486b1d4f6c9a9f07f05a8d45ad95"
+      "lastModified": "2026-12-14T17:16:00+00:00",
+      "unitSig": "15961bf6d457db1e9603841e1d0d836768f5eb11"
     },
     {
       "uid": "learn-dynamics.events-triggers",
@@ -32659,8 +32659,8 @@
         "/training/modules/project-team-dynamics-365-implementation/check",
         "/training/modules/project-team-dynamics-365-implementation/summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "336e04abcca64aa870b1f48115eddea4bd067481"
+      "lastModified": "2026-12-11T17:08:00+00:00",
+      "unitSig": "8a9d29bacd29840c082438e42fcc5c090549af74"
     },
     {
       "uid": "learn-dynamics.promising-sales-order-delivery-dynamics-365-business-central",
@@ -33947,8 +33947,8 @@
         "/training/modules/search-filter-sort-data-dynamics-365-business-central/5-check",
         "/training/modules/search-filter-sort-data-dynamics-365-business-central/6-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "0401ead9e58bea8b437ad632fe825998934b2a06"
+      "lastModified": "2026-12-11T17:08:00+00:00",
+      "unitSig": "5360ea2e9bc3ac38bfcb9913cfce6ed4cdceab85"
     },
     {
       "uid": "learn-dynamics.send-memos-dynamics-365-business-central",
@@ -36952,7 +36952,7 @@
         "Who does the testing",
         "Types of tests",
         "Functional testing",
-        "Non-functional testing",
+        "Nonfunctional testing",
         "Define test cases and scripts",
         "Assignment",
         "Module assessment",
@@ -36969,8 +36969,8 @@
         "/training/modules/test-dynamics-365-implementation/check",
         "/training/modules/test-dynamics-365-implementation/summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "55794b8314a2e5c73be8f390ff4e8393d38071f9"
+      "lastModified": "2026-12-11T23:09:00+00:00",
+      "unitSig": "9be5f0258a7b6c64f6d4d4727507e4633922f615"
     },
     {
       "uid": "learn-dynamics.time-entries-modern-approvals",
@@ -37142,8 +37142,8 @@
         "/training/modules/trade-master-data-dynamics-365-business-central/6-check",
         "/training/modules/trade-master-data-dynamics-365-business-central/7-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "43e7df34245f4e4d48084a3797592de10917d0d4"
+      "lastModified": "2026-12-11T17:08:00+00:00",
+      "unitSig": "61d02db1150802e6cda5888d1307831eebce7833"
     },
     {
       "uid": "learn-dynamics.trade-set-up-dynamics-365-business-central",
@@ -37757,8 +37757,8 @@
         "/training/modules/use-azure-functions/6-check",
         "/training/modules/use-azure-functions/7-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "9ba2ad0c41d44cd3408d8dc03988cd5f7935475f"
+      "lastModified": "2026-12-14T17:16:00+00:00",
+      "unitSig": "08f869501f0b35a59f8a681f621b5aba3e42bd37"
     },
     {
       "uid": "learn-dynamics.use-azure-pipelines",
@@ -37797,8 +37797,8 @@
         "/training/modules/use-azure-pipelines/8-check",
         "/training/modules/use-azure-pipelines/9-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "92ce88aaca88153f42e430a61e03683de03b63e5"
+      "lastModified": "2026-12-14T17:16:00+00:00",
+      "unitSig": "c0bf37ce6484f69cce7ca0703efdb45445d9e4ea"
     },
     {
       "uid": "learn-dynamics.use-branch-merge-git",
@@ -38384,8 +38384,8 @@
         "/training/modules/use-power-automate/12-check",
         "/training/modules/use-power-automate/13-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "364546f88237dd714d3587920f6e19256bbade05"
+      "lastModified": "2026-12-11T17:08:00+00:00",
+      "unitSig": "5dcf9491c26339b3ea743fa528c468e2333e3506"
     },
     {
       "uid": "learn-dynamics.use-sales-business-central",
@@ -56120,6 +56120,42 @@
       "unitSig": "a9f33974a8f10cda40c67a6cbcbdc05171e0ecfb"
     },
     {
+      "uid": "learn.devrel.certificate-services-post-quantum-online-responder",
+      "title": "Configure and validate ML-DSA Online Responder signing",
+      "url": "https://learn.microsoft.com/training/modules/certificate-services-post-quantum-online-responder/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/certificate-services-post-quantum-online-responder",
+      "categories": [
+        "Windows Server"
+      ],
+      "products": [
+        "Windows Server"
+      ],
+      "subjects": [
+        "Infrastructure",
+        "Security"
+      ],
+      "units": [
+        "Introduction",
+        "Issue the responder's signing credential",
+        "Bind the revocation configuration to the issuer",
+        "Advertise OCSP in new leaf certificates",
+        "Compare OCSP results before and after revocation",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/certificate-services-post-quantum-online-responder/1-introduction",
+        "/training/modules/certificate-services-post-quantum-online-responder/2-issue-responder-credential",
+        "/training/modules/certificate-services-post-quantum-online-responder/3-configure-issuer-revocation",
+        "/training/modules/certificate-services-post-quantum-online-responder/4-advertise-responder-address",
+        "/training/modules/certificate-services-post-quantum-online-responder/5-compare-revocation-results",
+        "/training/modules/certificate-services-post-quantum-online-responder/6-knowledge-check",
+        "/training/modules/certificate-services-post-quantum-online-responder/7-summary"
+      ],
+      "lastModified": "2026-12-14T12:10:00+00:00",
+      "unitSig": "91b18a7b06a29e57d463a1c9450f4f1ca50c3664"
+    },
+    {
       "uid": "learn.devrel.certificate-services-post-quantum-readiness",
       "title": "Determine Active Directory Certificate Services post-quantum readiness",
       "url": "https://learn.microsoft.com/training/modules/certificate-services-post-quantum-readiness/?WT.mc_id=studentamb_165290",
@@ -56155,6 +56191,44 @@
       ],
       "lastModified": "2026-12-08T12:26:00+00:00",
       "unitSig": "671ca75e0c70279a9bf2aa0de871d1d50929b062"
+    },
+    {
+      "uid": "learn.devrel.certificate-services-post-quantum-templates",
+      "title": "Configure post-quantum ML-DSA templates in Active Directory Certificate Services",
+      "url": "https://learn.microsoft.com/training/modules/certificate-services-post-quantum-templates/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/certificate-services-post-quantum-templates",
+      "categories": [
+        "Windows Server"
+      ],
+      "products": [
+        "Windows Server"
+      ],
+      "subjects": [
+        "Identity and access",
+        "Security"
+      ],
+      "units": [
+        "Introduction",
+        "Configure ML-DSA in AD CS templates",
+        "Define the workload profiles",
+        "Publish a template and enroll through MMC",
+        "Enroll by using an INF and certreq",
+        "Inspect the issued certificate and diagnose enrollment",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/certificate-services-post-quantum-templates/1-introduction",
+        "/training/modules/certificate-services-post-quantum-templates/2-configure-signature-templates",
+        "/training/modules/certificate-services-post-quantum-templates/3-define-workload-profiles",
+        "/training/modules/certificate-services-post-quantum-templates/4-publish-templates-console-enrollment",
+        "/training/modules/certificate-services-post-quantum-templates/5-script-certificate-enrollment",
+        "/training/modules/certificate-services-post-quantum-templates/6-inspect-certificates-diagnose-enrollment",
+        "/training/modules/certificate-services-post-quantum-templates/7-knowledge-check",
+        "/training/modules/certificate-services-post-quantum-templates/8-summary"
+      ],
+      "lastModified": "2026-12-14T12:10:00+00:00",
+      "unitSig": "2f8ee4421d0a988210b25fbc19ebfa49ab9563cc"
     },
     {
       "uid": "learn.devrel.deploy-configure-internet-information-services",
@@ -64771,6 +64845,42 @@
       "unitSig": "826228eb36411efba887c23d6c2b41af4f856d40"
     },
     {
+      "uid": "learn.intro-azure-catalyst",
+      "title": "Introduction to Azure Catalyst",
+      "url": "https://learn.microsoft.com/training/modules/intro-azure-catalyst/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/intro-azure-catalyst",
+      "categories": [
+        "Azure"
+      ],
+      "products": [
+        "Azure"
+      ],
+      "subjects": [
+        "Cloud computing",
+        "Migration"
+      ],
+      "units": [
+        "Introduction",
+        "What is Azure Catalyst?",
+        "Explore the migration lifecycle",
+        "Explore Azure Catalyst agent",
+        "Evaluate when to use Azure Catalyst",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/intro-azure-catalyst/1-introduction",
+        "/training/modules/intro-azure-catalyst/2-what-is-azure-catalyst",
+        "/training/modules/intro-azure-catalyst/3-explore-migration-lifecycle",
+        "/training/modules/intro-azure-catalyst/4-explore-azure-catalyst-agent",
+        "/training/modules/intro-azure-catalyst/5-evaluate-azure-catalyst",
+        "/training/modules/intro-azure-catalyst/6-knowledge-check",
+        "/training/modules/intro-azure-catalyst/7-summary"
+      ],
+      "lastModified": "2026-12-14T12:10:00+00:00",
+      "unitSig": "a265765b12beb4f64fb6b3a22e07116eb6bd6f29"
+    },
+    {
       "uid": "learn.intro-azure-openai-managed-identity-auth-java",
       "title": "Implement Azure OpenAI keyless authentication with Java",
       "url": "https://learn.microsoft.com/training/modules/intro-azure-openai-managed-identity-auth-java/?WT.mc_id=studentamb_165290",
@@ -67983,7 +68093,7 @@
         "/training/modules/become-reflective-educator-reflect-etwinz/8-summary"
       ],
       "lastModified": "2026-10-22T23:06:00+00:00",
-      "unitSig": "477e497ea0e3fc8f90e38c8f4c6716f1fb6e137a"
+      "unitSig": "4ed8477c73959cce4d712270eeb606554ecadef0"
     },
     {
       "uid": "learn.mec.boost-school-cybersecurity-leadership-microsoft-tools",
@@ -68487,8 +68597,8 @@
         "/training/modules/countdown-successful-family-teacher-conferences/knowledge-check",
         "/training/modules/countdown-successful-family-teacher-conferences/summary"
       ],
-      "lastModified": "2026-10-22T23:06:00+00:00",
-      "unitSig": "921299638e6f276d0fdc1f5f90738c3f465b1b4e"
+      "lastModified": "2026-12-12T00:07:00+00:00",
+      "unitSig": "49c42954620a4a012d55dc28d8d47679f9dac5a4"
     },
     {
       "uid": "learn.mec.create-authentic-assessments-microsoft-forms",
@@ -68532,8 +68642,8 @@
         "/training/modules/create-authentic-assessments-microsoft-forms/knowledge-check",
         "/training/modules/create-authentic-assessments-microsoft-forms/summary"
       ],
-      "lastModified": "2026-10-22T23:06:00+00:00",
-      "unitSig": "2b6123a88dafa12255c2489a9aa91dd06d4b41ba"
+      "lastModified": "2026-12-12T00:07:00+00:00",
+      "unitSig": "af0b448aa1053d3fb1b96165945befefe42e5dcf"
     },
     {
       "uid": "learn.mec.create-instructional-materials-teach-microsoft-365-copilot",
@@ -68716,7 +68826,7 @@
         "/training/modules/deploy-microsoft-education-solution-guide/6-summary"
       ],
       "lastModified": "2026-10-22T23:06:00+00:00",
-      "unitSig": "363a8f180f1f3523d0f508a89867d938f95c0b9f"
+      "unitSig": "db41d5f34a3e5b5259cfdfcd1e76cbee0e8571df"
     },
     {
       "uid": "learn.mec.design-ai-for-good",
@@ -68996,8 +69106,8 @@
         "/training/modules/digital-citizenship-prepare-todays-learners/knowledge-check",
         "/training/modules/digital-citizenship-prepare-todays-learners/summary"
       ],
-      "lastModified": "2026-10-22T23:06:00+00:00",
-      "unitSig": "e8264dc8b1c6721c7ad852b8375e82577bf89c5f"
+      "lastModified": "2026-12-12T00:07:00+00:00",
+      "unitSig": "69749c644b1ce9569efc9645d145bd641611f90b"
     },
     {
       "uid": "learn.mec.dyslexia-awareness-part-1",
@@ -69035,8 +69145,8 @@
         "/training/modules/dyslexia-awareness-part-1/knowledge-check",
         "/training/modules/dyslexia-awareness-part-1/summary"
       ],
-      "lastModified": "2026-10-22T23:06:00+00:00",
-      "unitSig": "4df365b1faead1dccc69663048350a92bae9c706"
+      "lastModified": "2026-12-12T00:07:00+00:00",
+      "unitSig": "08e680140cb0001224eda8ceaef827417582cc38"
     },
     {
       "uid": "learn.mec.dyslexia-awareness-part-2",
@@ -69075,8 +69185,8 @@
         "/training/modules/dyslexia-awareness-part-2/knowledge-check",
         "/training/modules/dyslexia-awareness-part-2/summary"
       ],
-      "lastModified": "2026-10-22T23:06:00+00:00",
-      "unitSig": "323e358da8f1a57604ddbdcec55262e1e7320912"
+      "lastModified": "2026-12-12T00:07:00+00:00",
+      "unitSig": "1d1e3451c9cd17aac90863fd77fd0896f800d761"
     },
     {
       "uid": "learn.mec.dyslexia-teaching-part-1",
@@ -69114,8 +69224,8 @@
         "/training/modules/dyslexia-teaching-part-1/knowledge-check",
         "/training/modules/dyslexia-teaching-part-1/summary"
       ],
-      "lastModified": "2026-10-22T23:06:00+00:00",
-      "unitSig": "10598260ada47caa75c18fccd3302659a6d6c871"
+      "lastModified": "2026-12-12T00:07:00+00:00",
+      "unitSig": "6729807b088681eb943c0a6518625e6c0f380bf0"
     },
     {
       "uid": "learn.mec.dyslexia-teaching-part-2",
@@ -69149,8 +69259,8 @@
         "/training/modules/dyslexia-teaching-part-2/knowledge-check",
         "/training/modules/dyslexia-teaching-part-2/summary"
       ],
-      "lastModified": "2026-10-22T23:06:00+00:00",
-      "unitSig": "f32a773eb37451dde1c10f06459d72d5ff454f4d"
+      "lastModified": "2026-12-12T00:07:00+00:00",
+      "unitSig": "6d9bd8599046e4a6ecd4f5f7ad81b9ac6d540926"
     },
     {
       "uid": "learn.mec.dyslexia-teaching-part-3",
@@ -69184,8 +69294,8 @@
         "/training/modules/dyslexia-teaching-part-3/knowledge-check",
         "/training/modules/dyslexia-teaching-part-3/summary"
       ],
-      "lastModified": "2026-10-22T23:06:00+00:00",
-      "unitSig": "3cd9e76276d1c74cc5d13bc86141e6dd6ee3da12"
+      "lastModified": "2026-12-12T00:07:00+00:00",
+      "unitSig": "b9d92d7b4057a32379710f527762ee4c5a223e15"
     },
     {
       "uid": "learn.mec.embark-ai-journey-free-ai-tools-microsoft-education",
@@ -69302,8 +69412,8 @@
         "/training/modules/empower-dyslexic-thinking-schools/knowledge-check",
         "/training/modules/empower-dyslexic-thinking-schools/summary"
       ],
-      "lastModified": "2026-10-22T23:06:00+00:00",
-      "unitSig": "4bdfc0e886436e5d969e165d32a5336febb2f0ea"
+      "lastModified": "2026-12-12T00:07:00+00:00",
+      "unitSig": "29f297f939ea774f0a7a86d6efdb701e1ee7e092"
     },
     {
       "uid": "learn.mec.empower-educators-explore-potential-artificial-intelligence",
@@ -70028,8 +70138,8 @@
         "/training/modules/implement-microsoft-copilot-school-partner-success-series/knowledge-check",
         "/training/modules/implement-microsoft-copilot-school-partner-success-series/summary"
       ],
-      "lastModified": "2026-10-22T23:06:00+00:00",
-      "unitSig": "c3152abc7555f3df9bb3a95e3ab3914381fe4dc1"
+      "lastModified": "2026-12-12T00:07:00+00:00",
+      "unitSig": "a3290659ae9f17cc2d5935b5b886fa5a28214659"
     },
     {
       "uid": "learn.mec.implement-microsoft-teams-education-school",
@@ -70156,8 +70266,8 @@
         "/training/modules/increase-productivity-office-onenote-edge-browser-windows-11/knowledge-check",
         "/training/modules/increase-productivity-office-onenote-edge-browser-windows-11/summary"
       ],
-      "lastModified": "2026-10-22T23:06:00+00:00",
-      "unitSig": "05c36ff95ab9dbba1eb9d292c125147b564bfdf7"
+      "lastModified": "2026-12-12T00:07:00+00:00",
+      "unitSig": "39ee85c2422533b62c3faaeb242199200742d6aa"
     },
     {
       "uid": "learn.mec.independent-learning-math-tools-onenote",
@@ -70312,8 +70422,8 @@
         "/training/modules/introduction-partner-success-series/4-knowledge-check",
         "/training/modules/introduction-partner-success-series/5-summary"
       ],
-      "lastModified": "2026-10-22T23:06:00+00:00",
-      "unitSig": "94b4caf86acdff57c112f1457271de56f2f3f13d"
+      "lastModified": "2026-12-12T00:07:00+00:00",
+      "unitSig": "e27af5864ed06905d44781c0a06f24bbe597e3e5"
     },
     {
       "uid": "learn.mec.know-where-leverage-ai-classroom",
@@ -70390,8 +70500,8 @@
         "/training/modules/leverage-data-for-action-microsoft-insights/knowledge-check",
         "/training/modules/leverage-data-for-action-microsoft-insights/summary"
       ],
-      "lastModified": "2026-10-22T23:06:00+00:00",
-      "unitSig": "3fb07d235b5088c0ec2307dc547eec0c71905060"
+      "lastModified": "2026-12-12T00:07:00+00:00",
+      "unitSig": "ad807b49defa6e6dc50070de17275ff78c860c0f"
     },
     {
       "uid": "learn.mec.manage-ai-thoughtfully",
@@ -70552,8 +70662,8 @@
         "/training/modules/power-classroom-sharepoint/knowledge-check",
         "/training/modules/power-classroom-sharepoint/summary"
       ],
-      "lastModified": "2026-10-22T23:06:00+00:00",
-      "unitSig": "2e1939cf62ea88711bea2a77573faae5894b859b"
+      "lastModified": "2026-12-12T00:07:00+00:00",
+      "unitSig": "99d1bc8fc90bec85e31ed4d5455cf2178d7015e8"
     },
     {
       "uid": "learn.mec.practice-collaborative-skills-21cld-collaboration",
@@ -70900,7 +71010,7 @@
         "/training/modules/support-reading-fluency-practice-with-reading-progress/summary"
       ],
       "lastModified": "2026-11-03T00:07:00+00:00",
-      "unitSig": "536553b474f4f6e14b654f63797f9f39b2dd15de"
+      "unitSig": "8f07cc5547d3e43fc587bb5e41ff46af26bad6e3"
     },
     {
       "uid": "learn.mec.teach-information-literacy-search-coach-search-progress",
@@ -71020,8 +71130,8 @@
         "/training/modules/transition-prepare-fundamentals-level-security-compliance-identity/knowledge-check",
         "/training/modules/transition-prepare-fundamentals-level-security-compliance-identity/summary"
       ],
-      "lastModified": "2026-10-22T23:06:00+00:00",
-      "unitSig": "6f9fcba28fcb813f0b328c8e8b377c3e68d6cdfe"
+      "lastModified": "2026-12-12T00:07:00+00:00",
+      "unitSig": "92b783b4195248d799c30b66c99e844fd0ae9d76"
     },
     {
       "uid": "learn.mec.understand-ai-literacy-framework",
@@ -85774,9 +85884,9 @@
         "Create entities",
         "Manage security",
         "Integrate with Microsoft Office",
-        "Module assessment",
-        "Exercise – Add a field to a data entity",
+        "Exercise – Map a field in a data entity",
         "Exercise – Use Excel to view and update data",
+        "Module assessment",
         "Summary"
       ],
       "unitUrls": [
@@ -85784,13 +85894,13 @@
         "/training/modules/configure-your-data-dynamics-365-finance-operations-apps/create-entities",
         "/training/modules/configure-your-data-dynamics-365-finance-operations-apps/manage-security",
         "/training/modules/configure-your-data-dynamics-365-finance-operations-apps/integrate-office",
-        "/training/modules/configure-your-data-dynamics-365-finance-operations-apps/knowledge-check",
         "/training/modules/configure-your-data-dynamics-365-finance-operations-apps/exercise-add-field-data-entity",
         "/training/modules/configure-your-data-dynamics-365-finance-operations-apps/exercise-use-excel-view-update-data",
+        "/training/modules/configure-your-data-dynamics-365-finance-operations-apps/knowledge-check",
         "/training/modules/configure-your-data-dynamics-365-finance-operations-apps/summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "1199bc6753c46dbe096aaaee9c6f714bf8fbf438"
+      "lastModified": "2026-12-14T17:16:00+00:00",
+      "unitSig": "8a099b431b656e0bfd25410629ffdd3bdb40ace7"
     },
     {
       "uid": "learn.wwl.configure-your-ui-dynamics-365-finance-operations-apps",
@@ -85839,8 +85949,8 @@
         "/training/modules/configure-your-ui-dynamics-365-finance-operations-apps/exercise-change-report-output",
         "/training/modules/configure-your-ui-dynamics-365-finance-operations-apps/summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "47e2e77a80db8a59a27f266aca9e6811a1e7f7d0"
+      "lastModified": "2026-12-11T17:08:00+00:00",
+      "unitSig": "e9233913449aae841ecfd4a93fa59347b0bbd96e"
     },
     {
       "uid": "learn.wwl.connect-agent-to-mcp-tools",
@@ -89088,6 +89198,7 @@
         "Write effective Cowork requests",
         "See Cowork in action",
         "Understand Cowork guardrails and limitations",
+        "Exercise - From AI advantage to business advantage",
         "Exercise - Delegate your first task to Copilot Cowork",
         "Knowledge check",
         "Summary"
@@ -89100,12 +89211,13 @@
         "/training/modules/delegate-work-copilot-cowork/4-write-effective-cowork-requests",
         "/training/modules/delegate-work-copilot-cowork/5-see-cowork-action",
         "/training/modules/delegate-work-copilot-cowork/6-guardrails-limitations-responsible-use",
+        "/training/modules/delegate-work-copilot-cowork/6c-simulation-ambition-to-advantage",
         "/training/modules/delegate-work-copilot-cowork/6b-exercise-cowork-intro",
         "/training/modules/delegate-work-copilot-cowork/7-knowledge-check",
         "/training/modules/delegate-work-copilot-cowork/8-summary"
       ],
-      "lastModified": "2026-11-14T00:11:00+00:00",
-      "unitSig": "55ce8004175af0d9a3c4d490f8a8294e24d51957"
+      "lastModified": "2026-12-11T00:11:00+00:00",
+      "unitSig": "5f9fd18aeaacd02ad3746ea3154e9499c9e3a8c6"
     },
     {
       "uid": "learn.wwl.deliver-rich-agent-responses-adaptive-cards-copilot-studio",
@@ -115065,8 +115177,8 @@
         "/training/modules/introduce-configure-personalization-dynamics-365-finance-operations-apps/exercise-favorite-menu-items",
         "/training/modules/introduce-configure-personalization-dynamics-365-finance-operations-apps/summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "4be7601828627e2085f49a71e052b81f5ff21542"
+      "lastModified": "2026-12-11T17:08:00+00:00",
+      "unitSig": "a421d7e30b8bd45f9f31b0a95190264fab1675de"
     },
     {
       "uid": "learn.wwl.introduce-foundation-pillars-devops",
@@ -133928,8 +134040,8 @@
         "/training/modules/turn-business-context-ai-powered-action-work-iq/knowledge-check",
         "/training/modules/turn-business-context-ai-powered-action-work-iq/summary"
       ],
-      "lastModified": "2026-11-16T23:11:00+00:00",
-      "unitSig": "8a7830288e3101f91b27a570108c3d900f5a825c"
+      "lastModified": "2026-12-14T23:18:00+00:00",
+      "unitSig": "bc49fe13267bd6ee5bb10b53c8ecef78b30a4570"
     },
     {
       "uid": "learn.wwl.turn-business-ideas-power-platform-solutions-plans",
@@ -136495,10 +136607,10 @@
       "units": [
         "Introduction",
         "Understand Delta Lake",
-        "Create delta tables",
-        "Optimize delta tables",
+        "Create Delta tables",
+        "Optimize Delta tables",
         "Work with delta tables in Spark",
-        "Use delta tables with streaming data",
+        "Use Delta tables with streaming data",
         "Exercise - Use delta tables in Apache Spark",
         "Module assessment",
         "Summary"
@@ -136514,8 +136626,8 @@
         "/training/modules/work-delta-lake-tables-fabric/7-knowledge-check",
         "/training/modules/work-delta-lake-tables-fabric/8-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "f8f6a04091de36a08afc666118e60a80b0347129"
+      "lastModified": "2026-12-11T08:10:00+00:00",
+      "unitSig": "dafbdf594821815d681ea0d406ed7e73e676ec04"
     },
     {
       "uid": "learn.wwl.work-on-repeat",

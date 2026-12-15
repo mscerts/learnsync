@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-11T00:29:58.757Z",
+  "lastChecked": "2026-12-15T03:45:30.051Z",
   "learningPaths": [
     {
       "uid": "learn-bizapps.accident-tracking-app",
@@ -4696,7 +4696,7 @@
       "uid": "learn.mec.ai-powered-teaching-microsoft-education",
       "title": "AI-powered teaching with Microsoft Education",
       "path": "/training/paths/ai-powered-teaching-microsoft-education",
-      "lastModified": "2026-10-22T23:06:00+00:00",
+      "lastModified": "2026-12-12T00:07:00+00:00",
       "modules": [
         "/training/modules/embark-ai-journey-free-ai-tools-microsoft-education",
         "/training/modules/know-where-leverage-ai-classroom",
@@ -4725,7 +4725,7 @@
       "uid": "learn.mec.dyslexia-training",
       "title": "Dyslexia training, in partnership with Made By Dyslexia",
       "path": "/training/paths/dyslexia-training",
-      "lastModified": "2026-10-22T23:06:00+00:00",
+      "lastModified": "2026-12-12T00:07:00+00:00",
       "modules": [
         "/training/modules/empower-dyslexic-thinking-schools",
         "/training/modules/dyslexia-awareness-part-1",
@@ -4852,7 +4852,7 @@
       "uid": "learn.mec.microsoft-educator-academy",
       "title": "Microsoft educator academy",
       "path": "/training/paths/microsoft-educator-academy",
-      "lastModified": "2026-10-22T23:06:00+00:00",
+      "lastModified": "2026-12-12T00:07:00+00:00",
       "modules": [
         "/training/modules/accessibility-build-foundation-inclusive-learning",
         "/training/modules/empower-every-student-with-inclusive-classroom",
@@ -4887,7 +4887,7 @@
       "uid": "learn.mec.use-assessment-tools-family-teacher-conferences",
       "title": "Use Microsoft tools to conduct successful family-teacher conferences",
       "path": "/training/paths/use-assessment-tools-family-teacher-conferences",
-      "lastModified": "2026-10-22T23:06:00+00:00",
+      "lastModified": "2026-12-12T00:07:00+00:00",
       "modules": [
         "/training/modules/countdown-successful-family-teacher-conferences",
         "/training/modules/support-multilingual-accessible-family-communication",
@@ -7621,14 +7621,21 @@
       "uid": "learn.wwl.get-started-sovereignty",
       "title": "Get started with Microsoft Sovereign Cloud",
       "path": "/training/paths/get-started-sovereignty",
-      "lastModified": "2026-12-09T18:09:00+00:00",
+      "lastModified": "2026-12-10T23:10:00+00:00",
       "modules": [
         "/training/modules/sovereignty-overview",
         "/training/modules/sovereignty-dimensions",
         "/training/modules/sovereignty-deployment-models",
-        "/training/modules/sovereignty-policy-initiatives",
-        "/training/modules/sovereignty-key-management",
-        "/training/modules/sovereignty-confidential-computing"
+        "/training/modules/explore-microsoft-sovereign-cloud",
+        "/training/modules/explore-sovereign-public-cloud",
+        "/training/modules/explore-sovereign-landing-zone",
+        "/training/modules/explore-sovereign-private-cloud",
+        "/training/modules/sovereignty-policy-compliance-mapping",
+        "/training/modules/sovereignty-encryption-confidential-computing",
+        "/training/modules/sovereignty-operational-resilience",
+        "/training/modules/sovereignty-risk-resilience-framework",
+        "/training/modules/sovereignty-open-source-portability",
+        "/training/modules/sovereignty-ai-emerging-requirements"
       ]
     },
     {
@@ -10777,7 +10784,7 @@
       "code": "AB-6010",
       "title": "Understand AI spend and measure value in Microsoft 365",
       "path": "/training/courses/ab-6010",
-      "lastModified": "2026-12-09T21:15:00+00:00"
+      "lastModified": "2026-12-11T22:09:00+00:00"
     },
     {
       "uid": "course.ab-620t00",
@@ -11667,7 +11674,7 @@
       "uid": "certification.agentic-ai-business-solutions-architect",
       "title": "Microsoft Certified: Agentic AI Business Solutions Architect Expert",
       "path": "/credentials/certifications/agentic-ai-business-solutions-architect",
-      "lastModified": "2026-11-21T00:58:00+00:00",
+      "lastModified": "2026-12-11T21:46:00+00:00",
       "exams": [
         "ab-100"
       ]
@@ -11699,7 +11706,7 @@
       "uid": "certification.ai-business-professional",
       "title": "Microsoft Certified: AI Business Professional",
       "path": "/credentials/certifications/ai-business-professional",
-      "lastModified": "2026-11-23T19:58:00+00:00",
+      "lastModified": "2026-12-11T21:46:00+00:00",
       "exams": []
     },
     {
@@ -11713,7 +11720,7 @@
       "uid": "certification.ai-transformation-leader",
       "title": "Microsoft Certified: AI Transformation Leader",
       "path": "/credentials/certifications/ai-transformation-leader",
-      "lastModified": "2026-12-01T18:50:00+00:00",
+      "lastModified": "2026-12-11T21:46:00+00:00",
       "exams": []
     },
     {
@@ -11814,7 +11821,7 @@
       "uid": "certification.azure-for-sap-workloads-specialty",
       "title": "Microsoft Certified: Azure for SAP Workloads Specialty",
       "path": "/credentials/certifications/azure-for-sap-workloads-specialty",
-      "lastModified": "2026-04-21T14:43:00+00:00",
+      "lastModified": "2026-12-11T21:46:00+00:00",
       "exams": []
     },
     {
@@ -13435,7 +13442,7 @@
       "code": "ab-100",
       "title": "Agentic AI Business Solutions Architect",
       "path": "/credentials/certifications/exams/ab-100",
-      "lastModified": "2026-11-16T20:52:00+00:00",
+      "lastModified": "2026-12-11T21:46:00+00:00",
       "studyGuide": "/credentials/certifications/resources/study-guides/ab-100"
     },
     {
@@ -14356,259 +14363,259 @@
   "studyGuides": [
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0100",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0200",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0302",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0501",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0502",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-1002",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-1003",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-1004",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-1008",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2001",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2003",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2006",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2007",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2014",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2015",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3001",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3008",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3019",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3020",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3021",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3022",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3030",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3031",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3032",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3034",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5002",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5003",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5004",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5007",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5009",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5010",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-6000",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-6006",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-6500",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-6501",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-7001",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-7002",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ab-100",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ai-500",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ai-900",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ai-901",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-220",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-305",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-400",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-401",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-600",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-720",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-800",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-801",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-802",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-210",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-220",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-240",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-335",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-700",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-102",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-220",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-500",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-720",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-740",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/pl-200",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/pl-400",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/pl-600",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/sc-100",
-      "checked": "2026-12-11"
+      "checked": "2026-12-15"
     }
   ],
   "unverifiedStudyGuides": [],
