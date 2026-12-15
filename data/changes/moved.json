@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T03:45:30.051Z",
+  "generatedAt": "2026-12-15T04:16:22.049Z",
   "sources": {
     "learn": "2026-12-15T03:45:30.051Z",
-    "docs": "2026-12-11T00:57:02.345Z"
+    "docs": "2026-12-15T04:16:22.049Z"
   },
   "entries": [
     {
@@ -3634,6 +3634,19 @@
       "status": 301
     },
     {
+      "path": "/azure/databricks/ai-gateway/coding-agent-model-selection",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/azure/databricks/ai-gateway/smart-router",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-15",
+      "lastVerified": "2026-12-15",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
       "path": "/azure/databricks/ai-gateway/inspect-service-policy-decisions",
       "kind": "docs",
       "family": "docs",
@@ -3642,7 +3655,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-12-11",
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-15",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -5493,6 +5506,19 @@
       "status": 301
     },
     {
+      "path": "/azure/quantum/install-update-qdk",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/azure/quantum/install-overview-qdk",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-15",
+      "lastVerified": "2026-12-15",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
       "path": "/azure/quantum/sparse-simulator",
       "kind": "docs",
       "family": "docs",
@@ -5580,6 +5606,45 @@
       "parent": null,
       "firstSeen": "2026-10-14",
       "lastVerified": "2026-10-19",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/azure/storage/blobs/scalability-targets",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/azure/storage/common/scalability-targets-standard-account",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-15",
+      "lastVerified": "2026-12-15",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/azure/storage/blobs/storage-performance-blob-partitions",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/azure/storage/blobs/storage-designing-for-best-practices-blob",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-15",
+      "lastVerified": "2026-12-15",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/azure/storage/blobs/storage-performance-checklist",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/azure/storage/blobs/storage-designing-for-best-practices-blob",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-15",
+      "lastVerified": "2026-12-15",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -6585,6 +6650,19 @@
       "status": 301
     },
     {
+      "path": "/copilot/previous-year-release-notes",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/copilot/improve/previous-year-release-notes",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-15",
+      "lastVerified": "2026-12-15",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
       "path": "/copilot/privacy-and-protections",
       "kind": "docs",
       "family": "docs",
@@ -6594,6 +6672,32 @@
       "parent": null,
       "firstSeen": "2026-11-09",
       "lastVerified": "2026-11-09",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/copilot/release-notes",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/copilot/improve/release-notes",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-15",
+      "lastVerified": "2026-12-15",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/copilot/release-notes-archive",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/copilot/improve/release-notes-archive",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-15",
+      "lastVerified": "2026-12-15",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -6806,6 +6910,19 @@
       "status": 301
     },
     {
+      "path": "/dynamics365/business-central/faq-suggest-item-substitutions-with-copilot",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/dynamics365/business-central/responsible-ai-overview",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-15",
+      "lastVerified": "2026-12-15",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
       "path": "/dynamics365/business-central/manufacturing-powerbi-current-utilization",
       "kind": "docs",
       "family": "docs",
@@ -6828,6 +6945,19 @@
       "parent": null,
       "firstSeen": "2026-11-09",
       "lastVerified": "2026-11-09",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/dynamics365/business-central/suggest-item-substitutions-copilot",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/dynamics365/business-central/inventory-how-register-new-items",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-15",
+      "lastVerified": "2026-12-15",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -7114,6 +7244,45 @@
       "parent": null,
       "firstSeen": "2026-10-12",
       "lastVerified": "2026-10-12",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/dynamics365/developer/reference/mcp-tools/decide_wem_time_off_request",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/dynamics365/developer/reference/mcp-tools/decide_wem_supervisor_requests",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-15",
+      "lastVerified": "2026-12-15",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/dynamics365/developer/reference/mcp-tools/get_contact_summary",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/dynamics365/developer/reference/mcp-tools/get_contact",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-15",
+      "lastVerified": "2026-12-15",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/dynamics365/developer/reference/mcp-tools/get_insights",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/dynamics365/customer-service/develop/mcp-tools-overview",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-15",
+      "lastVerified": "2026-12-15",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -9038,6 +9207,32 @@
       "parent": null,
       "firstSeen": "2026-11-02",
       "lastVerified": "2026-11-02",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/fabric/data-science/data-agent-configurations",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/fabric/data-science/data-agent-context",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-15",
+      "lastVerified": "2026-12-15",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/fabric/data-science/semantic-model-best-practices",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/fabric/data-science/data-agent-semantic-model-sources",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-15",
+      "lastVerified": "2026-12-15",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -17102,6 +17297,19 @@
       "status": 301
     },
     {
+      "path": "/microsoft-copilot-studio/mcp-certification",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/mcp-servers/mcp-certification",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-15",
+      "lastVerified": "2026-12-15",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
       "path": "/microsoft-copilot-studio/microsoft-365-copilot-extend-with-agents",
       "kind": "docs",
       "family": "docs",
@@ -19243,6 +19451,19 @@
       "parent": null,
       "firstSeen": "2026-12-04",
       "lastVerified": "2026-12-04",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/power-apps/maker/data-platform/data-platform-entity-licenses",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": null,
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-15",
+      "lastVerified": "2026-12-15",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -25383,6 +25604,19 @@
       "status": 301
     },
     {
+      "path": "/troubleshoot/windows-server/active-directory/status-code-0x6ba-rpc-server-unavailable",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/troubleshoot/windows-server/networking/troubleshoot-rpc-server-is-unavailable-1722-0x800706ba",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-15",
+      "lastVerified": "2026-12-15",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
       "path": "/troubleshoot/windows-server/setup-upgrade-and-drivers/avoid-duplicate-guids-deploy-sms",
       "kind": "docs",
       "family": "docs",
@@ -25431,6 +25665,19 @@
       "parent": null,
       "firstSeen": "2026-10-12",
       "lastVerified": "2026-10-12",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/troubleshoot/windows-server/user-profiles-and-logon/not-log-on-error-rpc-server-unavailable",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/troubleshoot/windows-server/networking/troubleshoot-rpc-server-is-unavailable-1722-0x800706ba",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-15",
+      "lastVerified": "2026-12-15",
       "evidence": "docs-redirect",
       "status": 301
     },

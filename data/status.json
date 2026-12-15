@@ -45,21 +45,21 @@
     "contentGeneratedAt": "2026-12-15T03:45:30.051Z"
   },
   "docs": {
-    "generatedAt": "2026-12-11T00:57:02.345Z",
-    "runId": "48683510830",
-    "indexUrls": 141283,
-    "catalogRecords": 119657,
-    "sitemapMaxLastmod": "2026-12-09",
-    "pendingNew": 52,
+    "generatedAt": "2026-12-15T04:16:22.049Z",
+    "runId": "49459768460",
+    "indexUrls": 141367,
+    "catalogRecords": 119736,
+    "sitemapMaxLastmod": "2026-12-12",
+    "pendingNew": 54,
     "deferredChanged": 0,
     "deferredMissing": 0,
-    "quarantined": 54,
-    "redirects": 4336,
+    "quarantined": 56,
+    "redirects": 4355,
     "sitemapFailures": 0,
     "complete": true,
     "changes": {
-      "removed": 2498,
-      "moved": 1892
+      "removed": 2500,
+      "moved": 1911
     }
   },
   "moduleLinks": {

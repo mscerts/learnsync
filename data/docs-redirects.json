@@ -2552,12 +2552,20 @@
     "lastSeen": "2026-10-12"
   },
   {
+    "from": "/azure/databricks/ai-gateway/coding-agent-model-selection",
+    "to": "/azure/databricks/ai-gateway/smart-router",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
+  },
+  {
     "from": "/azure/databricks/ai-gateway/inspect-service-policy-decisions",
     "to": "/azure/databricks/ai-gateway/inspect-guardrail-decisions",
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-15"
   },
   {
     "from": "/azure/databricks/ai-gateway/smart-routing",
@@ -2653,7 +2661,7 @@
     "kind": "landing",
     "status": 301,
     "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-15"
   },
   {
     "from": "/azure/databricks/lakewatch/system-health/system-events",
@@ -4096,6 +4104,14 @@
     "lastSeen": "2026-10-12"
   },
   {
+    "from": "/azure/quantum/install-update-qdk",
+    "to": "/azure/quantum/install-overview-qdk",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
+  },
+  {
     "from": "/azure/quantum/sparse-simulator",
     "to": "/azure/quantum/qdk-simulator-vscode",
     "kind": "moved",
@@ -4150,6 +4166,30 @@
     "status": 301,
     "firstSeen": "2026-10-14",
     "lastSeen": "2026-10-19"
+  },
+  {
+    "from": "/azure/storage/blobs/scalability-targets",
+    "to": "/azure/storage/common/scalability-targets-standard-account",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
+  },
+  {
+    "from": "/azure/storage/blobs/storage-performance-blob-partitions",
+    "to": "/azure/storage/blobs/storage-designing-for-best-practices-blob",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
+  },
+  {
+    "from": "/azure/storage/blobs/storage-performance-checklist",
+    "to": "/azure/storage/blobs/storage-designing-for-best-practices-blob",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
   },
   {
     "from": "/azure/storage/elastic-san/next-generation-index",
@@ -4784,12 +4824,36 @@
     "lastSeen": "2026-12-11"
   },
   {
+    "from": "/copilot/previous-year-release-notes",
+    "to": "/copilot/improve/previous-year-release-notes",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
+  },
+  {
     "from": "/copilot/privacy-and-protections",
     "to": "/copilot/plan/privacy-and-protections",
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-09"
+  },
+  {
+    "from": "/copilot/release-notes",
+    "to": "/copilot/improve/release-notes",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
+  },
+  {
+    "from": "/copilot/release-notes-archive",
+    "to": "/copilot/improve/release-notes-archive",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
   },
   {
     "from": "/copilot/roadmap/copilot-for-dynamics365",
@@ -4896,6 +4960,14 @@
     "lastSeen": "2026-10-12"
   },
   {
+    "from": "/dynamics365/business-central/faq-suggest-item-substitutions-with-copilot",
+    "to": "/dynamics365/business-central/responsible-ai-overview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
+  },
+  {
     "from": "/dynamics365/business-central/manufacturing-powerbi-current-utilization",
     "to": "/dynamics365/business-central/manufacturing-powerbi-work-center-load",
     "kind": "moved",
@@ -4910,6 +4982,14 @@
     "status": 301,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-09"
+  },
+  {
+    "from": "/dynamics365/business-central/suggest-item-substitutions-copilot",
+    "to": "/dynamics365/business-central/inventory-how-register-new-items",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
   },
   {
     "from": "/dynamics365/commerce/dev-itpro/set-up-alternate-data-flow",
@@ -5094,6 +5174,30 @@
     "status": 301,
     "firstSeen": "2026-10-12",
     "lastSeen": "2026-10-12"
+  },
+  {
+    "from": "/dynamics365/developer/reference/mcp-tools/decide_wem_time_off_request",
+    "to": "/dynamics365/developer/reference/mcp-tools/decide_wem_supervisor_requests",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
+  },
+  {
+    "from": "/dynamics365/developer/reference/mcp-tools/get_contact_summary",
+    "to": "/dynamics365/developer/reference/mcp-tools/get_contact",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
+  },
+  {
+    "from": "/dynamics365/developer/reference/mcp-tools/get_insights",
+    "to": "/dynamics365/customer-service/develop/mcp-tools-overview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
   },
   {
     "from": "/dynamics365/field-service/work-order-surveys",
@@ -19464,6 +19568,22 @@
     "lastSeen": "2026-11-02"
   },
   {
+    "from": "/fabric/data-science/data-agent-configurations",
+    "to": "/fabric/data-science/data-agent-context",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
+  },
+  {
+    "from": "/fabric/data-science/semantic-model-best-practices",
+    "to": "/fabric/data-science/data-agent-semantic-model-sources",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
+  },
+  {
     "from": "/fabric/data-warehouse/migration-synapse-dedicated-sql-pool-warehouse",
     "to": "/fabric/data-warehouse/migration-synapse-dedicated-sql-pool-planning",
     "kind": "moved",
@@ -24632,6 +24752,14 @@
     "lastSeen": "2026-11-02"
   },
   {
+    "from": "/microsoft-copilot-studio/mcp-certification",
+    "to": "/mcp-servers/mcp-certification",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
+  },
+  {
     "from": "/microsoft-copilot-studio/microsoft-365-copilot-extend-with-agents",
     "to": "/microsoft-copilot-studio/harnesses-overview",
     "kind": "moved",
@@ -26462,6 +26590,14 @@
     "status": 301,
     "firstSeen": "2026-12-04",
     "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/power-apps/maker/data-platform/data-platform-entity-licenses",
+    "to": null,
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
   },
   {
     "from": "/power-apps/maker/data-platform/data-platform-restricted-entities",
@@ -34584,6 +34720,14 @@
     "lastSeen": "2026-10-12"
   },
   {
+    "from": "/troubleshoot/windows-server/active-directory/status-code-0x6ba-rpc-server-unavailable",
+    "to": "/troubleshoot/windows-server/networking/troubleshoot-rpc-server-is-unavailable-1722-0x800706ba",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
+  },
+  {
     "from": "/troubleshoot/windows-server/installing-updates-features-roles/description-of-windows-server-update-services-3",
     "to": "/previous-versions/troubleshoot/windows-server/description-of-windows-server-update-services-3",
     "kind": "retired",
@@ -34654,6 +34798,14 @@
     "status": 301,
     "firstSeen": "2026-10-12",
     "lastSeen": "2026-10-12"
+  },
+  {
+    "from": "/troubleshoot/windows-server/user-profiles-and-logon/not-log-on-error-rpc-server-unavailable",
+    "to": "/troubleshoot/windows-server/networking/troubleshoot-rpc-server-is-unavailable-1722-0x800706ba",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
   },
   {
     "from": "/viva/engage/ai-technology-with-viva-engage/agents-community-network-deployment-config",
