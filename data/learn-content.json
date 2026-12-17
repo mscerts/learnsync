@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-15T03:45:30.051Z",
+  "lastChecked": "2026-12-17T14:27:27.742Z",
   "learningPaths": [
     {
       "uid": "learn-bizapps.accident-tracking-app",
@@ -948,7 +948,7 @@
       "uid": "learn-bizapps.powerscribe-one-advanced-autotext-for-providers",
       "title": "Advanced AutoText for providers",
       "path": "/training/paths/powerscribe-one-advanced-autotext-for-providers",
-      "lastModified": "2026-10-27T17:09:00+00:00",
+      "lastModified": "2026-12-16T06:16:00+00:00",
       "modules": [
         "/training/modules/powerscribe-one-create-manage-autotext",
         "/training/modules/powerscribe-one-autotext-efficiency-tool"
@@ -958,7 +958,7 @@
       "uid": "learn-bizapps.powerscribe-one-attending-radiologist-workflow-foundations",
       "title": "Attending radiologist workflow foundations",
       "path": "/training/paths/powerscribe-one-attending-radiologist-workflow-foundations",
-      "lastModified": "2026-10-27T17:09:00+00:00",
+      "lastModified": "2026-12-16T06:16:00+00:00",
       "modules": [
         "/training/modules/powerscribe-one-attending-get-started",
         "/training/modules/powerscribe-one-attendings-basic-reporting",
@@ -972,7 +972,7 @@
       "uid": "learn-bizapps.powerscribe-one-editor-workflow-foundations",
       "title": "Editor workflow foundations",
       "path": "/training/paths/powerscribe-one-editor-workflow-foundations",
-      "lastModified": "2026-10-27T17:09:00+00:00",
+      "lastModified": "2026-12-16T06:16:00+00:00",
       "modules": [
         "/training/modules/powerscribe-one-introduction-editor-role",
         "/training/modules/powerscribe-one-editor-edit-finalize-dictated-reports"
@@ -982,7 +982,7 @@
       "uid": "learn-bizapps.powerscribe-one-resident-radiologist-workflow-foundations",
       "title": "Resident radiologist workflow foundations",
       "path": "/training/paths/powerscribe-one-resident-radiologist-workflow-foundations",
-      "lastModified": "2026-10-27T17:09:00+00:00",
+      "lastModified": "2026-12-16T06:16:00+00:00",
       "modules": [
         "/training/modules/powerscribe-one-resident-get-started",
         "/training/modules/powerscribe-one-resident-basic-reporting",
@@ -1298,14 +1298,16 @@
       "uid": "learn-dynamics.build-dynamics-365-finance-operations",
       "title": "Build finance and operations apps",
       "path": "/training/paths/build-finance-operations",
-      "lastModified": "2026-10-27T17:07:00+00:00",
+      "lastModified": "2026-12-15T17:09:00+00:00",
       "modules": [
         "/training/modules/finance-operations-developer-environment",
         "/training/modules/customize-visual-studio-finance-operations",
+        "/training/modules/get-started-xpp-finance-operations",
         "/training/modules/build-edt-enums-finance-operations",
         "/training/modules/build-tables-finance-operations",
         "/training/modules/build-forms-optimize-finance-operations",
         "/training/modules/create-classes-finance-operations",
+        "/training/modules/develop-object-oriented-code-finance-operations",
         "/training/modules/role-security-finance-operations",
         "/training/modules/build-reports-finance-operations",
         "/training/modules/build-workspaces-finance-operations"
@@ -1583,13 +1585,12 @@
       "uid": "learn-dynamics.connect-to-dynamics-365-finance-operations",
       "title": "Connect to finance and operations apps",
       "path": "/training/paths/connect-finance-operations",
-      "lastModified": "2026-10-27T17:07:00+00:00",
+      "lastModified": "2026-12-15T23:09:00+00:00",
       "modules": [
         "/training/modules/integration-patterns-finance-operations",
         "/training/modules/integration-concepts-finance-operations",
         "/training/modules/data-package-api-finance-operations",
         "/training/modules/data-integrations-finance-operations",
-        "/training/modules/prepare-data-migration-finance-operations",
         "/training/modules/external-data-sources-finance-operations",
         "/training/modules/integrate-azure-finance-operations",
         "/training/modules/connect-power-platform-finance-operations"
@@ -2141,13 +2142,14 @@
       "uid": "learn-dynamics.introduction-develop-dynamics-365-finance-operations",
       "title": "Introduction to developing with finance and operations apps",
       "path": "/training/paths/introduction-develop-finance-operations",
-      "lastModified": "2026-10-27T17:07:00+00:00",
+      "lastModified": "2026-12-14T23:18:00+00:00",
       "modules": [
         "/training/modules/explore-ecosystem-main-components-finance-operations",
         "/training/modules/explore-technical-architecture-finance-operations",
         "/training/modules/design-deployment-finance-operations",
         "/training/modules/manage-lifecycle-services-finance-operations",
         "/training/modules/performance-monitoring-finance-operations",
+        "/training/modules/apply-basic-performance-optimization-finance-operations",
         "/training/modules/manage-source-code-version-control-finance-operations",
         "/training/modules/explore-test-framework-tools-finance-operations",
         "/training/modules/explore-reporting-tools-finance-operations"
@@ -4029,6 +4031,19 @@
         "/training/modules/manage-internet-information-services",
         "/training/modules/secure-harden-internet-information-services",
         "/training/modules/troubleshoot-optimize-internet-information-services"
+      ]
+    },
+    {
+      "uid": "learn.devrel.certificate-services-post-quantum",
+      "title": "Post quantum Active Directory Certificate Services",
+      "path": "/training/paths/certificate-services-post-quantum",
+      "lastModified": "2026-12-16T23:19:00+00:00",
+      "modules": [
+        "/training/modules/certificate-services-post-quantum-readiness",
+        "/training/modules/certificate-services-post-quantum-certificate-chain",
+        "/training/modules/certificate-services-post-quantum-heirarchy",
+        "/training/modules/certificate-services-post-quantum-templates",
+        "/training/modules/certificate-services-post-quantum-online-responder"
       ]
     },
     {
@@ -10899,6 +10914,13 @@
       "lastModified": "2025-07-16T21:25:00+00:00"
     },
     {
+      "uid": "course.az-1011",
+      "code": "AZ-1011",
+      "title": "Get started with Microsoft Sovereign Cloud",
+      "path": "/training/courses/az-1011",
+      "lastModified": "2026-12-16T17:17:00+00:00"
+    },
+    {
       "uid": "course.az-104t00",
       "code": "AZ-104T00",
       "title": "Microsoft Azure Administrator",
@@ -11354,13 +11376,6 @@
       "lastModified": "2026-03-04T00:10:00+00:00"
     },
     {
-      "uid": "course.edu.transition-prepare-fundamentals-level-security-compliance-identity",
-      "code": null,
-      "title": "Transition to and prepare for fundamentals-level security, compliance, and identity course",
-      "path": "/training/courses/transition-prepare-fundamentals-level-security-compliance-identity",
-      "lastModified": "2026-01-29T18:16:00+00:00"
-    },
-    {
       "uid": "course.edu.transition-python-minecraft-education-edition",
       "code": null,
       "title": "Transition to Python in Minecraft Education",
@@ -11699,7 +11714,7 @@
       "uid": "certification.ai-agent-builder-associate",
       "title": "Microsoft Certified: AI Agent Builder Associate",
       "path": "/credentials/certifications/ai-agent-builder-associate",
-      "lastModified": "2026-11-25T20:13:00+00:00",
+      "lastModified": "2026-12-17T01:05:00+00:00",
       "exams": []
     },
     {
@@ -11745,7 +11760,7 @@
       "uid": "certification.azure-ai-apps-and-agents-developer-associate",
       "title": "Microsoft Certified: Azure AI Apps and Agents Developer Associate",
       "path": "/credentials/certifications/azure-ai-apps-and-agents-developer-associate",
-      "lastModified": "2026-12-02T00:11:00+00:00",
+      "lastModified": "2026-12-15T21:17:00+00:00",
       "exams": []
     },
     {
@@ -11782,7 +11797,7 @@
       "uid": "certification.azure-data-fundamentals",
       "title": "Microsoft Certified: Azure Data Fundamentals",
       "path": "/credentials/certifications/azure-data-fundamentals",
-      "lastModified": "2026-11-13T22:38:00+00:00",
+      "lastModified": "2026-12-16T16:11:00+00:00",
       "exams": []
     },
     {
@@ -12129,7 +12144,7 @@
       "uid": "certification.developing-ai-enabled-database-solutions",
       "title": "Microsoft Certified: SQL AI Developer Associate",
       "path": "/credentials/certifications/developing-ai-enabled-database-solutions",
-      "lastModified": "2026-11-21T00:58:00+00:00",
+      "lastModified": "2026-12-15T21:17:00+00:00",
       "exams": []
     },
     {
@@ -12201,7 +12216,7 @@
       "uid": "certification.implementing-data-engineering-solutions-using-azure-databricks",
       "title": "Microsoft Certified: Azure Databricks Data Engineer Associate",
       "path": "/credentials/certifications/implementing-data-engineering-solutions-using-azure-databricks",
-      "lastModified": "2026-11-21T00:58:00+00:00",
+      "lastModified": "2026-12-15T21:17:00+00:00",
       "exams": []
     },
     {
@@ -14363,259 +14378,259 @@
   "studyGuides": [
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0100",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0200",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0302",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0501",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0502",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-1002",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-1003",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-1004",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-1008",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2001",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2003",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2006",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2007",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2014",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2015",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3001",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3008",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3019",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3020",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3021",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3022",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3030",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3031",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3032",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3034",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5002",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5003",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5004",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5007",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5009",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5010",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-6000",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-6006",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-6500",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-6501",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-7001",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-7002",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ab-100",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ai-500",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ai-900",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ai-901",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-220",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-305",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-400",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-401",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-600",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-720",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-800",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-801",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-802",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-210",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-220",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-240",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-335",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-700",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-102",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-220",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-500",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-720",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-740",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/pl-200",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/pl-400",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/pl-600",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/sc-100",
-      "checked": "2026-12-15"
+      "checked": "2026-12-17"
     }
   ],
   "unverifiedStudyGuides": [],
@@ -14643,6 +14658,14 @@
       "title": "Secure and Govern your AI agent workforce",
       "lastSeen": "2026-10-26",
       "removedOn": "2026-11-02"
+    },
+    {
+      "type": "course",
+      "uid": "course.edu.transition-prepare-fundamentals-level-security-compliance-identity",
+      "path": "/training/courses/transition-prepare-fundamentals-level-security-compliance-identity",
+      "title": "Transition to and prepare for fundamentals-level security, compliance, and identity course",
+      "lastSeen": "2026-12-15",
+      "removedOn": "2026-12-17"
     },
     {
       "type": "course",
