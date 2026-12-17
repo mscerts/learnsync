@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-15T07:04:54.644Z",
+  "lastChecked": "2026-12-17T16:03:47.624Z",
   "scope": "relevant",
   "tocs": [
     {
       "path": "/agent-framework",
-      "since": "2026-12-15",
-      "sig": "e90fbbc7d7b4ad07ddf4e0fc7e554c7506cf8795",
-      "pages": 188,
+      "since": "2026-12-17",
+      "sig": "ca43786e5418fa9f7303fc11ecd042bb8fb0bdbd",
+      "pages": 190,
       "groups": [
         {
           "title": [],
@@ -382,7 +382,8 @@
             "/agent-framework/integrations/by-component/ui/ag-ui/human-in-the-loop",
             "/agent-framework/integrations/by-component/ui/ag-ui/mcp-apps",
             "/agent-framework/integrations/by-component/ui/ag-ui/state-management",
-            "/agent-framework/integrations/by-component/ui/ag-ui/testing-with-dojo"
+            "/agent-framework/integrations/by-component/ui/ag-ui/testing-with-dojo",
+            "/agent-framework/integrations/by-component/ui/ag-ui/channels"
           ]
         },
         {
@@ -522,7 +523,8 @@
             "/agent-framework/support/upgrade/python-1-13-0-workflow-checkpoint-upgrade-guide",
             "/agent-framework/support/upgrade/requests-and-responses-upgrade-guide-python",
             "/agent-framework/support/upgrade/typed-options-guide-python",
-            "/agent-framework/support/upgrade/python-2026-significant-changes"
+            "/agent-framework/support/upgrade/python-2026-significant-changes",
+            "/agent-framework/support/upgrade/python-foundry-hosting-release-candidate"
           ]
         }
       ]
@@ -12234,9 +12236,9 @@
     },
     {
       "path": "/azure/architecture",
-      "since": "2026-12-07",
-      "sig": "ac8a00ac3e1f3850ec23463b0cb806e4e2efea7a",
-      "pages": 511,
+      "since": "2026-12-17",
+      "sig": "229d50490761094c25f0481c49b2aca87f7d02af",
+      "pages": 514,
       "groups": [
         {
           "title": [],
@@ -14172,6 +14174,20 @@
           "pages": [
             "/azure/architecture/example-scenario/gateway/firewall-application-gateway",
             "/azure/architecture/example-scenario/gateway/application-gateway-before-azure-firewall"
+          ]
+        },
+        {
+          "title": [
+            "Azure categories",
+            "Security",
+            "Guides",
+            "Multiregion Key Vault and Key Vault Managed HSM"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/architecture/security/multiregion-secrets-certificates",
+            "/azure/architecture/security/multiregion-keys",
+            "/azure/architecture/security/multiregion-service-requirements"
           ]
         },
         {
@@ -16859,9 +16875,9 @@
     },
     {
       "path": "/azure/azure-arc/kubernetes",
-      "since": "2026-11-23",
-      "sig": "8c5f4b95bea48b5efe04626dec5b74fcfb339aff",
-      "pages": 82,
+      "since": "2026-12-17",
+      "sig": "e124cc0a29a30807f8c5084a6de925782bbd5ed4",
+      "pages": 83,
       "groups": [
         {
           "title": [],
@@ -17075,6 +17091,7 @@
           ],
           "landing": null,
           "pages": [
+            "/azure/azure-arc/kubernetes/troubleshooting-prerequisites",
             "/azure/azure-arc/kubernetes/troubleshooting",
             "/azure/azure-arc/kubernetes/diagnose-connection-issues",
             "/azure/azure-arc/kubernetes/extensions-troubleshooting"
@@ -18598,8 +18615,8 @@
     },
     {
       "path": "/azure/azure-functions",
-      "since": "2026-12-15",
-      "sig": "fca267f68d98f1785e6f0de1b5b8cfbbd6d11ffb",
+      "since": "2026-12-17",
+      "sig": "6764481b701ea504e05ef6102bd962c09b51f46b",
       "pages": 385,
       "groups": [
         {
@@ -18618,6 +18635,7 @@
             "/azure/azure-functions/functions-overview",
             "/azure/azure-functions/functions-scenarios",
             "/azure/azure-functions/functions-create-ai-enabled-apps",
+            "/azure/azure-functions/functions-hosted-skills",
             "/azure/azure-functions/functions-get-started",
             "/azure/durable-task/durable-functions/durable-functions-overview",
             "/azure/azure-functions/functions-compare-logic-apps-ms-flow-webjobs",
@@ -18792,6 +18810,7 @@
             "/azure/azure-functions/python-build-options",
             "/azure/azure-functions/python-scale-performance-reference",
             "/samples/browse",
+            "/azure/azure-functions/functions-hosted-skills-bindings",
             "/azure/azure-functions/develop-python-worker-extensions",
             "/python/api/azure-functions/azure.functions"
           ]
@@ -19533,6 +19552,7 @@
           ],
           "landing": null,
           "pages": [
+            "/azure/azure-functions/functions-hosted-skills-bindings",
             "/azure/azure-functions/functions-bindings-mobile-apps",
             "/azure/azure-functions/functions-bindings-notification-hubs",
             "/azure/azure-functions/functions-bindings-sendgrid",
@@ -23330,15 +23350,16 @@
     },
     {
       "path": "/azure/azure-managed-lustre",
-      "since": "2026-10-26",
-      "sig": "7c5ffbf6f65eb5b9dc937f5793b56d670b52913e",
-      "pages": 39,
+      "since": "2026-12-17",
+      "sig": "82ab94841b6043ad8be711c75f320253822e6298",
+      "pages": 36,
       "groups": [
         {
           "title": [],
           "landing": null,
           "pages": [
-            "/azure/azure-managed-lustre"
+            "/azure/azure-managed-lustre",
+            "/azure/azure-managed-lustre/azure-managed-lustre-introduction"
           ]
         },
         {
@@ -23410,15 +23431,11 @@
         },
         {
           "title": [
-            "Use Azure Kubernetes Service with Azure Managed Lustre"
+            "CSI driver documentation"
           ],
           "landing": null,
           "pages": [
-            "/azure/azure-managed-lustre/use-csi-driver-kubernetes",
-            "/azure/azure-managed-lustre/use-container-storage-interface-driver-network-planning",
             "/azure/azure-managed-lustre/use-container-storage-interface-driver-install",
-            "/azure/azure-managed-lustre/use-container-storage-interface-driver-dynamic-provisioning",
-            "/azure/azure-managed-lustre/use-container-storage-interface-driver-static-provisioning",
             "/azure/azure-managed-lustre/use-container-storage-interface-driver-upgrade",
             "/azure/azure-managed-lustre/use-container-storage-interface-driver-image-security"
           ]
@@ -29968,9 +29985,9 @@
     },
     {
       "path": "/azure/azure-sovereign-clouds/private/foundry-local",
-      "since": "2026-12-11",
-      "sig": "fd5347969ce312f0d254cc5b49f4b7299a4d45ba",
-      "pages": 52,
+      "since": "2026-12-17",
+      "sig": "dc74a728f21df418f023e462a2931c8b67b23b4d",
+      "pages": 53,
       "groups": [
         {
           "title": [
@@ -30040,6 +30057,7 @@
           "pages": [
             "/azure/azure-sovereign-clouds/private/foundry-local/how-to-deploy-model",
             "/azure/azure-sovereign-clouds/private/foundry-local/how-to-deploy-custom-model",
+            "/azure/azure-sovereign-clouds/private/foundry-local/how-to-deploy-model-from-azure-machine-learning",
             "/azure/azure-sovereign-clouds/private/foundry-local/how-to-evaluate-model"
           ]
         },
@@ -30175,8 +30193,8 @@
     },
     {
       "path": "/azure/azure-sql",
-      "since": "2026-12-11",
-      "sig": "d93619a857e96a8ad933b167ad43ee7d527d9f40",
+      "since": "2026-12-17",
+      "sig": "a1374b800cac435e6b10b56749dc7e1fb1349c26",
       "pages": 780,
       "groups": [
         {
@@ -33051,7 +33069,7 @@
             "/sql/connect/sql-connection-libraries",
             "/sql/connect/ado-net/microsoft-ado-net-sql-server",
             "/sql/connect/jdbc/microsoft-jdbc-driver-for-sql-server",
-            "/sql/connect/node-js/node-js-driver-for-sql-server",
+            "/sql/connect/node-js/tedious/node-js-driver-for-sql-server",
             "/sql/connect/odbc/microsoft-odbc-driver-for-sql-server",
             "/sql/connect/php/microsoft-php-driver-for-sql-server",
             "/sql/connect/python/python-driver-for-sql-server",
@@ -41070,9 +41088,9 @@
     },
     {
       "path": "/azure/connector-namespace",
-      "since": "2026-10-26",
-      "sig": "80ab8349f8b7495944bbc7726d0f926b9babc2ee",
-      "pages": 9,
+      "since": "2026-12-17",
+      "sig": "edc81665b2cb26bbb799d7ff19098227f8ad04c7",
+      "pages": 11,
       "groups": [
         {
           "title": [],
@@ -41122,11 +41140,15 @@
         },
         {
           "title": [
-            "Reference"
+            "Reference",
+            "Azure Connectors SDK",
+            "Languages"
           ],
           "landing": null,
           "pages": [
-            "/dotnet/api/azure.connectors.sdk"
+            "/dotnet/api/azure.connectors.sdk",
+            "/python/api/azure-connectors/azure.connectors",
+            "/javascript/api/@azure/connectors"
           ]
         }
       ]
@@ -55110,9 +55132,9 @@
     },
     {
       "path": "/azure/databricks",
-      "since": "2026-12-15",
-      "sig": "6bcc0d054a85df3de87726f7e671b1974a52c461",
-      "pages": 6316,
+      "since": "2026-12-17",
+      "sig": "132a6774660193d129a4827886ae2e599d871e07",
+      "pages": 6357,
       "groups": [
         {
           "title": [],
@@ -55298,7 +55320,7 @@
         {
           "title": [
             "Starter Journey",
-            "Genie"
+            "Unity Ontology"
           ],
           "landing": "/azure/databricks/getting-started/starter-journey/genie-ontology",
           "pages": [
@@ -56246,6 +56268,24 @@
             "/azure/databricks/ingestion/lakeflow-connect/anysphere-organization-limits",
             "/azure/databricks/ingestion/lakeflow-connect/anysphere-organization-reference",
             "/azure/databricks/ingestion/lakeflow-connect/anysphere-organization-troubleshoot"
+          ]
+        },
+        {
+          "title": [
+            "Data engineering",
+            "Lakeflow Connect",
+            "SaaS connectors",
+            "Appfigures"
+          ],
+          "landing": "/azure/databricks/ingestion/lakeflow-connect/appfigures",
+          "pages": [
+            "/azure/databricks/ingestion/lakeflow-connect/appfigures-source-setup",
+            "/azure/databricks/ingestion/lakeflow-connect/appfigures-connection",
+            "/azure/databricks/ingestion/lakeflow-connect/appfigures-pipeline",
+            "/azure/databricks/ingestion/lakeflow-connect/appfigures-faq",
+            "/azure/databricks/ingestion/lakeflow-connect/appfigures-limits",
+            "/azure/databricks/ingestion/lakeflow-connect/appfigures-reference",
+            "/azure/databricks/ingestion/lakeflow-connect/appfigures-troubleshoot"
           ]
         },
         {
@@ -57229,6 +57269,24 @@
             "Data engineering",
             "Lakeflow Connect",
             "SaaS connectors",
+            "Twilio"
+          ],
+          "landing": "/azure/databricks/ingestion/lakeflow-connect/twilio",
+          "pages": [
+            "/azure/databricks/ingestion/lakeflow-connect/twilio-source-setup",
+            "/azure/databricks/ingestion/lakeflow-connect/twilio-connection",
+            "/azure/databricks/ingestion/lakeflow-connect/twilio-pipeline",
+            "/azure/databricks/ingestion/lakeflow-connect/twilio-faq",
+            "/azure/databricks/ingestion/lakeflow-connect/twilio-limits",
+            "/azure/databricks/ingestion/lakeflow-connect/twilio-reference",
+            "/azure/databricks/ingestion/lakeflow-connect/twilio-troubleshoot"
+          ]
+        },
+        {
+          "title": [
+            "Data engineering",
+            "Lakeflow Connect",
+            "SaaS connectors",
             "Veeva Vault"
           ],
           "landing": "/azure/databricks/ingestion/lakeflow-connect/veeva-vault",
@@ -57385,6 +57443,24 @@
             "/azure/databricks/ingestion/lakeflow-connect/xero-limits",
             "/azure/databricks/ingestion/lakeflow-connect/xero-reference",
             "/azure/databricks/ingestion/lakeflow-connect/xero-troubleshoot"
+          ]
+        },
+        {
+          "title": [
+            "Data engineering",
+            "Lakeflow Connect",
+            "SaaS connectors",
+            "YouTube Analytics"
+          ],
+          "landing": "/azure/databricks/ingestion/lakeflow-connect/youtube-analytics",
+          "pages": [
+            "/azure/databricks/ingestion/lakeflow-connect/youtube-analytics-source-setup",
+            "/azure/databricks/ingestion/lakeflow-connect/youtube-analytics-connection",
+            "/azure/databricks/ingestion/lakeflow-connect/youtube-analytics-pipeline",
+            "/azure/databricks/ingestion/lakeflow-connect/youtube-analytics-faq",
+            "/azure/databricks/ingestion/lakeflow-connect/youtube-analytics-limits",
+            "/azure/databricks/ingestion/lakeflow-connect/youtube-analytics-reference",
+            "/azure/databricks/ingestion/lakeflow-connect/youtube-analytics-troubleshoot"
           ]
         },
         {
@@ -57895,6 +57971,7 @@
             "/azure/databricks/ingestion/lakeflow-connect/table-rename",
             "/azure/databricks/ingestion/lakeflow-connect/pipeline-maintenance",
             "/azure/databricks/ingestion/lakeflow-connect/pipeline-tags",
+            "/azure/databricks/ingestion/lakeflow-connect/repair",
             "/azure/databricks/ingestion/lakeflow-connect/row-filtering",
             "/azure/databricks/ingestion/lakeflow-connect/run-as",
             "/azure/databricks/ingestion/lakeflow-connect/smart-closure",
@@ -59300,6 +59377,7 @@
           "landing": "/azure/databricks/genie-one/artifacts",
           "pages": [
             "/azure/databricks/genie-one/slides",
+            "/azure/databricks/genie-one/dashboards",
             "/azure/databricks/genie-one/documents"
           ]
         },
@@ -59483,28 +59561,6 @@
         {
           "title": [
             "Genie",
-            "Genie Ontology"
-          ],
-          "landing": "/azure/databricks/genie/genie-ontology",
-          "pages": [
-            "/azure/databricks/genie/genie-ontology/search-index",
-            "/azure/databricks/genie/genie-ontology/connect-people-source"
-          ]
-        },
-        {
-          "title": [
-            "Genie",
-            "Genie Ontology",
-            "External knowledge sources"
-          ],
-          "landing": "/azure/databricks/genie/genie-ontology/external-knowledge-sources",
-          "pages": [
-            "/azure/databricks/genie/genie-ontology/external-knowledge-sources/power-bi"
-          ]
-        },
-        {
-          "title": [
-            "Genie",
             "Genie ZeroOps"
           ],
           "landing": "/azure/databricks/zeroops",
@@ -59606,6 +59662,7 @@
           "landing": "/azure/databricks/ai-gateway/coding-agent-configure-govern",
           "pages": [
             "/azure/databricks/ai-gateway/coding-agent-config-schema",
+            "/azure/databricks/ai-gateway/coding-agent-overrides",
             "/azure/databricks/ai-gateway/coding-agent-claude-code-settings",
             "/azure/databricks/ai-gateway/coding-agent-codex-settings"
           ]
@@ -59809,6 +59866,7 @@
           "landing": "/azure/databricks/agents/mcp-tools/built-in-mcp-services",
           "pages": [
             "/azure/databricks/agents/mcp-tools/genie-mcp",
+            "/azure/databricks/agents/mcp-tools/unity-ontology",
             "/azure/databricks/agents/mcp-tools/databricks-sql",
             "/azure/databricks/agents/mcp-tools/genie-agent",
             "/azure/databricks/agents/mcp-tools/ai-search",
@@ -59899,6 +59957,7 @@
           "landing": "/azure/databricks/ai-gateway/observability",
           "pages": [
             "/azure/databricks/ai-gateway/usage-tracking",
+            "/azure/databricks/ai-gateway/cost-table",
             "/azure/databricks/ai-gateway/insights",
             "/azure/databricks/ai-gateway/inference-tables"
           ]
@@ -59928,6 +59987,28 @@
             "/azure/databricks/ai-gateway/cost-observability",
             "/azure/databricks/ai-gateway/budgets",
             "/azure/databricks/ai-gateway/operate-budgets"
+          ]
+        },
+        {
+          "title": [
+            "Unity Ontology"
+          ],
+          "landing": "/azure/databricks/unity-ontology",
+          "pages": [
+            "/azure/databricks/unity-ontology/ontology-manager",
+            "/azure/databricks/agents/mcp-tools/unity-ontology",
+            "/azure/databricks/unity-ontology/search-index",
+            "/azure/databricks/unity-ontology/connect-people-source"
+          ]
+        },
+        {
+          "title": [
+            "Unity Ontology",
+            "Connect external knowledge sources"
+          ],
+          "landing": "/azure/databricks/unity-ontology/external-knowledge-sources",
+          "pages": [
+            "/azure/databricks/unity-ontology/external-knowledge-sources/power-bi"
           ]
         },
         {
@@ -59965,6 +60046,16 @@
         {
           "title": [
             "Develop agents",
+            "Add agent context"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/databricks/ai-search/ai-search"
+          ]
+        },
+        {
+          "title": [
+            "Develop agents",
             "Add agent context",
             "Use agent tools"
           ],
@@ -59992,116 +60083,6 @@
             "/azure/databricks/agents/agent-memory/store-permissions",
             "/azure/databricks/agents/agent-memory/memory-pipelines",
             "/azure/databricks/agents/agent-memory/memory-history"
-          ]
-        },
-        {
-          "title": [
-            "Develop agents",
-            "Add agent context",
-            "AI Search"
-          ],
-          "landing": "/azure/databricks/ai-search/ai-search",
-          "pages": [
-            "/azure/databricks/ai-search/budget-policies",
-            "/azure/databricks/ai-search/monitor-endpoints"
-          ]
-        },
-        {
-          "title": [
-            "Develop agents",
-            "Add agent context",
-            "AI Search",
-            "Create AI Search endpoints and indexes"
-          ],
-          "landing": "/azure/databricks/ai-search/create-ai-search",
-          "pages": [
-            "/azure/databricks/ai-search/high-qps"
-          ]
-        },
-        {
-          "title": [
-            "Develop agents",
-            "Add agent context",
-            "AI Search",
-            "Query an AI Search index"
-          ],
-          "landing": "/azure/databricks/ai-search/query-ai-search",
-          "pages": [
-            "/azure/databricks/ai-search/filtering-guide"
-          ]
-        },
-        {
-          "title": [
-            "Develop agents",
-            "Add agent context",
-            "AI Search",
-            "Example notebooks"
-          ],
-          "landing": "/azure/databricks/ai-search/example-notebooks",
-          "pages": [
-            "/azure/databricks/ai-search/vector-search-python-sdk-example",
-            "/azure/databricks/ai-search/vector-search-external-embedding-model-example",
-            "/azure/databricks/ai-search/vector-search-foundation-embedding-model-gte-example",
-            "/azure/databricks/ai-search/embedding-with-oss-models",
-            "/azure/databricks/ai-search/vector-search-oauth-token"
-          ]
-        },
-        {
-          "title": [
-            "Develop agents",
-            "Add agent context",
-            "AI Search",
-            "Cost management guide"
-          ],
-          "landing": "/azure/databricks/ai-search/cost-management",
-          "pages": [
-            "/azure/databricks/ai-search/unused-endpoints"
-          ]
-        },
-        {
-          "title": [
-            "Develop agents",
-            "Add agent context",
-            "AI Search",
-            "Performance guide"
-          ],
-          "landing": "/azure/databricks/ai-search/best-practices",
-          "pages": [
-            "/azure/databricks/ai-search/endpoint-load-test"
-          ]
-        },
-        {
-          "title": [
-            "Develop agents",
-            "Add agent context",
-            "AI Search",
-            "Quality guide"
-          ],
-          "landing": "/azure/databricks/ai-search/retrieval-quality",
-          "pages": [
-            "/azure/databricks/ai-search/retrieval-quality-eval",
-            "/azure/databricks/ai-search/ai-search-quality-mode",
-            "/azure/databricks/ai-search/reranker-finetuning",
-            "/azure/databricks/ai-search/custom-embedding-model"
-          ]
-        },
-        {
-          "title": [
-            "Develop agents",
-            "Add agent context",
-            "AI Search",
-            "RAG guide"
-          ],
-          "landing": "/azure/databricks/agents/retrieval-augmented-generation",
-          "pages": [
-            "/azure/databricks/agents/tutorials/ai-cookbook/quality-data-pipeline-rag",
-            "/azure/databricks/agents/tutorials/ai-cookbook/fundamentals-inference-chain-rag",
-            "/azure/databricks/agents/tutorials/ai-cookbook/fundamentals-evaluation-monitoring-rag",
-            "/azure/databricks/agents/tutorials/ai-cookbook/quality-overview",
-            "/azure/databricks/agents/tutorials/ai-cookbook/quality-rag-chain",
-            "/azure/databricks/agents/tutorials/ai-cookbook/evaluate-define-quality",
-            "/azure/databricks/agents/tutorials/ai-cookbook/evaluate-assess-performance",
-            "/azure/databricks/agents/tutorials/ai-cookbook/evaluate-enable-measurement"
           ]
         },
         {
@@ -60388,8 +60369,10 @@
           "pages": [
             "/azure/databricks/mlflow3/genai/tracing/mlflow-mcp",
             "/azure/databricks/mlflow3/genai/eval-monitor/evaluate-app",
+            "/azure/databricks/mlflow3/genai/eval-monitor/evaluate-in-ci",
             "/azure/databricks/mlflow3/genai/eval-monitor/concepts/judges/guidelines",
             "/azure/databricks/mlflow3/genai/eval-monitor/custom-judge/create-custom-judge",
+            "/azure/databricks/mlflow3/genai/recipes/set-up-experiments",
             "/azure/databricks/mlflow3/genai/recipes/set-up-coding-agent",
             "/azure/databricks/mlflow3/genai/recipes/set-up-mcp-server"
           ]
@@ -60564,6 +60547,100 @@
           "pages": [
             "/azure/databricks/omnigent/quickstart",
             "/azure/databricks/omnigent/identity-access"
+          ]
+        },
+        {
+          "title": [
+            "Search and retrieval"
+          ],
+          "landing": "/azure/databricks/ai-search/ai-search",
+          "pages": [
+            "/azure/databricks/ai-search/budget-policies",
+            "/azure/databricks/ai-search/monitor-endpoints"
+          ]
+        },
+        {
+          "title": [
+            "Search and retrieval",
+            "Create AI Search endpoints and indexes"
+          ],
+          "landing": "/azure/databricks/ai-search/create-ai-search",
+          "pages": [
+            "/azure/databricks/ai-search/high-qps"
+          ]
+        },
+        {
+          "title": [
+            "Search and retrieval",
+            "Query an AI Search index"
+          ],
+          "landing": "/azure/databricks/ai-search/query-ai-search",
+          "pages": [
+            "/azure/databricks/ai-search/filtering-guide"
+          ]
+        },
+        {
+          "title": [
+            "Search and retrieval",
+            "Example notebooks"
+          ],
+          "landing": "/azure/databricks/ai-search/example-notebooks",
+          "pages": [
+            "/azure/databricks/ai-search/vector-search-python-sdk-example",
+            "/azure/databricks/ai-search/vector-search-external-embedding-model-example",
+            "/azure/databricks/ai-search/vector-search-foundation-embedding-model-gte-example",
+            "/azure/databricks/ai-search/embedding-with-oss-models",
+            "/azure/databricks/ai-search/vector-search-oauth-token"
+          ]
+        },
+        {
+          "title": [
+            "Search and retrieval",
+            "Cost management guide"
+          ],
+          "landing": "/azure/databricks/ai-search/cost-management",
+          "pages": [
+            "/azure/databricks/ai-search/unused-endpoints"
+          ]
+        },
+        {
+          "title": [
+            "Search and retrieval",
+            "Performance guide"
+          ],
+          "landing": "/azure/databricks/ai-search/best-practices",
+          "pages": [
+            "/azure/databricks/ai-search/endpoint-load-test"
+          ]
+        },
+        {
+          "title": [
+            "Search and retrieval",
+            "Quality guide"
+          ],
+          "landing": "/azure/databricks/ai-search/retrieval-quality",
+          "pages": [
+            "/azure/databricks/ai-search/retrieval-quality-eval",
+            "/azure/databricks/ai-search/ai-search-quality-mode",
+            "/azure/databricks/ai-search/reranker-finetuning",
+            "/azure/databricks/ai-search/custom-embedding-model"
+          ]
+        },
+        {
+          "title": [
+            "Search and retrieval",
+            "RAG guide"
+          ],
+          "landing": "/azure/databricks/agents/retrieval-augmented-generation",
+          "pages": [
+            "/azure/databricks/agents/tutorials/ai-cookbook/quality-data-pipeline-rag",
+            "/azure/databricks/agents/tutorials/ai-cookbook/fundamentals-inference-chain-rag",
+            "/azure/databricks/agents/tutorials/ai-cookbook/fundamentals-evaluation-monitoring-rag",
+            "/azure/databricks/agents/tutorials/ai-cookbook/quality-overview",
+            "/azure/databricks/agents/tutorials/ai-cookbook/quality-rag-chain",
+            "/azure/databricks/agents/tutorials/ai-cookbook/evaluate-define-quality",
+            "/azure/databricks/agents/tutorials/ai-cookbook/evaluate-assess-performance",
+            "/azure/databricks/agents/tutorials/ai-cookbook/evaluate-enable-measurement"
           ]
         },
         {
@@ -61274,7 +61351,7 @@
         {
           "title": [
             "Machine learning",
-            "Serving"
+            "Serve features and models"
           ],
           "landing": "/azure/databricks/machine-learning/model-serving",
           "pages": [
@@ -61285,21 +61362,19 @@
         {
           "title": [
             "Machine learning",
-            "Serving",
+            "Serve features and models",
             "Deploy"
           ],
           "landing": "/azure/databricks/machine-learning/model-serving/custom-models",
           "pages": [
             "/azure/databricks/machine-learning/model-serving/serve-custom-llms",
-            "/azure/databricks/machine-learning/model-serving/serve-triton",
-            "/azure/databricks/machine-learning/model-serving/what-is-load-test",
-            "/azure/databricks/machine-learning/model-serving/production-optimization"
+            "/azure/databricks/machine-learning/model-serving/serve-triton"
           ]
         },
         {
           "title": [
             "Machine learning",
-            "Serving",
+            "Serve features and models",
             "Deploy",
             "Prepare your model"
           ],
@@ -61314,34 +61389,35 @@
         {
           "title": [
             "Machine learning",
-            "Serving",
+            "Serve features and models",
             "Deploy",
-            "Create a model serving endpoint"
+            "Create an endpoint"
           ],
           "landing": "/azure/databricks/machine-learning/model-serving/create-manage-serving-endpoints",
           "pages": [
-            "/azure/databricks/machine-learning/model-serving/model-serving-cli-bundles"
-          ]
-        },
-        {
-          "title": [
-            "Machine learning",
-            "Serving",
-            "Deploy",
-            "Configure a model serving endpoint"
-          ],
-          "landing": null,
-          "pages": [
-            "/azure/databricks/machine-learning/model-serving/store-env-variable-model-serving",
-            "/azure/databricks/machine-learning/model-serving/serve-multiple-models-to-serving-endpoint",
-            "/azure/databricks/machine-learning/model-serving/route-optimization",
+            "/azure/databricks/machine-learning/model-serving/model-serving-cli-bundles",
+            "/azure/databricks/machine-learning/model-serving/model-serving-bundles",
             "/azure/databricks/machine-learning/model-serving/express-deployments"
           ]
         },
         {
           "title": [
             "Machine learning",
-            "Serving",
+            "Serve features and models",
+            "Deploy",
+            "Configure an endpoint"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/databricks/machine-learning/model-serving/serve-multiple-models-to-serving-endpoint",
+            "/azure/databricks/machine-learning/model-serving/store-env-variable-model-serving",
+            "/azure/databricks/machine-learning/model-serving/route-optimization"
+          ]
+        },
+        {
+          "title": [
+            "Machine learning",
+            "Serve features and models",
             "Deploy",
             "Deploy a feature endpoint"
           ],
@@ -61353,7 +61429,7 @@
         {
           "title": [
             "Machine learning",
-            "Serving",
+            "Serve features and models",
             "Deploy",
             "Deploy a feature endpoint",
             "Serve feature tables"
@@ -61366,7 +61442,7 @@
         {
           "title": [
             "Machine learning",
-            "Serving",
+            "Serve features and models",
             "Deploy",
             "Deploy a feature endpoint",
             "Online feature stores"
@@ -61379,7 +61455,7 @@
         {
           "title": [
             "Machine learning",
-            "Serving",
+            "Serve features and models",
             "Deploy",
             "Deploy a feature endpoint",
             "Online feature stores",
@@ -61394,31 +61470,35 @@
         {
           "title": [
             "Machine learning",
-            "Serving",
+            "Serve features and models",
             "Query"
           ],
           "landing": null,
           "pages": [
             "/azure/databricks/machine-learning/model-serving/score-custom-model-endpoints",
-            "/azure/databricks/machine-learning/model-serving/query-route-optimization"
+            "/azure/databricks/machine-learning/model-serving/send-protobuf-requests",
+            "/azure/databricks/machine-learning/model-serving/query-route-optimization",
+            "/azure/databricks/machine-learning/model-serving/what-is-load-test"
           ]
         },
         {
           "title": [
             "Machine learning",
-            "Serving",
+            "Serve features and models",
             "Manage and monitor"
           ],
           "landing": null,
           "pages": [
             "/azure/databricks/machine-learning/model-serving/manage-serving-endpoints",
-            "/azure/databricks/machine-learning/model-serving/update-endpoint-configuration"
+            "/azure/databricks/machine-learning/model-serving/model-serving-permissions",
+            "/azure/databricks/machine-learning/model-serving/update-endpoint-configuration",
+            "/azure/databricks/machine-learning/model-serving/production-optimization"
           ]
         },
         {
           "title": [
             "Machine learning",
-            "Serving",
+            "Serve features and models",
             "Manage and monitor",
             "Monitor endpoints"
           ],
@@ -61433,7 +61513,7 @@
         {
           "title": [
             "Machine learning",
-            "Serving",
+            "Serve features and models",
             "Manage and monitor",
             "Troubleshoot"
           ],
@@ -61448,7 +61528,7 @@
         {
           "title": [
             "Machine learning",
-            "Serving",
+            "Serve features and models",
             "Guides"
           ],
           "landing": null,
@@ -61460,7 +61540,7 @@
         {
           "title": [
             "Machine learning",
-            "Serving",
+            "Serve features and models",
             "Examples"
           ],
           "landing": "/azure/databricks/machine-learning/model-serving/model-serving-examples",
@@ -61469,7 +61549,7 @@
         {
           "title": [
             "Machine learning",
-            "Serving",
+            "Serve features and models",
             "Examples",
             "CPU models"
           ],
@@ -61485,7 +61565,7 @@
         {
           "title": [
             "Machine learning",
-            "Serving",
+            "Serve features and models",
             "Examples",
             "GPU deep learning models"
           ],
@@ -61500,7 +61580,19 @@
         {
           "title": [
             "Machine learning",
-            "Serving",
+            "Serve features and models",
+            "Examples",
+            "LLMs"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/databricks/machine-learning/model-serving/model-serving-example-llm-lora-adapters"
+          ]
+        },
+        {
+          "title": [
+            "Machine learning",
+            "Serve features and models",
             "Limits and migration"
           ],
           "landing": null,
@@ -62145,7 +62237,6 @@
             "/azure/databricks/dev-tools/databricks-apps/get-started",
             "/azure/databricks/dev-tools/databricks-apps/key-concepts",
             "/azure/databricks/dev-tools/databricks-apps/configure-env",
-            "/azure/databricks/dev-tools/databricks-apps/deploy",
             "/azure/databricks/dev-tools/databricks-apps/monitor",
             "/azure/databricks/dev-tools/databricks-apps/security-scanning",
             "/azure/databricks/dev-tools/databricks-apps/observability",
@@ -62192,22 +62283,12 @@
             "/azure/databricks/dev-tools/databricks-apps/system-env",
             "/azure/databricks/dev-tools/databricks-apps/app-runtime",
             "/azure/databricks/dev-tools/databricks-apps/compute-size",
+            "/azure/databricks/dev-tools/databricks-apps/horizontal-scaling",
             "/azure/databricks/dev-tools/databricks-apps/environment-variables",
             "/azure/databricks/dev-tools/databricks-apps/dependencies",
             "/azure/databricks/dev-tools/databricks-apps/connect-local",
             "/azure/databricks/dev-tools/databricks-apps/tutorial-node",
             "/azure/databricks/dev-tools/databricks-apps/tutorial-streamlit"
-          ]
-        },
-        {
-          "title": [
-            "Apps",
-            "Develop apps",
-            "Horizontal scaling"
-          ],
-          "landing": "/azure/databricks/dev-tools/databricks-apps/horizontal-scaling",
-          "pages": [
-            "/azure/databricks/dev-tools/databricks-apps/preinstalled-libraries"
           ]
         },
         {
@@ -62232,6 +62313,25 @@
             "/azure/databricks/dev-tools/databricks-apps/uc-volumes",
             "/azure/databricks/dev-tools/databricks-apps/functions",
             "/azure/databricks/dev-tools/databricks-apps/vector-search"
+          ]
+        },
+        {
+          "title": [
+            "Apps",
+            "Deploy apps"
+          ],
+          "landing": "/azure/databricks/dev-tools/databricks-apps/deploy",
+          "pages": []
+        },
+        {
+          "title": [
+            "Apps",
+            "Deploy apps",
+            "Zero-downtime deployments"
+          ],
+          "landing": "/azure/databricks/dev-tools/databricks-apps/zero-downtime-deployments",
+          "pages": [
+            "/azure/databricks/dev-tools/databricks-apps/preinstalled-libraries"
           ]
         },
         {
@@ -62588,6 +62688,7 @@
           "pages": [
             "/azure/databricks/optimizations/archive-delta",
             "/azure/databricks/optimizations/range-join",
+            "/azure/databricks/optimizations/search-optimization",
             "/azure/databricks/optimizations/full-text-search-indexes",
             "/azure/databricks/optimizations/vector-optimization",
             "/azure/databricks/optimizations/bloom-filters"
@@ -63281,7 +63382,7 @@
             "Developers",
             "Develop in an IDE",
             "SQL drivers and tools",
-            "Simba JDBC Driver (Legacy)"
+            "Simba JDBC Driver (deprecated)"
           ],
           "landing": null,
           "pages": [
@@ -64235,7 +64336,8 @@
           ],
           "landing": null,
           "pages": [
-            "/azure/databricks/admin/system-tables/mlflow"
+            "/azure/databricks/admin/system-tables/mlflow",
+            "/azure/databricks/admin/system-tables/telemetry"
           ]
         },
         {
@@ -65121,6 +65223,7 @@
           "pages": [
             "/azure/databricks/lakewatch/ingest-data/supported-logs/1password",
             "/azure/databricks/lakewatch/ingest-data/supported-logs/akamai-waf",
+            "/azure/databricks/lakewatch/ingest-data/supported-logs/anthropic",
             "/azure/databricks/lakewatch/ingest-data/supported-logs/atlassian",
             "/azure/databricks/lakewatch/ingest-data/supported-logs/aws-cloudtrail",
             "/azure/databricks/lakewatch/ingest-data/supported-logs/aws-guardduty",
@@ -65138,6 +65241,7 @@
             "/azure/databricks/lakewatch/ingest-data/supported-logs/azure-signin",
             "/azure/databricks/lakewatch/ingest-data/supported-logs/microsoft-graph",
             "/azure/databricks/lakewatch/ingest-data/supported-logs/azure-graph-activity",
+            "/azure/databricks/lakewatch/ingest-data/supported-logs/netskope",
             "/azure/databricks/lakewatch/ingest-data/supported-logs/okta",
             "/azure/databricks/lakewatch/ingest-data/supported-logs/openai",
             "/azure/databricks/lakewatch/ingest-data/supported-logs/wiz",
@@ -87199,8 +87303,8 @@
     },
     {
       "path": "/azure/enclave",
-      "since": "2026-12-11",
-      "sig": "51c52a555887677b8e8eff09b065850477e38258",
+      "since": "2026-12-17",
+      "sig": "6aab37edeb8abd0a3609791dc5888c6ff498819f",
       "pages": 100,
       "groups": [
         {
@@ -87251,11 +87355,13 @@
             "/azure/enclave/what-community",
             "/azure/enclave/what-enclave",
             "/azure/enclave/what-workload",
+            "/azure/enclave/what-service-catalog",
             "/azure/enclave/what-community-endpoint",
             "/azure/enclave/what-enclave-endpoint",
             "/azure/enclave/what-enclave-connection",
             "/azure/enclave/what-transit-hub",
-            "/azure/enclave/what-dedicated-hub"
+            "/azure/enclave/what-dedicated-hub",
+            "/azure/enclave/what-approvals"
           ]
         },
         {
@@ -87265,9 +87371,7 @@
           ],
           "landing": null,
           "pages": [
-            "/azure/enclave/what-service-catalog",
             "/azure/enclave/list-service-catalog-templates",
-            "/azure/enclave/what-approvals",
             "/azure/enclave/best-practices",
             "/azure/enclave/shared-responsibility-model",
             "/azure/enclave/azure-enclave-resource-groups",
@@ -87339,7 +87443,7 @@
           ],
           "landing": null,
           "pages": [
-            "/azure/enclave/deploy-workload-quickstart-service-catalog",
+            "/azure/enclave/deploy-enclave-management-service-catalog",
             "/azure/enclave/deploy-common-dependencies-service-catalog",
             "/azure/enclave/deploy-admin-vm-service-catalog",
             "/azure/enclave/deploy-app-service-function-app-service-catalog",
@@ -90628,9 +90732,9 @@
     },
     {
       "path": "/azure/foundry",
-      "since": "2026-12-15",
-      "sig": "41fe3bab4c93601b06d608fdb81591d048aa0e8e",
-      "pages": 1007,
+      "since": "2026-12-17",
+      "sig": "c30dba0437b8b1bae13a95f6776cc897cdba734f",
+      "pages": 1009,
       "groups": [
         {
           "title": [],
@@ -90729,7 +90833,7 @@
             "/azure/foundry/how-to/develop/use-microsoft-foundry-skill",
             "/azure/foundry/how-to/develop/foundry-skills-scenarios-example-prompts",
             "/azure/foundry/agents/how-to/use-cli-with-coding-agents",
-            "/azure/foundry/agents/concepts/foundry-agent-canvas",
+            "/azure/foundry/agents/concepts/foundry-canvas",
             "/azure/foundry/foundry-models/how-to/configure-claude-code",
             "/azure/foundry/foundry-models/how-to/configure-claude-desktop"
           ]
@@ -92071,6 +92175,8 @@
           "landing": null,
           "pages": [
             "/azure/foundry/concepts/managed-compute-overview",
+            "/azure/foundry/concepts/custom-weights-managed-compute",
+            "/azure/foundry/how-to/deploy-custom-weights-managed-compute",
             "/azure/foundry/concepts/adapter-deployment-overview",
             "/azure/foundry/how-to/deploy-lora-managed-compute",
             "/azure/foundry/concepts/scale-managed-compute",
@@ -105414,9 +105520,9 @@
     },
     {
       "path": "/azure/microsoft-discovery",
-      "since": "2026-12-04",
-      "sig": "dbbf4933afbbc81a39746cb87d2367d139e85bb4",
-      "pages": 112,
+      "since": "2026-12-17",
+      "sig": "ca2bd6f8a0e823357c9350fea9817d7730ad517c",
+      "pages": 123,
       "groups": [
         {
           "title": [
@@ -105439,6 +105545,7 @@
           ],
           "landing": null,
           "pages": [
+            "/azure/microsoft-discovery/app/quickstart",
             "/azure/microsoft-discovery/quickstart-infrastructure",
             "/azure/microsoft-discovery/quickstart-agents-studio"
           ]
@@ -105479,7 +105586,9 @@
             "/azure/microsoft-discovery/how-to-agent-creation",
             "/azure/microsoft-discovery/how-to-select-models-for-agents",
             "/azure/microsoft-discovery/how-to-prompt-engineering",
-            "/azure/microsoft-discovery/how-to-data-handling-with-tools-agents"
+            "/azure/microsoft-discovery/how-to-data-handling-with-tools-agents",
+            "/azure/microsoft-discovery/app/concept-agents-tools",
+            "/azure/microsoft-discovery/app/how-to-create-agent"
           ]
         },
         {
@@ -105498,6 +105607,10 @@
           ],
           "landing": null,
           "pages": [
+            "/azure/microsoft-discovery/app/concept-projects-sessions-files",
+            "/azure/microsoft-discovery/app/how-to-manage-sessions",
+            "/azure/microsoft-discovery/app/how-to-work-with-files",
+            "/azure/microsoft-discovery/app/how-to-visualize-data",
             "/azure/microsoft-discovery/concept-projects-investigations",
             "/azure/microsoft-discovery/concept-discovery-engine",
             "/azure/microsoft-discovery/concept-cognition-overview",
@@ -105524,7 +105637,8 @@
             "/azure/microsoft-discovery/how-to-configure-container-registry",
             "/azure/microsoft-discovery/how-to-publish-tool-to-acr",
             "/azure/microsoft-discovery/how-to-create-tool-definition",
-            "/azure/microsoft-discovery/how-to-deploy-tool-to-discovery"
+            "/azure/microsoft-discovery/how-to-deploy-tool-to-discovery",
+            "/azure/microsoft-discovery/app/how-to-create-tools"
           ]
         },
         {
@@ -105539,7 +105653,9 @@
             "/azure/microsoft-discovery/how-to-manage-storage-containers",
             "/azure/microsoft-discovery/how-to-data-handling-with-tools-agents",
             "/azure/microsoft-discovery/concept-bookshelf-knowledge-bases",
-            "/azure/microsoft-discovery/how-to-index-bookshelf-knowledgebase"
+            "/azure/microsoft-discovery/how-to-index-bookshelf-knowledgebase",
+            "/azure/microsoft-discovery/app/concept-bookshelf",
+            "/azure/microsoft-discovery/app/how-to-index-documents"
           ]
         },
         {
@@ -105552,6 +105668,7 @@
             "/azure/microsoft-discovery/concept-deployment-planning",
             "/azure/microsoft-discovery/concept-deployment-decisions",
             "/azure/microsoft-discovery/concept-quota-reservation",
+            "/azure/microsoft-discovery/concept-model-deployment-data-residency",
             "/azure/microsoft-discovery/reference-limits-quotas",
             "/azure/microsoft-discovery/reference-resource-naming",
             "/azure/microsoft-discovery/how-to-register-resource-providers",
@@ -105618,6 +105735,7 @@
             "/azure/microsoft-discovery/howto-data-encryption-at-rest",
             "/azure/microsoft-discovery/concept-compliance-framework-mappings",
             "/azure/microsoft-discovery/concept-data-flows-threat-model",
+            "/azure/microsoft-discovery/concept-model-deployment-data-residency",
             "/azure/microsoft-discovery/faq-security-compliance-sig"
           ]
         },
@@ -105851,8 +105969,8 @@
     },
     {
       "path": "/azure/migrate",
-      "since": "2026-12-11",
-      "sig": "a253bc5370851ae2b028514601e0d93739183551",
+      "since": "2026-12-17",
+      "sig": "332cfee5b62ea1e6fb0ad27f04e25450994b6dea",
       "pages": 203,
       "groups": [
         {
@@ -106296,9 +106414,8 @@
           ],
           "landing": null,
           "pages": [
-            "/azure/migrate/server-migrate-overview",
             "/azure/migrate/migrate-support-matrix-vmware-migration",
-            "/azure/site-recovery/vmware-physical-azure-support-matrix",
+            "/azure/migrate/migrate-support-matrix-physical-migration",
             "/azure/migrate/migrate-support-matrix-hyper-v-migration"
           ]
         },
@@ -133275,9 +133392,9 @@
     },
     {
       "path": "/azure/virtual-machine-scale-sets",
-      "since": "2026-10-26",
-      "sig": "fa1caa2a7676cc79d4f20b76be0d28ca5fe059db",
-      "pages": 171,
+      "since": "2026-12-17",
+      "sig": "6b0925b7b860533342fb884bf6f1a37cdc09b8ae",
+      "pages": 172,
       "groups": [
         {
           "title": [],
@@ -133625,6 +133742,7 @@
           "landing": null,
           "pages": [
             "/azure/virtual-machines/monitor-vm",
+            "/azure/virtual-machine-scale-sets/flexible-virtual-machine-scale-sets-monitor-azure-monitor-agent",
             "/azure/azure-monitor/vm/vminsights-overview",
             "/azure/virtual-machine-scale-sets/virtual-machine-scale-sets-terminate-notification",
             "/azure/virtual-machine-scale-sets/alert-rules-automatic-repairs-service-state"
@@ -140261,9 +140379,9 @@
     },
     {
       "path": "/copilot",
-      "since": "2026-12-15",
-      "sig": "fc9155aa49fa7ce869772d4013748ac9a5c0bc32",
-      "pages": 147,
+      "since": "2026-12-17",
+      "sig": "524ff1b324282c7eb2df718fe9bc682d5fd9686f",
+      "pages": 148,
       "groups": [
         {
           "title": [],
@@ -140498,6 +140616,7 @@
             "/copilot/code",
             "/copilot/autopilot",
             "/copilot/manage/use-remote-browser-microsoft-copilot",
+            "/copilot/manage/manage-microsoft-iq-business-plugins",
             "/copilot/manage/copilot-external-email"
           ]
         },
@@ -140908,9 +141027,9 @@
     },
     {
       "path": "/copilot/cowork",
-      "since": "2026-12-04",
-      "sig": "b2c67b357803f676a8994e70c5e3c0f27cd828b3",
-      "pages": 40,
+      "since": "2026-12-17",
+      "sig": "1f99042d94aaf05b6e7c7499a6646bf269b806cc",
+      "pages": 41,
       "groups": [
         {
           "title": [],
@@ -140927,19 +141046,46 @@
           "pages": [
             "/copilot/cowork",
             "/copilot/cowork/whats-new",
-            "/copilot/cowork/get-started",
-            "/copilot/cowork/cowork-government",
+            "/copilot/cowork/get-started"
+          ]
+        },
+        {
+          "title": [
+            "Copilot Cowork",
+            "Work with Cowork"
+          ],
+          "landing": null,
+          "pages": [
             "/copilot/cowork/use-cowork",
             "/copilot/cowork/cowork-mobile",
             "/copilot/cowork/cowork-projects",
-            "/copilot/cowork/cowork-customize",
-            "/copilot/cowork/cowork-models",
-            "/copilot/cowork/cowork-brand-templates",
             "/copilot/cowork/cowork-local-browser",
-            "/copilot/cowork/cowork-build-apps",
-            "/copilot/cowork/cowork-create-manage-artifacts",
+            "/copilot/cowork/cowork-government",
             "/copilot/cowork/best-practices",
             "/copilot/cowork/cowork-faq"
+          ]
+        },
+        {
+          "title": [
+            "Copilot Cowork",
+            "Customize your experience"
+          ],
+          "landing": null,
+          "pages": [
+            "/copilot/cowork/cowork-customize",
+            "/copilot/cowork/cowork-models",
+            "/copilot/cowork/cowork-brand-templates"
+          ]
+        },
+        {
+          "title": [
+            "Copilot Cowork",
+            "Build apps and agents"
+          ],
+          "landing": null,
+          "pages": [
+            "/copilot/cowork/cowork-build-apps",
+            "/copilot/cowork/cowork-create-manage-artifacts"
           ]
         },
         {
@@ -140961,19 +141107,6 @@
         {
           "title": [
             "Copilot Cowork",
-            "Manage Cowork"
-          ],
-          "landing": null,
-          "pages": [
-            "/copilot/cowork/cowork-admin-governance",
-            "/copilot/cowork/cowork-manage-local-browser",
-            "/copilot/cowork/cowork-access",
-            "/copilot/cowork/cowork-network-endpoints"
-          ]
-        },
-        {
-          "title": [
-            "Copilot Cowork",
             "Extend with plugins"
           ],
           "landing": null,
@@ -140988,6 +141121,20 @@
             "/copilot/cowork/cowork-connect-lob-api",
             "/copilot/cowork/cowork-elicitation-forms",
             "/copilot/cowork/mcp-apps-support"
+          ]
+        },
+        {
+          "title": [
+            "Copilot Cowork",
+            "Manage Cowork"
+          ],
+          "landing": null,
+          "pages": [
+            "/copilot/cowork/cowork-admin-governance",
+            "/copilot/cowork/cowork-manage-local-browser",
+            "/copilot/cowork/cowork-email-headers",
+            "/copilot/cowork/cowork-access",
+            "/copilot/cowork/cowork-network-endpoints"
           ]
         },
         {
@@ -143268,9 +143415,9 @@
     },
     {
       "path": "/defender-endpoint",
-      "since": "2026-11-30",
-      "sig": "bbd6c2a709cba77d9e8152d79a3cadb1515b1b80",
-      "pages": 597,
+      "since": "2026-12-17",
+      "sig": "c365a849c1157701fc0a18b19095266adbfae816",
+      "pages": 601,
       "groups": [
         {
           "title": [
@@ -143320,6 +143467,16 @@
           "pages": [
             "/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
             "/defender-endpoint/microsoft-defender-endpoint-releases"
+          ]
+        },
+        {
+          "title": [
+            "Microsoft Defender for Endpoint",
+            "Endpoints"
+          ],
+          "landing": null,
+          "pages": [
+            "/defender-endpoint/health-dashboard"
           ]
         },
         {
@@ -143713,7 +143870,22 @@
           ],
           "landing": null,
           "pages": [
+            "/defender-endpoint/microsoft-defender-endpoint-mobile-shared-device-mode",
             "/defender-endpoint/mtd"
+          ]
+        },
+        {
+          "title": [
+            "Microsoft Defender for Endpoint",
+            "Deployment, onboarding, and configuration",
+            "Onboard and configure devices",
+            "Defender for Endpoint on Android and iOS",
+            "Deploy Shared Device Mode on mobile"
+          ],
+          "landing": null,
+          "pages": [
+            "/defender-endpoint/microsoft-defender-endpoint-mobile-shared-device-mode-android",
+            "/defender-endpoint/microsoft-defender-endpoint-mobile-shared-device-mode-ios"
           ]
         },
         {
@@ -154554,9 +154726,9 @@
     },
     {
       "path": "/dynamics365/business-central/dev-itpro",
-      "since": "2026-12-15",
-      "sig": "e2568a5c57a83c5d83cc5da8b3500afbd19976af",
-      "pages": 1612,
+      "since": "2026-12-17",
+      "sig": "97d76ece7056d366b66de38b9b97248f6e452d38",
+      "pages": 1618,
       "groups": [
         {
           "title": [],
@@ -154872,6 +155044,51 @@
         {
           "title": [
             "Implement Business Central online",
+            "Prepare Business Central"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/business-central/dev-itpro/administration/recommend-apps",
+            "/dynamics365/business-central/setup",
+            "/dynamics365/business-central/admin-deploy-excel-addin",
+            "/dynamics365/business-central/dev-itpro/administration/outlook-addins",
+            "/dynamics365/business-central/dev-itpro/administration/configuring-network-for-addins"
+          ]
+        },
+        {
+          "title": [
+            "Implement Business Central online",
+            "Prepare Business Central",
+            "Setup with configuration packages"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/business-central/dev-itpro/administration/set-up-standard-company-configuration-packages",
+            "/dynamics365/business-central/dev-itpro/administration/apply-company-configuration-packages",
+            "/dynamics365/business-central/dev-itpro/administration/configuration-packages-best-practices",
+            "/dynamics365/business-central/dev-itpro/administration/configuration-packages-faq",
+            "/dynamics365/business-central/dev-itpro/administration/configuration-packages-troubleshooting"
+          ]
+        },
+        {
+          "title": [
+            "Implement Business Central online",
+            "Onboard users"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/business-central/dev-itpro/administration/onboarding-experiences",
+            "/dynamics365/business-central/dev-itpro/administration/onboarding-telemetry",
+            "/dynamics365/business-central/dev-itpro/administration/onboarding-welcome-banner",
+            "/dynamics365/business-central/dev-itpro/administration/onboarding-checklist",
+            "/dynamics365/business-central/dev-itpro/administration/onboarding-teaching-tips-tours",
+            "/dynamics365/business-central/dev-itpro/administration/onboarding-signupcontext",
+            "/dynamics365/business-central/dev-itpro/administration/recommend-apps"
+          ]
+        },
+        {
+          "title": [
+            "Implement Business Central online",
             "Migrate to Business Central online"
           ],
           "landing": null,
@@ -154990,6 +155207,7 @@
           "landing": null,
           "pages": [
             "/dynamics365/business-central/dev-itpro/administration/migrate-gp-overview",
+            "/dynamics365/business-central/dev-itpro/administration/migrate-gp-how-it-works",
             "/dynamics365/business-central/dev-itpro/administration/migrate-dynamics-gp",
             "/dynamics365/business-central/dev-itpro/administration/migrate-dynamics-gp-videos",
             "/dynamics365/business-central/dev-itpro/administration/migration-manage-gp"
@@ -155144,6 +155362,19 @@
         },
         {
           "title": [
+            "Implement Business Central online",
+            "Migrate to Business Central online",
+            "Migrate from QuickBooks to Business Central"
+          ],
+          "landing": "/dynamics365/business-central/across-quickbooks-to-business-edition",
+          "pages": [
+            "/dynamics365/business-central/ui-extensions-quickbooks-data-migration",
+            "/dynamics365/business-central/ui-extensions-quickbooks-online-data-migration",
+            "/dynamics365/business-central/ui-extensions-quickbooks-payroll"
+          ]
+        },
+        {
+          "title": [
             "Administration"
           ],
           "landing": null,
@@ -155158,11 +155389,12 @@
           ],
           "landing": null,
           "pages": [
+            "/dynamics365/business-central/dev-itpro/deployment/customer-signup",
+            "/dynamics365/business-central/dev-itpro/administration/trials-subscriptions",
+            "/dynamics365/business-central/dev-itpro/compliance/apptest-countries-and-translations",
             "/dynamics365/business-central/dev-itpro/administration/tenant-environment-topology",
             "/dynamics365/business-central/dev-itpro/administration/get-started-online",
-            "/dynamics365/business-central/dev-itpro/compliance/apptest-countries-and-translations",
             "/dynamics365/business-central/dev-itpro/administration/delegated-admin",
-            "/dynamics365/business-central/dev-itpro/administration/trials-subscriptions",
             "/dynamics365/business-central/dev-itpro/administration/update-rollout-timeline",
             "/dynamics365/business-central/dev-itpro/administration/version-numbers",
             "/dynamics365/business-central/dev-itpro/administration/operational-limits-online",
@@ -155172,7 +155404,23 @@
         {
           "title": [
             "Administration",
-            "Understand Business Central online",
+            "Administer Business Central"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/business-central/dev-itpro/administration/feature-management",
+            "/dynamics365/business-central/dev-itpro/administration/feature-management-mandatory-features",
+            "/dynamics365/business-central/dev-itpro/administration/recommend-apps",
+            "/dynamics365/business-central/dev-itpro/administration/setup-app-key-vault",
+            "/dynamics365/business-central/dev-itpro/developer/devenv-deploy-tenant-customization",
+            "/dynamics365/business-central/dev-itpro/upgrade/upgrade-pte-merge-conflict",
+            "/dynamics365/business-central/dev-itpro/developer/devenv-upgrade-appsource-app-in-prod"
+          ]
+        },
+        {
+          "title": [
+            "Administration",
+            "Administer Business Central",
             "Environment types"
           ],
           "landing": null,
@@ -155185,7 +155433,7 @@
         {
           "title": [
             "Administration",
-            "Understand Business Central online",
+            "Administer Business Central",
             "Environment types",
             "Demo environments"
           ],
@@ -155250,55 +155498,13 @@
         {
           "title": [
             "Administration",
-            "Entitlements and permissions"
+            "Licenses and permissions"
           ],
           "landing": null,
           "pages": [
             "/dynamics365/business-central/dev-itpro/deployment/licensing",
             "/dynamics365/business-central/dev-itpro/developer/devenv-entitlements-and-permissionsets-overview",
             "/dynamics365/business-central/dev-itpro/administration/administration-special-permission-sets"
-          ]
-        },
-        {
-          "title": [
-            "Administration",
-            "Prepare Business Central"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/business-central/dev-itpro/administration/feature-management",
-            "/dynamics365/business-central/dev-itpro/administration/feature-management-mandatory-features",
-            "/dynamics365/business-central/dev-itpro/administration/recommend-apps",
-            "/dynamics365/business-central/setup",
-            "/dynamics365/business-central/admin-deploy-excel-addin",
-            "/dynamics365/business-central/dev-itpro/administration/outlook-addins",
-            "/dynamics365/business-central/dev-itpro/administration/configuring-network-for-addins",
-            "/dynamics365/business-central/dev-itpro/administration/setup-app-key-vault",
-            "/dynamics365/business-central/dev-itpro/developer/devenv-deploy-tenant-customization",
-            "/dynamics365/business-central/dev-itpro/upgrade/upgrade-pte-merge-conflict",
-            "/dynamics365/business-central/dev-itpro/developer/devenv-upgrade-appsource-app-in-prod",
-            "/dynamics365/business-central/dev-itpro/administration/set-up-standard-company-configuration-packages",
-            "/dynamics365/business-central/dev-itpro/administration/apply-company-configuration-packages",
-            "/dynamics365/business-central/dev-itpro/administration/configuration-packages-best-practices",
-            "/dynamics365/business-central/dev-itpro/administration/configuration-packages-faq",
-            "/dynamics365/business-central/dev-itpro/administration/configuration-packages-troubleshooting"
-          ]
-        },
-        {
-          "title": [
-            "Administration",
-            "Onboard your customers"
-          ],
-          "landing": null,
-          "pages": [
-            "/dynamics365/business-central/dev-itpro/deployment/customer-signup",
-            "/dynamics365/business-central/dev-itpro/administration/onboarding-experiences",
-            "/dynamics365/business-central/dev-itpro/administration/onboarding-telemetry",
-            "/dynamics365/business-central/dev-itpro/administration/onboarding-welcome-banner",
-            "/dynamics365/business-central/dev-itpro/administration/onboarding-checklist",
-            "/dynamics365/business-central/dev-itpro/administration/onboarding-teaching-tips-tours",
-            "/dynamics365/business-central/dev-itpro/administration/onboarding-signupcontext",
-            "/dynamics365/business-central/dev-itpro/administration/recommend-apps"
           ]
         },
         {
@@ -157944,6 +158150,7 @@
           ],
           "landing": null,
           "pages": [
+            "/dynamics365/business-central/dev-itpro/administration/troubleshoot-slow-server-startup",
             "/dynamics365/business-central/dev-itpro/developer/devenv-reports-troubleshooting"
           ]
         },
@@ -160657,7 +160864,8 @@
           "landing": null,
           "pages": [
             "/dynamics365/business-central/dev-itpro/administration/configure-server-instance",
-            "/dynamics365/business-central/dev-itpro/administration/server-instance-settings"
+            "/dynamics365/business-central/dev-itpro/administration/server-instance-settings",
+            "/dynamics365/business-central/dev-itpro/administration/troubleshoot-slow-server-startup"
           ]
         },
         {
@@ -173395,9 +173603,9 @@
     },
     {
       "path": "/dynamics365/contact-center/administer",
-      "since": "2026-12-15",
-      "sig": "40fe6baf83e78f2d69aaebe22f4d17b187426cc0",
-      "pages": 326,
+      "since": "2026-12-17",
+      "sig": "0d4746fe4adaed5beee17eacee07a416799bae57",
+      "pages": 323,
       "groups": [
         {
           "title": [
@@ -173447,8 +173655,7 @@
           "pages": [
             "/dynamics365/customer-service/administer/users-user-profiles",
             "/dynamics365/customer-service/administer/capacity-profiles",
-            "/dynamics365/customer-service/administer/role-persona-mapping",
-            "/dynamics365/customer-service/administer/manage-historical-data-capacity-updates"
+            "/dynamics365/customer-service/administer/role-persona-mapping"
           ]
         },
         {
@@ -173577,7 +173784,7 @@
             "/dynamics365/customer-service/administer/session-templates",
             "/dynamics365/customer-service/administer/application-tab-templates",
             "/dynamics365/customer-service/administer/notification-templates",
-            "/dynamics365/customer-service/administer/associate-templates"
+            "/dynamics365/customer-service/administer/create-workstreams"
           ]
         },
         {
@@ -173602,7 +173809,7 @@
             "Administer your contact center",
             "Experience profiles",
             "Productivity tools",
-            "macros"
+            "Macros"
           ],
           "landing": null,
           "pages": [
@@ -173880,6 +174087,7 @@
             "/dynamics365/contact-center/administer/install-manage-desktop-app",
             "/dynamics365/customer-service/administer/voice-channel-emergency-calling",
             "/dynamics365/contact-center/administer/configure-teams-phone-in-voice-channel",
+            "/dynamics365/contact-center/administer/migrate-from-azure-communication-services",
             "/dynamics365/customer-service/administer/voice-forward-calls",
             "/dynamics365/contact-center/administer/sync-csr-presence-in-microsoft-teams",
             "/dynamics365/customer-service/administer/voice-channel-voicemail",
@@ -173892,7 +174100,7 @@
             "/dynamics365/contact-center/administer/configure-multilingual-agents",
             "/dynamics365/contact-center/administer/configure-fallback-actions-ivr-agent",
             "/dynamics365/contact-center/administer/agent-sensitive-data-masking",
-            "/dynamics365/customer-service/administer/voice-channel-usage",
+            "/dynamics365/customer-service/use/realtime-voice-dashboard",
             "/dynamics365/customer-service/administer/voice-channel-block-number",
             "/dynamics365/customer-service/administer/voice-channel-configure-transcripts",
             "/dynamics365/customer-service/administer/voice-channel-delete-calls",
@@ -174152,7 +174360,7 @@
             "/dynamics365/customer-service/administer/enable-formatted-messages",
             "/dynamics365/customer-service/administer/enable-transcripts-messaging-channels",
             "/dynamics365/customer-service/administer/enable-sound-notifications",
-            "/dynamics365/customer-service/administer/csac-resize-cp",
+            "/dynamics365/customer-service/use/oc-conversation-control",
             "/dynamics365/customer-service/administer/manage-missed-notifications",
             "/dynamics365/customer-service/administer/enable-agent-reject-notifications",
             "/dynamics365/customer-service/administer/enable-auto-assign-conversations",
@@ -174208,20 +174416,10 @@
             "/dynamics365/customer-service/administer/configure-bot-best-practices",
             "/dynamics365/customer-service/administer/manage-your-bots",
             "/dynamics365/customer-service/administer/configure-bot-virtual-agent",
-            "/dynamics365/customer-service/administer/context-variables-for-bot"
-          ]
-        },
-        {
-          "title": [
-            "Dynamics 365 Contact Center",
-            "Administer your contact center",
-            "AI agents",
-            "Transfer conversations from customer service representatives to agents"
-          ],
-          "landing": "/dynamics365/contact-center/administer/transfer-to-agents",
-          "pages": [
-            "/dynamics365/customer-service/administer/bot-session-licensing",
-            "/dynamics365/customer-service/administer/configure-bot-azure"
+            "/dynamics365/customer-service/administer/context-variables-for-bot",
+            "/dynamics365/customer-service/administer/configure-bot-azure",
+            "/dynamics365/contact-center/administer/transfer-to-agents",
+            "/dynamics365/customer-service/administer/bot-session-licensing"
           ]
         },
         {
@@ -174233,7 +174431,7 @@
           "landing": null,
           "pages": [
             "/dynamics365/contact-center/administer/configure-surveys",
-            "/dynamics365/customer-service/administer/voice-call-experiences",
+            "/dynamics365/customer-service/administer/configure-voice-call-experiences",
             "/dynamics365/customer-service/administer/voice-channel-survey",
             "/dynamics365/customer-service/administer/configure-post-conversation-survey"
           ]
@@ -174251,7 +174449,7 @@
             "/dynamics365/customer-service/administer/set-up-search-providers",
             "/dynamics365/customer-service/administer/enable-knowledge-article-search-filters",
             "/dynamics365/customer-service/administer/create-manage-categories",
-            "/power-platform/admin/create-templates-articles",
+            "/dynamics365/customer-service/use/create-templates-knowledge-article",
             "/dynamics365/customer-service/administer/integrate-km-with-pva",
             "/dynamics365/customer-service/administer/configure-knowledge-article-origin-allow-list",
             "/dynamics365/customer-service/administer/configure-knowledge-search-control-productivity-pane",
@@ -174288,7 +174486,6 @@
             "/dynamics365/customer-service/administer/configure-teams-collaboration",
             "/dynamics365/customer-service/administer/configure-rules-based-suggested-contacts",
             "/dynamics365/customer-service/administer/set-up-join-a-teams-call",
-            "/dynamics365/customer-service/administer/configure-customer-support-swarming",
             "/dynamics365/customer-service/administer/faq-teams-chat"
           ]
         },
@@ -174304,6 +174501,7 @@
             "/dynamics365/customer-service/administer/cs-region-availability-service-limits",
             "/dynamics365/customer-service/administer/ana-ser-limits",
             "/dynamics365/contact-center/administer/enable-agent-insights",
+            "/dynamics365/customer-service/administer/copilot-analytics",
             "/dynamics365/customer-service/administer/configure-customer-service-analytics-insights-csh",
             "/dynamics365/contact-center/administer/enable-diagnose-dashboard",
             "/dynamics365/customer-service/administer/enable-monitor-assign-transfer-conv",
@@ -186222,9 +186420,9 @@
     },
     {
       "path": "/dynamics365/finance",
-      "since": "2026-12-11",
-      "sig": "74e98be41874c235d74fd56be68f271774d8a6a8",
-      "pages": 2542,
+      "since": "2026-12-17",
+      "sig": "14b1e073de3b5bd79955ccd601ceee6590a35387",
+      "pages": 2570,
       "groups": [
         {
           "title": [
@@ -188155,6 +188353,9 @@
             "/dynamics365/finance/localizations/global/tax-service-set-up-environment-master-data-lookup",
             "/dynamics365/finance/localizations/global/global-master-data-sync-tax-calculation-service-finance",
             "/dynamics365/finance/localizations/global/global-automate-tax-feature-creation",
+            "/dynamics365/finance/localizations/global/global-complete-create-draft-tax-calculation-version-batch",
+            "/dynamics365/finance/localizations/global/global-automatically-update-tax-calculation-feature-version",
+            "/dynamics365/finance/localizations/global/manage-condition-columns-in-tax-rate-matrix",
             "/dynamics365/finance/localizations/global/global-delete-tax-calculation-feature-version"
           ]
         },
@@ -188424,6 +188625,56 @@
             "/dynamics365/finance/general-ledger/withholding-tax-in-purchase-transactions",
             "/dynamics365/finance/general-ledger/withholding-tax-in-sales-transactions",
             "/dynamics365/finance/general-ledger/create-a-withholding-tax-payment"
+          ]
+        },
+        {
+          "title": [
+            "Dynamics 365 Finance",
+            "Dynamics 365 Finance",
+            "Globalization Studio",
+            "Supported countries/regions",
+            "Argentina"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/finance/localizations/iberoamerica/ltm-arg-scope",
+            "/dynamics365/finance/localizations/iberoamerica/ltm-arg-overview",
+            "/dynamics365/finance/localizations/iberoamerica/ltm-arg-set-up-legal-entity-tax-information",
+            "/dynamics365/finance/localizations/iberoamerica/ltm-arg-create-customer-vendor",
+            "/dynamics365/finance/localizations/iberoamerica/ltm-arg-configure-invoices",
+            "/dynamics365/finance/localizations/iberoamerica/ltm-arg-import-tax-register-information",
+            "/dynamics365/finance/localizations/iberoamerica/ltm-arg-update-customer-tax-situation",
+            "/dynamics365/finance/localizations/iberoamerica/ltm-arg-set-up-tax-calculation",
+            "/dynamics365/finance/localizations/iberoamerica/ltm-arg-configure-withholding-tax-reductions-and-exclusions",
+            "/dynamics365/finance/localizations/iberoamerica/ltm-arg-configure-income-tax-withholding",
+            "/dynamics365/finance/localizations/iberoamerica/ltm-arg-configure-provincial-withholding",
+            "/dynamics365/finance/localizations/iberoamerica/ltm-arg-income-tax-perceptions-withholdings",
+            "/dynamics365/finance/localizations/iberoamerica/ltm-arg-sicore",
+            "/dynamics365/finance/localizations/iberoamerica/ltm-arg-sire-suss",
+            "/dynamics365/finance/localizations/iberoamerica/ltm-arg-sifere",
+            "/dynamics365/finance/localizations/iberoamerica/ltm-arg-sircar",
+            "/dynamics365/finance/localizations/iberoamerica/ltm-arg-arba-tax-collection-agents",
+            "/dynamics365/finance/localizations/iberoamerica/ltm-arg-earciba"
+          ]
+        },
+        {
+          "title": [
+            "Dynamics 365 Finance",
+            "Dynamics 365 Finance",
+            "Globalization Studio",
+            "Supported countries/regions",
+            "Argentina",
+            "ARCA VAT Reporting Formats"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/finance/localizations/iberoamerica/ltm-arg-iva-simple-overview",
+            "/dynamics365/finance/localizations/iberoamerica/ltm-arg-vat-purchase",
+            "/dynamics365/finance/localizations/iberoamerica/ltm-arg-arca-vat-purchase-service-imports",
+            "/dynamics365/finance/localizations/iberoamerica/ltm-arg-arca-vat-sales",
+            "/dynamics365/finance/localizations/iberoamerica/ltm-arg-arca-vat-withholdings-and-perceptions",
+            "/dynamics365/finance/localizations/iberoamerica/ltm-arg-vat-other-concepts-fiscal-credit-breakdown",
+            "/dynamics365/finance/localizations/iberoamerica/ltm-arg-vat-other-concepts-fiscal-debit-breakdown"
           ]
         },
         {
@@ -198102,8 +198353,8 @@
     },
     {
       "path": "/dynamics365/sales",
-      "since": "2026-12-15",
-      "sig": "cda24bd26ac537b30e587c389540061de23828e1",
+      "since": "2026-12-17",
+      "sig": "fb3a89bac6ba91bb2d62e89bf655ac6134fdaa1c",
       "pages": 852,
       "groups": [
         {
@@ -198336,7 +198587,6 @@
           "pages": [
             "/dynamics365/sales/sales-opportunity-agent",
             "/dynamics365/sales/start-sales-opportunity-agent",
-            "/dynamics365/sales/edit-sales-opportunity-agent-settings",
             "/dynamics365/sales/view-sales-opportunity-agent-insights-metrics",
             "/dynamics365/sales/faq-sales-opportunity-agent"
           ]
@@ -198479,6 +198729,7 @@
             "/dynamics365/sales/sales-dev-agent/agent-hub-update",
             "/dynamics365/sales/sales-dev-agent/architecture",
             "/dynamics365/sales/sales-dev-agent/architecture-outreach-email",
+            "/dynamics365/sales/sales-dev-agent/change-agent-manager",
             "/dynamics365/sales/sales-dev-agent/spend-policy"
           ]
         },
@@ -200379,9 +200630,9 @@
     },
     {
       "path": "/dynamics365/supply-chain",
-      "since": "2026-12-11",
-      "sig": "689e4495c06b6e8b000e8dcadb2b398306a2b325",
-      "pages": 1969,
+      "since": "2026-12-17",
+      "sig": "d14a8260856c66440b7e36722bbec0c7893f4758",
+      "pages": 1970,
       "groups": [
         {
           "title": [
@@ -205409,6 +205660,18 @@
           "title": [
             "Dynamics 365 Supply Chain Management",
             "Dynamics 365 Supply Chain Management",
+            "Transportation management",
+            "Maintain Transportation management"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/supply-chain/transportation/transaction-purge"
+          ]
+        },
+        {
+          "title": [
+            "Dynamics 365 Supply Chain Management",
+            "Dynamics 365 Supply Chain Management",
             "Landed cost"
           ],
           "landing": null,
@@ -209492,9 +209755,9 @@
     },
     {
       "path": "/entra/external-id",
-      "since": "2026-12-11",
-      "sig": "aabc0e350f7f03c4e35de61b0583f0e1a1defcbf",
-      "pages": 244,
+      "since": "2026-12-17",
+      "sig": "82e0bc61d79058e86e73b96529843d53a71e6ca1",
+      "pages": 245,
       "groups": [
         {
           "title": [],
@@ -209652,6 +209915,7 @@
             "/entra/identity-platform/concept-native-authentication",
             "/entra/identity-platform/how-to-native-authentication-configure-app",
             "/entra/identity-platform/quickstart-native-authentication",
+            "/entra/identity-platform/how-to-native-authentication-ios",
             "/entra/identity-platform/concept-native-authentication-flow",
             "/entra/identity-platform/concept-native-authentication-user-attributes",
             "/entra/identity-platform/concept-native-authentication-cors",
@@ -212268,9 +212532,9 @@
     },
     {
       "path": "/entra/identity-platform",
-      "since": "2026-12-07",
-      "sig": "23338dd61d7f318e4ed74b1431c0fe2a01bc5f33",
-      "pages": 303,
+      "since": "2026-12-17",
+      "sig": "cf7d31aa8b55f39af7cc5b0a5647525f0ff54bea",
+      "pages": 307,
       "groups": [
         {
           "title": [],
@@ -212368,6 +212632,8 @@
             "/entra/identity-platform/how-to-migrate-native-authentication-v1-v2",
             "/entra/identity-platform/how-to-native-authentication-configure-app",
             "/entra/identity-platform/quickstart-native-authentication",
+            "/entra/identity-platform/concept-native-authentication-javascript-sdk",
+            "/entra/identity-platform/how-to-native-authentication-ios",
             "/entra/identity-platform/concept-native-authentication-flow",
             "/entra/identity-platform/concept-native-authentication-user-attributes",
             "/entra/identity-platform/concept-native-authentication-cors",
@@ -212443,7 +212709,8 @@
           "pages": [
             "/entra/identity-platform/tutorial-single-page-app-react-prepare-app",
             "/entra/identity-platform/tutorial-single-page-app-react-configure-authentication",
-            "/entra/identity-platform/tutorial-single-page-app-react-sign-in-sign-out"
+            "/entra/identity-platform/tutorial-single-page-app-react-sign-in-sign-out",
+            "/entra/identity-platform/tutorial-native-authentication-react"
           ]
         },
         {
@@ -212456,7 +212723,8 @@
           "pages": [
             "/entra/identity-platform/tutorial-single-page-apps-angular-prepare-app",
             "/entra/identity-platform/tutorial-single-page-apps-angular-sign-in-users-app",
-            "/entra/identity-platform/tutorial-single-page-apps-angular-extract-user-data"
+            "/entra/identity-platform/tutorial-single-page-apps-angular-extract-user-data",
+            "/entra/identity-platform/tutorial-native-authentication-angular"
           ]
         },
         {
@@ -212833,6 +213101,7 @@
           "pages": [
             "/entra/identity-platform/how-to-native-authentication-configure-app",
             "/entra/identity-platform/quickstart-native-authentication",
+            "/entra/identity-platform/how-to-native-authentication-ios",
             "/entra/identity-platform/how-to-native-authentication-webview-sso"
           ]
         },
@@ -214440,9 +214709,9 @@
     },
     {
       "path": "/entra/identity/conditional-access",
-      "since": "2026-11-23",
-      "sig": "40d863fed4293760be64194577322abac3dc5781",
-      "pages": 90,
+      "since": "2026-12-17",
+      "sig": "abfbe94a6334d8736cf066bb40d4ad36139eca0b",
+      "pages": 91,
       "groups": [
         {
           "title": [],
@@ -214580,6 +214849,7 @@
           ],
           "landing": null,
           "pages": [
+            "/entra/identity/conditional-access/policy-assistive-agents",
             "/entra/identity/conditional-access/policy-autonomous-agents",
             "/entra/identity/conditional-access/policy-agent-user"
           ]
@@ -215584,9 +215854,9 @@
     },
     {
       "path": "/entra/identity/hybrid",
-      "since": "2026-10-26",
-      "sig": "9c4f51506ee6140c7e6ec0895cfad0f681dccd87",
-      "pages": 245,
+      "since": "2026-12-17",
+      "sig": "43457bea8e062726ab178fa2917ef3bd68778877",
+      "pages": 246,
       "groups": [
         {
           "title": [
@@ -215771,6 +216041,7 @@
             "/entra/identity/hybrid/cloud-sync/concept-deployment-options-provision-to-active-directory",
             "/entra/identity/hybrid/cloud-sync/how-provisioning-to-active-directory-works",
             "/entra/identity/hybrid/cloud-sync/how-to-prerequisites-provision-entra-to-active-directory",
+            "/entra/identity/hybrid/cloud-sync/how-to-configure-password-writeback",
             "/entra/identity/hybrid/cloud-sync/how-to-active-directory-object-enforcement"
           ]
         },
@@ -215836,6 +216107,16 @@
             "/entra/identity/hybrid/connect/whatis-phs",
             "/entra/identity/hybrid/cloud-sync/concept-attributes",
             "/entra/identity/hybrid/cloud-sync/reference-expressions"
+          ]
+        },
+        {
+          "title": [
+            "Cloud sync reference",
+            "How-to guides"
+          ],
+          "landing": null,
+          "pages": [
+            "/entra/identity/hybrid/cloud-sync/how-to-configure-password-writeback"
           ]
         },
         {
@@ -226846,9 +227127,9 @@
     },
     {
       "path": "/fabric/apps",
-      "since": "2026-12-15",
-      "sig": "2c8dfca9f7f7911053f8eb93d0303c6d2d3a7c92",
-      "pages": 46,
+      "since": "2026-12-17",
+      "sig": "4344be89273cb84035736745b4a909dfa843ec46",
+      "pages": 47,
       "groups": [
         {
           "title": [],
@@ -226878,6 +227159,7 @@
             "/fabric/apps/create-app",
             "/fabric/apps/create-app-with-vs-code",
             "/fabric/apps/data-apps-template",
+            "/fabric/apps/eventhouse-connector",
             "/fabric/apps/create-app-with-cli",
             "/fabric/apps/create-app-power-bi-desktop"
           ]
@@ -238175,9 +238457,9 @@
     },
     {
       "path": "/intune",
-      "since": "2026-12-04",
-      "sig": "a50a5bdabb20fce37d7d46789f35eee82b477e25",
-      "pages": 809,
+      "since": "2026-12-17",
+      "sig": "a94caa709342f65132d75a5910cb320041581659",
+      "pages": 810,
       "groups": [
         {
           "title": [],
@@ -239390,6 +239672,7 @@
           "pages": [
             "/intune/device-security/compliance/overview",
             "/intune/device-security/compliance/create-policy",
+            "/intune/device-security/compliance/software-compliance-policy-windows",
             "/intune/device-security/compliance/configure-noncompliance-actions",
             "/intune/device-security/compliance/monitor-policy"
           ]
@@ -239425,7 +239708,7 @@
             "Secure devices and data",
             "Compliance and Conditional Access",
             "Compliance policies",
-            "Settings reference"
+            "Device compliance settings reference"
           ],
           "landing": null,
           "pages": [
@@ -241515,8 +241798,8 @@
     },
     {
       "path": "/microsoft-365/admin",
-      "since": "2026-12-15",
-      "sig": "c47952dd0205f9b2f80181ed8004e34e7dd5ba88",
+      "since": "2026-12-17",
+      "sig": "21009440224fb80de96f85142e7b5a24e4a3a1a2",
       "pages": 314,
       "groups": [
         {
@@ -241606,7 +241889,7 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/admin/setup/manage-domain-users",
+            "/microsoft-365/domains/manage-domain-users",
             "/microsoft-365/admin/setup/access-resources"
           ]
         },
@@ -241617,12 +241900,12 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/admin/admin-overview/admin-center-overview",
-            "/microsoft-365/admin/admin-overview/admin-center-accessibility-overview",
-            "/microsoft-365/admin/add-users/about-admin-roles",
-            "/microsoft-365/admin/admin-overview/admin-mobile-app",
-            "/microsoft-365/admin/whats-new-in-preview",
-            "/microsoft-365/admin/manage/search-in-the-mac"
+            "/microsoft-365/admin-center/admin-center-overview",
+            "/microsoft-365/admin-center/admin-center-accessibility-overview",
+            "/microsoft-365/admin-center/about-admin-roles",
+            "/microsoft-365/admin-center/admin-mobile-app",
+            "/microsoft-365/admin-center/whats-new-in-preview",
+            "/microsoft-365/admin-center/search-in-the-mac"
           ]
         },
         {
@@ -241631,11 +241914,11 @@
             "Overview of the Microsoft 365 admin center",
             "Manage multiple tenants"
           ],
-          "landing": "/microsoft-365/admin/multi-tenant/manage",
+          "landing": "/microsoft-365/tenant/manage",
           "pages": [
             "/microsoft-agent-365/admin/agent-multi-tenant",
-            "/microsoft-365/admin/multi-tenant/configure-multi-tenant",
-            "/microsoft-365/admin/multi-tenant/manage-costs-across-multiple-tenants"
+            "/microsoft-365/tenant/configure-multi-tenant",
+            "/microsoft-365/tenant/manage-costs-across-multiple-tenants"
           ]
         },
         {
@@ -241646,17 +241929,17 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/admin/add-users/add-users",
+            "/microsoft-365/identity/add-users",
             "/microsoft-365/admin/manage/assign-licenses-to-users",
-            "/microsoft-365/admin/add-users/assign-admin-roles",
-            "/microsoft-365/admin/add-users/turn-pronouns-on-or-off",
-            "/microsoft-365/admin/add-users/about-guest-users",
-            "/microsoft-365/admin/create-groups/manage-guest-access-in-groups",
-            "/microsoft-365/admin/add-users/change-a-user-name-and-email-address",
-            "/microsoft-365/admin/add-users/change-user-profile-photos",
-            "/microsoft-365/admin/add-users/delete-a-user",
-            "/microsoft-365/admin/add-users/restore-user",
-            "/microsoft-365/admin/add-users/create-and-use-a-template-to-add-users",
+            "/microsoft-365/identity/assign-admin-roles",
+            "/microsoft-365/identity/turn-pronouns-on-or-off",
+            "/microsoft-365/identity/about-guest-users",
+            "/microsoft-365/identity/manage-guest-access-in-groups",
+            "/microsoft-365/identity/change-a-user-name-and-email-address",
+            "/microsoft-365/identity/change-user-profile-photos",
+            "/microsoft-365/identity/delete-a-user",
+            "/microsoft-365/identity/restore-user",
+            "/microsoft-365/identity/create-and-use-a-template-to-add-users",
             "/microsoft-365/admin/setup/upgrade-users-to-latest-office-client"
           ]
         },
@@ -241668,14 +241951,14 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/admin/add-users/remove-former-employee",
-            "/microsoft-365/admin/add-users/remove-former-employee-step-1",
-            "/microsoft-365/admin/add-users/remove-former-employee-step-2",
-            "/microsoft-365/admin/add-users/remove-former-employee-step-3",
-            "/microsoft-365/admin/add-users/remove-former-employee-step-4",
-            "/microsoft-365/admin/add-users/remove-former-employee-step-5",
-            "/microsoft-365/admin/add-users/remove-former-employee-step-6",
-            "/microsoft-365/admin/add-users/remove-former-employee-step-7"
+            "/microsoft-365/identity/remove-former-employee",
+            "/microsoft-365/identity/remove-former-employee-step-1",
+            "/microsoft-365/identity/remove-former-employee-step-2",
+            "/microsoft-365/identity/remove-former-employee-step-3",
+            "/microsoft-365/identity/remove-former-employee-step-4",
+            "/microsoft-365/identity/remove-former-employee-step-5",
+            "/microsoft-365/identity/remove-former-employee-step-6",
+            "/microsoft-365/identity/remove-former-employee-step-7"
           ]
         },
         {
@@ -241686,17 +241969,17 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/admin/create-groups/office-365-groups",
-            "/microsoft-365/admin/create-groups/compare-groups",
-            "/microsoft-365/admin/create-groups/create-groups",
-            "/microsoft-365/admin/create-groups/explain-groups-knowledge-worker",
-            "/microsoft-365/admin/create-groups/manage-groups",
+            "/microsoft-365/identity/office-365-groups",
+            "/microsoft-365/identity/compare-groups",
+            "/microsoft-365/identity/create-groups",
+            "/microsoft-365/identity/explain-groups-knowledge-worker",
+            "/microsoft-365/identity/manage-groups",
             "/microsoft-365/admin/manage/manage-group-licenses",
-            "/microsoft-365/admin/create-groups/group-mailbox-size-management",
-            "/microsoft-365/admin/create-groups/add-or-remove-members-from-groups",
-            "/microsoft-365/admin/create-groups/restore-deleted-group",
-            "/microsoft-365/admin/create-groups/manage-guest-access-in-groups",
-            "/microsoft-365/admin/create-groups/ownerless-groups-teams"
+            "/microsoft-365/identity/group-mailbox-size-management",
+            "/microsoft-365/identity/add-or-remove-members-from-groups",
+            "/microsoft-365/identity/restore-deleted-group",
+            "/microsoft-365/identity/manage-guest-access-in-groups",
+            "/microsoft-365/identity/ownerless-groups-teams"
           ]
         },
         {
@@ -241707,9 +241990,9 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/admin/add-users/reset-passwords",
-            "/microsoft-365/admin/add-users/let-users-reset-passwords",
-            "/microsoft-365/admin/misc/password-policy-recommendations",
+            "/microsoft-365/identity/reset-passwords",
+            "/microsoft-365/identity/let-users-reset-passwords",
+            "/microsoft-365/security/password-policy-recommendations",
             "/microsoft-365/admin/manage/set-password-expiration-policy"
           ]
         },
@@ -241726,10 +242009,10 @@
             "/microsoft-365/admin/email/select-domain-to-use-for-email-from-microsoft-365-products",
             "/microsoft-365/admin/setup/migrate-email-and-contacts-admin",
             "/microsoft-365/admin/setup/create-signatures-and-disclaimers",
-            "/microsoft-365/admin/email/create-edit-or-delete-a-security-group",
+            "/microsoft-365/identity/create-edit-or-delete-a-security-group",
             "/microsoft-365/admin/email/configure-email-forwarding",
             "/microsoft-365/admin/setup/configure-focused-inbox",
-            "/microsoft-365/admin/setup/create-distribution-lists",
+            "/microsoft-365/identity/create-distribution-lists",
             "/microsoft-365/admin/email/add-user-or-contact-to-distribution-list",
             "/microsoft-365/admin/manage/room-and-equipment-mailboxes",
             "/microsoft-365/admin/manage/room-equipment-mailboxes-faq",
@@ -241758,14 +242041,14 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/admin/setup/add-domain",
-            "/microsoft-365/admin/get-help-with-domains/buy-a-domain-name",
-            "/microsoft-365/admin/get-help-with-domains/remove-a-domain",
-            "/microsoft-365/admin/get-help-with-domains/transfer-a-domain-from-microsoft-to-another-host",
-            "/microsoft-365/admin/misc/pilot-microsoft-365-from-my-custom-domain",
-            "/microsoft-365/admin/setup/add-or-replace-your-onmicrosoftcom-domain",
-            "/microsoft-365/admin/setup/domains-faq",
-            "/microsoft-365/admin/get-help-with-domains/find-and-fix-issues"
+            "/microsoft-365/domains/add-domain",
+            "/microsoft-365/domains/buy-a-domain-name",
+            "/microsoft-365/domains/remove-a-domain",
+            "/microsoft-365/domains/transfer-a-domain-from-microsoft-to-another-host",
+            "/microsoft-365/domains/pilot-microsoft-365-from-my-custom-domain",
+            "/microsoft-365/domains/add-or-replace-your-onmicrosoftcom-domain",
+            "/microsoft-365/domains/domains-faq",
+            "/microsoft-365/domains/find-and-fix-issues"
           ]
         },
         {
@@ -241776,7 +242059,7 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/admin/get-help-with-domains/create-dns-records-at-any-dns-hosting-provider"
+            "/microsoft-365/domains/create-dns-records-at-any-dns-hosting-provider"
           ]
         },
         {
@@ -241788,18 +242071,18 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/admin/dns/create-dns-records-at-ionos-com",
-            "/microsoft-365/admin/dns/create-dns-records-at-123-reg-co-uk",
-            "/microsoft-365/admin/dns/create-dns-records-at-aws",
-            "/microsoft-365/admin/dns/create-dns-records-at-cloudflare",
-            "/microsoft-365/admin/dns/create-dns-records-at-godaddy",
-            "/microsoft-365/admin/dns/create-dns-records-at-namecheap",
-            "/microsoft-365/admin/dns/create-dns-records-at-network-solutions",
-            "/microsoft-365/admin/dns/create-dns-records-at-ovh",
-            "/microsoft-365/admin/dns/create-dns-records-at-web-com",
-            "/microsoft-365/admin/dns/create-dns-records-at-wix",
-            "/microsoft-365/admin/dns/create-dns-records-using-windows-based-dns",
-            "/microsoft-365/admin/get-help-with-domains/godaddy-defederation-process"
+            "/microsoft-365/domains/create-dns-records-at-ionos-com",
+            "/microsoft-365/domains/create-dns-records-at-123-reg-co-uk",
+            "/microsoft-365/domains/create-dns-records-at-aws",
+            "/microsoft-365/domains/create-dns-records-at-cloudflare",
+            "/microsoft-365/domains/create-dns-records-at-godaddy",
+            "/microsoft-365/domains/create-dns-records-at-namecheap",
+            "/microsoft-365/domains/create-dns-records-at-network-solutions",
+            "/microsoft-365/domains/create-dns-records-at-ovh",
+            "/microsoft-365/domains/create-dns-records-at-web-com",
+            "/microsoft-365/domains/create-dns-records-at-wix",
+            "/microsoft-365/domains/create-dns-records-using-windows-based-dns",
+            "/microsoft-365/domains/godaddy-defederation-process"
           ]
         },
         {
@@ -241817,7 +242100,7 @@
             "/microsoft-365/admin/people-relationships-m365",
             "/microsoft-365/admin/manage/personal-user-index",
             "/microsoft-365/admin/manage/customize-profile-cards",
-            "/microsoft-365/admin/manage/update-phone-number-and-email-address",
+            "/microsoft-365/identity/update-phone-number-and-email-address",
             "/microsoft-365/admin/manage/customize-the-app-launcher",
             "/microsoft-365/admin/manage/pin-apps-to-app-launcher",
             "/microsoft-365/admin/setup/upgrade-users-to-latest-office-client",
@@ -242088,18 +242371,18 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/admin/manage/plan-for-change-management",
-            "/microsoft-365/admin/manage/configure-release-options",
-            "/microsoft-365/admin/manage/get-started-frontier",
-            "/microsoft-365/admin/manage/targeted-release-retirement",
-            "/microsoft-365/admin/manage/release-options-in-office-365",
-            "/microsoft-365/admin/manage/release-options-faq",
-            "/microsoft-365/admin/manage/message-center",
-            "/microsoft-365/admin/manage/message-center-updates",
-            "/microsoft-365/admin/manage/message-center-faq",
-            "/microsoft-365/admin/manage/mrc-mcp",
+            "/microsoft-365/change-management/plan-for-change-management",
+            "/microsoft-365/change-management/configure-release-options",
+            "/microsoft-365/change-management/get-started-frontier",
+            "/microsoft-365/change-management/targeted-release-retirement",
+            "/microsoft-365/change-management/release-options-in-office-365",
+            "/microsoft-365/change-management/release-options-faq",
+            "/microsoft-365/change-management/message-center",
+            "/microsoft-365/change-management/message-center-updates",
+            "/microsoft-365/change-management/message-center-faq",
+            "/microsoft-365/change-management/mrc-mcp",
             "/graph/mcp-server/overview",
-            "/microsoft-365/admin/manage/roadmap"
+            "/microsoft-365/change-management/roadmap"
           ]
         },
         {
@@ -242148,8 +242431,7 @@
             "/microsoft-365/admin/security-and-compliance/m365b-security-overview",
             "/microsoft-365/admin/security-and-compliance/m365b-security-whats-new",
             "/microsoft-365/admin/security-and-compliance/m365bp-security-faq",
-            "/‎power-platform/admin/federal-compliance-setting",
-            "/microsoft-365/commerce"
+            "/power-platform/admin/federal-compliance-setting"
           ]
         },
         {
@@ -242177,7 +242459,7 @@
           "landing": null,
           "pages": [
             "/microsoft-365/admin/security-and-compliance/multi-factor-authentication-microsoft-365",
-            "/microsoft-365/admin/security-and-compliance/set-up-multi-factor-authentication",
+            "/microsoft-365/security/set-up-multi-factor-authentication",
             "/microsoft-365/admin/security-and-compliance/m365b-account-security-admins",
             "/microsoft-365/admin/security-and-compliance/priority-accounts"
           ]
@@ -242206,7 +242488,7 @@
             "/microsoft-365/admin/manage/change-address-contact-and-more",
             "/microsoft-365/admin/manage/people-settings-in-microsoft-365-admin-center",
             "/microsoft-365/admin/manage/customize-profile-cards",
-            "/microsoft-365/admin/manage/update-phone-number-and-email-address",
+            "/microsoft-365/identity/update-phone-number-and-email-address",
             "/microsoft-365/admin/manage/customize-the-app-launcher",
             "/microsoft-365/admin/manage/pin-apps-to-app-launcher",
             "/microsoft-365/admin/setup/upgrade-users-to-latest-office-client",
@@ -242331,15 +242613,15 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/admin/manage/plan-for-change-management",
-            "/microsoft-365/admin/manage/configure-release-options",
-            "/microsoft-365/admin/manage/get-started-frontier",
-            "/microsoft-365/admin/manage/release-options-faq",
-            "/microsoft-365/admin/manage/release-options-in-office-365",
-            "/microsoft-365/admin/manage/message-center",
-            "/microsoft-365/admin/manage/message-center-updates",
-            "/microsoft-365/admin/manage/message-center-faq",
-            "/microsoft-365/admin/manage/mrc-mcp",
+            "/microsoft-365/change-management/plan-for-change-management",
+            "/microsoft-365/change-management/configure-release-options",
+            "/microsoft-365/change-management/get-started-frontier",
+            "/microsoft-365/change-management/release-options-faq",
+            "/microsoft-365/change-management/release-options-in-office-365",
+            "/microsoft-365/change-management/message-center",
+            "/microsoft-365/change-management/message-center-updates",
+            "/microsoft-365/change-management/message-center-faq",
+            "/microsoft-365/change-management/mrc-mcp",
             "/graph/mcp-server/overview"
           ]
         },
@@ -242421,7 +242703,7 @@
           "landing": null,
           "pages": [
             "/microsoft-365/admin/security-and-compliance/multi-factor-authentication-microsoft-365",
-            "/microsoft-365/admin/security-and-compliance/set-up-multi-factor-authentication",
+            "/microsoft-365/security/set-up-multi-factor-authentication",
             "/microsoft-365/admin/security-and-compliance/m365b-account-security-admins",
             "/microsoft-365/admin/security-and-compliance/priority-accounts"
           ]
@@ -242450,7 +242732,7 @@
           "pages": [
             "/autopilot/overview",
             "/microsoft-365-apps/deploy/manage-software-download-settings-office-365",
-            "/microsoft-365/admin/manage/idle-session-timeout-web-apps"
+            "/microsoft-365/security/idle-session-timeout-web-apps"
           ]
         },
         {
@@ -243028,8 +243310,8 @@
     },
     {
       "path": "/microsoft-365/business-premium",
-      "since": "2026-10-26",
-      "sig": "b935e0af8a1d9e91a0adb03bb12e616b597b10a3",
+      "since": "2026-12-17",
+      "sig": "a7640e4d310b91f68ea93162ed825f8d06da9b95",
       "pages": 43,
       "groups": [
         {
@@ -243070,7 +243352,7 @@
           "landing": null,
           "pages": [
             "/microsoft-365/admin/security-and-compliance/m365bp-security-benefits",
-            "/microsoft-365/admin/security-and-compliance/set-up-multi-factor-authentication",
+            "/microsoft-365/security/set-up-multi-factor-authentication",
             "/microsoft-365/admin/security-and-compliance/m365b-account-security-admins",
             "/microsoft-365/admin/security-and-compliance/m365b-email-collaboration-security",
             "/microsoft-365/admin/security-and-compliance/m365bp-devices-enrollment",
@@ -243516,26 +243798,24 @@
     },
     {
       "path": "/microsoft-365/commerce",
-      "since": "2026-11-23",
-      "sig": "ed655e853fc86b09c6376fefb3923390da3326a2",
-      "pages": 67,
+      "since": "2026-12-17",
+      "sig": "7c64ac27a7743bf8ada57a8010ca6f561632bd83",
+      "pages": 65,
       "groups": [
         {
-          "title": [
-            "Manage business subscriptions"
-          ],
-          "landing": "/microsoft-365/commerce",
+          "title": [],
+          "landing": null,
           "pages": [
-            "/microsoft-365/admin",
+            "/microsoft-365/foundations",
+            "/microsoft-365/commerce",
+            "/microsoft-365/commerce/plan-subscription-model-reference",
             "/microsoft-365/commerce/manage-partners",
             "/microsoft-365/commerce/review-partner-admin-privileges",
-            "/microsoft-365/commerce/close-your-account",
-            "/microsoft-365/admin/get-help-support"
+            "/microsoft-365/commerce/close-your-account"
           ]
         },
         {
           "title": [
-            "Manage business subscriptions",
             "Try or buy"
           ],
           "landing": null,
@@ -243547,134 +243827,125 @@
         },
         {
           "title": [
-            "Manage business subscriptions",
             "Manage subscriptions"
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/commerce/subscriptions/upgrade-to-different-plan",
-            "/microsoft-365/commerce/subscriptions/renew-your-subscription",
-            "/microsoft-365/commerce/subscriptions/reactivate-your-subscription",
-            "/microsoft-365/commerce/subscriptions/extend-your-subscription-with-est",
-            "/microsoft-365/commerce/subscriptions/cancel-your-subscription",
-            "/microsoft-365/commerce/subscriptions/what-if-my-subscription-expires",
+            "/microsoft-365/commerce/upgrade-to-different-plan",
+            "/microsoft-365/commerce/renew-your-subscription",
+            "/microsoft-365/commerce/reactivate-your-subscription",
+            "/microsoft-365/commerce/extend-your-subscription-with-est",
+            "/microsoft-365/commerce/cancel-your-subscription",
+            "/microsoft-365/commerce/what-if-my-subscription-expires",
             "/microsoft-365/commerce/manage-saas-apps",
-            "/microsoft-365/commerce/subscriptions/manage-self-service-purchases-users",
-            "/microsoft-365/commerce/subscriptions/manage-self-service-purchases-admins",
-            "/microsoft-365/commerce/subscriptions/view-scheduled-changes"
+            "/microsoft-365/commerce/manage-self-service-purchases-users",
+            "/microsoft-365/commerce/manage-self-service-purchases-admins",
+            "/microsoft-365/commerce/view-scheduled-changes"
           ]
         },
         {
           "title": [
-            "Manage business subscriptions",
             "Manage pay-as-you-go services"
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/commerce/services/pay-as-you-go-overview",
-            "/microsoft-365/commerce/services/pay-as-you-go-services",
-            "/microsoft-365/commerce/services/pay-as-you-go-whats-new",
-            "/microsoft-365/commerce/services/pay-as-you-go-budget",
+            "/microsoft-365/commerce/pay-as-you-go-overview",
+            "/microsoft-365/commerce/pay-as-you-go-services",
+            "/microsoft-365/commerce/pay-as-you-go-whats-new",
+            "/microsoft-365/commerce/pay-as-you-go-budget",
             "/microsoft-365/commerce/usage-based-billing-faq-microsoft-365-copilot-business"
           ]
         },
         {
           "title": [
-            "Manage business subscriptions",
             "Manage pay-as-you-go services",
             "Set up billing for pay-as-you-go services"
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/commerce/services/pay-as-you-go-setup-billing-node",
-            "/microsoft-365/commerce/services/pay-as-you-go-setup-copilot",
-            "/microsoft-365/commerce/services/pay-as-you-go-setup"
+            "/microsoft-365/commerce/pay-as-you-go-setup-billing-node",
+            "/microsoft-365/commerce/pay-as-you-go-setup-copilot",
+            "/microsoft-365/commerce/pay-as-you-go-setup"
           ]
         },
         {
           "title": [
-            "Manage business subscriptions",
             "Manage pay-as-you-go services",
             "Troubleshooting"
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/commerce/services/error-request-disallowed-by-policy"
+            "/microsoft-365/commerce/error-request-disallowed-by-policy"
           ]
         },
         {
           "title": [
-            "Manage business subscriptions",
             "Manage licenses"
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/commerce/licenses/buy-licenses",
-            "/microsoft-365/admin/manage/assign-licenses-to-users",
-            "/microsoft-365/admin/manage/manage-group-licenses",
-            "/microsoft-365/commerce/subscriptions/move-users-different-subscription",
-            "/microsoft-365/commerce/licenses/manage-third-party-app-licenses",
-            "/microsoft-365/commerce/licenses/manage-auto-claim-policies",
-            "/microsoft-365/commerce/licenses/manage-license-requests",
-            "/microsoft-365/commerce/licenses/e3-extra-features-licenses",
-            "/microsoft-365/commerce/licenses/subscriptions-and-licenses"
+            "/microsoft-365/commerce/buy-licenses",
+            "/microsoft-365/commerce/move-users-different-subscription",
+            "/microsoft-365/commerce/manage-third-party-app-licenses",
+            "/microsoft-365/commerce/manage-auto-claim-policies",
+            "/microsoft-365/commerce/manage-license-requests",
+            "/microsoft-365/commerce/e3-extra-features-licenses",
+            "/microsoft-365/commerce/subscriptions-and-licenses"
           ]
         },
         {
           "title": [
-            "Manage business subscriptions",
             "Manage volume licensing"
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/commerce/licenses/manage-volume-licensing",
-            "/microsoft-365/commerce/licenses/vl-sign-in",
-            "/microsoft-365/commerce/licenses/view-vl-contracts",
-            "/microsoft-365/commerce/licenses/manage-user-roles-vl",
-            "/microsoft-365/commerce/licenses/download-vl-products",
-            "/microsoft-365/commerce/licenses/product-keys-for-vl",
-            "/microsoft-365/commerce/licenses/manage-license-reservations-vl",
-            "/microsoft-365/commerce/licenses/online-service-activation-vl",
-            "/microsoft-365/commerce/licenses/online-service-activation-open-programs",
-            "/microsoft-365/commerce/licenses/volume-licensing-invoices",
-            "/microsoft-365/commerce/licenses/change-of-vl-partner-request",
-            "/microsoft-365/commerce/licenses/contact-vl-support",
-            "/microsoft-365/commerce/licenses/mseds-customer-contracts-self-serve-functionality"
+            "/microsoft-365/commerce/manage-volume-licensing",
+            "/microsoft-365/commerce/vl-sign-in",
+            "/microsoft-365/commerce/view-vl-contracts",
+            "/microsoft-365/commerce/manage-user-roles-vl",
+            "/microsoft-365/commerce/download-vl-products",
+            "/microsoft-365/commerce/product-keys-for-vl",
+            "/microsoft-365/commerce/manage-license-reservations-vl",
+            "/microsoft-365/commerce/online-service-activation-vl",
+            "/microsoft-365/commerce/online-service-activation-open-programs",
+            "/microsoft-365/commerce/volume-licensing-invoices",
+            "/microsoft-365/commerce/change-of-vl-partner-request",
+            "/microsoft-365/commerce/contact-vl-support",
+            "/microsoft-365/commerce/mseds-customer-contracts-self-serve-functionality"
           ]
         },
         {
           "title": [
-            "Manage business subscriptions",
             "Bills and payments"
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/commerce/billing-and-payments/view-your-bill-or-invoice",
-            "/microsoft-365/commerce/billing-and-payments/understand-your-invoice2",
-            "/microsoft-365/commerce/billing-and-payments/understand-your-invoice",
-            "/microsoft-365/commerce/billing-and-payments/pay-for-your-subscription",
-            "/microsoft-365/commerce/billing-and-payments/pay-by-wire-transfer",
-            "/microsoft-365/commerce/billing-and-payments/billing-dunning-policies",
-            "/microsoft-365/commerce/billing-and-payments/manage-payment-methods",
-            "/microsoft-365/commerce/billing-and-payments/manage-multi-tenant-billing",
-            "/microsoft-365/commerce/billing-and-payments/change-payment-frequency",
-            "/microsoft-365/commerce/billing-and-payments/manage-billing-notifications",
+            "/microsoft-365/commerce/view-your-bill-or-invoice",
+            "/microsoft-365/commerce/understand-your-mosa-invoice",
+            "/microsoft-365/commerce/understand-your-mca-invoice",
+            "/microsoft-365/commerce/pay-for-your-subscription",
+            "/microsoft-365/commerce/pay-by-wire-transfer",
+            "/microsoft-365/commerce/billing-dunning-policies",
+            "/microsoft-365/commerce/manage-payment-methods",
+            "/microsoft-365/commerce/manage-multi-tenant-billing",
+            "/microsoft-365/commerce/change-payment-frequency",
+            "/microsoft-365/commerce/manage-billing-notifications",
             "/microsoft-365/commerce/manage-billing-accounts",
             "/microsoft-365/commerce/keep-billing-accounts-active",
-            "/microsoft-365/commerce/billing-and-payments/manage-billing-profiles",
-            "/microsoft-365/commerce/billing-and-payments/change-your-billing-addresses",
-            "/microsoft-365/commerce/billing-and-payments/withholding-tax-credit-global",
-            "/microsoft-365/commerce/billing-and-payments/italy-billing-info",
-            "/microsoft-365/commerce/billing-and-payments/mexico-billing-info"
+            "/microsoft-365/commerce/manage-billing-profiles",
+            "/microsoft-365/commerce/change-your-billing-addresses",
+            "/microsoft-365/commerce/withholding-tax-credit-global",
+            "/microsoft-365/commerce/italy-billing-info",
+            "/microsoft-365/commerce/mexico-billing-info"
           ]
         }
       ]
     },
     {
       "path": "/microsoft-365/copilot/connectors",
-      "since": "2026-11-30",
-      "sig": "7b6424d01ec990413d6c9e55ebb5234a5201e560",
-      "pages": 281,
+      "since": "2026-12-17",
+      "sig": "f51bb172c13c760822caff3282bf98b7ac9709ac",
+      "pages": 282,
       "groups": [
         {
           "title": [],
@@ -243716,6 +243987,7 @@
           "landing": null,
           "pages": [
             "/microsoft-365/copilot/connectors/staged-rollout",
+            "/microsoft-365/copilot/connectors/authoritative-content-for-connectors",
             "/microsoft-365/copilot/connectors/map-entra-id",
             "/microsoft-365/copilot/connectors/map-non-entra-id",
             "/microsoft-365/copilot/connectors/enhance-copilot-discovery",
@@ -244846,9 +245118,9 @@
     },
     {
       "path": "/microsoft-365/copilot/extensibility",
-      "since": "2026-11-30",
-      "sig": "f0d7ed680af4dc192707240aac7b6e9fe492fccc",
-      "pages": 289,
+      "since": "2026-12-17",
+      "sig": "f254e2ea0a6383c9648f539a5cc1a59ecf6435bf",
+      "pages": 297,
       "groups": [
         {
           "title": [],
@@ -244999,7 +245271,8 @@
           "landing": null,
           "pages": [
             "/microsoft-365/copilot/extensibility/work-iq/a2a/overview",
-            "/microsoft-365/copilot/extensibility/work-iq/a2a/quickstart"
+            "/microsoft-365/copilot/extensibility/work-iq/a2a/quickstart",
+            "/microsoft-365/copilot/extensibility/work-iq/a2a/handle-task-interactions"
           ]
         },
         {
@@ -245450,7 +245723,8 @@
             "/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackagepublishresult-publish",
             "/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackage-approve",
             "/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackageactivationresult-activate",
-            "/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackage-restore"
+            "/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackage-restore",
+            "/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackagedetail-agentusage"
           ]
         },
         {
@@ -245498,6 +245772,12 @@
           ],
           "landing": null,
           "pages": [
+            "/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotusagereport",
+            "/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotagentuserusagereport",
+            "/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotuseragentusagereport",
+            "/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotusageuser",
+            "/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotusageagent",
+            "/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotusagemetric",
             "/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotpackage",
             "/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotpackageupdateresponse",
             "/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/packageaccessentity",
@@ -245921,8 +246201,8 @@
     },
     {
       "path": "/microsoft-365/documentprocessing",
-      "since": "2026-10-26",
-      "sig": "50834feea4281b52398f987922405fcd7774660d",
+      "since": "2026-12-17",
+      "sig": "b98d8f425b4ffef4c634b2ace256ce7bcb7d3fb3",
       "pages": 113,
       "groups": [
         {
@@ -245941,7 +246221,7 @@
             "/microsoft-365/documentprocessing/syntex-overview",
             "/microsoft-365/documentprocessing/syntex-licensing",
             "/microsoft-365/documentprocessing/syntex-pay-as-you-go-services",
-            "/microsoft-365/commerce/services/pay-as-you-go-setup",
+            "/microsoft-365/commerce/pay-as-you-go-setup",
             "/microsoft-365/documentprocessing/set-up-microsoft-syntex",
             "/microsoft-365/documentprocessing/syntex-privacy-security"
           ]
@@ -246404,8 +246684,8 @@
     },
     {
       "path": "/microsoft-365/enterprise",
-      "since": "2026-12-15",
-      "sig": "dc74e5dd437e2a27b8e6cfa923d8deff810f5faf",
+      "since": "2026-12-17",
+      "sig": "ebbabc576a8065af8705af3feeba893791ee0515",
       "pages": 273,
       "groups": [
         {
@@ -246413,14 +246693,14 @@
           "landing": null,
           "pages": [
             "/microsoft-365/enterprise",
-            "/microsoft-365/enterprise/microsoft-365-overview",
+            "/microsoft-365/tenant/microsoft-365-overview",
             "/microsoft-365/enterprise/essentials-compliance",
             "/microsoft-365/enterprise/essentials-security",
             "/microsoft-365-apps/deploy/deployment-guide-microsoft-365-apps",
             "/surface/surface-autopilot-cookbook",
             "/deployedge/deploy-edge-plan-deployment",
-            "/microsoft-365/enterprise/deploy-update-channels-examples",
-            "/microsoft-365/enterprise/modern-desktop-deployment-and-management-lab",
+            "/microsoft-365/devices/deploy-update-channels-examples",
+            "/microsoft-365/devices/modern-desktop-deployment-and-management-lab",
             "/microsoft-365/solutions",
             "/microsoft-365/microsoft-365-docs-navigation-guide",
             "/microsoft-365/admin"
@@ -246432,8 +246712,8 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/networking-roadmap-microsoft-365",
-            "/microsoft-365/enterprise/microsoft-365-networking-partner-program"
+            "/microsoft-365/networking/networking-roadmap-microsoft-365",
+            "/microsoft-365/networking/microsoft-365-networking-partner-program"
           ]
         },
         {
@@ -246443,12 +246723,12 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/microsoft-365-networking-overview",
-            "/microsoft-365/enterprise/microsoft-365-network-connectivity-principles",
-            "/microsoft-365/enterprise/assessing-network-connectivity",
-            "/microsoft-365/enterprise/network-intermediation",
-            "/microsoft-365/enterprise/plan-for-network-devices",
-            "/microsoft-365/enterprise/network-and-migration-planning"
+            "/microsoft-365/networking/microsoft-365-networking-overview",
+            "/microsoft-365/networking/microsoft-365-network-connectivity-principles",
+            "/microsoft-365/networking/assessing-network-connectivity",
+            "/microsoft-365/networking/network-intermediation",
+            "/microsoft-365/networking/plan-for-network-devices",
+            "/microsoft-365/networking/network-and-migration-planning"
           ]
         },
         {
@@ -246458,9 +246738,9 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/admin/setup/add-domain",
-            "/microsoft-365/enterprise/office-365-cdn-quickstart",
-            "/microsoft-365/enterprise/use-microsoft-365-cdn-with-spo"
+            "/microsoft-365/domains/add-domain",
+            "/microsoft-365/networking/office-365-cdn-quickstart",
+            "/microsoft-365/networking/use-microsoft-365-cdn-with-spo"
           ]
         },
         {
@@ -246471,12 +246751,12 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/microsoft-365-ip-web-service",
-            "/microsoft-365/enterprise/additional-office365-ip-addresses-and-urls",
-            "/microsoft-365/enterprise/additional-network-security-requirements-for-office-365-gcchigh-and-dod",
-            "/microsoft-365/enterprise/external-domain-name-system-records",
-            "/microsoft-365/enterprise/dns-records-for-office-365-dod",
-            "/microsoft-365/enterprise/dns-records-for-office-365-gcc-high"
+            "/microsoft-365/networking/microsoft-365-ip-web-service",
+            "/microsoft-365/networking/additional-office365-ip-addresses-and-urls",
+            "/microsoft-365/networking/additional-network-security-requirements-for-office-365-gcchigh-and-dod",
+            "/microsoft-365/networking/external-domain-name-system-records",
+            "/microsoft-365/networking/dns-records-for-office-365-dod",
+            "/microsoft-365/networking/dns-records-for-office-365-gcc-high"
           ]
         },
         {
@@ -246487,12 +246767,12 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/microsoft-365-vpn-split-tunnel",
-            "/microsoft-365/enterprise/microsoft-365-vpn-common-scenarios",
-            "/microsoft-365/enterprise/microsoft-365-vpn-implement-split-tunnel",
-            "/microsoft-365/enterprise/microsoft-365-vpn-securing-teams",
-            "/microsoft-365/enterprise/microsoft-365-vpn-stream-and-live-events",
-            "/microsoft-365/enterprise/microsoft-365-networking-china",
+            "/microsoft-365/networking/microsoft-365-vpn-split-tunnel",
+            "/microsoft-365/networking/microsoft-365-vpn-common-scenarios",
+            "/microsoft-365/networking/microsoft-365-vpn-implement-split-tunnel",
+            "/microsoft-365/networking/microsoft-365-vpn-securing-teams",
+            "/microsoft-365/networking/microsoft-365-vpn-stream-and-live-events",
+            "/microsoft-365/networking/microsoft-365-networking-china",
             "/windows/security/operating-system-security/network-security/vpn/vpn-office-365-optimization"
           ]
         },
@@ -246502,9 +246782,9 @@
             "Deploy",
             "ExpressRoute for Microsoft 365"
           ],
-          "landing": "/microsoft-365/enterprise/azure-expressroute",
+          "landing": "/microsoft-365/networking/azure-expressroute",
           "pages": [
-            "/microsoft-365/enterprise/implementing-expressroute"
+            "/microsoft-365/networking/implementing-expressroute"
           ]
         },
         {
@@ -246514,11 +246794,11 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/content-delivery-networks",
-            "/microsoft-365/enterprise/ipv6-support",
-            "/microsoft-365/enterprise/network-requests-in-office-2016-for-mac",
-            "/microsoft-365/enterprise/network-planning-and-performance",
-            "/microsoft-365/enterprise/monitor-connectivity"
+            "/microsoft-365/networking/content-delivery-networks",
+            "/microsoft-365/networking/ipv6-support",
+            "/microsoft-365/networking/network-requests-in-office-2016-for-mac",
+            "/microsoft-365/networking/network-planning-and-performance",
+            "/microsoft-365/networking/monitor-connectivity"
           ]
         },
         {
@@ -246529,13 +246809,13 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/microsoft-365-endpoints",
-            "/microsoft-365/enterprise/cloud-microsoft-domain",
-            "/microsoft-365/enterprise/managing-office-365-endpoints",
-            "/microsoft-365/enterprise/urls-and-ip-address-ranges",
-            "/microsoft-365/enterprise/microsoft-365-u-s-government-dod-endpoints",
-            "/microsoft-365/enterprise/microsoft-365-u-s-government-gcc-high-endpoints",
-            "/microsoft-365/enterprise/urls-and-ip-address-ranges-21vianet"
+            "/microsoft-365/networking/microsoft-365-endpoints",
+            "/microsoft-365/networking/cloud-microsoft-domain",
+            "/microsoft-365/networking/managing-office-365-endpoints",
+            "/microsoft-365/networking/urls-and-ip-address-ranges",
+            "/microsoft-365/networking/microsoft-365-u-s-government-dod-endpoints",
+            "/microsoft-365/networking/microsoft-365-u-s-government-gcc-high-endpoints",
+            "/microsoft-365/networking/urls-and-ip-address-ranges-21vianet"
           ]
         },
         {
@@ -246546,13 +246826,13 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/office-365-network-mac-perf-overview",
-            "/microsoft-365/enterprise/office-365-network-mac-perf-score",
-            "/microsoft-365/enterprise/office-365-network-mac-perf-insights",
-            "/microsoft-365/enterprise/office-365-network-mac-perf-nppdata",
-            "/microsoft-365/enterprise/office-365-network-mac-perf-nppdetails",
-            "/microsoft-365/enterprise/office-365-network-mac-perf-connection-blockers",
-            "/microsoft-365/enterprise/office-365-network-mac-perf-onboarding-tool"
+            "/microsoft-365/networking/office-365-network-mac-perf-overview",
+            "/microsoft-365/networking/office-365-network-mac-perf-score",
+            "/microsoft-365/networking/office-365-network-mac-perf-insights",
+            "/microsoft-365/networking/office-365-network-mac-perf-nppdata",
+            "/microsoft-365/networking/office-365-network-mac-perf-nppdetails",
+            "/microsoft-365/networking/office-365-network-mac-perf-connection-blockers",
+            "/microsoft-365/networking/office-365-network-mac-perf-onboarding-tool"
           ]
         },
         {
@@ -246561,7 +246841,7 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/tenant-roadmap-microsoft-365",
+            "/microsoft-365/tenant/tenant-roadmap-microsoft-365",
             "/microsoft-365/enterprise/cross-cloud-collaboration"
           ]
         },
@@ -246572,9 +246852,9 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/subscriptions-licenses-accounts-and-tenants-for-microsoft-cloud-offerings",
-            "/microsoft-365/enterprise/plan-for-third-party-ssl-certificates",
-            "/microsoft-365/enterprise/setup-guides-for-microsoft-365"
+            "/microsoft-365/tenant/subscriptions-licenses-accounts-and-tenants-for-microsoft-cloud-offerings",
+            "/microsoft-365/networking/plan-for-third-party-ssl-certificates",
+            "/microsoft-365/tenant/setup-guides-for-microsoft-365"
           ]
         },
         {
@@ -246586,8 +246866,8 @@
           "landing": null,
           "pages": [
             "/microsoft-365/enterprise/integrated-apps-and-azure-ads",
-            "/microsoft-365/enterprise/microsoft-365-integration",
-            "/microsoft-365/enterprise/azure-integration"
+            "/microsoft-365/tenant/microsoft-365-integration",
+            "/microsoft-365/networking/azure-integration"
           ]
         },
         {
@@ -246625,7 +246905,7 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/admin/setup/add-domain"
+            "/microsoft-365/domains/add-domain"
           ]
         },
         {
@@ -246636,7 +246916,7 @@
           "landing": null,
           "pages": [
             "/microsoft-365/enterprise/microsoft-365-service-health",
-            "/microsoft-365/enterprise/setup-guides-for-microsoft-365"
+            "/microsoft-365/tenant/setup-guides-for-microsoft-365"
           ]
         },
         {
@@ -246678,7 +246958,7 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/microsoft-365-inter-tenant-collaboration",
+            "/microsoft-365/tenant/microsoft-365-inter-tenant-collaboration",
             "/microsoft-365/enterprise/cross-tenant-mailbox-migration",
             "/microsoft-365/enterprise/cross-tenant-multitenant-migration",
             "/microsoft-365/enterprise/cross-tenant-identity-mapping",
@@ -246693,14 +246973,14 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/plan-multi-tenant-org-overview",
-            "/microsoft-365/enterprise/set-up-multi-tenant-org",
-            "/microsoft-365/enterprise/join-leave-multi-tenant-org",
-            "/microsoft-365/enterprise/sync-users-multi-tenant-orgs",
-            "/microsoft-365/enterprise/multi-tenant-people-search",
-            "/microsoft-365/enterprise/manage-multitenant-org-settings",
+            "/microsoft-365/tenant/plan-multi-tenant-org-overview",
+            "/microsoft-365/tenant/set-up-multi-tenant-org",
+            "/microsoft-365/tenant/join-leave-multi-tenant-org",
+            "/microsoft-365/tenant/sync-users-multi-tenant-orgs",
+            "/microsoft-365/tenant/multi-tenant-people-search",
+            "/microsoft-365/tenant/manage-multitenant-org-settings",
             "/microsoft-365/enterprise/enable-cross-tenant-room-discovery-for-mto",
-            "/microsoft-365/enterprise/multitenant-org-faq"
+            "/microsoft-365/tenant/multitenant-org-faq"
           ]
         },
         {
@@ -246765,8 +247045,8 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/deploy-identity-solution-overview",
-            "/microsoft-365/enterprise/deploy-identity-solution-identity-model",
+            "/microsoft-365/identity/deploy-identity-solution-overview",
+            "/microsoft-365/identity/deploy-identity-solution-identity-model",
             "/microsoft-365/enterprise/protect-your-global-administrator-accounts",
             "/microsoft-365/enterprise/microsoft-365-secure-sign-in"
           ]
@@ -246778,7 +247058,7 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/cloud-only-identities"
+            "/microsoft-365/identity/cloud-only-identities"
           ]
         },
         {
@@ -246789,9 +247069,9 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/prepare-for-directory-synchronization",
-            "/microsoft-365/enterprise/prepare-a-non-routable-domain-for-directory-synchronization",
-            "/microsoft-365/enterprise/set-up-directory-synchronization"
+            "/microsoft-365/identity/prepare-for-directory-synchronization",
+            "/microsoft-365/identity/prepare-a-non-routable-domain-for-directory-synchronization",
+            "/microsoft-365/identity/set-up-directory-synchronization"
           ]
         },
         {
@@ -246803,10 +247083,10 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/hybrid-solutions",
+            "/microsoft-365/tenant/hybrid-solutions",
             "/entra/identity/saas-apps/sharepoint-on-premises-tutorial",
-            "/microsoft-365/enterprise/connect-an-on-premises-network-to-a-microsoft-azure-virtual-network",
-            "/microsoft-365/enterprise/deploy-microsoft-365-directory-synchronization-dirsync-in-microsoft-azure"
+            "/microsoft-365/networking/connect-an-on-premises-network-to-a-microsoft-azure-virtual-network",
+            "/microsoft-365/identity/deploy-microsoft-365-directory-synchronization-dirsync-in-microsoft-azure"
           ]
         },
         {
@@ -246816,9 +247096,9 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/assign-licenses-to-user-accounts",
-            "/microsoft-365/enterprise/manage-microsoft-365-passwords",
-            "/microsoft-365/enterprise/manage-microsoft-365-identity-governance"
+            "/microsoft-365/identity/assign-licenses-to-user-accounts",
+            "/microsoft-365/identity/manage-microsoft-365-passwords",
+            "/microsoft-365/identity/manage-microsoft-365-identity-governance"
           ]
         },
         {
@@ -246829,8 +247109,8 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/manage-microsoft-365-accounts",
-            "/microsoft-365/enterprise/add-several-users-at-the-same-time"
+            "/microsoft-365/identity/manage-microsoft-365-accounts",
+            "/microsoft-365/identity/add-several-users-at-the-same-time"
           ]
         },
         {
@@ -246843,7 +247123,7 @@
           "pages": [
             "/microsoft-365/enterprise/manage-creation-of-groups",
             "/microsoft-365/enterprise/groups-naming-policy",
-            "/microsoft-365/enterprise/manage-microsoft-365-groups"
+            "/microsoft-365/identity/manage-microsoft-365-groups"
           ]
         },
         {
@@ -246854,10 +247134,10 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/view-directory-synchronization-status",
-            "/microsoft-365/enterprise/identify-directory-synchronization-errors",
-            "/microsoft-365/enterprise/fix-problems-with-directory-synchronization",
-            "/microsoft-365/enterprise/turn-off-directory-synchronization"
+            "/microsoft-365/identity/view-directory-synchronization-status",
+            "/microsoft-365/identity/identify-directory-synchronization-errors",
+            "/microsoft-365/identity/fix-problems-with-directory-synchronization",
+            "/microsoft-365/identity/turn-off-directory-synchronization"
           ]
         },
         {
@@ -246866,13 +247146,13 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/m365-dr-what-is-data-residency",
-            "/microsoft-365/enterprise/m365-dr-key-terms-definitions",
-            "/microsoft-365/enterprise/m365-dr-compare-offerings",
-            "/microsoft-365/enterprise/m365-dr-choose-solution",
-            "/microsoft-365/enterprise/m365-dr-product-terms",
-            "/microsoft-365/enterprise/m365-dr-eu-data-boundary",
-            "/microsoft-365/enterprise/m365-dr-service-copilot"
+            "/microsoft-365/data-residency/m365-dr-what-is-data-residency",
+            "/microsoft-365/data-residency/m365-dr-key-terms-definitions",
+            "/microsoft-365/data-residency/m365-dr-compare-offerings",
+            "/microsoft-365/data-residency/m365-dr-choose-solution",
+            "/microsoft-365/data-residency/m365-dr-product-terms",
+            "/microsoft-365/data-residency/m365-dr-eu-data-boundary",
+            "/microsoft-365/data-residency/m365-dr-service-copilot"
           ]
         },
         {
@@ -246882,13 +247162,13 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/m365-dr-adr-overview",
-            "/microsoft-365/enterprise/m365-dr-adr-commitments",
-            "/microsoft-365/enterprise/m365-dr-adr-prerequisites",
-            "/microsoft-365/enterprise/m365-dr-adr-license-management",
-            "/microsoft-365/enterprise/m365-dr-adr-initiate-migration",
-            "/microsoft-365/enterprise/m365-dr-adr-migration-status",
-            "/microsoft-365/enterprise/m365-dr-adr-user-experience"
+            "/microsoft-365/data-residency/m365-dr-adr-overview",
+            "/microsoft-365/data-residency/m365-dr-adr-commitments",
+            "/microsoft-365/data-residency/m365-dr-adr-prerequisites",
+            "/microsoft-365/data-residency/m365-dr-adr-license-management",
+            "/microsoft-365/data-residency/m365-dr-adr-initiate-migration",
+            "/microsoft-365/data-residency/m365-dr-adr-migration-status",
+            "/microsoft-365/data-residency/m365-dr-adr-user-experience"
           ]
         },
         {
@@ -246898,8 +247178,8 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/microsoft-365-multi-geo",
-            "/microsoft-365/enterprise/microsoft-365-multi-geo-commitments"
+            "/microsoft-365/data-residency/microsoft-365-multi-geo",
+            "/microsoft-365/data-residency/microsoft-365-multi-geo-commitments"
           ]
         },
         {
@@ -246910,9 +247190,9 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/plan-for-multi-geo",
-            "/microsoft-365/enterprise/administering-a-multi-geo-environment",
-            "/microsoft-365/enterprise/multi-geo-user-experience"
+            "/microsoft-365/data-residency/plan-for-multi-geo",
+            "/microsoft-365/data-residency/administering-a-multi-geo-environment",
+            "/microsoft-365/data-residency/multi-geo-user-experience"
           ]
         },
         {
@@ -246923,11 +247203,11 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/multi-geo-tenant-configuration",
-            "/microsoft-365/enterprise/configure-multi-geo-in-region-routing",
+            "/microsoft-365/data-residency/multi-geo-tenant-configuration",
+            "/microsoft-365/data-residency/configure-multi-geo-in-region-routing",
             "/entra/identity/hybrid/connect/how-to-connect-sync-feature-preferreddatalocation",
-            "/microsoft-365/enterprise/configure-search-for-multi-geo",
-            "/microsoft-365/enterprise/m365-multi-geo-user-testing"
+            "/microsoft-365/data-residency/configure-search-for-multi-geo",
+            "/microsoft-365/data-residency/m365-multi-geo-user-testing"
           ]
         },
         {
@@ -246938,11 +247218,11 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/add-a-sharepoint-geo-admin",
-            "/microsoft-365/enterprise/restrict-content-to-geo-location",
-            "/microsoft-365/enterprise/multi-geo-ediscovery-configuration",
-            "/microsoft-365/enterprise/multi-geo-add-group-with-pdl",
-            "/microsoft-365/enterprise/delete-a-geo-location"
+            "/microsoft-365/data-residency/add-a-sharepoint-geo-admin",
+            "/microsoft-365/data-residency/restrict-content-to-geo-location",
+            "/microsoft-365/data-residency/multi-geo-ediscovery-configuration",
+            "/microsoft-365/data-residency/multi-geo-add-group-with-pdl",
+            "/microsoft-365/data-residency/delete-a-geo-location"
           ]
         },
         {
@@ -246952,16 +247232,16 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/m365-dr-service-exo",
-            "/microsoft-365/enterprise/m365-dr-service-spo",
-            "/microsoft-365/enterprise/m365-dr-service-teams",
-            "/microsoft-365/enterprise/m365-dr-service-copilot-offerings",
+            "/microsoft-365/data-residency/m365-dr-service-exo",
+            "/microsoft-365/data-residency/m365-dr-service-spo",
+            "/microsoft-365/data-residency/m365-dr-service-teams",
+            "/microsoft-365/data-residency/m365-dr-service-copilot-offerings",
             "/microsoft-365/enterprise/m365-dr-service-agent365",
-            "/microsoft-365/enterprise/m365-dr-service-mdo-p1",
-            "/microsoft-365/enterprise/m365-dr-service-m365-web-apps",
-            "/microsoft-365/enterprise/m365-dr-service-viva-connections",
-            "/microsoft-365/enterprise/m365-dr-service-purview",
-            "/microsoft-365/enterprise/m365-dr-service-other"
+            "/microsoft-365/data-residency/m365-dr-service-mdo-p1",
+            "/microsoft-365/data-residency/m365-dr-service-m365-web-apps",
+            "/microsoft-365/data-residency/m365-dr-service-viva-connections",
+            "/microsoft-365/data-residency/m365-dr-service-purview",
+            "/microsoft-365/data-residency/m365-dr-service-other"
           ]
         },
         {
@@ -246971,11 +247251,11 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/m365-dr-data-location-faq",
-            "/microsoft-365/enterprise/m365-dr-data-location-card",
-            "/microsoft-365/enterprise/m365-dr-datacenter-locations",
-            "/microsoft-365/enterprise/m365-dr-services-data-location",
-            "/microsoft-365/enterprise/m365-dr-other-services-data-location"
+            "/microsoft-365/data-residency/m365-dr-data-location-faq",
+            "/microsoft-365/data-residency/m365-dr-data-location-card",
+            "/microsoft-365/data-residency/m365-dr-datacenter-locations",
+            "/microsoft-365/data-residency/m365-dr-services-data-location",
+            "/microsoft-365/data-residency/m365-dr-other-services-data-location"
           ]
         },
         {
@@ -246994,7 +247274,7 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/configure-services-and-applications",
+            "/microsoft-365/tenant/configure-services-and-applications",
             "/microsoft-365/enterprise/external-guest-access",
             "/exchange/exchange-online",
             "/sharepoint/introduction",
@@ -247003,7 +247283,7 @@
             "/microsoftteams/cloud-voice-landing-page",
             "/viva/engage/overview",
             "/microsoft-365/enterprise/activate-rms-in-microsoft-365",
-            "/microsoft-365/admin/manage/release-options-in-office-365"
+            "/microsoft-365/change-management/release-options-in-office-365"
           ]
         },
         {
@@ -247065,14 +247345,14 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/device-management-roadmap-microsoft-365"
+            "/microsoft-365/devices/device-management-roadmap-microsoft-365"
           ]
         },
         {
           "title": [
             "Manage Microsoft 365 with PowerShell"
           ],
-          "landing": "/microsoft-365/enterprise/manage-microsoft-365-with-microsoft-365-powershell",
+          "landing": "/microsoft-365/identity/manage-microsoft-365-with-microsoft-365-powershell",
           "pages": [
             "/powershell/exchange/connect-to-exchange-online-powershell",
             "/microsoftteams/teams-powershell-install",
@@ -247084,11 +247364,11 @@
             "Manage Microsoft 365 with PowerShell",
             "Get started"
           ],
-          "landing": "/microsoft-365/enterprise/getting-started-with-microsoft-365-powershell",
+          "landing": "/microsoft-365/powershell/getting-started-with-microsoft-365-powershell",
           "pages": [
-            "/microsoft-365/enterprise/why-you-need-to-use-microsoft-365-powershell",
-            "/microsoft-365/enterprise/connect-to-microsoft-365-powershell",
-            "/microsoft-365/enterprise/connect-to-all-microsoft-365-services-in-a-single-windows-powershell-window",
+            "/microsoft-365/powershell/why-you-need-to-use-microsoft-365-powershell",
+            "/microsoft-365/powershell/connect-to-microsoft-365-powershell",
+            "/microsoft-365/powershell/connect-to-all-microsoft-365-services-in-a-single-windows-powershell-window",
             "/microsoft-365/enterprise/use-windows-powershell-to-create-reports-in-microsoft-365",
             "/microsoft-365/enterprise/cmdlet-references-for-microsoft-365-services",
             "/microsoft-365/enterprise/microsoft-365-powershell-community-resources"
@@ -247099,7 +247379,7 @@
             "Manage Microsoft 365 with PowerShell",
             "User accounts, passwords, licenses, and groups"
           ],
-          "landing": "/microsoft-365/enterprise/manage-user-accounts-and-licenses-with-microsoft-365-powershell",
+          "landing": "/microsoft-365/identity/manage-user-accounts-and-licenses-with-microsoft-365-powershell",
           "pages": []
         },
         {
@@ -247110,13 +247390,13 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/create-user-accounts-with-microsoft-365-powershell",
-            "/microsoft-365/enterprise/view-user-accounts-with-microsoft-365-powershell",
-            "/microsoft-365/enterprise/configure-user-account-properties-with-microsoft-365-powershell",
-            "/microsoft-365/enterprise/assign-roles-to-user-accounts-with-microsoft-365-powershell",
-            "/microsoft-365/enterprise/delete-and-restore-user-accounts-with-microsoft-365-powershell",
-            "/microsoft-365/enterprise/block-user-accounts-with-microsoft-365-powershell",
-            "/microsoft-365/enterprise/manage-passwords-with-microsoft-365-powershell"
+            "/microsoft-365/identity/create-user-accounts-with-microsoft-365-powershell",
+            "/microsoft-365/identity/view-user-accounts-with-microsoft-365-powershell",
+            "/microsoft-365/identity/configure-user-account-properties-with-microsoft-365-powershell",
+            "/microsoft-365/identity/assign-roles-to-user-accounts-with-microsoft-365-powershell",
+            "/microsoft-365/identity/delete-and-restore-user-accounts-with-microsoft-365-powershell",
+            "/microsoft-365/identity/block-user-accounts-with-microsoft-365-powershell",
+            "/microsoft-365/identity/manage-passwords-with-microsoft-365-powershell"
           ]
         },
         {
@@ -247127,11 +247407,11 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/view-licenses-and-services-with-microsoft-365-powershell",
-            "/microsoft-365/enterprise/view-licensed-and-unlicensed-users-with-microsoft-365-powershell",
-            "/microsoft-365/enterprise/assign-licenses-to-user-accounts-with-microsoft-365-powershell",
-            "/microsoft-365/enterprise/view-account-license-and-service-details-with-microsoft-365-powershell",
-            "/microsoft-365/enterprise/remove-licenses-from-user-accounts-with-microsoft-365-powershell"
+            "/microsoft-365/identity/view-licenses-and-services-with-microsoft-365-powershell",
+            "/microsoft-365/identity/view-licensed-and-unlicensed-users-with-microsoft-365-powershell",
+            "/microsoft-365/identity/assign-licenses-to-user-accounts-with-microsoft-365-powershell",
+            "/microsoft-365/identity/view-account-license-and-service-details-with-microsoft-365-powershell",
+            "/microsoft-365/identity/remove-licenses-from-user-accounts-with-microsoft-365-powershell"
           ]
         },
         {
@@ -247141,9 +247421,9 @@
             "Licenses and services",
             "Disable access to services"
           ],
-          "landing": "/microsoft-365/enterprise/disable-access-to-services-with-microsoft-365-powershell",
+          "landing": "/microsoft-365/identity/disable-access-to-services-with-microsoft-365-powershell",
           "pages": [
-            "/microsoft-365/enterprise/disable-access-to-sway-with-microsoft-365-powershell"
+            "/microsoft-365/identity/disable-access-to-sway-with-microsoft-365-powershell"
           ]
         },
         {
@@ -247154,7 +247434,7 @@
           ],
           "landing": null,
           "pages": [
-            "/microsoft-365/enterprise/manage-security-groups-with-microsoft-365-powershell",
+            "/microsoft-365/identity/manage-security-groups-with-microsoft-365-powershell",
             "/microsoft-365/enterprise/manage-microsoft-365-groups-with-powershell",
             "/microsoft-365/enterprise/manage-folders-and-rules-feature"
           ]
@@ -247188,9 +247468,9 @@
             "Manage Microsoft 365 with PowerShell",
             "Manage Microsoft 365 with Windows PowerShell for Delegated Access partners"
           ],
-          "landing": "/microsoft-365/enterprise/manage-microsoft-365-with-windows-powershell-for-delegated-access-permissions-dap-p",
+          "landing": "/microsoft-365/identity/manage-microsoft-365-with-windows-powershell-for-delegated-access-permissions",
           "pages": [
-            "/microsoft-365/enterprise/add-a-domain-to-a-client-tenancy-with-windows-powershell-for-delegated-access-pe",
+            "/microsoft-365/identity/add-a-domain-to-a-client-tenancy-with-windows-powershell-for-delegated-access-pe",
             "/powershell/exchange/connect-to-exchange-online-powershell"
           ]
         },
@@ -247200,13 +247480,13 @@
           ],
           "landing": "/microsoft-365/enterprise/contoso-case-study",
           "pages": [
-            "/microsoft-365/enterprise/contoso-overview",
-            "/microsoft-365/enterprise/contoso-infra-needs",
-            "/microsoft-365/enterprise/contoso-networking",
-            "/microsoft-365/enterprise/contoso-identity",
-            "/microsoft-365/enterprise/contoso-win11",
+            "/microsoft-365/tenant/contoso-overview",
+            "/microsoft-365/tenant/contoso-infra-needs",
+            "/microsoft-365/networking/contoso-networking",
+            "/microsoft-365/identity/contoso-identity",
+            "/microsoft-365/devices/contoso-win11",
             "/microsoft-365/enterprise/contoso-o365pp",
-            "/microsoft-365/enterprise/contoso-mdm",
+            "/microsoft-365/devices/contoso-mdm",
             "/microsoft-365/enterprise/contoso-info-protect",
             "/microsoft-365/enterprise/contoso-security-summary"
           ]
@@ -249599,9 +249879,9 @@
     },
     {
       "path": "/microsoft-copilot-studio",
-      "since": "2026-12-15",
-      "sig": "dcab4c0156204946c9d5399c34ff67869b663aca",
-      "pages": 495,
+      "since": "2026-12-17",
+      "sig": "c64514d446c36ca0a97890e2c59de2eafc4759f4",
+      "pages": 496,
       "groups": [
         {
           "title": [],
@@ -249801,7 +250081,8 @@
           "landing": null,
           "pages": [
             "/microsoft-copilot-studio/agents-experience/authoring-select-agent-model",
-            "/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability"
+            "/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability",
+            "/microsoft-copilot-studio/agents-experience/prepare-agent-for-model-retirement"
           ]
         },
         {
@@ -250450,7 +250731,7 @@
             "/microsoft-copilot-studio/mcp-add-existing-server-to-agent",
             "/microsoft-copilot-studio/mcp-create-new-server",
             "/microsoft-copilot-studio/mcp-add-components-to-agent",
-            "/connectors/connector-reference/connector-reference-mcpserver-connectors",
+            "/mcp-servers/reference",
             "/microsoft-copilot-studio/mcp-troubleshooting",
             "/mcp-servers/mcp-certification"
           ]
@@ -251185,9 +251466,9 @@
     },
     {
       "path": "/microsoft-copilot-studio/guidance",
-      "since": "2026-11-30",
-      "sig": "38c8a53e3129a7e1a4c6ebc4931468d1c51f2c46",
-      "pages": 173,
+      "since": "2026-12-17",
+      "sig": "c9fcabc36699704015e0d9b8e7e9ef20ecb1b110",
+      "pages": 174,
       "groups": [
         {
           "title": [],
@@ -251553,6 +251834,7 @@
             "/microsoft-copilot-studio/guidance/kit-webchat-playground",
             "/microsoft-copilot-studio/guidance/kit-adaptive-cards-gallery",
             "/microsoft-copilot-studio/guidance/kit-agent-inventory",
+            "/microsoft-copilot-studio/guidance/kit-agent-change-tracker",
             "/microsoft-copilot-studio/guidance/kit-agent-debugger",
             "/microsoft-copilot-studio/guidance/kit-conversation-analyzer",
             "/microsoft-copilot-studio/guidance/kit-agent-value-dashboard",
@@ -252150,9 +252432,9 @@
     },
     {
       "path": "/microsoftteams",
-      "since": "2026-12-15",
-      "sig": "14f34af400e79b63c7316335b1978787615fe62d",
-      "pages": 1153,
+      "since": "2026-12-17",
+      "sig": "059540f23dafec999b95b35c81bde60150f89390",
+      "pages": 1152,
       "groups": [
         {
           "title": [],
@@ -252862,7 +253144,6 @@
           "landing": null,
           "pages": [
             "/microsoftteams/guest-access",
-            "/microsoftteams/chat-with-people-not-using-teams",
             "/microsoftteams/set-up-guests",
             "/microsoftteams/guest-experience",
             "/microsoftteams/collaborate-guests-cross-cloud"
@@ -265752,9 +266033,9 @@
     },
     {
       "path": "/power-apps/maker",
-      "since": "2026-12-15",
-      "sig": "c260c11198342325279e42566d2a8a776dbf444d",
-      "pages": 1040,
+      "since": "2026-12-17",
+      "sig": "10ee2d1513899c9c5f84db858981c6cd0fb9045a",
+      "pages": 1044,
       "groups": [
         {
           "title": [],
@@ -267740,7 +268021,11 @@
           "pages": [
             "/power-apps/mobile/native-apps/overview",
             "/power-apps/mobile/native-apps/quickstart-native-apps",
-            "/power-apps/mobile/native-apps/troubleshoot-native-apps"
+            "/power-apps/mobile/native-apps/edit-native-app",
+            "/power-apps/mobile/native-apps/offline-dataverse",
+            "/power-apps/mobile/native-apps/check-for-updates",
+            "/power-apps/mobile/native-apps/troubleshoot-native-apps",
+            "/power-apps/mobile/native-apps/faq"
           ]
         },
         {
@@ -276474,9 +276759,9 @@
     },
     {
       "path": "/power-platform/architecture",
-      "since": "2026-12-04",
-      "sig": "6bf3fe28c60acd73c9d06726a257a234fb226a4e",
-      "pages": 103,
+      "since": "2026-12-17",
+      "sig": "2fb3b3b939f61544b5eb2aecf02d1c1536c4436c",
+      "pages": 104,
       "groups": [
         {
           "title": [
@@ -276608,6 +276893,7 @@
             "/power-platform/architecture/reference-architectures/vendor-invoice-integration",
             "/power-platform/architecture/reference-architectures/domain-specific-language-rule-engine",
             "/power-platform/architecture/reference-architectures/multilingual-it-self-service-agent",
+            "/power-platform/architecture/reference-architectures/agent-operations-center",
             "/power-platform/architecture/reference-architectures/analyze-agent-conversation-transcripts",
             "/power-platform/architecture/reference-architectures/migrate-legacy-meetings",
             "/power-platform/architecture/reference-architectures/modernize-hr-support",
@@ -277449,9 +277735,9 @@
     },
     {
       "path": "/power-platform/power-fx",
-      "since": "2026-10-26",
-      "sig": "61fa571fcce956baebfddf89b2902ef86acfe5d9",
-      "pages": 127,
+      "since": "2026-12-17",
+      "sig": "e66a89cabfea7b6a398a716e7617f2f678f93a18",
+      "pages": 128,
       "groups": [
         {
           "title": [
@@ -277559,6 +277845,7 @@
             "/power-platform/power-fx/reference/function-left-mid-right",
             "/power-platform/power-fx/reference/function-len",
             "/power-platform/power-fx/reference/function-lower-upper-proper",
+            "/power-platform/power-fx/reference/function-mdmconfig",
             "/power-platform/power-fx/reference/function-mod",
             "/power-platform/power-fx/reference/function-showerror",
             "/power-platform/power-fx/reference/function-parsejson",
@@ -282105,9 +282392,9 @@
     },
     {
       "path": "/security/agentic-security",
-      "since": "2026-12-11",
-      "sig": "58df8c6de95343749bec0eaa0435c63523f000fd",
-      "pages": 49,
+      "since": "2026-12-17",
+      "sig": "abe98777edbb4dc1f1ad747d371773e352c89014",
+      "pages": 50,
       "groups": [
         {
           "title": [
@@ -282234,7 +282521,8 @@
           "pages": [
             "/security/agentic-security/posture-prioritization-agent",
             "/security/agentic-security/identity-risk-reduction-agent",
-            "/security/agentic-security/risk-reduction-agent"
+            "/security/agentic-security/risk-reduction-agent",
+            "/security/agentic-security/routine-time-vulnerability-shielding"
           ]
         },
         {
@@ -282966,9 +283254,9 @@
     },
     {
       "path": "/security/zero-trust",
-      "since": "2026-11-16",
-      "sig": "31d8cb52e01faa7b40309ee37d24663a36dd805f",
-      "pages": 193,
+      "since": "2026-12-17",
+      "sig": "7f6cbfdd3feecab2f686706bcdbebc8e4401d86d",
+      "pages": 201,
       "groups": [
         {
           "title": [],
@@ -283261,8 +283549,7 @@
             "/security/zero-trust/security-adoption-business-scenarios-overview",
             "/security/zero-trust/security-adoption-business-scenarios-technologies",
             "/security/zero-trust/security-adoption-scenario-secure-ai",
-            "/security/zero-trust/security-adoption-scenario-remote-work",
-            "/security/zero-trust/security-adoption-scenario-minimize-impact"
+            "/security/zero-trust/security-adoption-scenario-remote-work"
           ]
         },
         {
@@ -283287,6 +283574,48 @@
           "pages": [
             "/security/zero-trust/security-adoption-scenario-improve-posture",
             "/security/zero-trust/prioritizing-defense/improve-posture-to-get-ready-for-ai"
+          ]
+        },
+        {
+          "title": [
+            "Security Adoption Framework (SAF)",
+            "Business scenarios",
+            "Minimize damage from security incidents"
+          ],
+          "landing": null,
+          "pages": [
+            "/security/zero-trust/security-adoption-scenario-minimize-impact"
+          ]
+        },
+        {
+          "title": [
+            "Security Adoption Framework (SAF)",
+            "Business scenarios",
+            "Minimize damage from security incidents",
+            "Protect against AI-enabled attacks"
+          ],
+          "landing": null,
+          "pages": [
+            "/security/saf/scenarios/minimize-damage/ai-enabled-attacks-overview",
+            "/security/saf/scenarios/minimize-damage/ai-enabled-attacks-prepare",
+            "/security/saf/scenarios/minimize-damage/ai-enabled-attacks-contain-recover"
+          ]
+        },
+        {
+          "title": [
+            "Security Adoption Framework (SAF)",
+            "Business scenarios",
+            "Minimize damage from security incidents",
+            "Protect against AI-enabled attacks",
+            "Key tactical defenses"
+          ],
+          "landing": null,
+          "pages": [
+            "/security/saf/scenarios/minimize-damage/ai-enabled-attacks-tactical",
+            "/security/saf/scenarios/minimize-damage/ai-enabled-attacks-secure-app-identities",
+            "/security/saf/scenarios/minimize-damage/ai-enabled-attacks-secure-high-privilege-accounts",
+            "/security/saf/scenarios/minimize-damage/ai-enabled-attacks-secure-identity-stores-and-systems",
+            "/security/saf/scenarios/minimize-damage/ai-enabled-attacks-secure-internet-facing-applications"
           ]
         },
         {
@@ -304045,9 +304374,9 @@
     },
     {
       "path": "/sql/connect",
-      "since": "2026-12-15",
-      "sig": "f507a669f007a4bffecfb36232bfd13e6d69cd58",
-      "pages": 2800,
+      "since": "2026-12-17",
+      "sig": "3891e153e20f922f1c2923e36c2e0b733ae30715",
+      "pages": 2823,
       "groups": [
         {
           "title": [],
@@ -308044,14 +308373,98 @@
         },
         {
           "title": [
-            "Node.js"
+            "Node.js",
+            "Node.js driver for SQL Server - Tedious"
           ],
           "landing": null,
           "pages": [
-            "/sql/connect/node-js/node-js-driver-for-sql-server",
-            "/sql/connect/node-js/step-1-configure-development-environment-for-node-js-development",
-            "/sql/connect/node-js/step-2-create-a-sql-database-for-node-js-development",
-            "/sql/connect/node-js/step-3-proof-of-concept-connecting-to-sql-using-node-js"
+            "/sql/connect/node-js/tedious/node-js-driver-for-sql-server"
+          ]
+        },
+        {
+          "title": [
+            "Node.js",
+            "Node.js driver for SQL Server - Tedious",
+            "Get started"
+          ],
+          "landing": null,
+          "pages": [
+            "/sql/connect/node-js/tedious/install",
+            "/sql/connect/node-js/tedious/quickstart",
+            "/sql/connect/node-js/tedious/whats-new",
+            "/sql/connect/node-js/tedious/support-lifecycle"
+          ]
+        },
+        {
+          "title": [
+            "Node.js",
+            "Node.js driver for SQL Server - Tedious",
+            "Configure connections"
+          ],
+          "landing": null,
+          "pages": [
+            "/sql/connect/node-js/tedious/connection-configuration",
+            "/sql/connect/node-js/tedious/connection-options",
+            "/sql/connect/node-js/tedious/encryption-certificates",
+            "/sql/connect/node-js/tedious/authentication",
+            "/sql/connect/node-js/tedious/security-best-practices"
+          ]
+        },
+        {
+          "title": [
+            "Node.js",
+            "Node.js driver for SQL Server - Tedious",
+            "Work with data"
+          ],
+          "landing": null,
+          "pages": [
+            "/sql/connect/node-js/tedious/data-type-mappings",
+            "/sql/connect/node-js/tedious/queries-statements",
+            "/sql/connect/node-js/tedious/transactions",
+            "/sql/connect/node-js/tedious/error-handling",
+            "/sql/connect/node-js/tedious/stored-procedures",
+            "/sql/connect/node-js/tedious/bulk-operations",
+            "/sql/connect/node-js/tedious/table-valued-parameters",
+            "/sql/connect/node-js/tedious/streaming-results"
+          ]
+        },
+        {
+          "title": [
+            "Node.js",
+            "Node.js driver for SQL Server - Tedious",
+            "Deploy and operate"
+          ],
+          "landing": null,
+          "pages": [
+            "/sql/connect/node-js/tedious/connection-pooling",
+            "/sql/connect/node-js/tedious/azure-sql",
+            "/sql/connect/node-js/tedious/testing",
+            "/sql/connect/node-js/tedious/performance-tuning",
+            "/sql/connect/node-js/tedious/troubleshooting",
+            "/sql/connect/node-js/tedious/logging-diagnostics"
+          ]
+        },
+        {
+          "title": [
+            "Node.js",
+            "Node.js driver for SQL Server - Tedious",
+            "Migrate to Tedious"
+          ],
+          "landing": null,
+          "pages": [
+            "/sql/connect/node-js/tedious/migrate-to-tedious"
+          ]
+        },
+        {
+          "title": [
+            "Node.js",
+            "Node.js driver for SQL Server - Tedious",
+            "Reference"
+          ],
+          "landing": null,
+          "pages": [
+            "/sql/connect/node-js/tedious/limitations",
+            "/sql/connect/node-js/tedious/faq"
           ]
         },
         {
@@ -318757,9 +319170,9 @@
     },
     {
       "path": "/troubleshoot/azure/logic-apps",
-      "since": "2026-12-15",
-      "sig": "c8324ee906ae9c492d5fc18d8b3a3d36f51ce693",
-      "pages": 6,
+      "since": "2026-12-17",
+      "sig": "f5b440eaf4af63bd2915215b34f5fcb8dfe88546",
+      "pages": 9,
       "groups": [
         {
           "title": [],
@@ -318778,7 +319191,10 @@
             "/troubleshoot/azure/logic-apps/troubleshoot-connector-endpoint-network-connectivity",
             "/troubleshoot/azure/logic-apps/troubleshoot-connector-configuration-permission-failures",
             "/troubleshoot/azure/logic-apps/performance-troubleshooting-guide",
-            "/troubleshoot/azure/logic-apps/troubleshoot-standard-runtime-instability"
+            "/troubleshoot/azure/logic-apps/troubleshoot-designer-trigger-recurrence-failures",
+            "/troubleshoot/azure/logic-apps/troubleshoot-http-action-timeouts-throttling",
+            "/troubleshoot/azure/logic-apps/troubleshoot-standard-runtime-instability",
+            "/troubleshoot/azure/logic-apps/built-in-event-hubs-connector-best-practices-troubleshooting"
           ]
         }
       ]
@@ -330902,7 +331318,7 @@
     "/azure/cloud-adoption-framework/ai/platform": "2026-11-23",
     "/azure/cloud-adoption-framework/cloud-native": "2026-11-23",
     "/azure/cloud-adoption-framework/govern": "2026-11-23",
-    "/azure/cloud-adoption-framework/manage": "2026-11-23",
+    "/azure/cloud-adoption-framework/management": "2026-12-17",
     "/azure/cloud-adoption-framework/modernize": "2026-11-23",
     "/azure/cloud-adoption-framework/plan": "2026-11-23",
     "/azure/cloud-adoption-framework/ready/azure-best-practices": "2026-11-23",
@@ -332104,6 +332520,7 @@
     "/copilot/managed-runtime/developer/apps": "2026-12-11",
     "/copilot/managed-runtime/guidance/admin-playbook": "2026-12-11",
     "/copilot/managed-runtime/partner-integration": "2026-12-11",
+    "/copilot/managed-runtime/projects": "2026-12-17",
     "/copilot/plan": "2026-12-07",
     "/defender-cloud-apps/ops-guide": "2026-11-23",
     "/defender-endpoint/api": "2026-11-23",
@@ -332788,6 +333205,7 @@
     "/fabric/iq/plan/powertable-how-to-create-automation": "2026-11-30",
     "/fabric/iq/plan/powertable-how-to-insert-columns": "2026-11-23",
     "/fabric/iq/plan/powertable-layouts": "2026-11-23",
+    "/fabric/iq/plan/powertable-security": "2026-12-17",
     "/fabric/iq/plan/resources": "2026-11-23",
     "/fabric/iq/plan/resources/best-practices": "2026-11-23",
     "/fabric/iq/plan/resources/best-practices/parameters": "2026-12-15",
