@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T14:27:27.742Z",
+  "generatedAt": "2026-12-17T14:53:32.179Z",
   "sources": {
     "learn": "2026-12-17T14:27:27.742Z",
-    "docs": "2026-12-15T04:16:22.049Z"
+    "docs": "2026-12-17T14:53:32.179Z"
   },
   "entries": [
     {
@@ -566,6 +566,97 @@
       "status": 301
     },
     {
+      "path": "/azure/azure-managed-lustre/use-container-storage-interface-driver-dynamic-provisioning",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/azure/aks/azure-managed-lustre-dynamic-provisioning-reference",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/azure/azure-managed-lustre/use-container-storage-interface-driver-image-security",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/azure/aks/azure-managed-lustre-image-security",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/azure/azure-managed-lustre/use-container-storage-interface-driver-install",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/azure/aks/azure-managed-lustre-install",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/azure/azure-managed-lustre/use-container-storage-interface-driver-network-planning",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/azure/aks/azure-managed-lustre-network-planning",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/azure/azure-managed-lustre/use-container-storage-interface-driver-static-provisioning",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/azure/aks/azure-managed-lustre-static-provisioning",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/azure/azure-managed-lustre/use-container-storage-interface-driver-upgrade",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/azure/aks/azure-managed-lustre-uninstall",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/azure/azure-managed-lustre/use-csi-driver-kubernetes",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/azure/aks/azure-managed-lustre-overview",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
       "path": "/azure/azure-maps/azure-maps-event-grid-integration",
       "kind": "docs",
       "family": "docs",
@@ -995,6 +1086,58 @@
       "status": 301
     },
     {
+      "path": "/azure/cloud-adoption-framework/manage/administer",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/azure/cloud-adoption-framework/management/administer",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/azure/cloud-adoption-framework/manage/monitor",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/azure/cloud-adoption-framework/management/monitor",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/azure/cloud-adoption-framework/manage/protect",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/azure/cloud-adoption-framework/management/protect",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/azure/cloud-adoption-framework/manage/ready-cloud-operations",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/azure/cloud-adoption-framework/management/ready-cloud-operations",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
       "path": "/azure/cloud-adoption-framework/migrate/decommission-source-workload",
       "kind": "docs",
       "family": "docs",
@@ -1329,6 +1472,19 @@
       "parent": null,
       "firstSeen": "2026-12-04",
       "lastVerified": "2026-12-04",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/azure/cloud-adoption-framework/ready/landing-zone/design-area/management-monitor",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/azure/cloud-adoption-framework/platform/monitoring",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-17",
+      "lastVerified": "2026-12-17",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -4583,6 +4739,19 @@
       "status": 301
     },
     {
+      "path": "/azure/developer/azure-skills/skills/python-app-service-deploy",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/azure/developer/azure-skills/skills/app-service-deploy",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
       "path": "/azure/developer/terraform/azure-terraform-resource-provider/get-started-export-resources-portal",
       "kind": "docs",
       "family": "docs",
@@ -4904,6 +5073,19 @@
       "parent": null,
       "firstSeen": "2026-12-04",
       "lastVerified": "2026-12-04",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/azure/frontdoor/standard-premium/how-to-configure-https-custom-domain",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/azure/frontdoor/domain",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-17",
+      "lastVerified": "2026-12-17",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -7248,6 +7430,19 @@
       "status": 301
     },
     {
+      "path": "/dynamics365/customer-service/administer/presence-custom-presence",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/dynamics365/contact-center/administer/manage-presence",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
       "path": "/dynamics365/developer/reference/mcp-tools/decide_wem_time_off_request",
       "kind": "docs",
       "family": "docs",
@@ -7256,7 +7451,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-12-15",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -7269,7 +7464,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-12-15",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -7282,7 +7477,72 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-12-15",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/dynamics365/developer/reference/mcp-tools/summarize_account",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/dynamics365/developer/reference/mcp-tools/aggregate_account",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/dynamics365/developer/reference/mcp-tools/summarize_case",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/dynamics365/developer/reference/mcp-tools/aggregate_case",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/dynamics365/developer/reference/mcp-tools/summarize_case_actions",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/dynamics365/developer/reference/mcp-tools/aggregate_case_actions",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/dynamics365/developer/reference/mcp-tools/summarize_contact",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/dynamics365/developer/reference/mcp-tools/aggregate_contact",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/dynamics365/developer/reference/mcp-tools/translate_email",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/dynamics365/developer/reference/mcp-tools/translate_content",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-17",
+      "lastVerified": "2026-12-17",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -9232,7 +9492,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-12-15",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -9428,6 +9688,32 @@
       "parent": null,
       "firstSeen": "2026-11-02",
       "lastVerified": "2026-11-02",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/fabric/iq/plan/powertable-how-to-configure-security-settings",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/fabric/iq/plan/powertable-security/how-to-configure-security-overview",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/fabric/iq/plan/powertable-how-to-set-up-access-control",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/fabric/iq/plan/powertable-security/how-to-manage-access",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-17",
+      "lastVerified": "2026-12-17",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -9961,6 +10247,19 @@
       "parent": null,
       "firstSeen": "2026-11-02",
       "lastVerified": "2026-11-02",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/microsoft-365/commerce/subscriptions/what-are-cloud-subscriptions",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/microsoft-365/commerce/what-are-cloud-subscriptions",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-17",
+      "lastVerified": "2026-12-17",
       "evidence": "docs-redirect",
       "status": 301
     },

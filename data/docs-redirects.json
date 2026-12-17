@@ -560,6 +560,62 @@
     "lastSeen": "2026-10-26"
   },
   {
+    "from": "/azure/azure-managed-lustre/use-container-storage-interface-driver-dynamic-provisioning",
+    "to": "/azure/aks/azure-managed-lustre-dynamic-provisioning-reference",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
+  },
+  {
+    "from": "/azure/azure-managed-lustre/use-container-storage-interface-driver-image-security",
+    "to": "/azure/aks/azure-managed-lustre-image-security",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
+  },
+  {
+    "from": "/azure/azure-managed-lustre/use-container-storage-interface-driver-install",
+    "to": "/azure/aks/azure-managed-lustre-install",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
+  },
+  {
+    "from": "/azure/azure-managed-lustre/use-container-storage-interface-driver-network-planning",
+    "to": "/azure/aks/azure-managed-lustre-network-planning",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
+  },
+  {
+    "from": "/azure/azure-managed-lustre/use-container-storage-interface-driver-static-provisioning",
+    "to": "/azure/aks/azure-managed-lustre-static-provisioning",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
+  },
+  {
+    "from": "/azure/azure-managed-lustre/use-container-storage-interface-driver-upgrade",
+    "to": "/azure/aks/azure-managed-lustre-uninstall",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
+  },
+  {
+    "from": "/azure/azure-managed-lustre/use-csi-driver-kubernetes",
+    "to": "/azure/aks/azure-managed-lustre-overview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
+  },
+  {
     "from": "/azure/azure-maps/azure-maps-event-grid-integration",
     "to": "/azure/azure-maps/about-azure-maps",
     "kind": "moved",
@@ -904,6 +960,38 @@
     "lastSeen": "2026-11-02"
   },
   {
+    "from": "/azure/cloud-adoption-framework/manage/administer",
+    "to": "/azure/cloud-adoption-framework/management/administer",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/manage/monitor",
+    "to": "/azure/cloud-adoption-framework/management/monitor",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/manage/protect",
+    "to": "/azure/cloud-adoption-framework/management/protect",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/manage/ready-cloud-operations",
+    "to": "/azure/cloud-adoption-framework/management/ready-cloud-operations",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
+  },
+  {
     "from": "/azure/cloud-adoption-framework/migrate/decommission-source-workload",
     "to": "/azure/cloud-adoption-framework/migration/evaluation-decommission",
     "kind": "moved",
@@ -1110,6 +1198,14 @@
     "status": 301,
     "firstSeen": "2026-12-04",
     "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/cloud-adoption-framework/ready/landing-zone/design-area/management-monitor",
+    "to": "/azure/cloud-adoption-framework/platform/monitoring",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
   },
   {
     "from": "/azure/cloud-adoption-framework/resources/tools-templates",
@@ -3176,6 +3272,14 @@
     "lastSeen": "2026-11-16"
   },
   {
+    "from": "/azure/developer/azure-skills/skills/python-app-service-deploy",
+    "to": "/azure/developer/azure-skills/skills/app-service-deploy",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
+  },
+  {
     "from": "/azure/developer/terraform/azure-terraform-resource-provider/get-started-export-resources-portal",
     "to": "/azure/developer/terraform/azure-export-for-terraform/get-started-export-resources-portal",
     "kind": "moved",
@@ -3374,6 +3478,14 @@
     "status": 301,
     "firstSeen": "2026-12-04",
     "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/azure/frontdoor/standard-premium/how-to-configure-https-custom-domain",
+    "to": "/azure/frontdoor/domain",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
   },
   {
     "from": "/azure/healthcare-apis/fhir/smart-on-fhir-proxy",
@@ -5176,12 +5288,20 @@
     "lastSeen": "2026-10-12"
   },
   {
+    "from": "/dynamics365/customer-service/administer/presence-custom-presence",
+    "to": "/dynamics365/contact-center/administer/manage-presence",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
+  },
+  {
     "from": "/dynamics365/developer/reference/mcp-tools/decide_wem_time_off_request",
     "to": "/dynamics365/developer/reference/mcp-tools/decide_wem_supervisor_requests",
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-15"
+    "lastSeen": "2026-12-17"
   },
   {
     "from": "/dynamics365/developer/reference/mcp-tools/get_contact_summary",
@@ -5189,7 +5309,7 @@
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-15"
+    "lastSeen": "2026-12-17"
   },
   {
     "from": "/dynamics365/developer/reference/mcp-tools/get_insights",
@@ -5197,7 +5317,47 @@
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-15"
+    "lastSeen": "2026-12-17"
+  },
+  {
+    "from": "/dynamics365/developer/reference/mcp-tools/summarize_account",
+    "to": "/dynamics365/developer/reference/mcp-tools/aggregate_account",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
+  },
+  {
+    "from": "/dynamics365/developer/reference/mcp-tools/summarize_case",
+    "to": "/dynamics365/developer/reference/mcp-tools/aggregate_case",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
+  },
+  {
+    "from": "/dynamics365/developer/reference/mcp-tools/summarize_case_actions",
+    "to": "/dynamics365/developer/reference/mcp-tools/aggregate_case_actions",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
+  },
+  {
+    "from": "/dynamics365/developer/reference/mcp-tools/summarize_contact",
+    "to": "/dynamics365/developer/reference/mcp-tools/aggregate_contact",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
+  },
+  {
+    "from": "/dynamics365/developer/reference/mcp-tools/translate_email",
+    "to": "/dynamics365/developer/reference/mcp-tools/translate_content",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
   },
   {
     "from": "/dynamics365/field-service/work-order-surveys",
@@ -19581,7 +19741,7 @@
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-15"
+    "lastSeen": "2026-12-17"
   },
   {
     "from": "/fabric/data-warehouse/migration-synapse-dedicated-sql-pool-warehouse",
@@ -19702,6 +19862,22 @@
     "status": 301,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-11-02"
+  },
+  {
+    "from": "/fabric/iq/plan/powertable-how-to-configure-security-settings",
+    "to": "/fabric/iq/plan/powertable-security/how-to-configure-security-overview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
+  },
+  {
+    "from": "/fabric/iq/plan/powertable-how-to-set-up-access-control",
+    "to": "/fabric/iq/plan/powertable-security/how-to-manage-access",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
   },
   {
     "from": "/fabric/real-time-hub/add-source-azure-diagnostic-logs-metrics",
@@ -20094,6 +20270,14 @@
     "status": 301,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-11-02"
+  },
+  {
+    "from": "/microsoft-365/commerce/subscriptions/what-are-cloud-subscriptions",
+    "to": "/microsoft-365/commerce/what-are-cloud-subscriptions",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
   },
   {
     "from": "/microsoft-365/copilot",
