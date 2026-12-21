@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "learn": {
-    "generatedAt": "2026-12-17T14:26:31.947Z",
-    "runId": "50075508416",
-    "modules": 3463,
+    "generatedAt": "2026-12-21T16:55:18.375Z",
+    "runId": "50851560793",
+    "modules": 3470,
     "removed": 48,
     "outOfScope": 70,
-    "totalApiModules": 3535,
+    "totalApiModules": 3542,
     "unitUrlsRefreshedAt": "2026-12-11",
-    "unitHierarchyRequests": 79,
+    "unitHierarchyRequests": 160,
     "unitHierarchyFailures": 0,
     "unitUrlsNull": 0,
     "unitHierarchyNotFound": 0,
@@ -24,25 +24,25 @@
       "studyGuides": 64
     },
     "catalogChanges": {
-      "removed": 132,
-      "moved": 70,
-      "unverified": 0,
-      "newRemoved": 2,
-      "newMoved": 2,
-      "resurrected": 0,
-      "probed": 104
-    },
-    "contentChanges": {
-      "removed": 133,
+      "removed": 134,
       "moved": 70,
       "unverified": 0,
       "newRemoved": 1,
       "newMoved": 0,
       "resurrected": 0,
-      "probed": 99
+      "probed": 101
     },
-    "catalogGeneratedAt": "2026-12-17T14:26:31.947Z",
-    "contentGeneratedAt": "2026-12-17T14:27:27.742Z"
+    "contentChanges": {
+      "removed": 134,
+      "moved": 70,
+      "unverified": 0,
+      "newRemoved": 0,
+      "newMoved": 0,
+      "resurrected": 0,
+      "probed": 100
+    },
+    "catalogGeneratedAt": "2026-12-21T16:55:18.375Z",
+    "contentGeneratedAt": "2026-12-21T16:56:38.305Z"
   },
   "docs": {
     "generatedAt": "2026-12-17T14:53:32.179Z",

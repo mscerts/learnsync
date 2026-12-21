@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-17T14:27:27.742Z",
+  "lastChecked": "2026-12-21T16:56:38.305Z",
   "learningPaths": [
     {
       "uid": "learn-bizapps.accident-tracking-app",
@@ -5465,7 +5465,7 @@
       "uid": "learn.wwl.automate-optimize-endpoint-management-intune",
       "title": "Automate and optimize endpoint management using Microsoft Intune",
       "path": "/training/paths/automate-optimize-endpoint-management-intune",
-      "lastModified": "2026-10-26T17:13:00+00:00",
+      "lastModified": "2026-12-18T00:10:00+00:00",
       "modules": [
         "/training/modules/automate-endpoint-management-powershell-graph",
         "/training/modules/optimize-device-management-ai-copilot",
@@ -6083,7 +6083,7 @@
       "uid": "learn.wwl.configure-manage-m365-tenants-workloads",
       "title": "Configure and manage Microsoft 365 tenants and workloads",
       "path": "/training/paths/configure-manage-microsoft-365-tenants-workloads",
-      "lastModified": "2026-10-26T17:13:00+00:00",
+      "lastModified": "2026-12-18T00:10:00+00:00",
       "modules": [
         "/training/modules/provision-brand-microsoft-365-tenant",
         "/training/modules/license-microsoft-365-ai-services",
@@ -6400,7 +6400,7 @@
       "uid": "learn.wwl.deliver-cloud-hosted-desktops",
       "title": "Deliver cloud-hosted desktops using Azure Virtual Desktop and Windows 365",
       "path": "/training/paths/deliver-cloud-hosted-desktops",
-      "lastModified": "2026-10-26T17:13:00+00:00",
+      "lastModified": "2026-12-18T00:10:00+00:00",
       "modules": [
         "/training/modules/explore-windows-365-intune",
         "/training/modules/configure-manage-windows-365-intune",
@@ -7393,7 +7393,7 @@
       "uid": "learn.wwl.extend-intune-suite",
       "title": "Extend endpoint capabilities using Microsoft Intune Suite",
       "path": "/training/paths/extend-intune-suite",
-      "lastModified": "2026-10-26T17:13:00+00:00",
+      "lastModified": "2026-12-18T00:10:00+00:00",
       "modules": [
         "/training/modules/explore-intune-suite-capabilities",
         "/training/modules/implement-remote-help",
@@ -7717,7 +7717,7 @@
       "uid": "learn.wwl.govern-secure-microsoft-365-tenants-workloads",
       "title": "Govern and secure Microsoft 365 tenants and workloads",
       "path": "/training/paths/govern-secure-microsoft-365-tenants-workloads",
-      "lastModified": "2026-10-26T17:13:00+00:00",
+      "lastModified": "2026-12-18T00:10:00+00:00",
       "modules": [
         "/training/modules/provision-govern-identities-entra",
         "/training/modules/implement-authentication-access-entra",
@@ -8470,7 +8470,7 @@
       "uid": "learn.wwl.manage-applications-intune",
       "title": "Manage applications using Microsoft Intune",
       "path": "/training/paths/manage-applications-intune",
-      "lastModified": "2026-10-26T17:13:00+00:00",
+      "lastModified": "2026-12-18T00:10:00+00:00",
       "modules": [
         "/training/modules/deploy-manage-applications-intune",
         "/training/modules/implement-application-protection-intune",
@@ -8559,7 +8559,7 @@
       "uid": "learn.wwl.manage-maintain-devices-intune",
       "title": "Manage and maintain devices using Microsoft Intune",
       "path": "/training/paths/manage-maintain-devices-intune",
-      "lastModified": "2026-10-26T17:13:00+00:00",
+      "lastModified": "2026-12-18T00:10:00+00:00",
       "modules": [
         "/training/modules/configure-device-profiles-intune",
         "/training/modules/monitor-maintain-devices-intune",
@@ -8641,7 +8641,7 @@
       "uid": "learn.wwl.manage-secure-microsoft-365-ai-services",
       "title": "Manage and secure Microsoft 365 AI services",
       "path": "/training/paths/manage-secure-microsoft-365-ai-services",
-      "lastModified": "2026-10-26T17:13:00+00:00",
+      "lastModified": "2026-12-18T00:10:00+00:00",
       "modules": [
         "/training/modules/enable-manage-microsoft-365-copilot",
         "/training/modules/configure-copilot-settings-extensibility",
@@ -8696,7 +8696,7 @@
       "uid": "learn.wwl.manage-teams-voice",
       "title": "MS-721 Manage Teams collaboration communications systems",
       "path": "/training/paths/manage-teams-voice",
-      "lastModified": "2026-10-26T17:13:00+00:00",
+      "lastModified": "2026-12-18T00:10:00+00:00",
       "modules": [
         "/training/modules/manage-meetings-virtual-events-experiences",
         "/training/modules/guided-project-create-assign-teams-policies.introduction",
@@ -9190,7 +9190,7 @@
       "uid": "learn.wwl.plan-configure-teams-voice",
       "title": "MS-721 Plan and design Teams collaboration communications systems",
       "path": "/training/paths/plan-configure-teams-voice",
-      "lastModified": "2026-10-26T17:13:00+00:00",
+      "lastModified": "2026-12-18T00:10:00+00:00",
       "modules": [
         "/training/modules/introduction-teams-meetings-calling",
         "/training/modules/plan-teams-phone-system",
@@ -9286,7 +9286,7 @@
       "uid": "learn.wwl.prepare-infrastructure-devices-intune-microsoft-entra-id",
       "title": "Prepare infrastructure for devices using Microsoft Intune and Microsoft Entra ID",
       "path": "/training/paths/prepare-infrastructure-devices-intune-microsoft-entra-id",
-      "lastModified": "2026-10-26T17:13:00+00:00",
+      "lastModified": "2026-12-18T00:10:00+00:00",
       "modules": [
         "/training/modules/understand-intune-strategies",
         "/training/modules/configure-entraid-device-management",
@@ -9680,7 +9680,7 @@
       "uid": "learn.wwl.protect-devices-intune",
       "title": "Protect devices using Microsoft Intune",
       "path": "/training/paths/protect-devices-intune",
-      "lastModified": "2026-10-26T17:13:00+00:00",
+      "lastModified": "2026-12-18T00:10:00+00:00",
       "modules": [
         "/training/modules/implement-defender-endpoint-intune",
         "/training/modules/implement-device-encryption",
@@ -10341,7 +10341,7 @@
       "uid": "learn.wwl.support-operational-excellence-intune",
       "title": "Support operational excellence and readiness using Microsoft Intune",
       "path": "/training/paths/support-operational-excellence-intune",
-      "lastModified": "2026-10-26T17:13:00+00:00",
+      "lastModified": "2026-12-18T00:10:00+00:00",
       "modules": [
         "/training/modules/implement-reporting-data-visibility",
         "/training/modules/apply-rbac-admin-delegation",
@@ -12144,7 +12144,7 @@
       "uid": "certification.developing-ai-enabled-database-solutions",
       "title": "Microsoft Certified: SQL AI Developer Associate",
       "path": "/credentials/certifications/developing-ai-enabled-database-solutions",
-      "lastModified": "2026-12-15T21:17:00+00:00",
+      "lastModified": "2026-12-17T20:00:00+00:00",
       "exams": []
     },
     {
@@ -14378,259 +14378,259 @@
   "studyGuides": [
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0100",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0200",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0302",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0501",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0502",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-1002",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-1003",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-1004",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-1008",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2001",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2003",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2006",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2007",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2014",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2015",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3001",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3008",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3019",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3020",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3021",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3022",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3030",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3031",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3032",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3034",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5002",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5003",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5004",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5007",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5009",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5010",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-6000",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-6006",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-6500",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-6501",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-7001",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-7002",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ab-100",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ai-500",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ai-900",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ai-901",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-220",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-305",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-400",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-401",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-600",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-720",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-800",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-801",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-802",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-210",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-220",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-240",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-335",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-700",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-102",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-220",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-500",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-720",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-740",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/pl-200",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/pl-400",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/pl-600",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/sc-100",
-      "checked": "2026-12-17"
+      "checked": "2026-12-21"
     }
   ],
   "unverifiedStudyGuides": [],

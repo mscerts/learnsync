@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastChecked": "2026-12-17T14:26:31.947Z",
+  "lastChecked": "2026-12-21T16:55:18.375Z",
   "sourceApi": "https://learn.microsoft.com/api/catalog/?type=modules,units,products,subjects",
   "categoryFilter": [
     "azure",
@@ -54,8 +54,8 @@
     "windows-server",
     "office-word"
   ],
-  "totalModules": 3463,
-  "totalApiModules": 3535,
+  "totalModules": 3470,
+  "totalApiModules": 3542,
   "unitUrlsRefreshedAt": "2026-12-11",
   "modules": [
     {
@@ -3716,7 +3716,7 @@
         "/training/modules/work-with-data-source-limits-powerapps-canvas-app/5-summary"
       ],
       "lastModified": "2026-10-27T17:09:00+00:00",
-      "unitSig": "4f7838cd472b6ec7a95d3f4d5a0a72982a93b662"
+      "unitSig": "fef52781c1c6e2d546b964699bedf80d1844986c"
     },
     {
       "uid": "learn-bizapps.data-visualization-reports-power-bi",
@@ -4366,7 +4366,7 @@
         "How to explain and train workflows (advanced)",
         "How to explain and train prompts, Dragon Copilot Chat, and clinical reference sources (advanced)",
         "How to explain and train templates (advanced)",
-        "Check your knowledge",
+        "Module assessment",
         "Summary"
       ],
       "unitUrls": [
@@ -4377,8 +4377,8 @@
         "/training/modules/dragon-copilot-how-to-train-advanced-skills/check",
         "/training/modules/dragon-copilot-how-to-train-advanced-skills/summary"
       ],
-      "lastModified": "2026-11-10T00:12:00+00:00",
-      "unitSig": "9da53e009fa6d224e641283fb31d280fb7da67f1"
+      "lastModified": "2026-12-17T18:12:00+00:00",
+      "unitSig": "83f9ddf1b3bd92666cebd926d71c6d5bbb9b8c85"
     },
     {
       "uid": "learn-bizapps.dragon-copilot-how-to-train-basics",
@@ -4436,7 +4436,7 @@
         "How to explain and train workflows (basics)",
         "How to explain and train prompts (basics)",
         "How to explain and train templates (basics)",
-        "Check your knowledge",
+        "Module assessment",
         "Summary"
       ],
       "unitUrls": [
@@ -4449,8 +4449,8 @@
         "/training/modules/dragon-copilot-how-to-train-enhanced-skills/check",
         "/training/modules/dragon-copilot-how-to-train-enhanced-skills/summary"
       ],
-      "lastModified": "2026-11-09T18:09:00+00:00",
-      "unitSig": "0df5998a082807717347ee9e2457dc07b25f53f4"
+      "lastModified": "2026-12-17T18:12:00+00:00",
+      "unitSig": "cb4456158806d295af154b0976ac625c490525ad"
     },
     {
       "uid": "learn-bizapps.dragon-copilot-introduction-to-practical-application-exercises",
@@ -4499,7 +4499,7 @@
         "Introduction",
         "Trainer checklist",
         "Resources",
-        "Check your knowledge",
+        "Module assessment",
         "Summary"
       ],
       "unitUrls": [
@@ -4509,8 +4509,8 @@
         "/training/modules/dragon-copilot-learn-to-train-summary/check",
         "/training/modules/dragon-copilot-learn-to-train-summary/summary"
       ],
-      "lastModified": "2026-11-21T00:09:00+00:00",
-      "unitSig": "eaa423ba3556df2c047450bc2d8f656fab7f2571"
+      "lastModified": "2026-12-18T00:05:00+00:00",
+      "unitSig": "1db88bca689b4f40ba8154fc658e1ae03cf944bf"
     },
     {
       "uid": "learn-bizapps.dragon-copilot-nurses-verbalization-module",
@@ -4668,7 +4668,7 @@
         "Introduction",
         "How to assess Dragon Copilot issues",
         "How to advise learners with Dragon Copilot issues",
-        "Check your knowledge",
+        "Module assessment",
         "Summary"
       ],
       "unitUrls": [
@@ -4678,8 +4678,8 @@
         "/training/modules/dragon-copilot-troubleshooting/check",
         "/training/modules/dragon-copilot-troubleshooting/summary"
       ],
-      "lastModified": "2026-10-27T17:09:00+00:00",
-      "unitSig": "3c4a41a5617cc14e2e5ec351ae8dfae8fd2999d1"
+      "lastModified": "2026-12-17T18:12:00+00:00",
+      "unitSig": "4e4afac241f45a722986eaaea8cf30f83b27204f"
     },
     {
       "uid": "learn-bizapps.dragon-copilot-welcome-to-learn-to-train",
@@ -16676,8 +16676,8 @@
         "/training/modules/application-performance-monitor/4-check",
         "/training/modules/application-performance-monitor/5-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "c62664bd5c51612f849f8173a460f08e44e6531a"
+      "lastModified": "2026-12-18T17:07:00+00:00",
+      "unitSig": "b013b3665d4ecb0a79a9f1bd81c654bf19c0f538"
     },
     {
       "uid": "learn-dynamics.application-types",
@@ -17234,8 +17234,8 @@
         "/training/modules/budget-fixed-assets/6-check",
         "/training/modules/budget-fixed-assets/7-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "ca1053aeb924a027fb0deeb4153afe2096631460"
+      "lastModified": "2026-12-17T17:12:00+00:00",
+      "unitSig": "bc4b99292ff6ac8ff076fd6be5a212b218f35a66"
     },
     {
       "uid": "learn-dynamics.budgets-exchange-rates-dynamics-365-business-central",
@@ -18062,8 +18062,8 @@
         "/training/modules/calculate-post-depreciations/5-check",
         "/training/modules/calculate-post-depreciations/6-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "6922e9a048446e2de7d75c7466c043d6edbf11bb"
+      "lastModified": "2026-12-18T17:07:00+00:00",
+      "unitSig": "1702a878616305fc3b057ef885f1f210f9b75c4b"
     },
     {
       "uid": "learn-dynamics.capacity-plan-asset-management",
@@ -18365,8 +18365,8 @@
         "/training/modules/close-fiscal-year-dynamics-365-business-central/6-check",
         "/training/modules/close-fiscal-year-dynamics-365-business-central/7-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "92a18c26e4c5c2588417bafd275aae2dc29c1589"
+      "lastModified": "2026-12-18T17:07:00+00:00",
+      "unitSig": "6e3eac228e4b76f56b6fa592fa04407935a36186"
     },
     {
       "uid": "learn-dynamics.close-job",
@@ -18647,7 +18647,7 @@
         "/training/modules/configure-advanced-channel-settings-contact-center/8-summary"
       ],
       "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "6576dd35c39e32d4e1894591bd4b69cbd6f7741e"
+      "unitSig": "a69de4427c314e230ef2752a6a5caa0900df8fe4"
     },
     {
       "uid": "learn-dynamics.configure-and-process-postdated-checks-in-dynamics-365-finance-ops",
@@ -19075,8 +19075,8 @@
         "/training/modules/configure-depreciation-books/6-check",
         "/training/modules/configure-depreciation-books/7-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "443462e95b86510fa3a8a210d395fe3943761517"
+      "lastModified": "2026-12-17T17:12:00+00:00",
+      "unitSig": "93ba758bcbc0fbdd590a534ae53619ff5adc99d8"
     },
     {
       "uid": "learn-dynamics.configure-dynamics-365-sales",
@@ -19335,8 +19335,8 @@
         "/training/modules/configure-fixed-asset-depreciations/3-check",
         "/training/modules/configure-fixed-asset-depreciations/4-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "366d3ecbd64c6127d199b69a052c75505f057dba"
+      "lastModified": "2026-12-18T17:07:00+00:00",
+      "unitSig": "79cba84b1ef29c6b88dacd0137f1887283e41cbd"
     },
     {
       "uid": "learn-dynamics.configure-fixed-asset-setup-pages",
@@ -20438,8 +20438,8 @@
         "/training/modules/configure-voice-channel-contact-center/8-knowledge-check",
         "/training/modules/configure-voice-channel-contact-center/9-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "fb61fd3a327d6b3d3d6dec75afec0b429bf20252"
+      "lastModified": "2026-12-17T23:08:00+00:00",
+      "unitSig": "2d05550c8796f16c9052c37d481894271a0a48ef"
     },
     {
       "uid": "learn-dynamics.configure-warehouse-management-in-dynamics-365-finance-ops",
@@ -20744,8 +20744,8 @@
       ],
       "units": [
         "Introduction",
-        "Create stockkeeping units",
-        "Update a stockkeeping unit",
+        "Create stock keeping units",
+        "Update a stock keeping unit",
         "Require the entry of locations and variants",
         "Module assessment",
         "Summary"
@@ -20758,8 +20758,8 @@
         "/training/modules/control-inventory-multiple-locations/4-check",
         "/training/modules/control-inventory-multiple-locations/5-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "c127f94d04f957c5f3da59f2064cfec2a58245f2"
+      "lastModified": "2026-12-18T17:07:00+00:00",
+      "unitSig": "2ce7fd77e0104313b413de19b2e62eb436db92bf"
     },
     {
       "uid": "learn-dynamics.convert-engineering-product-supply-chain-management",
@@ -20911,8 +20911,8 @@
         "/training/modules/correct-entries/5-check",
         "/training/modules/correct-entries/6-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "465a2edc71ee050aea78eb05a33eaf80c9df823b"
+      "lastModified": "2026-12-17T17:12:00+00:00",
+      "unitSig": "efc1ac31d4a9e1090bddf896bc2594d62df5c8cd"
     },
     {
       "uid": "learn-dynamics.cost-accounting-dynamics-365-business-central",
@@ -21122,8 +21122,8 @@
         "/training/modules/create-classes-subclasses-locations/5-check",
         "/training/modules/create-classes-subclasses-locations/6-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "77f2d7f1b1fcd3f8ad90b259a8cf254ff59c08ad"
+      "lastModified": "2026-12-18T17:07:00+00:00",
+      "unitSig": "bc99a43f25c565dc91f2f53d37c4d87af840b509"
     },
     {
       "uid": "learn-dynamics.create-compensation-plans",
@@ -22935,7 +22935,7 @@
       "units": [
         "Introduction",
         "Data migration strategy overview",
-        "Exercise - Explore Salesforce migration with Dynamics 365 Activate",
+        "Simulation - Explore Salesforce migration with Dynamics 365 Activate",
         "Prepare for the Data migration workshop",
         "Conduct the Data migration strategy workshop",
         "Check your knowledge",
@@ -22950,8 +22950,8 @@
         "/training/modules/data-migration/5-check",
         "/training/modules/data-migration/6-summary"
       ],
-      "lastModified": "2026-12-16T23:08:00+00:00",
-      "unitSig": "befa9876b7e658e54949ab346c2aad120adfb7e9"
+      "lastModified": "2026-12-18T23:10:00+00:00",
+      "unitSig": "b2dde3cd10e4413cf94103eef827de677e9a56ee"
     },
     {
       "uid": "learn-dynamics.data-models",
@@ -24014,7 +24014,7 @@
         "/training/modules/configure-productivity-tools-contact-center/7-summary"
       ],
       "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "c1790ae6fe8ad40c76129ae3b1cad2706ce73be1"
+      "unitSig": "a6038ffce8a244381ce7e7b769a86bd3ba9b057b"
     },
     {
       "uid": "learn-dynamics.dyn365-contact-center.reach-customers-proactive-engagement-contact-center",
@@ -27278,8 +27278,8 @@
         "/training/modules/get-started-shopify-dynamics-365-business-central/check",
         "/training/modules/get-started-shopify-dynamics-365-business-central/summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "e1a6cbb62da8564663f1bc371741660338f90f04"
+      "lastModified": "2026-12-17T17:12:00+00:00",
+      "unitSig": "16192452bc09d67d730db9e3ed7fabc0125d3040"
     },
     {
       "uid": "learn-dynamics.get-started-source-control-finance-operations",
@@ -29051,7 +29051,7 @@
         "Explore how to administer projects",
         "Discover service management capabilities",
         "Business Central manufacturing capabilities",
-        "Business Central Human Resources capabilities",
+        "Business Central human resources capabilities",
         "In Microsoft 365 experience for Business Central",
         "Exercises - Create a customer and a new office furniture item",
         "Module assessment",
@@ -29075,8 +29075,8 @@
         "/training/modules/intro-dynamics-365-business-central/13-check",
         "/training/modules/intro-dynamics-365-business-central/14-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "86f9d57c26d33e02d1f31348810e11e575fe2025"
+      "lastModified": "2026-12-17T17:12:00+00:00",
+      "unitSig": "940d4012bbfa6685907f0421ace0fe338d6dfa7e"
     },
     {
       "uid": "learn-dynamics.intro-implement-dynamics-365-contact-center",
@@ -29151,8 +29151,8 @@
         "/training/modules/introduction-basics-file-management/6-check",
         "/training/modules/introduction-basics-file-management/7-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "ab23571320c78aecdc3c5bedc2f7d5c3c14014d7"
+      "lastModified": "2026-12-17T17:12:00+00:00",
+      "unitSig": "2360546e47497bdb644a4b9434f1a2e38fa52b54"
     },
     {
       "uid": "learn-dynamics.introduction-business-applications-professional",
@@ -32032,8 +32032,8 @@
         "/training/modules/prepayment-invoices-dynamics-365-business-central/7-check",
         "/training/modules/prepayment-invoices-dynamics-365-business-central/8-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "f7034cc8300914a88f4b0769849fb71934f1647a"
+      "lastModified": "2026-12-18T17:07:00+00:00",
+      "unitSig": "09213db98d75e830c1b36c23dd79e4a004bcecb7"
     },
     {
       "uid": "learn-dynamics.present-business-applications-designs",
@@ -32752,7 +32752,7 @@
       "units": [
         "Introduction",
         "Post the acquisition cost from a journal",
-        "Post additional acquisition costs",
+        "Post further acquisition costs",
         "Duplicate entries",
         "Exercise - Purchase a fixed asset",
         "Module assessment",
@@ -32767,8 +32767,8 @@
         "/training/modules/purchase-fixed-assets/6-check",
         "/training/modules/purchase-fixed-assets/7-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "a1f9b011a20ca463b4a201976c92678fccd3cd91"
+      "lastModified": "2026-12-17T17:12:00+00:00",
+      "unitSig": "889b507d9a4e9e9939fcbcdd6e0615b288ae2644"
     },
     {
       "uid": "learn-dynamics.purchase-order-invoices-finance",
@@ -35128,8 +35128,8 @@
         "/training/modules/set-up-main-assets-components/4-check",
         "/training/modules/set-up-main-assets-components/5-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "91685fed0c2d021a79d0fbd37299c0e515be5e34"
+      "lastModified": "2026-12-17T17:12:00+00:00",
+      "unitSig": "7668c28018d5c433d644d34af42af901502863fd"
     },
     {
       "uid": "learn-dynamics.set-up-maintenance-information",
@@ -36904,7 +36904,7 @@
         "Understand test automation responsibilities",
         "Find test automation documentation and examples",
         "Use the in-client page scripting tool for acceptance testing",
-        "Frequently asked questions about testing your Business Central App",
+        "Frequently asked questions about testing your Business Central app",
         "Module assessment",
         "Summary"
       ],
@@ -36917,8 +36917,8 @@
         "/training/modules/test-automation/5-check",
         "/training/modules/test-automation/6-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "f13ecd09e8e8dc42bffa396d347c9079cae1abb5"
+      "lastModified": "2026-12-18T17:07:00+00:00",
+      "unitSig": "51053c500dd003e30e240c5f66f14ec2a603af9b"
     },
     {
       "uid": "learn-dynamics.test-dynamics-365-implementation",
@@ -37444,8 +37444,8 @@
         "/training/modules/understand-report-triggers-functions/6-check",
         "/training/modules/understand-report-triggers-functions/7-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "545c639650613354acf50cd6a273360cdd73c608"
+      "lastModified": "2026-12-18T17:07:00+00:00",
+      "unitSig": "5eed9d22af71b1952699c51548aedf47fa80e668"
     },
     {
       "uid": "learn-dynamics.unified-customer-profile",
@@ -37651,7 +37651,7 @@
     },
     {
       "uid": "learn-dynamics.use-application-lifecycle",
-      "title": "Use Application Lifecycle Management for Business Central",
+      "title": "Use application lifecycle management for Business Central",
       "url": "https://learn.microsoft.com/training/modules/use-application-lifecycle/?WT.mc_id=studentamb_165290",
       "path": "/training/modules/use-application-lifecycle",
       "categories": [
@@ -37667,9 +37667,9 @@
       "units": [
         "Introduction",
         "Create an Azure DevOps organization",
-        "Manage Azure DevOps Projects",
+        "Manage Azure DevOps projects",
         "Introduction to Azure DevOps Services",
-        "Connect to Azure DevOps via Personal Access Tokens",
+        "Connect to Azure DevOps via personal access tokens",
         "Introduction to GitHub",
         "Exercise - Create an Azure DevOps organization and project",
         "Module assessment",
@@ -37686,8 +37686,8 @@
         "/training/modules/use-application-lifecycle/8-check",
         "/training/modules/use-application-lifecycle/9-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "1045a32d4c7b32e7f64b3d6302a9239769b6f989"
+      "lastModified": "2026-12-18T17:07:00+00:00",
+      "unitSig": "a7027069c845d5ffbbbf7b1c1b343277e88419a1"
     },
     {
       "uid": "learn-dynamics.use-approval-workflows",
@@ -37820,7 +37820,7 @@
       "units": [
         "Introduction",
         "Branch commands in Git",
-        "Use Rebase in Git",
+        "Use rebase in Git",
         "Set branch policies in Azure DevOps",
         "Use pull requests in Git with Azure DevOps",
         "Work with different branching strategies",
@@ -37839,8 +37839,8 @@
         "/training/modules/use-branch-merge-git/8-check",
         "/training/modules/use-branch-merge-git/9-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "0b8fb5a64a7767aabb610efea56c93645c6b3360"
+      "lastModified": "2026-12-17T17:12:00+00:00",
+      "unitSig": "72587e28c8adbab952a9b7195d0da12f496ed758"
     },
     {
       "uid": "learn-dynamics.use-checks-dynamics-365-business-central",
@@ -40100,10 +40100,10 @@
       ],
       "units": [
         "Introduction",
-        "Use the setup table and Singleton Design Pattern",
+        "Use the setup table and singleton design pattern",
         "Use master table and page standards",
         "Implement the number series pattern",
-        "Use the Blocked field and the Blocked Entity Design Pattern",
+        "Use the Blocked field and the blocked entity design pattern",
         "Implement frequently used table properties",
         "Exercise - Add tables and pages for master data",
         "Module assessment",
@@ -40120,8 +40120,8 @@
         "/training/modules/work-with-master-data-business-central/7-check",
         "/training/modules/work-with-master-data-business-central/8-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "5fababc70aa2446994e420d50ef3c50d820a365f"
+      "lastModified": "2026-12-17T17:12:00+00:00",
+      "unitSig": "32cc088fff24f26fa47659166a6aceea25846c88"
     },
     {
       "uid": "learn-dynamics.work-with-order-to-cash-supply-chain-management",
@@ -45826,8 +45826,8 @@
         "/training/modules/develop-data-api-azure-sql-database/6-knowledge-check",
         "/training/modules/develop-data-api-azure-sql-database/7-summary"
       ],
-      "lastModified": "2026-12-03T23:19:00+00:00",
-      "unitSig": "062f40ca0663ad51b1b1add763e0c3a322c22fab"
+      "lastModified": "2026-12-18T17:21:00+00:00",
+      "unitSig": "668814e48be1b24ce856cd89d952a38e654d673e"
     },
     {
       "uid": "learn-wwl.explore-data-for-data-science-microsoft-fabric",
@@ -46355,8 +46355,8 @@
         "/training/modules/perform-post-migration-tasks-azure-sql/9-knowledge-check",
         "/training/modules/perform-post-migration-tasks-azure-sql/10-summary"
       ],
-      "lastModified": "2026-12-03T23:19:00+00:00",
-      "unitSig": "ea9aac5f897a2824b79268fb062c73fbe3b710c7"
+      "lastModified": "2026-12-18T17:21:00+00:00",
+      "unitSig": "c7dc4a7fa0d9dee8315f396fd74c044332dab408"
     },
     {
       "uid": "learn-wwl.perform-sentiment-analysis-opinion-mining-azure-database-postgresql",
@@ -46793,7 +46793,7 @@
         "/training/modules/advanced-github-copilot/7-summary"
       ],
       "lastModified": "2026-11-16T08:28:00+00:00",
-      "unitSig": "2dc5625dec5af16b297da05bab24df233184349f"
+      "unitSig": "1e9147eaf4b6a50e923c0e56e50916862ddcd182"
     },
     {
       "uid": "learn.agent-orchestration-patterns",
@@ -47842,8 +47842,8 @@
         "/training/modules/azure-well-architected-performance-efficiency/5-improve-efficiency-through-optimization",
         "/training/modules/azure-well-architected-performance-efficiency/6-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "6f2ecd8fcda9778f15978ed0ad101af576e6af39"
+      "lastModified": "2026-12-17T23:10:00+00:00",
+      "unitSig": "ed0a8188458fd8b8e8e5124ceda51be51e833344"
     },
     {
       "uid": "learn.azure-well-architected-reliability",
@@ -47889,8 +47889,8 @@
         "/training/modules/azure-well-architected-reliability/6-keep-it-simple",
         "/training/modules/azure-well-architected-reliability/7-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "6f5f5a5301694e28e6617e06c3e0611d0987c242"
+      "lastModified": "2026-12-17T23:10:00+00:00",
+      "unitSig": "b7dbcc59d58d49f28a013ecf4d3c09f326f550e6"
     },
     {
       "uid": "learn.azure-well-architected-security",
@@ -56442,6 +56442,49 @@
       "unitSig": "0ef21b114941d9dcc2cb3e5e733a805c084f4c75"
     },
     {
+      "uid": "learn.devrel.overview-hybrid-cryptography",
+      "title": "Overview of hybrid cryptography",
+      "url": "https://learn.microsoft.com/training/modules/overview-hybrid-cryptography/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/overview-hybrid-cryptography",
+      "categories": [
+        ".NET"
+      ],
+      "products": [
+        ".NET"
+      ],
+      "subjects": [
+        "Security"
+      ],
+      "units": [
+        "Introduction",
+        "Hybrid cryptographic design",
+        "Compare key agreement and key encapsulation",
+        "Explain the hybrid security guarantee",
+        "Trace a hybrid TLS 1.3 handshake",
+        "Determine what a connection negotiated",
+        "Evaluate hybrid signatures and trust",
+        "Follow a record beyond TLS",
+        "Choose a migration policy",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/overview-hybrid-cryptography/1-introduction",
+        "/training/modules/overview-hybrid-cryptography/2-hybrid-cryptographic-design",
+        "/training/modules/overview-hybrid-cryptography/3-compare-key-establishment-methods",
+        "/training/modules/overview-hybrid-cryptography/4-explain-hybrid-security-guarantee",
+        "/training/modules/overview-hybrid-cryptography/5-trace-hybrid-handshake",
+        "/training/modules/overview-hybrid-cryptography/6-identify-negotiated-protection",
+        "/training/modules/overview-hybrid-cryptography/7-evaluate-hybrid-signature-trust",
+        "/training/modules/overview-hybrid-cryptography/8-follow-report-beyond-transport",
+        "/training/modules/overview-hybrid-cryptography/9-choose-migration-policy",
+        "/training/modules/overview-hybrid-cryptography/10-knowledge-check",
+        "/training/modules/overview-hybrid-cryptography/11-summary"
+      ],
+      "lastModified": "2026-12-18T12:11:00+00:00",
+      "unitSig": "92a0142d3f5bf946aef51ec036b748a51e3c6f2d"
+    },
+    {
       "uid": "learn.devrel.secure-harden-internet-information-services",
       "title": "Secure and harden Internet Information Services",
       "url": "https://learn.microsoft.com/training/modules/secure-harden-internet-information-services/?WT.mc_id=studentamb_165290",
@@ -62140,8 +62183,8 @@
         "/training/modules/introduction-copilot-python/6-knowledge-check",
         "/training/modules/introduction-copilot-python/7-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "4fc1f8871a007764e7aeb4219d66089f597f9dab"
+      "lastModified": "2026-12-21T08:29:00+00:00",
+      "unitSig": "d0ab8bc24d0ac4720ae508f08a4a7f2e17ba499b"
     },
     {
       "uid": "learn.github.ado-github-migrations-four",
@@ -62406,8 +62449,8 @@
         "/training/modules/code-reviews-pull-requests-github-copilot/knowledge-check",
         "/training/modules/code-reviews-pull-requests-github-copilot/7-summary"
       ],
-      "lastModified": "2026-11-24T18:21:00+00:00",
-      "unitSig": "0bd1647b1531f6e9814a9112d2fa56ac2ba73ad1"
+      "lastModified": "2026-12-21T08:29:00+00:00",
+      "unitSig": "7c230119878b04b5faa88f716c49b06c1e88f493"
     },
     {
       "uid": "learn.github.code-with-github-codespaces",
@@ -62581,6 +62624,43 @@
       "unitSig": "041bce5ff4c8ff48dc20930f1343ef77f20970b9"
     },
     {
+      "uid": "learn.github.control-copilot-costs-model-choice-governance",
+      "title": "Control Copilot costs, model choice, and governance",
+      "url": "https://learn.microsoft.com/training/modules/control-copilot-costs-model-choice-governance/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/control-copilot-costs-model-choice-governance",
+      "categories": [
+        "GitHub"
+      ],
+      "products": [
+        "GitHub"
+      ],
+      "subjects": [
+        "Artificial intelligence"
+      ],
+      "units": [
+        "Introduction",
+        "Understand the Copilot cost model",
+        "Read and manage usage",
+        "Choose a model as an operating decision",
+        "Apply risk controls to agentic work",
+        "Apply responsible AI to workflows",
+        "Knowledge check",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/control-copilot-costs-model-choice-governance/1-introduction",
+        "/training/modules/control-copilot-costs-model-choice-governance/2-understand-copilot-cost-model",
+        "/training/modules/control-copilot-costs-model-choice-governance/3-read-manage-usage",
+        "/training/modules/control-copilot-costs-model-choice-governance/4-choose-model-operating-decision",
+        "/training/modules/control-copilot-costs-model-choice-governance/5-control-model-operating-decision",
+        "/training/modules/control-copilot-costs-model-choice-governance/6-apply-responsible-ai-workflows",
+        "/training/modules/control-copilot-costs-model-choice-governance/7-knowledge-check",
+        "/training/modules/control-copilot-costs-model-choice-governance/8-summary"
+      ],
+      "lastModified": "2026-12-18T17:21:00+00:00",
+      "unitSig": "02da06c1b197ac4b5fec4d04b91823ff287db7e9"
+    },
+    {
       "uid": "learn.github.copilot-spaces",
       "title": "Introduction to Copilot Spaces",
       "url": "https://learn.microsoft.com/training/modules/introduction-copilot-spaces/?WT.mc_id=studentamb_165290",
@@ -62597,7 +62677,7 @@
         "Creating your first space",
         "Sharing, Discoverability, and Governance",
         "Do's and Don'ts of Working in a Space",
-        "Exercise - Democratize tribal knowledge using Copilot Spaces",
+        "Exercise - Scale institutional knowledge using Copilot Spaces",
         "Module assessment",
         "Summary"
       ],
@@ -62610,8 +62690,8 @@
         "/training/modules/introduction-copilot-spaces/5-knowledge-check",
         "/training/modules/introduction-copilot-spaces/7-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "ddeb06e7ce5b5e3618e5a43f003c60b261894d49"
+      "lastModified": "2026-12-21T08:29:00+00:00",
+      "unitSig": "ce45752ce1780a84b9070992c2bdcdbc6dcf3c13"
     },
     {
       "uid": "learn.github.create-custom-github-actions",
@@ -62751,6 +62831,45 @@
       "unitSig": "5964bd30e9acbe3d3ddfa965072c001f2cdab991"
     },
     {
+      "uid": "learn.github.design-business-processes-agentic-workflows",
+      "title": "Design business processes for agentic workflows",
+      "url": "https://learn.microsoft.com/training/modules/design-business-processes-agentic-workflows/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/design-business-processes-agentic-workflows",
+      "categories": [
+        "GitHub"
+      ],
+      "products": [
+        "GitHub"
+      ],
+      "subjects": [
+        "Artificial intelligence"
+      ],
+      "units": [
+        "Introduction",
+        "Identify the right automation problem",
+        "Map the business process",
+        "Define decision rights",
+        "Choose a workflow pattern",
+        "Write a workflow specification",
+        "Version the workflow",
+        "Knowledge check",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/design-business-processes-agentic-workflows/1-introduction",
+        "/training/modules/design-business-processes-agentic-workflows/2-identify-right-automation-problem",
+        "/training/modules/design-business-processes-agentic-workflows/3-map-business-process",
+        "/training/modules/design-business-processes-agentic-workflows/4-define-decision-rights",
+        "/training/modules/design-business-processes-agentic-workflows/5-choose-workflow-pattern",
+        "/training/modules/design-business-processes-agentic-workflows/6-write-workflow-specification",
+        "/training/modules/design-business-processes-agentic-workflows/7-version-workflow",
+        "/training/modules/design-business-processes-agentic-workflows/8-knowledge-check",
+        "/training/modules/design-business-processes-agentic-workflows/9-summary"
+      ],
+      "lastModified": "2026-12-18T17:21:00+00:00",
+      "unitSig": "84dc1e928da57afb08ae9a8facfec1a9fdce1954"
+    },
+    {
       "uid": "learn.github.developer-use-cases-for-ai-with-github-copilot",
       "title": "Developer use cases for AI with GitHub Copilot",
       "url": "https://learn.microsoft.com/training/modules/developer-use-cases-for-ai-with-github-copilot/?WT.mc_id=studentamb_165290",
@@ -62783,7 +62902,7 @@
         "/training/modules/developer-use-cases-for-ai-with-github-copilot/7-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "9050d92cc25f6b544cf3ca2dc94c146607322216"
+      "unitSig": "575927187d69309e3f48b3866e8175c6cf1bb3cf"
     },
     {
       "uid": "learn.github.foundations-agentic-ai",
@@ -63002,8 +63121,8 @@
         "/training/modules/github-copilot-across-environments/6-knowledge-check",
         "/training/modules/github-copilot-across-environments/7-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "0ca44d06564745e76b0576e24d9fa4070bc9a5e4"
+      "lastModified": "2026-12-21T08:29:00+00:00",
+      "unitSig": "05f042b335d568aeb6bf4dae1cdecdebaa63002f"
     },
     {
       "uid": "learn.github.github-copilot-agent-mode",
@@ -63035,8 +63154,8 @@
         "/training/modules/github-copilot-agent-mode/5-knowledge-check",
         "/training/modules/github-copilot-agent-mode/6-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "92bd73f05a8b69dcf1094fb0bc95ff5707f555ef"
+      "lastModified": "2026-12-21T08:29:00+00:00",
+      "unitSig": "8643c709aa6f6c83d086b577ed129035433b1cd2"
     },
     {
       "uid": "learn.github.github-copilot-code-agent",
@@ -63070,8 +63189,8 @@
         "/training/modules/github-copilot-code-agent/7-knowledge-check",
         "/training/modules/github-copilot-code-agent/7-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "a2a962534200872badf44527a0272623c78cff11"
+      "lastModified": "2026-12-21T08:29:00+00:00",
+      "unitSig": "4aa803c5316278bee6d1060468aaef5d644ea3f5"
     },
     {
       "uid": "learn.github.github-copilot-management-and-customizations",
@@ -63106,7 +63225,7 @@
         "/training/modules/github-copilot-management-and-customizations/7-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "fce4ef719ce93c8b09f20039b07dff3564f596fd"
+      "unitSig": "576c44c71818534e6578ae0b56b6c59a8838f0b5"
     },
     {
       "uid": "learn.github.github-enterprise-server-developer-fundamentals",
@@ -63350,8 +63469,8 @@
         "/training/modules/introduction-prompt-engineering-with-github-copilot/6-knowledge-check",
         "/training/modules/introduction-prompt-engineering-with-github-copilot/7-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "516d0043bdc039ff894908d521c6cc88f6becd30"
+      "lastModified": "2026-12-21T08:29:00+00:00",
+      "unitSig": "a26452b8d980e4a2331eef0e1494c2ddebb5f6af"
     },
     {
       "uid": "learn.github.introduction-to-ado-to-github-migration",
@@ -63451,8 +63570,8 @@
         "/training/modules/introduction-to-github-copilot/6-knowledge-check",
         "/training/modules/introduction-to-github-copilot/7-summary"
       ],
-      "lastModified": "2026-12-02T23:20:00+00:00",
-      "unitSig": "2260716f51922c64f87374e6780d887cc0eb2fb2"
+      "lastModified": "2026-12-21T08:29:00+00:00",
+      "unitSig": "a86697f93f941555c9352fc0be3c42b62c77aba6"
     },
     {
       "uid": "learn.github.introduction-to-github-copilot-for-business",
@@ -63728,7 +63847,7 @@
         "/training/modules/mcp-server/7-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "8ed7fd759087b86b4878cbd1df5a05d6debb018a"
+      "unitSig": "9a0c96ea2d5c0529ee8c54da6eac3ab9a97dc2e5"
     },
     {
       "uid": "learn.github.memory-state-evaluation",
@@ -63872,6 +63991,43 @@
       "unitSig": "a3403fa34c84f3bba4a7df6d9990353694b30910"
     },
     {
+      "uid": "learn.github.prove-agentic-workflow-value",
+      "title": "Prove agentic workflow value",
+      "url": "https://learn.microsoft.com/training/modules/prove-agentic-workflow-value/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/prove-agentic-workflow-value",
+      "categories": [
+        "GitHub"
+      ],
+      "products": [
+        "GitHub"
+      ],
+      "subjects": [
+        "Artificial intelligence"
+      ],
+      "units": [
+        "Introduction",
+        "Define value before automation",
+        "Inspect run evidence",
+        "Measure operational quality",
+        "Connect cost to value",
+        "Improve systematically",
+        "Knowledge check",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/prove-agentic-workflow-value/1-introduction",
+        "/training/modules/prove-agentic-workflow-value/2-define-value-before-automation",
+        "/training/modules/prove-agentic-workflow-value/3-inspect-run-evidence",
+        "/training/modules/prove-agentic-workflow-value/4-measure-operational-quality",
+        "/training/modules/prove-agentic-workflow-value/5-connect-cost-to-value",
+        "/training/modules/prove-agentic-workflow-value/6-improve-systematically",
+        "/training/modules/prove-agentic-workflow-value/7-knowledge-check",
+        "/training/modules/prove-agentic-workflow-value/8-summary"
+      ],
+      "lastModified": "2026-12-18T17:21:00+00:00",
+      "unitSig": "430c9348d09094d1be337d6441281547a3367b06"
+    },
+    {
       "uid": "learn.github.release-based-workflow-github",
       "title": "Manage software delivery by using a release based workflow on GitHub",
       "url": "https://learn.microsoft.com/training/modules/release-based-workflow-github/?WT.mc_id=studentamb_165290",
@@ -63931,7 +64087,7 @@
         "/training/modules/responsible-ai-with-github-copilot/5-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "7721149575e86947508566eb4120265c5ac9795e"
+      "unitSig": "fa2e55f3ea3f7a8909a68ea0934a8ad0bf507c7c"
     },
     {
       "uid": "learn.github.search-organize-repository-history-github",
@@ -64039,6 +64195,45 @@
       "unitSig": "248696dabd43f29689c8ce01dafee502dea6b6e7"
     },
     {
+      "uid": "learn.github.supervise-agentic-execution",
+      "title": "Supervise agentic execution",
+      "url": "https://learn.microsoft.com/training/modules/supervise-agentic-execution/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/supervise-agentic-execution",
+      "categories": [
+        "GitHub"
+      ],
+      "products": [
+        "GitHub"
+      ],
+      "subjects": [
+        "Artificial intelligence"
+      ],
+      "units": [
+        "Introduction",
+        "Define human control points",
+        "Approve, reject, or revise",
+        "Steer a running workflow",
+        "Recover from failure",
+        "Stop and contain execution",
+        "Validate output",
+        "Knowledge check",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/supervise-agentic-execution/1-introduction",
+        "/training/modules/supervise-agentic-execution/2-define-human-control-points",
+        "/training/modules/supervise-agentic-execution/3-approve-reject-revise",
+        "/training/modules/supervise-agentic-execution/4-steer-running-workflow",
+        "/training/modules/supervise-agentic-execution/5-recover-from-failure",
+        "/training/modules/supervise-agentic-execution/6-stop-contain-execution",
+        "/training/modules/supervise-agentic-execution/7-validate-output",
+        "/training/modules/supervise-agentic-execution/8-knowledge-check",
+        "/training/modules/supervise-agentic-execution/9-summary"
+      ],
+      "lastModified": "2026-12-18T17:21:00+00:00",
+      "unitSig": "18cc6384f16bbd6eb854c43fc44b63293da17093"
+    },
+    {
       "uid": "learn.github.upload-project-github",
       "title": "Upload your project by using GitHub best practices",
       "url": "https://learn.microsoft.com/training/modules/upload-project-github/?WT.mc_id=studentamb_165290",
@@ -64070,6 +64265,43 @@
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
       "unitSig": "5fd87d41ab9f203fc648470daabe40b1773dfc42"
+    },
+    {
+      "uid": "learn.github.work-orchestration-github-copilot",
+      "title": "Work orchestration with GitHub Copilot",
+      "url": "https://learn.microsoft.com/training/modules/work-orchestration-github-copilot/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/work-orchestration-github-copilot",
+      "categories": [
+        "GitHub"
+      ],
+      "products": [
+        "GitHub"
+      ],
+      "subjects": [
+        "DevOps"
+      ],
+      "units": [
+        "Introduction",
+        "Choose the working surface",
+        "Choose the right session mode",
+        "Choose the agent and model",
+        "Manage session context",
+        "Close the loop in GitHub",
+        "Knowledge check",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/work-orchestration-github-copilot/1-introduction",
+        "/training/modules/work-orchestration-github-copilot/2-choose-working-surface",
+        "/training/modules/work-orchestration-github-copilot/3-choose-right-session-mode",
+        "/training/modules/work-orchestration-github-copilot/4-choose-agent-model",
+        "/training/modules/work-orchestration-github-copilot/5-manage-session-context",
+        "/training/modules/work-orchestration-github-copilot/6-close-loop-github",
+        "/training/modules/work-orchestration-github-copilot/7-knowledge-check",
+        "/training/modules/work-orchestration-github-copilot/8-summary"
+      ],
+      "lastModified": "2026-12-18T17:21:00+00:00",
+      "unitSig": "8c09e64375a655797a9a7025f04b5d5f0ffd97fd"
     },
     {
       "uid": "learn.go-to-market-commercial-marketplace",
@@ -70531,7 +70763,7 @@
         "Student feedback and assessment",
         "Use Collaboration Space",
         "Immersive Reader and accessibility",
-        "Find information in OneNote",
+        "Create instructional materials with Copilot Teaching Tools in Class Notebook",
         "Module assessment",
         "Summary"
       ],
@@ -70545,12 +70777,12 @@
         "/training/modules/onenote-class-notebook-teacher-all-in-one-notebook/student-feedback-assessment",
         "/training/modules/onenote-class-notebook-teacher-all-in-one-notebook/use-collaboration-space",
         "/training/modules/onenote-class-notebook-teacher-all-in-one-notebook/immersive-reader-and-accessibility",
-        "/training/modules/onenote-class-notebook-teacher-all-in-one-notebook/find-information-onenote",
+        "/training/modules/onenote-class-notebook-teacher-all-in-one-notebook/create-instructional-materials-copilot-teaching-tools-class-notebook",
         "/training/modules/onenote-class-notebook-teacher-all-in-one-notebook/knowledge-check",
         "/training/modules/onenote-class-notebook-teacher-all-in-one-notebook/summary"
       ],
-      "lastModified": "2026-10-22T23:06:00+00:00",
-      "unitSig": "fa745cbeabbb51934405c5da4f5b95a70ab89ac4"
+      "lastModified": "2026-12-18T18:09:00+00:00",
+      "unitSig": "7cc8909edfcda110f63c5bc8151b4d7191f9d0de"
     },
     {
       "uid": "learn.mec.onenote-staff-notebook",
@@ -77449,8 +77681,8 @@
         "/training/modules/accelerate-endpoint-remediation-response-security-copilot/6-knowledge-check",
         "/training/modules/accelerate-endpoint-remediation-response-security-copilot/7-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "082c72b3c20dca07e523d6d0456a81d3c2deb8a6"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "34c72d803afda57c42d7247bc51d61dc33367e0d"
     },
     {
       "uid": "learn.wwl.active-directory-domain-services-migration",
@@ -77877,8 +78109,8 @@
         "/training/modules/analyze-advanced-device-signals/06-knowledge-check",
         "/training/modules/analyze-advanced-device-signals/07-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "d711de92338d50e1a525712724eb137b8b401868"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "5a9de4b4f59e5bae3bf2ec695a9fa4a8a7ee4672"
     },
     {
       "uid": "learn.wwl.analyze-ai-identity-risks-defender-xdr",
@@ -78581,8 +78813,8 @@
         "/training/modules/apply-rbac-admin-delegation/06-knowledge-check",
         "/training/modules/apply-rbac-admin-delegation/07-summary"
       ],
-      "lastModified": "2026-12-17T00:06:00+00:00",
-      "unitSig": "ef397bd00f4de83fc479e166aa97ac719671c57c"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "d500a0940689f77c0183f81258eebbc85ff055b2"
     },
     {
       "uid": "learn.wwl.apply-schema-design-patterns-azure-documentdb",
@@ -79109,8 +79341,8 @@
         "/training/modules/automate-endpoint-management-powershell-graph/07-knowledge-check",
         "/training/modules/automate-endpoint-management-powershell-graph/08-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "22b9b474ce9d59f7171f9fe0da8576b12e2e7356"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "3a23e5ee95913238aca4c7f7534d7ef370d76054"
     },
     {
       "uid": "learn.wwl.automate-identity-lifecycle-workflows",
@@ -79934,8 +80166,8 @@
         "/training/modules/build-apps-copilot-studio/6-knowledge-check",
         "/training/modules/build-apps-copilot-studio/7-summary"
       ],
-      "lastModified": "2026-12-17T00:07:00+00:00",
-      "unitSig": "dcfd5830516ae6f1c1e5ba46feaa06662c1b6913"
+      "lastModified": "2026-12-18T18:09:00+00:00",
+      "unitSig": "b42c2b639544694850dd5e8a5514314ef6bd677f"
     },
     {
       "uid": "learn.wwl.build-auto-suggest-engine-copilot",
@@ -81990,8 +82222,8 @@
         "/training/modules/choose-data-store-fabric/7-knowledge-check",
         "/training/modules/choose-data-store-fabric/8-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "cb3f5c673b112a4ef56613d2ee13885a216b05b9"
+      "lastModified": "2026-12-18T17:21:00+00:00",
+      "unitSig": "094334a7b6ecbb4e1ea3a07a667f46499da7cbcd"
     },
     {
       "uid": "learn.wwl.choose-how-to-use-ai",
@@ -82814,8 +83046,8 @@
         "/training/modules/configure-auto-attendants-call-queues/11-knowledge-check",
         "/training/modules/configure-auto-attendants-call-queues/12-summary-resources"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "dbbaa4f5d741b781f330aeb7507b613a2ead259d"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "f34293e7f312e38561029375c2a0de866cbf49a2"
     },
     {
       "uid": "learn.wwl.configure-automatic-deployment-for-azure-sql-database",
@@ -83546,8 +83778,8 @@
         "/training/modules/configure-byod-spaces-bookable-desks/8-knowledge-check",
         "/training/modules/configure-byod-spaces-bookable-desks/9-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "bfa6c4bc2a5054521979b6e76a75961d750ab4fe"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "dcb075534d96e8ee31390403b84bb7519e4da00e"
     },
     {
       "uid": "learn.wwl.configure-client-connectivity-microsoft-365",
@@ -83719,8 +83951,8 @@
         "/training/modules/configure-copilot-settings-extensibility/11-knowledge-check",
         "/training/modules/configure-copilot-settings-extensibility/12-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "ef1415c53edd5bbe7a810e121b06e423017eba30"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "bf7a7c947fc3610180b20b97b493677cf18fa295"
     },
     {
       "uid": "learn.wwl.configure-customize-github-copilot-visual-studio-code",
@@ -84030,8 +84262,8 @@
         "/training/modules/configure-deploy-direct-routing/7-knowledge-check",
         "/training/modules/configure-deploy-direct-routing/8-summary-resources"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "49489893e5ea072d8c3fc4102de747bfe0db53ec"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "26e6a9c54f7fd33d636d9f08840b203dc7a61f83"
     },
     {
       "uid": "learn.wwl.configure-deploy-manage-teams-devices",
@@ -84078,8 +84310,8 @@
         "/training/modules/configure-deploy-manage-teams-devices/8-knowledge-check",
         "/training/modules/configure-deploy-manage-teams-devices/9-summary-resources"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "174c2ad7283d0955c3771de40aebee6b9a5973ff"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "7f11c0095a9dc97a98b8b8f38d086e831ed2a8f1"
     },
     {
       "uid": "learn.wwl.configure-device-profiles-intune",
@@ -84121,8 +84353,8 @@
         "/training/modules/configure-device-profiles-intune/9-knowledge-check",
         "/training/modules/configure-device-profiles-intune/10-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "939d2e51f624429010e0cbe6cc461cd3f7680cdc"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "a1aa5688747dcf7c63c22aab6e201a07db260dc7"
     },
     {
       "uid": "learn.wwl.configure-entraid-device-management",
@@ -84162,8 +84394,8 @@
         "/training/modules/configure-entraid-device-management/07-knowledge-check",
         "/training/modules/configure-entraid-device-management/08-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "ea304464e6fabe10cdea36f0d13d5190b931e459"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "582ff8191850388ea460f3109d0db62aff28951f"
     },
     {
       "uid": "learn.wwl.configure-exchange-teams",
@@ -84207,8 +84439,8 @@
         "/training/modules/configure-exchange-teams/9-knowledge-check",
         "/training/modules/configure-exchange-teams/10-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "055f3f909f5a77b1aed5d60c322389388e148202"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "5caad58f3be55dc3b40872fcc067b94ba91a6155"
     },
     {
       "uid": "learn.wwl.configure-integrate-analytics-agent-defender-cloud",
@@ -84451,8 +84683,8 @@
         "/training/modules/configure-manage-voice-users/5-knowledge-check",
         "/training/modules/configure-manage-voice-users/6-summary-resources"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "ffa2486af1c18c2bc700d17dd3aceed9438df9bf"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "bfcce0c3a6a0644c1509483aa1749ebd53f13132"
     },
     {
       "uid": "learn.wwl.configure-manage-windows-365-intune",
@@ -84491,8 +84723,8 @@
         "/training/modules/configure-manage-windows-365-intune/06-knowledge-check",
         "/training/modules/configure-manage-windows-365-intune/07-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "e64aca951c07ea39e16419bf18329d470de7ef30"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "e52e3ebd4bf2cce36ecdf258984054cafc949c2a"
     },
     {
       "uid": "learn.wwl.configure-microsoft-365-experience",
@@ -84902,7 +85134,7 @@
         "/training/modules/configure-provision-environments/10-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "252d43578d6c3ee6072c68b2415dae9f1876affe"
+      "unitSig": "1125ce56f55cd4bc2a413aa93f791270ca590c85"
     },
     {
       "uid": "learn.wwl.configure-replication-manage-failovers-azure-cosmos-db",
@@ -85130,8 +85362,8 @@
         "/training/modules/configure-secure-devices-intune-policies/7-knowledge-check",
         "/training/modules/configure-secure-devices-intune-policies/8-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "d8144ef69d800d4dd892959c076c5e53979d9b57"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "9fafd290c7f99b5b72fc8e5cdf1d0ef682544ec3"
     },
     {
       "uid": "learn.wwl.configure-secure-key-vault",
@@ -85446,8 +85678,8 @@
         "/training/modules/configure-teams-phone-system/7-knowledge-check",
         "/training/modules/configure-teams-phone-system/8-summary-resources"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "36000c15045b8d07db7d4a0062825439fb481c3c"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "09ec3bfa0dad33d6de04456b9d187d8f6df38bda"
     },
     {
       "uid": "learn.wwl.configure-troubleshoot-microsoft-teams-clients-services",
@@ -86777,7 +87009,7 @@
         "Manage credit requests",
         "Assign admin roles and decision rights",
         "Govern agents with Agent 365",
-        "Exercise - Configure, monitor and manage AI spend with Agent 365",
+        "Simulation - Configure, monitor and manage AI spend with Agent 365",
         "Module assessment",
         "Summary"
       ],
@@ -86793,7 +87025,7 @@
         "/training/modules/control-usage-based-ai-consumption-spending/8-summary"
       ],
       "lastModified": "2026-12-10T18:13:00+00:00",
-      "unitSig": "9e813e44541a5037965c5e40073cc75597c605c5"
+      "unitSig": "260641c09f61d7bbf54d67b95fac8af70ac3964d"
     },
     {
       "uid": "learn.wwl.convert-oracle-schema-azure-database-postgresql-ai",
@@ -88469,8 +88701,8 @@
         "/training/modules/curate-control-agents-registry-tools/9-knowledge-check",
         "/training/modules/curate-control-agents-registry-tools/10-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "03c15ac09a07b46320774631e114b22d445a5158"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "a2a3ea4afd147aa96b95c8b1ee37d561f1222a4f"
     },
     {
       "uid": "learn.wwl.customize-business-central-ui-implement-onboarding",
@@ -89133,7 +89365,7 @@
         "/training/modules/delegate-ongoing-work-autopilot-copilot/6-summary"
       ],
       "lastModified": "2026-12-17T00:06:00+00:00",
-      "unitSig": "6732e82b6d3365ff55ed9d7bd9528e3f4e1a2b09"
+      "unitSig": "78401367328e0047d6a2951cc2dc3a17a11b7356"
     },
     {
       "uid": "learn.wwl.delegate-work-copilot-cowork",
@@ -89161,7 +89393,7 @@
         "Write effective Cowork requests",
         "See Cowork in action",
         "Understand Cowork guardrails and limitations",
-        "Exercise - From AI ambition to business advantage",
+        "Simulation - From AI ambition to business advantage",
         "Exercise - Delegate your first task to Copilot Cowork",
         "Knowledge check",
         "Summary"
@@ -89180,7 +89412,7 @@
         "/training/modules/delegate-work-copilot-cowork/8-summary"
       ],
       "lastModified": "2026-12-11T00:11:00+00:00",
-      "unitSig": "cd264dfc3b2180d38013223447e0bd2db5178391"
+      "unitSig": "4c204dee96aa049e6ae1ba51f8ea7d657048d21b"
     },
     {
       "uid": "learn.wwl.deliver-rich-agent-responses-adaptive-cards-copilot-studio",
@@ -89603,8 +89835,8 @@
         "/training/modules/deploy-iaas-solutions-with-azure-sql/7-knowledge-check",
         "/training/modules/deploy-iaas-solutions-with-azure-sql/8-summary"
       ],
-      "lastModified": "2026-12-03T23:19:00+00:00",
-      "unitSig": "3e49fe8918c54054cd1ff29a1145063250ae1114"
+      "lastModified": "2026-12-18T17:21:00+00:00",
+      "unitSig": "dbb5407b68b7898e897b829957f0dd5e39106413"
     },
     {
       "uid": "learn.wwl.deploy-manage-active-directory-domain-services-domain-controllers",
@@ -89694,8 +89926,8 @@
         "/training/modules/deploy-manage-applications-intune/12-knowledge-check",
         "/training/modules/deploy-manage-applications-intune/13-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "2d4128faaab539267a37f0ac95ee3afa90219bf3"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "3e8e84c7c85aff7c508e371b92662047fcbd8a65"
     },
     {
       "uid": "learn.wwl.deploy-manage-azure-iaas-active-directory-domain-controllers-azure",
@@ -90084,8 +90316,8 @@
         "/training/modules/deploy-paas-solutions-with-azure-sql/8-knowledge-check",
         "/training/modules/deploy-paas-solutions-with-azure-sql/9-summary"
       ],
-      "lastModified": "2026-12-03T23:19:00+00:00",
-      "unitSig": "d24a4af81ab4889efe832cbd9a2bf8cdf253c407"
+      "lastModified": "2026-12-18T17:21:00+00:00",
+      "unitSig": "f8c31987ddca38215ff28a348a6fc8c97c006970"
     },
     {
       "uid": "learn.wwl.deploy-sidecar-azure-app-service",
@@ -90243,8 +90475,8 @@
         "/training/modules/deploy-windows-autopilot/08-knowledge-check",
         "/training/modules/deploy-windows-autopilot/09-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "995605036f49fbe254df6a86923163181c259931"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "279152bed7aa2d2e9b8671046c5d146f3db60bd7"
     },
     {
       "uid": "learn.wwl.deploy-windows-server",
@@ -91411,8 +91643,8 @@
         "/training/modules/describe-features-tools-azure-for-governance-compliance/7-knowledge-check",
         "/training/modules/describe-features-tools-azure-for-governance-compliance/8-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "556fbd451eb062ba367418c964f84e7ff3ac0b99"
+      "lastModified": "2026-12-17T23:10:00+00:00",
+      "unitSig": "0e177e5e3870f9cbefd4179ea2b3931599762de7"
     },
     {
       "uid": "learn.wwl.describe-features-tools-manage-deploy-azure-resources",
@@ -91678,8 +91910,8 @@
         "/training/modules/describe-high-availability-disaster-recovery-strategies/8-knowledge-check",
         "/training/modules/describe-high-availability-disaster-recovery-strategies/9-summary"
       ],
-      "lastModified": "2026-12-03T23:19:00+00:00",
-      "unitSig": "bfc9faa1506017ccb3b6af26b60b2e34854ce4ab"
+      "lastModified": "2026-12-18T17:21:00+00:00",
+      "unitSig": "c361ca08042a405ea69472a067484134ea8257e6"
     },
     {
       "uid": "learn.wwl.describe-how-git-manages-source-control",
@@ -92251,7 +92483,7 @@
         "/training/modules/describe-pipelines-concurrency/9-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "c12c8b763fe0699b0585d867232edfd037b03483"
+      "unitSig": "152c833933ddbbbcf45df57e4d1f1fa190f0d76c"
     },
     {
       "uid": "learn.wwl.describe-procurement-processes-dynamics-365",
@@ -93273,8 +93505,8 @@
         "/training/modules/design-authentication-authorization-solutions/11-knowledge-check",
         "/training/modules/design-authentication-authorization-solutions/12-summary-resources"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "3d419dd25335e07eb6823dd04386aeb83651f67a"
+      "lastModified": "2026-12-17T23:10:00+00:00",
+      "unitSig": "24ae8d0c25c12a358700a6bfbc8504f918e9c08d"
     },
     {
       "uid": "learn.wwl.design-azure-virtual-desktop-architecture",
@@ -93461,8 +93693,8 @@
         "/training/modules/design-data-integration/8-knowledge-check",
         "/training/modules/design-data-integration/9-summary-resources"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "3ddc70d10c15199cb32038bf82a920caed84c05f"
+      "lastModified": "2026-12-17T23:10:00+00:00",
+      "unitSig": "90566dbe55d8a89405e7c5a5457449c544bc7f93"
     },
     {
       "uid": "learn.wwl.design-data-modeling-partitioning-azure-cosmos-db-nosql",
@@ -96770,8 +97002,8 @@
         "/training/modules/device-identity-authentication-entra-id/07-knowledge-check",
         "/training/modules/device-identity-authentication-entra-id/08-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "cf65cf4f15ceb52f42f254cb4325879ec1f4436b"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "4775dd9a05b56151cfa35acc3e443b49d82e1a8a"
     },
     {
       "uid": "learn.wwl.diagnose-dataverse-api-failures",
@@ -97108,8 +97340,8 @@
         "/training/modules/draft-impactful-documents-using-ai/5-knowledge-check",
         "/training/modules/draft-impactful-documents-using-ai/6-summary"
       ],
-      "lastModified": "2026-12-16T18:08:00+00:00",
-      "unitSig": "1f2c927afe2596a9376e6876721eece3e8e41e56"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "221c8b07fa7f4f086271861b41a7c97e8e99a38c"
     },
     {
       "uid": "learn.wwl.drive-adoption-transform-culture",
@@ -98023,8 +98255,8 @@
         "/training/modules/enable-manage-microsoft-365-copilot/8-knowledge-check",
         "/training/modules/enable-manage-microsoft-365-copilot/9-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "a09a2ba2c87488f8bceb9c6dcf77fb2b5af4eda9"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "6fe60ffae54d5012d065c4296bd6984777505f79"
     },
     {
       "uid": "learn.wwl.enable-realtime-protection-copilot-studio-agents",
@@ -98144,8 +98376,8 @@
         "/training/modules/enforce-compliance-intune/08-knowledge-check",
         "/training/modules/enforce-compliance-intune/09-summary"
       ],
-      "lastModified": "2026-12-16T18:08:00+00:00",
-      "unitSig": "dd84caebb8be831b9d117fc0410adcdb245e4d2d"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "397b421423d99e8195cbcdf098c9e83ff583c423"
     },
     {
       "uid": "learn.wwl.enforce-governance-azure-policy-resource-locks",
@@ -98413,8 +98645,8 @@
         "/training/modules/enroll-validate-devices-microsoft-intune/6-knowledge-check",
         "/training/modules/enroll-validate-devices-microsoft-intune/7-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "d1d714efd3ce233dd52fb5bd524c538ecfdb2ca0"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "4623d2fe9353b73973bb4c379d720b69268992aa"
     },
     {
       "uid": "learn.wwl.ensure-availability-resilience",
@@ -98613,8 +98845,8 @@
         "/training/modules/establish-agent-identities-entra-agent-id/9-knowledge-check",
         "/training/modules/establish-agent-identities-entra-agent-id/10-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "809b5f255d239ed2b82802407fdee436f143c342"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "4fea864222f85b41f1f7077d23aef61b5fce4348"
     },
     {
       "uid": "learn.wwl.evaluate-agents-github-copilot",
@@ -98768,8 +99000,8 @@
         "/training/modules/evaluate-endpoint-privilege-management/06-knowledge-check",
         "/training/modules/evaluate-endpoint-privilege-management/07-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "d59fe0d9141847d46365f861aad9627cf90c211b"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "bc41ebd66436494ffc9eed27053543d6b9a44916"
     },
     {
       "uid": "learn.wwl.evaluate-fabric-apps-deploy-first-app",
@@ -100640,8 +100872,8 @@
         "/training/modules/explore-azure-virtual-desktop/05-knowledge-check",
         "/training/modules/explore-azure-virtual-desktop/06-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "5aae4c92104fdcb0e90467e164717c354ea32f2f"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "bf02d3fed592397a8b284af2fa832a7dbdecb2a7"
     },
     {
       "uid": "learn.wwl.explore-basic-services-identity-types-of-azure-active-directory-azure-ad",
@@ -100737,6 +100969,50 @@
       ],
       "lastModified": "2026-10-27T17:07:00+00:00",
       "unitSig": "d62276009dbd3e330b36c69000bac4645ccf7eda"
+    },
+    {
+      "uid": "learn.wwl.explore-copilot-managed-runtime",
+      "title": "Explore Copilot Managed Runtime",
+      "url": "https://learn.microsoft.com/training/modules/explore-copilot-managed-runtime/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/explore-copilot-managed-runtime",
+      "categories": [
+        "Microsoft 365",
+        "ms-copilot"
+      ],
+      "products": [
+        "Microsoft 365",
+        "microsoft-365-copilot",
+        "microsoft-copilot-studio"
+      ],
+      "subjects": [
+        "Business applications",
+        "Custom app development",
+        "app-development"
+      ],
+      "units": [
+        "Introduction",
+        "Understand Copilot Managed Runtime",
+        "Recognize app authoring options",
+        "Understand identity",
+        "Governance",
+        "Lifecycle",
+        "Exercise - Explore Copilot Managed Runtime with your app",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/explore-copilot-managed-runtime/introduction",
+        "/training/modules/explore-copilot-managed-runtime/understand-copilot-managed-runtime",
+        "/training/modules/explore-copilot-managed-runtime/recognize-app-authoring-options",
+        "/training/modules/explore-copilot-managed-runtime/understand-identity",
+        "/training/modules/explore-copilot-managed-runtime/governance",
+        "/training/modules/explore-copilot-managed-runtime/lifecycle",
+        "/training/modules/explore-copilot-managed-runtime/exercise-explore-copilot-managed-runtime-app",
+        "/training/modules/explore-copilot-managed-runtime/knowledge-check",
+        "/training/modules/explore-copilot-managed-runtime/summary"
+      ],
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "a9d086efc33ba96af4ff6b30469596157c87f7e0"
     },
     {
       "uid": "learn.wwl.explore-copilot-stack",
@@ -101339,8 +101615,8 @@
         "/training/modules/explore-iaas-paas-platform-tools-for-high-availability-disaster-recovery/8-knowledge-check",
         "/training/modules/explore-iaas-paas-platform-tools-for-high-availability-disaster-recovery/9-summary"
       ],
-      "lastModified": "2026-12-03T23:19:00+00:00",
-      "unitSig": "db2b20e8c4376349c956b6d8d3f4f6bd9daf3fbb"
+      "lastModified": "2026-12-18T17:21:00+00:00",
+      "unitSig": "63c722bb40e06fcba6bbce92755e6ec98e507b47"
     },
     {
       "uid": "learn.wwl.explore-identity-azure-active-directory",
@@ -101573,8 +101849,8 @@
         "/training/modules/explore-intune-suite-capabilities/06-knowledge-check",
         "/training/modules/explore-intune-suite-capabilities/07-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "df5f4ad45280487d1b9be5730becfc501358fdd8"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "8fe359dc81d54fc03da9d0a5121c6fd8f2b5b3e1"
     },
     {
       "uid": "learn.wwl.explore-lead-generation-dynamics-365",
@@ -103135,8 +103411,8 @@
         "/training/modules/explore-windows-365-intune/07-knowledge-check",
         "/training/modules/explore-windows-365-intune/08-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "dbf7959eba20bfdcb06f4610b051f6d03dffffbb"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "0b3662d09757d077d5abc2b3da4fb4c6f590f8bc"
     },
     {
       "uid": "learn.wwl.explore-windows-package-manager-tool",
@@ -103493,8 +103769,8 @@
         "/training/modules/extend-teams-phone-system-additional-services/6-knowledge-check",
         "/training/modules/extend-teams-phone-system-additional-services/7-summary-resources"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "342b562b60825ec02e5c1fd0cf5c73af743b63d9"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "2c9690e02e6f6d6620655f4942c3ed601e022f5d"
     },
     {
       "uid": "learn.wwl.extract-data-with-document-intelligence",
@@ -103760,8 +104036,8 @@
         "/training/modules/fabric-transform-data-tsql/7-knowledge-check",
         "/training/modules/fabric-transform-data-tsql/8-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "1d6a1602da367bac158c29365d2f639a4b8a90fc"
+      "lastModified": "2026-12-21T08:29:00+00:00",
+      "unitSig": "a660920049e2e35e414e964083025f091cb76c35"
     },
     {
       "uid": "learn.wwl.facilitate-meetings-events-with-microsoft-teams",
@@ -104490,8 +104766,8 @@
         "/training/modules/get-ready-work-microsoft-365-copilot/5-knowledge-check",
         "/training/modules/get-ready-work-microsoft-365-copilot/6-summary"
       ],
-      "lastModified": "2026-12-16T18:08:00+00:00",
-      "unitSig": "ac58205f307a20c5023bbebfa8f33e65805d5a1d"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "e91e9e222c8c017c0aab7e17fda4dd7f1890b932"
     },
     {
       "uid": "learn.wwl.get-started-ai-fundamentals",
@@ -104567,8 +104843,8 @@
         "/training/modules/get-started-azure-horizondb/6-knowledge-check",
         "/training/modules/get-started-azure-horizondb/7-summary"
       ],
-      "lastModified": "2026-12-04T23:11:00+00:00",
-      "unitSig": "f3f7de8b0a9c0b1b22c8344662bc09ffda1ea28e"
+      "lastModified": "2026-12-18T17:21:00+00:00",
+      "unitSig": "d175666a474ffd20a101c7d43d11c1fc5356d37a"
     },
     {
       "uid": "learn.wwl.get-started-classes-objects",
@@ -106723,8 +106999,8 @@
         "/training/modules/govern-ai-ready-workloads-microsoft-foundry/6-knowledge-check",
         "/training/modules/govern-ai-ready-workloads-microsoft-foundry/7-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "b9bb32d0b9d356f6a2991b80eadee55e7eaa7386"
+      "lastModified": "2026-12-18T23:10:00+00:00",
+      "unitSig": "81c3a431f232b6bf74b3a9b0ba26aa1083e9befa"
     },
     {
       "uid": "learn.wwl.govern-data-policies",
@@ -106889,8 +107165,8 @@
         "/training/modules/govern-sharepoint-onedrive-copilot/11-knowledge-check",
         "/training/modules/govern-sharepoint-onedrive-copilot/12-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "cad22af86e2ff62518bc8109fe8638b4cb92e88f"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "8cde09f83c355e28b091253cdb1b889891fe7410"
     },
     {
       "uid": "learn.wwl.govern-unity-catalog-objects",
@@ -107460,8 +107736,8 @@
         "/training/modules/guided-project-create-assign-teams-policies.introduction/6-knowledge-check",
         "/training/modules/guided-project-create-assign-teams-policies.introduction/7-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "3847cc1c222afb3c87df10adab5fc08a9fbe4a75"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "8dc23fe6cb278deb45250daad8e7298713f92e69"
     },
     {
       "uid": "learn.wwl.guided-project-create-manage-canvas-apps",
@@ -108025,8 +108301,8 @@
         "/training/modules/guided-project-prepare-meeting-room-experiences/7-knowledge-check",
         "/training/modules/guided-project-prepare-meeting-room-experiences/8-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "0e891fceb240c18c3b4b764f6cdb9b54f59ecb01"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "1e441fafbe6f17c945efcb019d2bf87f6d8787cf"
     },
     {
       "uid": "learn.wwl.guided-project-share-files-securely",
@@ -108296,8 +108572,8 @@
         "/training/modules/harden-endpoints-monitor-security-intune-defender-endpoint/6-knowledge-check",
         "/training/modules/harden-endpoints-monitor-security-intune-defender-endpoint/7-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "8f205c22f83816e00872c9657277c6ddaae10a56"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "d3ed9336913398e4070496ab68affcd0ab3b1ffe"
     },
     {
       "uid": "learn.wwl.how-ai-can-help-work-school",
@@ -108380,8 +108656,8 @@
         "/training/modules/hyperparameters-azure-databricks/6-knowledge-check",
         "/training/modules/hyperparameters-azure-databricks/7-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "f78f8afcb7f3fa5429671c3278c66e0e31b27b64"
+      "lastModified": "2026-12-17T23:10:00+00:00",
+      "unitSig": "9067eca7815a97a0363f34aeb4844e1e7045cd62"
     },
     {
       "uid": "learn.wwl.identify-ai-data-risks-purview",
@@ -108793,8 +109069,8 @@
         "/training/modules/implement-advanced-threat-protection/06-knowledge-check",
         "/training/modules/implement-advanced-threat-protection/07-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "15c537d5b24b1f2c983b7b55b91192b4dd71db6a"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "5f5d64bf8ef51535dbc0df8ff74b47bba06f01de"
     },
     {
       "uid": "learn.wwl.implement-ai-assisted-development-tools-azure-cosmos-db",
@@ -109056,8 +109332,8 @@
         "/training/modules/implement-application-protection-intune/11-knowledge-check",
         "/training/modules/implement-application-protection-intune/12-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "9921252e2b43542d5c34fbf640f0f1bda40896db"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "cdfd535f9c70e6a4eb51c67894d45a124e1b3225"
     },
     {
       "uid": "learn.wwl.implement-asynchronous-tasks",
@@ -109144,8 +109420,8 @@
         "/training/modules/implement-authentication-access-entra/10-knowledge-check",
         "/training/modules/implement-authentication-access-entra/11-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "379aa8d4aeb6cf5b3c48ec4ab7095fe156742dab"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "781d97fa09eed0df1efab31706d18e8d31c8a27a"
     },
     {
       "uid": "learn.wwl.implement-automation-rules-playbooks-sentinel",
@@ -110236,8 +110512,8 @@
         "/training/modules/implement-defender-endpoint-intune/08-knowledge-check",
         "/training/modules/implement-defender-endpoint-intune/09-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "4860f3d4b8629b014b758bba01896336d384dd4c"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "cf54beead4680848ed39b4d477e6f28ffe442d1a"
     },
     {
       "uid": "learn.wwl.implement-defender-storage",
@@ -110308,7 +110584,7 @@
         "Explore Desired State Configuration (DSC)",
         "Explore Azure Automation State Configuration (DSC)",
         "Examine DSC configuration file",
-        "Implement DSC and Linux automation on Azure",
+        "Evaluate Linux configuration management options",
         "Module assessment",
         "Summary"
       ],
@@ -110322,8 +110598,8 @@
         "/training/modules/implement-desired-state-configuration-dsc/7-knowledge-check",
         "/training/modules/implement-desired-state-configuration-dsc/8-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "f463c1727385eed9dea7a92c538826c150f6a114"
+      "lastModified": "2026-12-18T17:21:00+00:00",
+      "unitSig": "934a768ba8d0a8d4d2106a2520765f9e2bd3b6f6"
     },
     {
       "uid": "learn.wwl.implement-developer-self-service",
@@ -110459,8 +110735,8 @@
         "/training/modules/implement-device-encryption/07-knowledge-check",
         "/training/modules/implement-device-encryption/08-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "5ccf687dfc42a2fcfdadef74b7f7dcef977e550c"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "518db4667df0157ce9f4dc16c26b74ee4e3cf914"
     },
     {
       "uid": "learn.wwl.implement-disaster-recovery-for-sap-workloads-azure",
@@ -112683,8 +112959,8 @@
         "/training/modules/implement-remote-help/06-knowledge-check",
         "/training/modules/implement-remote-help/07-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "9f014e0f0cf9381ef7a3a071bcff59fda0f9d0fe"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "27a450115439bc55198c0e91d35ec05f2aec8c58"
     },
     {
       "uid": "learn.wwl.implement-reporting-data-visibility",
@@ -112723,8 +112999,8 @@
         "/training/modules/implement-reporting-data-visibility/06-knowledge-check",
         "/training/modules/implement-reporting-data-visibility/07-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "c407b765e92e8d7ffb79189106492b66f47cc129"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "c184bb21bc0507ba56654af89c8395621dd56fbc"
     },
     {
       "uid": "learn.wwl.implement-resilient-ai-ready-infrastructure",
@@ -112758,8 +113034,8 @@
         "/training/modules/implement-resilient-ai-ready-infrastructure/6-knowledge-check",
         "/training/modules/implement-resilient-ai-ready-infrastructure/7-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "75e3570f1caf85551a99caf4ea4df418bd40b11b"
+      "lastModified": "2026-12-18T23:10:00+00:00",
+      "unitSig": "a84cdd0c74aded2326c28b63e5ed6d1d8023ee0b"
     },
     {
       "uid": "learn.wwl.implement-resilient-cloud-flows",
@@ -112882,8 +113158,8 @@
         "/training/modules/implement-secure-ai-ready-infrastructure-azure-services/6-knowledge-check",
         "/training/modules/implement-secure-ai-ready-infrastructure-azure-services/7-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "a109f599f29fbb9ace1763f82f53be8d40b33b56"
+      "lastModified": "2026-12-18T23:10:00+00:00",
+      "unitSig": "91688be513569332348cc40910225ec0036916e8"
     },
     {
       "uid": "learn.wwl.implement-security-azure-cosmos-db-sql-api",
@@ -113007,8 +113283,8 @@
         "/training/modules/implement-security-controls-azure-ai-ready-infrastructure/6-knowledge-check",
         "/training/modules/implement-security-controls-azure-ai-ready-infrastructure/7-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "ad1edc99efa1dda6793f33ad3ca01d749fd6ffca"
+      "lastModified": "2026-12-18T23:10:00+00:00",
+      "unitSig": "5d7281653abbcd581cd3f6c0ffc3e73a0fc76c30"
     },
     {
       "uid": "learn.wwl.implement-security-controls-containers",
@@ -114814,8 +115090,8 @@
         "/training/modules/integrate-azure-virtual-desktop-intune/06-knowledge-check",
         "/training/modules/integrate-azure-virtual-desktop-intune/07-summary"
       ],
-      "lastModified": "2026-12-17T00:06:00+00:00",
-      "unitSig": "12f74055b1dee3ad4e00f669f692414e2c04e895"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "361a4ee5fe8edba85cd0d88c834b83639dfb219b"
     },
     {
       "uid": "learn.wwl.integrate-custom-agents-power-platform",
@@ -116178,8 +116454,8 @@
         "/training/modules/introduction-sql-server-t-sql-enhancements/07-knowledge-check",
         "/training/modules/introduction-sql-server-t-sql-enhancements/08-summary"
       ],
-      "lastModified": "2026-12-03T23:19:00+00:00",
-      "unitSig": "6a07159efefbaad67ba316bea71622154cb2774d"
+      "lastModified": "2026-12-18T17:21:00+00:00",
+      "unitSig": "d5d5dfe3517156528e0c9b0bedcc2b2e0daaa64a"
     },
     {
       "uid": "learn.wwl.introduction-teams-meetings-calling",
@@ -116222,8 +116498,8 @@
         "/training/modules/introduction-teams-meetings-calling/6-knowledge-check",
         "/training/modules/introduction-teams-meetings-calling/7-summary-resources"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "fee1a33b2eae108df6cf012dfa5525ce0d54818c"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "25fa3c7a7781078c30286dd54c520c897276ef55"
     },
     {
       "uid": "learn.wwl.introduction-to-ad-ds",
@@ -116694,8 +116970,8 @@
         "/training/modules/introduction-to-sql-server/8-knowledge-check",
         "/training/modules/introduction-to-sql-server/9-summary"
       ],
-      "lastModified": "2026-12-03T23:19:00+00:00",
-      "unitSig": "969d7bc64ed8f6aeb600c35295db82c061b59eae"
+      "lastModified": "2026-12-18T17:21:00+00:00",
+      "unitSig": "f81e446cd8443c851ef1a0da57819b33a05844f5"
     },
     {
       "uid": "learn.wwl.introduction-vibe-coding",
@@ -117178,8 +117454,8 @@
         "/training/modules/license-microsoft-365-ai-services/9-knowledge-check",
         "/training/modules/license-microsoft-365-ai-services/10-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "201074fe6554732f6d5093c5cc2a928a91c9d5ec"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "c2db3f01242d5eff7abbc4598b18447546ace121"
     },
     {
       "uid": "learn.wwl.load-balancing-https-traffic-azure",
@@ -117381,8 +117657,8 @@
         "/training/modules/maintain-microsoft-365-tenant-health/10-knowledge-check",
         "/training/modules/maintain-microsoft-365-tenant-health/11-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "8c6afbb8e5776b5055a59077f2bcaf463349c0ff"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "27c072122fe36aa5d9ad3be9bef1cd9d66a75e0e"
     },
     {
       "uid": "learn.wwl.maintain-tenant-health",
@@ -117418,8 +117694,8 @@
         "/training/modules/maintain-tenant-health/06-knowledge-check",
         "/training/modules/maintain-tenant-health/07-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "e6c89b53629e522c5807d4523fbf41b25eca7a68"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "2b71e4a7595f1e30cb0b62cca63a170d7dd87ed2"
     },
     {
       "uid": "learn.wwl.make-your-meetings-more-productive-ai",
@@ -117457,8 +117733,8 @@
         "/training/modules/make-your-meetings-more-productive-ai/5-knowledge-check",
         "/training/modules/make-your-meetings-more-productive-ai/6-summary"
       ],
-      "lastModified": "2026-12-16T18:08:00+00:00",
-      "unitSig": "7abf2e1cbed8c4d1bdec1602af2731c675fd19b4"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "39148d505f1d675a3a9b501cdb244eef239560d9"
     },
     {
       "uid": "learn.wwl.manage-access",
@@ -118082,8 +118358,8 @@
         "/training/modules/manage-application-lifecycle-intune/09-knowledge-check",
         "/training/modules/manage-application-lifecycle-intune/10-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "bf237971d5027a1b3728d5db80eb56385d0c56b3"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "f24823700c62e70d52bbddc8155fe1af54acd940"
     },
     {
       "uid": "learn.wwl.manage-apps-for-microsoft-teams",
@@ -118906,8 +119182,8 @@
         "/training/modules/manage-copilot-costs/7a-knowledge-check",
         "/training/modules/manage-copilot-costs/8-summary"
       ],
-      "lastModified": "2026-12-17T00:06:00+00:00",
-      "unitSig": "d0f301a946630f9ba778be79534201eb9582cb58"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "09288048f79c8ee1a59cc5fac59dbd36c457e37c"
     },
     {
       "uid": "learn.wwl.manage-copilot-fabric",
@@ -119109,8 +119385,8 @@
         "/training/modules/manage-enterprise-application-catalog/06-knowledge-check",
         "/training/modules/manage-enterprise-application-catalog/07-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "02d364c394eb140e72be835423061b6c688e1e8e"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "a0e3f2efa8930d88d253ca7ed16c56570532c005"
     },
     {
       "uid": "learn.wwl.manage-exchange-online-use-windows-powershell",
@@ -119476,8 +119752,8 @@
         "/training/modules/manage-meetings-virtual-events-experiences/09-knowledge-check",
         "/training/modules/manage-meetings-virtual-events-experiences/10-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "f3ddbbb8115e03bfff534f7f26b2c2f785a8e5c5"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "91de2f2546038b02cc63079cdb0b596faf5cb02d"
     },
     {
       "uid": "learn.wwl.manage-microsoft-365",
@@ -120142,8 +120418,8 @@
         "/training/modules/manage-power-platform-environments/8-knowledge-check",
         "/training/modules/manage-power-platform-environments/9-summary"
       ],
-      "lastModified": "2026-10-27T17:09:00+00:00",
-      "unitSig": "4ee65013fe4680d2f824fcf68dcf281057b221d4"
+      "lastModified": "2026-12-17T18:12:00+00:00",
+      "unitSig": "ef0d95271a384f4d76341b6165e4cc4b8ff4e6c8"
     },
     {
       "uid": "learn.wwl.manage-right-size-rbac-role-assignments",
@@ -121382,8 +121658,8 @@
         "/training/modules/manage-windows-updates-intune/9-knowledge-check",
         "/training/modules/manage-windows-updates-intune/10-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "5c8ba0493f3427750004d69e451a6de6fab31bb5"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "776a16a3cfe91b9110fa5c957e5e089c9920bcac"
     },
     {
       "uid": "learn.wwl.measure-index-azure-cosmos-db-sql-api",
@@ -121661,8 +121937,8 @@
         "/training/modules/microsoft-cloud-pki/05-knowledge-check",
         "/training/modules/microsoft-cloud-pki/06-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "179ca700e4d620124fe56a04d314c0c0246541cb"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "1b46d99b39d3dabef356a3acfbc10199bb42d145"
     },
     {
       "uid": "learn.wwl.microsoft-defender-cloud-security-posture",
@@ -122364,8 +122640,8 @@
         "/training/modules/migrate-voice-services-from-skype-for-business-server-to-teams/8-knowledge-check",
         "/training/modules/migrate-voice-services-from-skype-for-business-server-to-teams/9-summary-resources"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "5c8036884688e6c185f85835270a7c18d6f35742"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "c2dcaa7769364cbcb47b1e387a5422c7725009d9"
     },
     {
       "uid": "learn.wwl.migrate-windows-server-roles",
@@ -122883,8 +123159,8 @@
         "/training/modules/monitor-maintain-devices-intune/9-knowledge-check",
         "/training/modules/monitor-maintain-devices-intune/10-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "e78b3b420a726e205af523ae4335c96d4edab8da"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "dcea2c96d74ab0c1c3d43a702e8fee341dd20b3c"
     },
     {
       "uid": "learn.wwl.monitor-manage-performance-health",
@@ -122967,8 +123243,8 @@
         "/training/modules/monitor-optimize-application-performance-intune/08-knowledge-check",
         "/training/modules/monitor-optimize-application-performance-intune/09-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "fedd6409ffe1c309353b0fc9f75f43c1a2481121"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "364eebbdeadd74f5f25e3ceeacc6e20d04bc76db"
     },
     {
       "uid": "learn.wwl.monitor-optimize-endpoint-performance-intune",
@@ -123006,8 +123282,8 @@
         "/training/modules/monitor-optimize-endpoint-performance-intune/06-knowledge-check",
         "/training/modules/monitor-optimize-endpoint-performance-intune/07-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "5824da73de0af3d457efab406bc1ccbbad928313"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "e8f4dda16f22e2ef8545b6c5d41a103085a19bbe"
     },
     {
       "uid": "learn.wwl.monitor-optimize-m365-ai-services",
@@ -123050,8 +123326,8 @@
         "/training/modules/monitor-optimize-m365-ai-services/9-knowledge-check",
         "/training/modules/monitor-optimize-m365-ai-services/10-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "6dc1fbcb41e9bf48edb2087bc829866ad798626b"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "be393dbb7840f8587f318028773e57799a57c581"
     },
     {
       "uid": "learn.wwl.monitor-responses-events-azure-cosmos-db-sql-api",
@@ -123214,8 +123490,8 @@
         "/training/modules/monitor-troubleshoot-teams-phone-system/8-knowledge-check",
         "/training/modules/monitor-troubleshoot-teams-phone-system/9-summary-resources"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "20e57625aa0026b1b8bfeca633ff05fbcec3eece"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "ec2309ed15c7d32d34e32a2ee463bb07b2bc9d2b"
     },
     {
       "uid": "learn.wwl.monitor-windows-server-iaas-vms-hybrid-instances",
@@ -123782,8 +124058,8 @@
         "/training/modules/optimize-device-management-ai-copilot/06-knowledge-check",
         "/training/modules/optimize-device-management-ai-copilot/07-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "e556bc17181a576226127b8b6ef540ea8a1ac28b"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "b5575e323e92f7861c88d95542d3bf34b8c6fa57"
     },
     {
       "uid": "learn.wwl.optimize-finetune-agents",
@@ -125620,8 +125896,8 @@
         "/training/modules/plan-implement-device-enrollment/09-knowledge-check",
         "/training/modules/plan-implement-device-enrollment/10-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "25f52b69391721078eecf7f1039bc9f09251afda"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "7dc0c851b2c467715b3491b3b95c5240742feb25"
     },
     {
       "uid": "learn.wwl.plan-implement-entitlement-management",
@@ -125878,8 +126154,8 @@
         "/training/modules/plan-microsoft-teams-rooms-surface-hub/7-knowledge-check",
         "/training/modules/plan-microsoft-teams-rooms-surface-hub/8-summary-resources"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "a485c27c27c9dffccca9b2f8e1f0b99538654ca2"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "d3827e4cfa3d739d829f4badcb916d42d40ad13a"
     },
     {
       "uid": "learn.wwl.plan-optimize-network-performance-for-teams-phone-system",
@@ -125921,8 +126197,8 @@
         "/training/modules/plan-optimize-network-performance-for-teams-phone-system/5-knowledge-check",
         "/training/modules/plan-optimize-network-performance-for-teams-phone-system/6-summary-resources"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "8950bc6086ba76de77ff155e7680e1f38a74c996"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "5a64151f9db521f63748ccb975f3407979dc9315"
     },
     {
       "uid": "learn.wwl.plan-prepare-genaiops",
@@ -126041,8 +126317,8 @@
         "/training/modules/plan-teams-phone-system/7-knowledge-check",
         "/training/modules/plan-teams-phone-system/8-summary-resources"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "69bc999d26518bdf54729549ffdc1677230d8baf"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "1948441be6c68a976016b4046b5a9d8a745558fb"
     },
     {
       "uid": "learn.wwl.plan-with-devops",
@@ -126198,8 +126474,8 @@
         "/training/modules/prepare-microsoft-entra-id-intune-device-management/5-knowledge-check",
         "/training/modules/prepare-microsoft-entra-id-intune-device-management/6-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "d1207d0f99d0879ecb56ef56253efe923c074872"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "dbde278d15e30a1057ae935e876421e3207c0a28"
     },
     {
       "uid": "learn.wwl.prepare-onpremises-workloads-migration-azure",
@@ -126364,8 +126640,8 @@
         "/training/modules/prevent-data-loss-lifecycle-purview/11-knowledge-check",
         "/training/modules/prevent-data-loss-lifecycle-purview/12-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "c4ded751a942c74098521397d1fbf55f1e526dcb"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "0d1b2a62d41622f634c3b8128cfd25816a8bb900"
     },
     {
       "uid": "learn.wwl.priva-privacy-risk-management",
@@ -126838,8 +127114,8 @@
         "/training/modules/protect-data-control-access-intune-conditional-access/5-knowledge-check",
         "/training/modules/protect-data-control-access-intune-conditional-access/6-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "cdd92e69d26555cf4a40c21a96d5e1b7674e3f30"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "ead83f6396c3cdd434f9953850255cd70a48a993"
     },
     {
       "uid": "learn.wwl.protect-data-transit-at-rest",
@@ -126883,8 +127159,8 @@
         "/training/modules/protect-data-transit-rest/9-knowledge-check",
         "/training/modules/protect-data-transit-rest/10-summary"
       ],
-      "lastModified": "2026-12-03T23:19:00+00:00",
-      "unitSig": "97da1657b405076bca28bdff5997a99610b51834"
+      "lastModified": "2026-12-18T17:21:00+00:00",
+      "unitSig": "6a2b3e692f70e63803152c0430fe83d625d45717"
     },
     {
       "uid": "learn.wwl.protect-govern-ai-ready-infrastructure-azure",
@@ -127004,8 +127280,8 @@
         "/training/modules/protect-information-purview/9-knowledge-check",
         "/training/modules/protect-information-purview/10-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "639f434d353f18f7fa7cecba2595b9891d8f4102"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "a115d3b0830b92b707fbb315ddd36f1f47d72114"
     },
     {
       "uid": "learn.wwl.provision-brand-microsoft-365-tenant",
@@ -127051,8 +127327,8 @@
         "/training/modules/provision-brand-microsoft-365-tenant/10-knowledge-check",
         "/training/modules/provision-brand-microsoft-365-tenant/11-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "797c7a14ac053109cf3b0862cf0ee3aacd1451e7"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "b21f14ae82dbec211a744897a56ccfc7c80fe4b7"
     },
     {
       "uid": "learn.wwl.provision-govern-identities-entra",
@@ -127099,8 +127375,8 @@
         "/training/modules/provision-govern-identities-entra/11-knowledge-check",
         "/training/modules/provision-govern-identities-entra/12-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "d28a1af08898a2b398e8bef6aa0848503b64ce26"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "e5c3dc6c5b2ca0055a710c312cbb939edf40a4fa"
     },
     {
       "uid": "learn.wwl.provision-windows-365-cloud-pcs",
@@ -129709,8 +129985,8 @@
         "/training/modules/run-end-to-end-work-copilot/9-knowledge-check",
         "/training/modules/run-end-to-end-work-copilot/10-summary"
       ],
-      "lastModified": "2026-12-16T18:08:00+00:00",
-      "unitSig": "b63ca5e2c346350c6f52566736bd0c6496542406"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "33f34884658d7a1b21b237cf113293ea02f6470a"
     },
     {
       "uid": "learn.wwl.run-governed-ai-workloads-microsoft-foundry",
@@ -129743,8 +130019,8 @@
         "/training/modules/run-governed-ai-workloads-microsoft-foundry/5-knowledge-check",
         "/training/modules/run-governed-ai-workloads-microsoft-foundry/6-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "ba8efed7f6452cfa37da52b23d994b181ecc04b0"
+      "lastModified": "2026-12-18T23:10:00+00:00",
+      "unitSig": "530861909c9cd5647de2fa3783528181ffb1d84e"
     },
     {
       "uid": "learn.wwl.run-pipelines-azure-machine-learning",
@@ -130226,8 +130502,8 @@
         "/training/modules/secure-azure-openai-content-safety-controls/5-knowledge-check",
         "/training/modules/secure-azure-openai-content-safety-controls/6-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "3b237a044024fe377fbb4e326161b1879437c0b5"
+      "lastModified": "2026-12-18T23:10:00+00:00",
+      "unitSig": "eca5bcfefcdfb12b22e14f316c42cda91c291c54"
     },
     {
       "uid": "learn.wwl.secure-email-collaboration-defender-office365",
@@ -130270,8 +130546,8 @@
         "/training/modules/secure-email-collaboration-defender-office365/10-knowledge-check",
         "/training/modules/secure-email-collaboration-defender-office365/11-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "284e646b606a21e435c6df01e2d4fb57506b70c0"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "e4ada840d5c0783a6cbf14a47d3e6a722759e0cc"
     },
     {
       "uid": "learn.wwl.secure-fabric-app-sso-data-permissions",
@@ -130423,8 +130699,8 @@
         "/training/modules/secure-mobile-access-microsoft-tunnel/05-knowledge-check",
         "/training/modules/secure-mobile-access-microsoft-tunnel/06-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "fa456c43dfc823ea9de2118010f755d486a53817"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "e42bddf8143067a44a23282e18761924066beeb0"
     },
     {
       "uid": "learn.wwl.secure-multi-agent-systems-azure-zero-trust",
@@ -133463,8 +133739,8 @@
         "/training/modules/troubleshoot-intune-devices/8-knowledge-check",
         "/training/modules/troubleshoot-intune-devices/9-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "85880992696322cd76e2eb1c5d21ae1d59584b3c"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "6a8ca678828ebfdf9d25619028fa95e41e291076"
     },
     {
       "uid": "learn.wwl.troubleshoot-issues-signing-into-microsoft-teams",
@@ -134033,7 +134309,7 @@
         "Explain how business skills guide agents",
         "Review a proposed action before business data changes",
         "Follow a customer question from context to action",
-        "Exercise - Investigate customer risk with Work IQ",
+        "Simulation - Investigate customer risk with Work IQ",
         "Module assessment",
         "Summary"
       ],
@@ -134048,8 +134324,8 @@
         "/training/modules/turn-business-context-ai-powered-action-work-iq/knowledge-check",
         "/training/modules/turn-business-context-ai-powered-action-work-iq/summary"
       ],
-      "lastModified": "2026-12-16T23:08:00+00:00",
-      "unitSig": "b4ca19f47d8d8d1acdbec087c963e529680de37f"
+      "lastModified": "2026-12-18T23:10:00+00:00",
+      "unitSig": "5dd0481a50aa5ab4649628315a7e8456058d1dca"
     },
     {
       "uid": "learn.wwl.turn-business-ideas-power-platform-solutions-plans",
@@ -134172,8 +134448,8 @@
         "/training/modules/uncover-new-data-insights-ai/5-knowledge-check",
         "/training/modules/uncover-new-data-insights-ai/6-summary"
       ],
-      "lastModified": "2026-12-16T18:08:00+00:00",
-      "unitSig": "052ef6114fa6ee33b72664e3771771df8a3a9097"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "536b36902e32379a06c2970173ed84c594bfe01e"
     },
     {
       "uid": "learn.wwl.understand-azure-active-directory",
@@ -134724,8 +135000,8 @@
         "/training/modules/understand-intune-strategies/07-knowledge-check",
         "/training/modules/understand-intune-strategies/08-summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "8f9c6172371508b93bfb9b300d6144aec94e8a3a"
+      "lastModified": "2026-12-18T00:10:00+00:00",
+      "unitSig": "1a73577331338d723a963b772df672d490cbbf05"
     },
     {
       "uid": "learn.wwl.understand-package-management",
