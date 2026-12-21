@@ -296,6 +296,14 @@
     "lastSeen": "2026-11-02"
   },
   {
+    "from": "/azure/app-testing/load-testing/how-to-optimize-azure-functions",
+    "to": "/azure/app-testing/load-testing/how-to-create-load-test-function-app",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
     "from": "/azure/app-testing/playwright-workspaces/how-to-playwright-workspaces-remote-mcp",
     "to": "/azure/app-testing",
     "kind": "landing",
@@ -2704,6 +2712,46 @@
     "lastSeen": "2026-10-14"
   },
   {
+    "from": "/azure/databricks/genie/genie-ontology",
+    "to": "/azure/databricks/unity-ontology",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/azure/databricks/genie/genie-ontology/connect-people-source",
+    "to": "/azure/databricks/unity-ontology/connect-people-source",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/azure/databricks/genie/genie-ontology/external-knowledge-sources",
+    "to": "/azure/databricks/unity-ontology/external-knowledge-sources",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/azure/databricks/genie/genie-ontology/external-knowledge-sources/power-bi",
+    "to": "/azure/databricks/unity-ontology/external-knowledge-sources/power-bi",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/azure/databricks/genie/genie-ontology/search-index",
+    "to": "/azure/databricks/unity-ontology/search-index",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
     "from": "/azure/databricks/getting-started/gen-ai-llm-agent",
     "to": "/azure/databricks/agents/quickstart",
     "kind": "moved",
@@ -2750,14 +2798,6 @@
     "status": 301,
     "firstSeen": "2026-11-26",
     "lastSeen": "2026-12-04"
-  },
-  {
-    "from": "/azure/databricks/lakewatch/ingest-data/supported-logs/netskope",
-    "to": "/azure/databricks/lakewatch/ingest-data/supported-logs",
-    "kind": "landing",
-    "status": 301,
-    "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-15"
   },
   {
     "from": "/azure/databricks/lakewatch/system-health/system-events",
@@ -3232,6 +3272,14 @@
     "lastSeen": "2026-11-02"
   },
   {
+    "from": "/azure/defender-for-cloud/exempt-resources-at-scale",
+    "to": "/azure/defender-for-cloud/exempt-resource",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
     "from": "/azure/defender-for-cloud/foundational-cspm-opt-in",
     "to": "/azure/defender-for-cloud/concept-cloud-security-posture-management",
     "kind": "moved",
@@ -3358,6 +3406,14 @@
     "status": 301,
     "firstSeen": "2026-10-12",
     "lastSeen": "2026-10-12"
+  },
+  {
+    "from": "/azure/firewall/geo-ip-filtering",
+    "to": "/azure/firewall/overview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
   },
   {
     "from": "/azure/foundry/agents/how-to/deploy-hosted-voice-agent",
@@ -19984,6 +20040,462 @@
     "lastSeen": "2026-11-09"
   },
   {
+    "from": "/microsoft-365/admin/add-users/about-admin-roles",
+    "to": "/microsoft-365/admin-center/about-admin-roles",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/add-users/about-exchange-online-admin-role",
+    "to": "/microsoft-365/identity/about-exchange-online-admin-role",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/add-users/about-guest-users",
+    "to": "/microsoft-365/identity/about-guest-users",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/add-users/add-users",
+    "to": "/microsoft-365/identity/add-users",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/add-users/assign-admin-roles",
+    "to": "/microsoft-365/identity/assign-admin-roles",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/add-users/change-a-user-name-and-email-address",
+    "to": "/microsoft-365/identity/change-a-user-name-and-email-address",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/add-users/change-user-profile-photos",
+    "to": "/microsoft-365/identity/change-user-profile-photos",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/add-users/create-and-use-a-template-to-add-users",
+    "to": "/microsoft-365/identity/create-and-use-a-template-to-add-users",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/add-users/delete-a-user",
+    "to": "/microsoft-365/identity/delete-a-user",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/add-users/give-mailbox-permissions-to-another-user",
+    "to": "/microsoft-365/identity/give-mailbox-permissions-to-another-user",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/add-users/let-users-reset-passwords",
+    "to": "/microsoft-365/identity/let-users-reset-passwords",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/add-users/remove-former-employee",
+    "to": "/microsoft-365/identity/remove-former-employee",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/add-users/remove-former-employee-step-1",
+    "to": "/microsoft-365/identity/remove-former-employee-step-1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/add-users/remove-former-employee-step-2",
+    "to": "/microsoft-365/identity/remove-former-employee-step-2",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/add-users/remove-former-employee-step-3",
+    "to": "/microsoft-365/identity/remove-former-employee-step-3",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/add-users/remove-former-employee-step-4",
+    "to": "/microsoft-365/identity/remove-former-employee-step-4",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/add-users/remove-former-employee-step-5",
+    "to": "/microsoft-365/identity/remove-former-employee-step-5",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/add-users/remove-former-employee-step-6",
+    "to": "/microsoft-365/identity/remove-former-employee-step-6",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/add-users/remove-former-employee-step-7",
+    "to": "/microsoft-365/identity/remove-former-employee-step-7",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/add-users/reset-passwords",
+    "to": "/microsoft-365/identity/reset-passwords",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/add-users/restore-user",
+    "to": "/microsoft-365/identity/restore-user",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/add-users/turn-pronouns-on-or-off",
+    "to": "/microsoft-365/identity/turn-pronouns-on-or-off",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/admin-overview/admin-center-accessibility-overview",
+    "to": "/microsoft-365/admin-center/admin-center-accessibility-overview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/admin-overview/admin-center-overview",
+    "to": "/microsoft-365/admin-center/admin-center-overview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/admin-overview/admin-mobile-app",
+    "to": "/microsoft-365/admin-center/admin-mobile-app",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/create-groups/add-or-remove-members-from-groups",
+    "to": "/microsoft-365/identity/add-or-remove-members-from-groups",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/create-groups/compare-groups",
+    "to": "/microsoft-365/identity/compare-groups",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/create-groups/create-groups",
+    "to": "/microsoft-365/identity/create-groups",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/create-groups/explain-groups-knowledge-worker",
+    "to": "/microsoft-365/identity/explain-groups-knowledge-worker",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/create-groups/group-mailbox-size-management",
+    "to": "/microsoft-365/identity/group-mailbox-size-management",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/create-groups/manage-groups",
+    "to": "/microsoft-365/identity/manage-groups",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/create-groups/manage-guest-access-in-groups",
+    "to": "/microsoft-365/identity/manage-guest-access-in-groups",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/create-groups/office-365-groups",
+    "to": "/microsoft-365/identity/office-365-groups",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/create-groups/ownerless-groups-teams",
+    "to": "/microsoft-365/identity/ownerless-groups-teams",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/create-groups/restore-deleted-group",
+    "to": "/microsoft-365/identity/restore-deleted-group",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/dns/create-dns-records-at-123-reg-co-uk",
+    "to": "/microsoft-365/domains/create-dns-records-at-123-reg-co-uk",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/dns/create-dns-records-at-aws",
+    "to": "/microsoft-365/domains/create-dns-records-at-aws",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/dns/create-dns-records-at-cloudflare",
+    "to": "/microsoft-365/domains/create-dns-records-at-cloudflare",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/dns/create-dns-records-at-godaddy",
+    "to": "/microsoft-365/domains/create-dns-records-at-godaddy",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/dns/create-dns-records-at-ionos-com",
+    "to": "/microsoft-365/domains/create-dns-records-at-ionos-com",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/dns/create-dns-records-at-namecheap",
+    "to": "/microsoft-365/domains/create-dns-records-at-namecheap",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/dns/create-dns-records-at-network-solutions",
+    "to": "/microsoft-365/domains/create-dns-records-at-network-solutions",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/dns/create-dns-records-at-ovh",
+    "to": "/microsoft-365/domains/create-dns-records-at-ovh",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/dns/create-dns-records-at-web-com",
+    "to": "/microsoft-365/domains/create-dns-records-at-web-com",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/dns/create-dns-records-at-wix",
+    "to": "/microsoft-365/domains/create-dns-records-at-wix",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/dns/create-dns-records-using-windows-based-dns",
+    "to": "/microsoft-365/domains/create-dns-records-using-windows-based-dns",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/dns/update-dns-records-to-retain-current-hosting-provider",
+    "to": "/microsoft-365/domains/update-dns-records-to-retain-current-hosting-provider",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/email/create-edit-or-delete-a-security-group",
+    "to": "/microsoft-365/identity/create-edit-or-delete-a-security-group",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/get-help-with-domains/buy-a-domain-name",
+    "to": "/microsoft-365/domains/buy-a-domain-name",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/get-help-with-domains/create-dns-records-at-any-dns-hosting-provider",
+    "to": "/microsoft-365/domains/create-dns-records-at-any-dns-hosting-provider",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/get-help-with-domains/find-and-fix-issues",
+    "to": "/microsoft-365/domains/find-and-fix-issues",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/get-help-with-domains/find-your-domain-registrar",
+    "to": "/microsoft-365/domains/find-your-domain-registrar",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/get-help-with-domains/godaddy-defederation-process",
+    "to": "/microsoft-365/domains/godaddy-defederation-process",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/get-help-with-domains/information-for-dns-records",
+    "to": "/microsoft-365/domains/information-for-dns-records",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/get-help-with-domains/remove-a-domain",
+    "to": "/microsoft-365/domains/remove-a-domain",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/get-help-with-domains/transfer-a-domain-from-microsoft-to-another-host",
+    "to": "/microsoft-365/domains/transfer-a-domain-from-microsoft-to-another-host",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/get-help-with-domains/transfer-data-manually",
+    "to": "/microsoft-365/domains/transfer-data-manually",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
     "from": "/microsoft-365/admin/manage/agent-365-overview",
     "to": "/microsoft-agent-365/admin/agent-365-overview",
     "kind": "moved",
@@ -20014,6 +20526,14 @@
     "status": 301,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-11-02"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/agent-map",
+    "to": "/microsoft-agent-365/admin/agent-map",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
   },
   {
     "from": "/microsoft-365/admin/manage/agent-multi-tenant",
@@ -20184,12 +20704,36 @@
     "lastSeen": "2026-12-11"
   },
   {
+    "from": "/microsoft-365/admin/manage/configure-release-options",
+    "to": "/microsoft-365/change-management/configure-release-options",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
     "from": "/microsoft-365/admin/manage/create-agentic-user-instances",
     "to": "/microsoft-agent-365/admin/create-agentic-user-instances",
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-11-02",
     "lastSeen": "2026-11-02"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/get-started-frontier",
+    "to": "/microsoft-365/change-management/get-started-frontier",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/idle-session-timeout-web-apps",
+    "to": "/microsoft-365/security/idle-session-timeout-web-apps",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
   },
   {
     "from": "/microsoft-365/admin/manage/manage-agent-instances",
@@ -20256,12 +20800,220 @@
     "lastSeen": "2026-11-02"
   },
   {
+    "from": "/microsoft-365/admin/manage/message-center",
+    "to": "/microsoft-365/change-management/message-center",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/message-center-faq",
+    "to": "/microsoft-365/change-management/message-center-faq",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/message-center-updates",
+    "to": "/microsoft-365/change-management/message-center-updates",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/mrc-mcp",
+    "to": "/microsoft-365/change-management/mrc-mcp",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/plan-for-change-management",
+    "to": "/microsoft-365/change-management/plan-for-change-management",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/release-options-faq",
+    "to": "/microsoft-365/change-management/release-options-faq",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/release-options-in-office-365",
+    "to": "/microsoft-365/change-management/release-options-in-office-365",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/roadmap",
+    "to": "/microsoft-365/change-management/roadmap",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/search-in-the-mac",
+    "to": "/microsoft-365/admin-center/search-in-the-mac",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/stay-on-top-of-updates",
+    "to": "/microsoft-365/change-management/stay-on-top-of-updates",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/targeted-release-retirement",
+    "to": "/microsoft-365/change-management/targeted-release-retirement",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/manage/update-phone-number-and-email-address",
+    "to": "/microsoft-365/identity/update-phone-number-and-email-address",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/misc/become-the-admin",
+    "to": "/microsoft-365/identity/become-the-admin",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
     "from": "/microsoft-365/admin/misc/feedback-code-conduct",
     "to": null,
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-10-05",
     "lastSeen": "2026-10-05"
+  },
+  {
+    "from": "/microsoft-365/admin/misc/password-policy-recommendations",
+    "to": "/microsoft-365/security/password-policy-recommendations",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/misc/pilot-microsoft-365-from-my-custom-domain",
+    "to": "/microsoft-365/domains/pilot-microsoft-365-from-my-custom-domain",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/misc/remove-a-domain-from-another-account",
+    "to": "/microsoft-365/domains/remove-a-domain-from-another-account",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/multi-tenant/configure-multi-tenant",
+    "to": "/microsoft-365/tenant/configure-multi-tenant",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/multi-tenant/manage",
+    "to": "/microsoft-365/tenant/manage",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/multi-tenant/manage-costs-across-multiple-tenants",
+    "to": "/microsoft-365/tenant/manage-costs-across-multiple-tenants",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/security-and-compliance/set-up-multi-factor-authentication",
+    "to": "/microsoft-365/security/set-up-multi-factor-authentication",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/setup/add-domain",
+    "to": "/microsoft-365/domains/add-domain",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/setup/add-or-replace-your-onmicrosoftcom-domain",
+    "to": "/microsoft-365/domains/add-or-replace-your-onmicrosoftcom-domain",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/setup/create-distribution-lists",
+    "to": "/microsoft-365/identity/create-distribution-lists",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/setup/domains-faq",
+    "to": "/microsoft-365/domains/domains-faq",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/setup/manage-domain-users",
+    "to": "/microsoft-365/domains/manage-domain-users",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/admin/whats-new-in-preview",
+    "to": "/microsoft-365/admin-center/whats-new-in-preview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
   },
   {
     "from": "/microsoft-365/agents-sdk/secure-your-agent",
@@ -20272,12 +21024,468 @@
     "lastSeen": "2026-11-02"
   },
   {
+    "from": "/microsoft-365/commerce/billing-and-payments/billing-dunning-policies",
+    "to": "/microsoft-365/commerce/billing-dunning-policies",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/billing-and-payments/change-payment-frequency",
+    "to": "/microsoft-365/commerce/change-payment-frequency",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/billing-and-payments/change-your-billing-addresses",
+    "to": "/microsoft-365/commerce/change-your-billing-addresses",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/billing-and-payments/italy-billing-info",
+    "to": "/microsoft-365/commerce/italy-billing-info",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/billing-and-payments/manage-billing-notifications",
+    "to": "/microsoft-365/commerce/manage-billing-notifications",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/billing-and-payments/manage-billing-profiles",
+    "to": "/microsoft-365/commerce/manage-billing-profiles",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/billing-and-payments/manage-multi-tenant-billing",
+    "to": "/microsoft-365/commerce/manage-multi-tenant-billing",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/billing-and-payments/manage-payment-methods",
+    "to": "/microsoft-365/commerce/manage-payment-methods",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/billing-and-payments/mexico-billing-info",
+    "to": "/microsoft-365/commerce/mexico-billing-info",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/billing-and-payments/pay-by-wire-transfer",
+    "to": "/microsoft-365/commerce/pay-by-wire-transfer",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/billing-and-payments/pay-for-your-subscription",
+    "to": "/microsoft-365/commerce/pay-for-your-subscription",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/billing-and-payments/tax-information",
+    "to": "/microsoft-365/commerce/tax-information",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/billing-and-payments/understand-your-invoice",
+    "to": "/microsoft-365/commerce/understand-your-mca-invoice",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/billing-and-payments/understand-your-invoice2",
+    "to": "/microsoft-365/commerce/understand-your-mosa-invoice",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/billing-and-payments/view-your-bill-or-invoice",
+    "to": "/microsoft-365/commerce/view-your-bill-or-invoice",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/billing-and-payments/withholding-tax-credit-global",
+    "to": "/microsoft-365/commerce/withholding-tax-credit-global",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/licenses/buy-licenses",
+    "to": "/microsoft-365/commerce/buy-licenses",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/licenses/change-of-vl-partner-request",
+    "to": "/microsoft-365/commerce/change-of-vl-partner-request",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/licenses/contact-vl-support",
+    "to": "/microsoft-365/commerce/contact-vl-support",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/licenses/download-vl-products",
+    "to": "/microsoft-365/commerce/download-vl-products",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/licenses/e3-extra-features-licenses",
+    "to": "/microsoft-365/commerce/e3-extra-features-licenses",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/licenses/manage-auto-claim-policies",
+    "to": "/microsoft-365/commerce/manage-auto-claim-policies",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/licenses/manage-license-requests",
+    "to": "/microsoft-365/commerce/manage-license-requests",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/licenses/manage-license-reservations-vl",
+    "to": "/microsoft-365/commerce/manage-license-reservations-vl",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/licenses/manage-licenses-for-devices",
+    "to": "/microsoft-365/commerce/manage-licenses-for-devices",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/licenses/manage-third-party-app-licenses",
+    "to": "/microsoft-365/commerce/manage-third-party-app-licenses",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/licenses/manage-user-roles-vl",
+    "to": "/microsoft-365/commerce/manage-user-roles-vl",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/licenses/manage-volume-licensing",
+    "to": "/microsoft-365/commerce/manage-volume-licensing",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/licenses/mseds-customer-contracts-self-serve-functionality",
+    "to": "/microsoft-365/commerce/mseds-customer-contracts-self-serve-functionality",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/licenses/online-service-activation-open-programs",
+    "to": "/microsoft-365/commerce/online-service-activation-open-programs",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/licenses/online-service-activation-vl",
+    "to": "/microsoft-365/commerce/online-service-activation-vl",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/licenses/product-keys-for-vl",
+    "to": "/microsoft-365/commerce/product-keys-for-vl",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/licenses/subscriptions-and-licenses",
+    "to": "/microsoft-365/commerce/subscriptions-and-licenses",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/licenses/view-vl-contracts",
+    "to": "/microsoft-365/commerce/view-vl-contracts",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/licenses/vl-sign-in",
+    "to": "/microsoft-365/commerce/vl-sign-in",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/licenses/volume-licensing-invoices",
+    "to": "/microsoft-365/commerce/volume-licensing-invoices",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/services/error-request-disallowed-by-policy",
+    "to": "/microsoft-365/commerce/error-request-disallowed-by-policy",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/services/pay-as-you-go-budget",
+    "to": "/microsoft-365/commerce/pay-as-you-go-budget",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/services/pay-as-you-go-overview",
+    "to": "/microsoft-365/commerce/pay-as-you-go-overview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/services/pay-as-you-go-services",
+    "to": "/microsoft-365/commerce/pay-as-you-go-services",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/services/pay-as-you-go-setup",
+    "to": "/microsoft-365/commerce/pay-as-you-go-setup",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/services/pay-as-you-go-setup-billing-node",
+    "to": "/microsoft-365/commerce/pay-as-you-go-setup-billing-node",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/services/pay-as-you-go-setup-copilot",
+    "to": "/microsoft-365/commerce/pay-as-you-go-setup-copilot",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/services/pay-as-you-go-whats-new",
+    "to": "/microsoft-365/commerce/pay-as-you-go-whats-new",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/subscriptions/cancel-your-subscription",
+    "to": "/microsoft-365/commerce/cancel-your-subscription",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/subscriptions/extend-your-subscription-with-est",
+    "to": "/microsoft-365/commerce/extend-your-subscription-with-est",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/subscriptions/manage-self-service-purchases-admins",
+    "to": "/microsoft-365/commerce/manage-self-service-purchases-admins",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/subscriptions/manage-self-service-purchases-users",
+    "to": "/microsoft-365/commerce/manage-self-service-purchases-users",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/subscriptions/manage-self-service-signup-subscriptions",
+    "to": "/microsoft-365/commerce/manage-self-service-signup-subscriptions",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/subscriptions/move-users-different-subscription",
+    "to": "/microsoft-365/commerce/move-users-different-subscription",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/subscriptions/reactivate-your-subscription",
+    "to": "/microsoft-365/commerce/reactivate-your-subscription",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/subscriptions/renew-your-subscription",
+    "to": "/microsoft-365/commerce/renew-your-subscription",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/subscriptions/self-service-purchase-faq",
+    "to": "/microsoft-365/commerce/self-service-purchase-faq",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/subscriptions/upgrade-to-different-plan",
+    "to": "/microsoft-365/commerce/upgrade-to-different-plan",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/subscriptions/verify-academic-eligibility",
+    "to": "/microsoft-365/commerce/verify-academic-eligibility",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/commerce/subscriptions/view-scheduled-changes",
+    "to": "/microsoft-365/commerce/view-scheduled-changes",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
     "from": "/microsoft-365/commerce/subscriptions/what-are-cloud-subscriptions",
     "to": "/microsoft-365/commerce/what-are-cloud-subscriptions",
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-12-17",
     "lastSeen": "2026-12-17"
+  },
+  {
+    "from": "/microsoft-365/commerce/subscriptions/what-if-my-subscription-expires",
+    "to": "/microsoft-365/commerce/what-if-my-subscription-expires",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
   },
   {
     "from": "/microsoft-365/copilot",
@@ -24296,12 +25504,492 @@
     "lastSeen": "2026-11-02"
   },
   {
+    "from": "/microsoft-365/enterprise/add-a-domain-to-a-client-tenancy-with-windows-powershell-for-delegated-access-pe",
+    "to": "/microsoft-365/identity/add-a-domain-to-a-client-tenancy-with-windows-powershell-for-delegated-access-pe",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/add-a-sharepoint-geo-admin",
+    "to": "/microsoft-365/data-residency/add-a-sharepoint-geo-admin",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/add-several-users-at-the-same-time",
+    "to": "/microsoft-365/identity/add-several-users-at-the-same-time",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/additional-network-security-requirements-for-office-365-gcchigh-and-dod",
+    "to": "/microsoft-365/networking/additional-network-security-requirements-for-office-365-gcchigh-and-dod",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/additional-office365-ip-addresses-and-urls",
+    "to": "/microsoft-365/networking/additional-office365-ip-addresses-and-urls",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/address-space-calculator-for-azure-gateway-subnets",
+    "to": "/microsoft-365/networking/address-space-calculator-for-azure-gateway-subnets",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/administering-a-multi-geo-environment",
+    "to": "/microsoft-365/data-residency/administering-a-multi-geo-environment",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
     "from": "/microsoft-365/enterprise/advanced-data-residency",
     "to": "/microsoft-365/enterprise/m365-dr-adr-overview",
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-10-12",
     "lastSeen": "2026-10-12"
+  },
+  {
+    "from": "/microsoft-365/enterprise/assessing-network-connectivity",
+    "to": "/microsoft-365/networking/assessing-network-connectivity",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/assign-licenses-to-user-accounts",
+    "to": "/microsoft-365/identity/assign-licenses-to-user-accounts",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/assign-licenses-to-user-accounts-with-microsoft-365-powershell",
+    "to": "/microsoft-365/identity/assign-licenses-to-user-accounts-with-microsoft-365-powershell",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/assign-roles-to-user-accounts-with-microsoft-365-powershell",
+    "to": "/microsoft-365/identity/assign-roles-to-user-accounts-with-microsoft-365-powershell",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/azure-expressroute",
+    "to": "/microsoft-365/networking/azure-expressroute",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/azure-integration",
+    "to": "/microsoft-365/networking/azure-integration",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/best-practices-for-using-office-365-on-a-slow-network",
+    "to": "/microsoft-365/networking/best-practices-for-using-office-365-on-a-slow-network",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/block-user-accounts-with-microsoft-365-powershell",
+    "to": "/microsoft-365/identity/block-user-accounts-with-microsoft-365-powershell",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/cloud-microsoft-domain",
+    "to": "/microsoft-365/networking/cloud-microsoft-domain",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/cloud-only-identities",
+    "to": "/microsoft-365/identity/cloud-only-identities",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/configure-multi-geo-in-region-routing",
+    "to": "/microsoft-365/data-residency/configure-multi-geo-in-region-routing",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/configure-search-for-multi-geo",
+    "to": "/microsoft-365/data-residency/configure-search-for-multi-geo",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/configure-user-account-properties-with-microsoft-365-powershell",
+    "to": "/microsoft-365/identity/configure-user-account-properties-with-microsoft-365-powershell",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/connect-an-on-premises-network-to-a-microsoft-azure-virtual-network",
+    "to": "/microsoft-365/networking/connect-an-on-premises-network-to-a-microsoft-azure-virtual-network",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/connect-to-all-microsoft-365-services-in-a-single-windows-powershell-window",
+    "to": "/microsoft-365/powershell/connect-to-all-microsoft-365-services-in-a-single-windows-powershell-window",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/connect-to-microsoft-365-powershell",
+    "to": "/microsoft-365/powershell/connect-to-microsoft-365-powershell",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/content-delivery-networks",
+    "to": "/microsoft-365/networking/content-delivery-networks",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/contoso-identity",
+    "to": "/microsoft-365/identity/contoso-identity",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/contoso-infra-needs",
+    "to": "/microsoft-365/tenant/contoso-infra-needs",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/contoso-mdm",
+    "to": "/microsoft-365/devices/contoso-mdm",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/contoso-networking",
+    "to": "/microsoft-365/networking/contoso-networking",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/contoso-overview",
+    "to": "/microsoft-365/tenant/contoso-overview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/contoso-win11",
+    "to": "/microsoft-365/devices/contoso-win11",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/create-user-accounts-with-microsoft-365-powershell",
+    "to": "/microsoft-365/identity/create-user-accounts-with-microsoft-365-powershell",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/delete-a-geo-location",
+    "to": "/microsoft-365/data-residency/delete-a-geo-location",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/delete-and-restore-user-accounts-with-microsoft-365-powershell",
+    "to": "/microsoft-365/identity/delete-and-restore-user-accounts-with-microsoft-365-powershell",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/deploy-identity-solution-identity-model",
+    "to": "/microsoft-365/identity/deploy-identity-solution-identity-model",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/deploy-identity-solution-overview",
+    "to": "/microsoft-365/identity/deploy-identity-solution-overview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/deploy-microsoft-365-directory-synchronization-dirsync-in-microsoft-azure",
+    "to": "/microsoft-365/identity/deploy-microsoft-365-directory-synchronization-dirsync-in-microsoft-azure",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/deploy-update-channels-examples",
+    "to": "/microsoft-365/devices/deploy-update-channels-examples",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/desktop-deployment-center-home",
+    "to": "/microsoft-365/devices/desktop-deployment-center-home",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/device-management-roadmap-microsoft-365",
+    "to": "/microsoft-365/devices/device-management-roadmap-microsoft-365",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/disable-access-to-services-with-microsoft-365-powershell",
+    "to": "/microsoft-365/identity/disable-access-to-services-with-microsoft-365-powershell",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/disable-access-to-sway-with-microsoft-365-powershell",
+    "to": "/microsoft-365/identity/disable-access-to-sway-with-microsoft-365-powershell",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/dns-records-for-office-365-dod",
+    "to": "/microsoft-365/networking/dns-records-for-office-365-dod",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/dns-records-for-office-365-gcc-high",
+    "to": "/microsoft-365/networking/dns-records-for-office-365-gcc-high",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/external-domain-name-system-records",
+    "to": "/microsoft-365/networking/external-domain-name-system-records",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/fix-problems-with-directory-synchronization",
+    "to": "/microsoft-365/identity/fix-problems-with-directory-synchronization",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/get-your-organization-ready-for-office-365",
+    "to": "/microsoft-365/tenant/get-your-organization-ready-for-office-365",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/getting-started-with-microsoft-365-powershell",
+    "to": "/microsoft-365/powershell/getting-started-with-microsoft-365-powershell",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/hybrid-solutions",
+    "to": "/microsoft-365/tenant/hybrid-solutions",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/identify-directory-synchronization-errors",
+    "to": "/microsoft-365/identity/identify-directory-synchronization-errors",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/implementing-expressroute",
+    "to": "/microsoft-365/networking/implementing-expressroute",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/ipv6-support",
+    "to": "/microsoft-365/networking/ipv6-support",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/join-leave-multi-tenant-org",
+    "to": "/microsoft-365/tenant/join-leave-multi-tenant-org",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-dr-adr-commitments",
+    "to": "/microsoft-365/data-residency/m365-dr-adr-commitments",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-dr-adr-initiate-migration",
+    "to": "/microsoft-365/data-residency/m365-dr-adr-initiate-migration",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-dr-adr-license-management",
+    "to": "/microsoft-365/data-residency/m365-dr-adr-license-management",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-dr-adr-migration-status",
+    "to": "/microsoft-365/data-residency/m365-dr-adr-migration-status",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-dr-adr-overview",
+    "to": "/microsoft-365/data-residency/m365-dr-adr-overview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-dr-adr-prerequisites",
+    "to": "/microsoft-365/data-residency/m365-dr-adr-prerequisites",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-dr-adr-user-experience",
+    "to": "/microsoft-365/data-residency/m365-dr-adr-user-experience",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-dr-choose-solution",
+    "to": "/microsoft-365/data-residency/m365-dr-choose-solution",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
   },
   {
     "from": "/microsoft-365/enterprise/m365-dr-commitments",
@@ -24312,12 +26000,68 @@
     "lastSeen": "2026-10-12"
   },
   {
+    "from": "/microsoft-365/enterprise/m365-dr-compare-offerings",
+    "to": "/microsoft-365/data-residency/m365-dr-compare-offerings",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
     "from": "/microsoft-365/enterprise/m365-dr-data-location",
     "to": "/microsoft-365/enterprise/m365-dr-data-location-card",
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-10-12",
     "lastSeen": "2026-10-12"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-dr-data-location-card",
+    "to": "/microsoft-365/data-residency/m365-dr-data-location-card",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-dr-data-location-faq",
+    "to": "/microsoft-365/data-residency/m365-dr-data-location-faq",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-dr-datacenter-locations",
+    "to": "/microsoft-365/data-residency/m365-dr-datacenter-locations",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-dr-eu-data-boundary",
+    "to": "/microsoft-365/data-residency/m365-dr-eu-data-boundary",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-dr-key-terms-definitions",
+    "to": "/microsoft-365/data-residency/m365-dr-key-terms-definitions",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-dr-other-services-data-location",
+    "to": "/microsoft-365/data-residency/m365-dr-other-services-data-location",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
   },
   {
     "from": "/microsoft-365/enterprise/m365-dr-overview",
@@ -24328,6 +26072,14 @@
     "lastSeen": "2026-10-12"
   },
   {
+    "from": "/microsoft-365/enterprise/m365-dr-product-terms",
+    "to": "/microsoft-365/data-residency/m365-dr-product-terms",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
     "from": "/microsoft-365/enterprise/m365-dr-product-terms-dr",
     "to": "/microsoft-365/enterprise/m365-dr-product-terms",
     "kind": "moved",
@@ -24336,12 +26088,748 @@
     "lastSeen": "2026-10-12"
   },
   {
+    "from": "/microsoft-365/enterprise/m365-dr-service-copilot",
+    "to": "/microsoft-365/data-residency/m365-dr-service-copilot",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-dr-service-copilot-offerings",
+    "to": "/microsoft-365/data-residency/m365-dr-service-copilot-offerings",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-dr-service-exo",
+    "to": "/microsoft-365/data-residency/m365-dr-service-exo",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-dr-service-m365-web-apps",
+    "to": "/microsoft-365/data-residency/m365-dr-service-m365-web-apps",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-dr-service-mdo-p1",
+    "to": "/microsoft-365/data-residency/m365-dr-service-mdo-p1",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-dr-service-other",
+    "to": "/microsoft-365/data-residency/m365-dr-service-other",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-dr-service-purview",
+    "to": "/microsoft-365/data-residency/m365-dr-service-purview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-dr-service-spo",
+    "to": "/microsoft-365/data-residency/m365-dr-service-spo",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-dr-service-teams",
+    "to": "/microsoft-365/data-residency/m365-dr-service-teams",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-dr-service-viva-connections",
+    "to": "/microsoft-365/data-residency/m365-dr-service-viva-connections",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-dr-services-data-location",
+    "to": "/microsoft-365/data-residency/m365-dr-services-data-location",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-dr-what-is-data-residency",
+    "to": "/microsoft-365/data-residency/m365-dr-what-is-data-residency",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/m365-multi-geo-user-testing",
+    "to": "/microsoft-365/data-residency/m365-multi-geo-user-testing",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/manage-microsoft-365-accounts",
+    "to": "/microsoft-365/identity/manage-microsoft-365-accounts",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/manage-microsoft-365-groups",
+    "to": "/microsoft-365/identity/manage-microsoft-365-groups",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/manage-microsoft-365-identity-governance",
+    "to": "/microsoft-365/identity/manage-microsoft-365-identity-governance",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/manage-microsoft-365-passwords",
+    "to": "/microsoft-365/identity/manage-microsoft-365-passwords",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/manage-microsoft-365-with-microsoft-365-powershell",
+    "to": "/microsoft-365/identity/manage-microsoft-365-with-microsoft-365-powershell",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/manage-microsoft-365-with-windows-powershell-for-delegated-access-permissions-dap-p",
+    "to": "/microsoft-365/identity/manage-microsoft-365-with-windows-powershell-for-delegated-access-permissions",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/manage-multitenant-org-settings",
+    "to": "/microsoft-365/tenant/manage-multitenant-org-settings",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/manage-passwords-with-microsoft-365-powershell",
+    "to": "/microsoft-365/identity/manage-passwords-with-microsoft-365-powershell",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/manage-security-groups-with-microsoft-365-powershell",
+    "to": "/microsoft-365/identity/manage-security-groups-with-microsoft-365-powershell",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/manage-user-accounts-and-licenses-with-microsoft-365-powershell",
+    "to": "/microsoft-365/identity/manage-user-accounts-and-licenses-with-microsoft-365-powershell",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/managing-office-365-endpoints",
+    "to": "/microsoft-365/networking/managing-office-365-endpoints",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/microsoft-365-connectivity-optics",
+    "to": "/microsoft-365/networking/microsoft-365-connectivity-optics",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/microsoft-365-endpoints",
+    "to": "/microsoft-365/networking/microsoft-365-endpoints",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/microsoft-365-integration",
+    "to": "/microsoft-365/tenant/microsoft-365-integration",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/microsoft-365-inter-tenant-collaboration",
+    "to": "/microsoft-365/tenant/microsoft-365-inter-tenant-collaboration",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/microsoft-365-ip-web-service",
+    "to": "/microsoft-365/networking/microsoft-365-ip-web-service",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/microsoft-365-multi-geo",
+    "to": "/microsoft-365/data-residency/microsoft-365-multi-geo",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/microsoft-365-multi-geo-commitments",
+    "to": "/microsoft-365/data-residency/microsoft-365-multi-geo-commitments",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/microsoft-365-network-connectivity-principles",
+    "to": "/microsoft-365/networking/microsoft-365-network-connectivity-principles",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/microsoft-365-networking-china",
+    "to": "/microsoft-365/networking/microsoft-365-networking-china",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/microsoft-365-networking-overview",
+    "to": "/microsoft-365/networking/microsoft-365-networking-overview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/microsoft-365-networking-partner-program",
+    "to": "/microsoft-365/networking/microsoft-365-networking-partner-program",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/microsoft-365-u-s-government-dod-endpoints",
+    "to": "/microsoft-365/networking/microsoft-365-u-s-government-dod-endpoints",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/microsoft-365-u-s-government-gcc-high-endpoints",
+    "to": "/microsoft-365/networking/microsoft-365-u-s-government-gcc-high-endpoints",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/microsoft-365-vpn-common-scenarios",
+    "to": "/microsoft-365/networking/microsoft-365-vpn-common-scenarios",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/microsoft-365-vpn-implement-split-tunnel",
+    "to": "/microsoft-365/networking/microsoft-365-vpn-implement-split-tunnel",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/microsoft-365-vpn-securing-teams",
+    "to": "/microsoft-365/networking/microsoft-365-vpn-securing-teams",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/microsoft-365-vpn-split-tunnel",
+    "to": "/microsoft-365/networking/microsoft-365-vpn-split-tunnel",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/microsoft-365-vpn-stream-and-live-events",
+    "to": "/microsoft-365/networking/microsoft-365-vpn-stream-and-live-events",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/modern-desktop-deployment-and-management-lab",
+    "to": "/microsoft-365/devices/modern-desktop-deployment-and-management-lab",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/monitor-connectivity",
+    "to": "/microsoft-365/networking/monitor-connectivity",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/multi-geo-add-group-with-pdl",
+    "to": "/microsoft-365/data-residency/multi-geo-add-group-with-pdl",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/multi-geo-capabilities-in-onedrive-and-sharepoint-online-in-microsoft-365",
+    "to": "/microsoft-365/tenant/multi-geo-capabilities-in-onedrive-and-sharepoint-online-in-microsoft-365",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/multi-geo-capabilities-in-teams-in-microsoft-365",
+    "to": "/microsoft-365/tenant/multi-geo-capabilities-in-teams-in-microsoft-365",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/multi-geo-ediscovery-configuration",
+    "to": "/microsoft-365/data-residency/multi-geo-ediscovery-configuration",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/multi-geo-tenant-configuration",
+    "to": "/microsoft-365/data-residency/multi-geo-tenant-configuration",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/multi-geo-user-experience",
+    "to": "/microsoft-365/data-residency/multi-geo-user-experience",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/multi-tenant-people-search",
+    "to": "/microsoft-365/tenant/multi-tenant-people-search",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/multitenant-org-faq",
+    "to": "/microsoft-365/tenant/multitenant-org-faq",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/network-and-migration-planning",
+    "to": "/microsoft-365/networking/network-and-migration-planning",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/network-intermediation",
+    "to": "/microsoft-365/networking/network-intermediation",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/network-planning-and-performance",
+    "to": "/microsoft-365/networking/network-planning-and-performance",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/network-requests-in-office-2016-for-mac",
+    "to": "/microsoft-365/networking/network-requests-in-office-2016-for-mac",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/networking-roadmap-microsoft-365",
+    "to": "/microsoft-365/networking/networking-roadmap-microsoft-365",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
     "from": "/microsoft-365/enterprise/o365-data-locations",
     "to": "/microsoft-365/enterprise/m365-dr-services-data-location",
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-10-12",
     "lastSeen": "2026-10-12"
+  },
+  {
+    "from": "/microsoft-365/enterprise/office-365-cdn-quickstart",
+    "to": "/microsoft-365/networking/office-365-cdn-quickstart",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/office-365-network-mac-location-services",
+    "to": "/microsoft-365/networking/office-365-network-mac-location-services",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/office-365-network-mac-perf-connection-blockers",
+    "to": "/microsoft-365/networking/office-365-network-mac-perf-connection-blockers",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/office-365-network-mac-perf-cpe",
+    "to": "/microsoft-365/networking/office-365-network-mac-perf-cpe",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/office-365-network-mac-perf-insights",
+    "to": "/microsoft-365/networking/office-365-network-mac-perf-insights",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/office-365-network-mac-perf-onboarding-tool",
+    "to": "/microsoft-365/networking/office-365-network-mac-perf-onboarding-tool",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/office-365-network-mac-perf-overview",
+    "to": "/microsoft-365/networking/office-365-network-mac-perf-overview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/office-365-network-mac-perf-score",
+    "to": "/microsoft-365/networking/office-365-network-mac-perf-score",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/plan-for-multi-geo",
+    "to": "/microsoft-365/data-residency/plan-for-multi-geo",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/plan-for-network-devices",
+    "to": "/microsoft-365/networking/plan-for-network-devices",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/plan-for-third-party-ssl-certificates",
+    "to": "/microsoft-365/networking/plan-for-third-party-ssl-certificates",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/plan-multi-tenant-org-overview",
+    "to": "/microsoft-365/tenant/plan-multi-tenant-org-overview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/prepare-a-non-routable-domain-for-directory-synchronization",
+    "to": "/microsoft-365/identity/prepare-a-non-routable-domain-for-directory-synchronization",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/prepare-for-directory-synchronization",
+    "to": "/microsoft-365/identity/prepare-for-directory-synchronization",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/remove-licenses-from-user-accounts-with-microsoft-365-powershell",
+    "to": "/microsoft-365/identity/remove-licenses-from-user-accounts-with-microsoft-365-powershell",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/restrict-content-to-geo-location",
+    "to": "/microsoft-365/data-residency/restrict-content-to-geo-location",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/set-up-directory-synchronization",
+    "to": "/microsoft-365/identity/set-up-directory-synchronization",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/set-up-multi-tenant-org",
+    "to": "/microsoft-365/tenant/set-up-multi-tenant-org",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/set-up-network-for-microsoft-365",
+    "to": "/microsoft-365/networking/set-up-network-for-microsoft-365",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/setup-guides-for-microsoft-365",
+    "to": "/microsoft-365/tenant/setup-guides-for-microsoft-365",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/setup-overview-for-enterprises",
+    "to": "/microsoft-365/tenant/setup-overview-for-enterprises",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/sharepoint-multi-geo-storage-quota",
+    "to": "/microsoft-365/tenant/sharepoint-multi-geo-storage-quota",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/subscriptions-licenses-accounts-and-tenants-for-microsoft-cloud-offerings",
+    "to": "/microsoft-365/tenant/subscriptions-licenses-accounts-and-tenants-for-microsoft-cloud-offerings",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/sync-users-multi-tenant-orgs",
+    "to": "/microsoft-365/tenant/sync-users-multi-tenant-orgs",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/tenant-roadmap-microsoft-365",
+    "to": "/microsoft-365/tenant/tenant-roadmap-microsoft-365",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/turn-off-directory-synchronization",
+    "to": "/microsoft-365/identity/turn-off-directory-synchronization",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/urls-and-ip-address-ranges",
+    "to": "/microsoft-365/networking/urls-and-ip-address-ranges",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/urls-and-ip-address-ranges-21vianet",
+    "to": "/microsoft-365/networking/urls-and-ip-address-ranges-21vianet",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/use-microsoft-365-cdn-with-spo",
+    "to": "/microsoft-365/networking/use-microsoft-365-cdn-with-spo",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/view-account-license-and-service-details-with-microsoft-365-powershell",
+    "to": "/microsoft-365/identity/view-account-license-and-service-details-with-microsoft-365-powershell",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/view-directory-synchronization-status",
+    "to": "/microsoft-365/identity/view-directory-synchronization-status",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/view-licensed-and-unlicensed-users-with-microsoft-365-powershell",
+    "to": "/microsoft-365/identity/view-licensed-and-unlicensed-users-with-microsoft-365-powershell",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/view-licenses-and-services-with-microsoft-365-powershell",
+    "to": "/microsoft-365/identity/view-licenses-and-services-with-microsoft-365-powershell",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/view-user-accounts-with-microsoft-365-powershell",
+    "to": "/microsoft-365/identity/view-user-accounts-with-microsoft-365-powershell",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/enterprise/why-you-need-to-use-microsoft-365-powershell",
+    "to": "/microsoft-365/powershell/why-you-need-to-use-microsoft-365-powershell",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
   },
   {
     "from": "/microsoft-365/loop/loop-data-integrations-configuration",
@@ -24622,6 +27110,30 @@
     "status": 301,
     "firstSeen": "2026-11-16",
     "lastSeen": "2026-11-16"
+  },
+  {
+    "from": "/microsoft-365/security",
+    "to": "/microsoft-365/baseline-security-mode/baseline-security-mode-settings",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/tenant/configure-services-and-applications",
+    "to": "/microsoft-365/enterprise/configure-services-and-applications",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/microsoft-365/tenant/microsoft-365-overview",
+    "to": "/microsoft-365/enterprise/microsoft-365-overview",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
   },
   {
     "from": "/microsoft-copilot-studio/add-work-iq",
@@ -24944,6 +27456,14 @@
     "lastSeen": "2026-12-15"
   },
   {
+    "from": "/microsoft-copilot-studio/mcp-server-certification",
+    "to": "/mcp-servers/mcp-server-certification",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
     "from": "/microsoft-copilot-studio/microsoft-365-copilot-extend-with-agents",
     "to": "/microsoft-copilot-studio/harnesses-overview",
     "kind": "moved",
@@ -25022,6 +27542,14 @@
     "status": 301,
     "firstSeen": "2026-12-04",
     "lastSeen": "2026-12-04"
+  },
+  {
+    "from": "/microsoftteams/chat-with-people-not-using-teams",
+    "to": "/previous-versions/troubleshoot/content-retirement",
+    "kind": "retired",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
   },
   {
     "from": "/microsoftteams/devices/device-management",
@@ -26630,6 +29158,14 @@
     "status": 301,
     "firstSeen": "2026-10-12",
     "lastSeen": "2026-10-12"
+  },
+  {
+    "from": "/microsoftteams/teams-client-uninstall-script",
+    "to": "/microsoftteams/teams-classic-client-uninstall",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
   },
   {
     "from": "/partner-center/account-settings/account-deletion",
@@ -32848,6 +35384,38 @@
     "lastSeen": "2026-11-02"
   },
   {
+    "from": "/sql/connect/node-js/node-js-driver-for-sql-server",
+    "to": "/sql/connect/node-js/tedious/node-js-driver-for-sql-server",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/sql/connect/node-js/step-1-configure-development-environment-for-node-js-development",
+    "to": "/sql/connect/node-js/tedious/install",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/sql/connect/node-js/step-2-create-a-sql-database-for-node-js-development",
+    "to": "/sql/connect/node-js/tedious/quickstart",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/sql/connect/node-js/step-3-proof-of-concept-connecting-to-sql-using-node-js",
+    "to": "/sql/connect/node-js/tedious/quickstart",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
     "from": "/sql/connect/odbc/linux-mac/connection-string-keywords-and-data-source-names-dsns",
     "to": "/sql/connect/odbc/configure-connections",
     "kind": "moved",
@@ -33342,6 +35910,118 @@
     "status": 301,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-09"
+  },
+  {
+    "from": "/troubleshoot/exchange/calendars/cannot-view-another-user-calendar-free-busy-information",
+    "to": "/troubleshoot/exchange/calendars/free-busy/cannot-view-another-user-calendar-free-busy-information",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/troubleshoot/exchange/calendars/collect-free-busy-browser-trace",
+    "to": "/troubleshoot/exchange/calendars/free-busy/collect-free-busy-browser-trace",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/troubleshoot/exchange/calendars/cross-tenant-free-busy-access-denied",
+    "to": "/troubleshoot/exchange/calendars/free-busy/cross-tenant-free-busy-access-denied",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/troubleshoot/exchange/calendars/cross-tenant-free-busy-discovery-call-failed",
+    "to": "/troubleshoot/exchange/calendars/free-busy/cross-tenant-free-busy-discovery-call-failed",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/troubleshoot/exchange/calendars/cross-tenant-free-busy-federated-proxy-mismatch",
+    "to": "/troubleshoot/exchange/calendars/free-busy/cross-tenant-free-busy-federated-proxy-mismatch",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/troubleshoot/exchange/calendars/delegate-only-sees-freebusy-info-if-manager-is-in-another-forest",
+    "to": "/troubleshoot/exchange/calendars/free-busy/delegate-only-sees-freebusy-info-if-manager-is-in-another-forest",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/troubleshoot/exchange/calendars/diagnose-free-busy-unavailability",
+    "to": "/troubleshoot/exchange/calendars/free-busy/diagnose-free-busy-unavailability",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/troubleshoot/exchange/calendars/free-busy-caller-no-access",
+    "to": "/troubleshoot/exchange/calendars/free-busy/free-busy-caller-no-access",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/troubleshoot/exchange/calendars/free-busy-room-invalid-work-hours",
+    "to": "/troubleshoot/exchange/calendars/free-busy/free-busy-room-invalid-work-hours",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/troubleshoot/exchange/calendars/google-attendee-free-busy-address-space-endpoint",
+    "to": "/troubleshoot/exchange/calendars/free-busy/google-attendee-free-busy-address-space-endpoint",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/troubleshoot/exchange/calendars/google-attendee-free-busy-mail-contact-not-found",
+    "to": "/troubleshoot/exchange/calendars/free-busy/google-attendee-free-busy-mail-contact-not-found",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/troubleshoot/exchange/calendars/no-free-busy-information-retrieved",
+    "to": "/troubleshoot/exchange/calendars/free-busy/no-free-busy-information-retrieved",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/troubleshoot/exchange/calendars/troubleshoot-same-tenant-free-busy",
+    "to": "/troubleshoot/exchange/calendars/free-busy/troubleshoot-same-tenant-free-busy",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "from": "/troubleshoot/exchange/calendars/users-can-see-only-basic-freebusy-mailbox-information",
+    "to": "/troubleshoot/exchange/calendars/free-busy/users-can-see-only-basic-freebusy-mailbox-information",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
   },
   {
     "from": "/troubleshoot/exchange/compliance/items-are-removed-by-mrm-2-0-unexpectedly",
