@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-21T19:27:41.319Z",
+  "lastChecked": "2026-12-24T16:51:42.462Z",
   "scope": "relevant",
   "tocs": [
     {
@@ -5850,9 +5850,9 @@
     },
     {
       "path": "/azure/aks",
-      "since": "2026-12-21",
-      "sig": "82d771b59929ce94d6cfddf5d9c5a8c77f3d02d8",
-      "pages": 970,
+      "since": "2026-12-24",
+      "sig": "99ed88a73151bf89ff646cad5216db5e48b9e2d6",
+      "pages": 971,
       "groups": [
         {
           "title": [],
@@ -7797,6 +7797,7 @@
             "/azure/aks/autoscale-gpu-workloads-with-keda",
             "/azure/aks/nvidia-gpu-operator",
             "/azure/aks/gpu-health-monitoring",
+            "/azure/aks/confidential-inferencing-overview",
             "/azure/aks/use-confidential-gpus",
             "/azure/aks/managed-dra-for-gpus"
           ]
@@ -12239,9 +12240,9 @@
     },
     {
       "path": "/azure/architecture",
-      "since": "2026-12-17",
-      "sig": "229d50490761094c25f0481c49b2aca87f7d02af",
-      "pages": 514,
+      "since": "2026-12-24",
+      "sig": "ceecfdbcc65d1d77a90dc4eacf75a0466035a15d",
+      "pages": 513,
       "groups": [
         {
           "title": [],
@@ -12791,7 +12792,6 @@
           "landing": null,
           "pages": [
             "/azure/architecture/ai-ml/idea/multi-modal-content-processing",
-            "/azure/architecture/ai-ml/idea/generate-documents-from-your-data",
             "/azure/architecture/solution-ideas/articles/ai-search-skillsets"
           ]
         },
@@ -23499,9 +23499,9 @@
     },
     {
       "path": "/azure/azure-maps",
-      "since": "2026-11-23",
-      "sig": "f011502554caeaab06111ed13f0b1f2ea8e85c4c",
-      "pages": 157,
+      "since": "2026-12-24",
+      "sig": "fe80f23d915a53b16843118e33e58b027a8fb974",
+      "pages": 160,
       "groups": [
         {
           "title": [],
@@ -23551,6 +23551,29 @@
             "/azure/azure-maps/tutorial-ev-routing",
             "/azure/azure-maps/weather-service-tutorial",
             "/azure/azure-maps/tutorial-snap-to-road"
+          ]
+        },
+        {
+          "title": [
+            "Tutorials",
+            "Connect your data to Azure Maps"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/azure-maps/tutorial-connect-data-azure-maps-intro",
+            "/azure/azure-maps/tutorial-connect-data-azure-maps-setup-spatial-database",
+            "/azure/azure-maps/tutorial-connect-data-azure-maps-create-spatial-rest-api",
+            "/azure/azure-maps/tutorial-connect-data-azure-maps-integration"
+          ]
+        },
+        {
+          "title": [
+            "Concepts"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/azure-maps/understanding-azure-maps-transactions",
+            "/azure/azure-maps/azure-maps-qps-rate-limits"
           ]
         },
         {
@@ -23622,136 +23645,7 @@
           ],
           "landing": null,
           "pages": [
-            "/azure/azure-maps/how-to-use-feedback-tool",
-            "/azure/azure-maps/how-to-show-attribution",
-            "/azure/azure-maps/how-to-manage-consent"
-          ]
-        },
-        {
-          "title": [
-            "How-to guides",
-            "Migrate from Bing Maps"
-          ],
-          "landing": null,
-          "pages": [
-            "/azure/azure-maps/migrate-bing-maps-overview"
-          ]
-        },
-        {
-          "title": [
-            "How-to guides",
-            "Migrate from Bing Maps",
-            "Migrate Web SDK"
-          ],
-          "landing": null,
-          "pages": [
-            "/azure/azure-maps/migrate-from-bing-maps-web-app",
-            "/azure/azure-maps/migrate-help-using-copilot"
-          ]
-        },
-        {
-          "title": [
-            "How-to guides",
-            "Migrate from Bing Maps",
-            "Migrate REST API",
-            "Bing Maps Imagery Services"
-          ],
-          "landing": null,
-          "pages": [
-            "/azure/azure-maps/migrate-get-imagery-metadata",
-            "/azure/azure-maps/migrate-get-static-map"
-          ]
-        },
-        {
-          "title": [
-            "How-to guides",
-            "Migrate from Bing Maps",
-            "Migrate REST API",
-            "Bing Maps Locations Services"
-          ],
-          "landing": null,
-          "pages": [
-            "/azure/azure-maps/migrate-find-location-address",
-            "/azure/azure-maps/migrate-find-location-by-point",
-            "/azure/azure-maps/migrate-find-location-query"
-          ]
-        },
-        {
-          "title": [
-            "How-to guides",
-            "Migrate from Bing Maps",
-            "Migrate REST API",
-            "Bing Maps Routes Services"
-          ],
-          "landing": null,
-          "pages": [
-            "/azure/azure-maps/migrate-calculate-route",
-            "/azure/azure-maps/migrate-calculate-truck-route"
-          ]
-        },
-        {
-          "title": [
-            "How-to guides",
-            "Migrate from Bing Maps",
-            "Migrate REST API",
-            "Bing Maps Spatial Data Services (SDS)"
-          ],
-          "landing": null,
-          "pages": [
-            "/azure/azure-maps/migrate-sds-data-source-management",
-            "/azure/azure-maps/migrate-geocode-dataflow",
-            "/azure/azure-maps/migrate-geodata"
-          ]
-        },
-        {
-          "title": [
-            "How-to guides",
-            "Migrate from Bing Maps",
-            "Migrate REST API",
-            "Bing Maps Time Zone Services"
-          ],
-          "landing": null,
-          "pages": [
-            "/azure/azure-maps/migrate-find-time-zone"
-          ]
-        },
-        {
-          "title": [
-            "How-to guides",
-            "Migrate from Bing Maps",
-            "Migrate REST API",
-            "Bing Maps Traffic Services"
-          ],
-          "landing": null,
-          "pages": [
-            "/azure/azure-maps/migrate-get-traffic-incidents"
-          ]
-        },
-        {
-          "title": [
-            "How-to guides",
-            "Migrate from Google Maps"
-          ],
-          "landing": null,
-          "pages": [
-            "/azure/azure-maps/migrate-from-google-maps",
-            "/azure/azure-maps/migrate-from-google-maps-web-app",
-            "/azure/azure-maps/migrate-from-google-maps-web-services"
-          ]
-        },
-        {
-          "title": [
-            "How-to guides",
-            "Migrate from previous versions"
-          ],
-          "landing": null,
-          "pages": [
-            "/azure/azure-maps/android-sdk-migration-guide",
-            "/azure/azure-maps/ios-sdk-migration-guide",
-            "/azure/azure-maps/migrate-render-v1-api",
-            "/azure/azure-maps/migrate-search-v1-api",
-            "/azure/azure-maps/migrate-route-v1-api",
-            "/azure/azure-maps/migrate-traffic-v1-api"
+            "/azure/azure-maps/how-to-use-feedback-tool"
           ]
         },
         {
@@ -23763,6 +23657,7 @@
           "pages": [
             "/azure/azure-maps/how-to-create-template",
             "/azure/azure-maps/how-to-manage-account-keys",
+            "/azure/azure-maps/how-to-manage-consent",
             "/azure/azure-maps/how-to-manage-pricing-tier",
             "/azure/azure-maps/how-to-view-api-usage"
           ]
@@ -23786,40 +23681,10 @@
         {
           "title": [
             "How-to guides",
-            "Get map data from REST APIs"
-          ],
-          "landing": null,
-          "pages": [
-            "/azure/azure-maps/how-to-search-for-address",
-            "/azure/azure-maps/how-to-use-best-practices-for-search",
-            "/azure/azure-maps/how-to-use-best-practices-for-routing",
-            "/azure/azure-maps/itinerary-optimization-service",
-            "/azure/azure-maps/how-to-render-custom-data",
-            "/azure/azure-maps/how-to-request-weather-data"
-          ]
-        },
-        {
-          "title": [
-            "How-to guides",
-            "Develop with the REST SDK"
-          ],
-          "landing": null,
-          "pages": [
-            "/azure/azure-maps/rest-sdk-developer-guide",
-            "/azure/azure-maps/how-to-dev-guide-csharp-sdk",
-            "/azure/azure-maps/how-to-dev-guide-py-sdk",
-            "/azure/azure-maps/how-to-dev-guide-js-sdk",
-            "/azure/azure-maps/how-to-dev-guide-java-sdk"
-          ]
-        },
-        {
-          "title": [
-            "How-to guides",
             "Develop with the Web SDK"
           ],
           "landing": null,
           "pages": [
-            "/azure/azure-maps/web-sdk-migration-guide",
             "/azure/azure-maps/supported-browsers",
             "/azure/azure-maps/web-sdk-best-practices"
           ]
@@ -23908,6 +23773,27 @@
         {
           "title": [
             "How-to guides",
+            "Develop with the REST APIs"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/azure-maps/how-to-search-for-address",
+            "/azure/azure-maps/how-to-use-best-practices-for-search",
+            "/azure/azure-maps/how-to-use-best-practices-for-routing",
+            "/azure/azure-maps/itinerary-optimization-service",
+            "/azure/azure-maps/how-to-render-custom-data",
+            "/azure/azure-maps/how-to-request-weather-data",
+            "/azure/azure-maps/how-to-show-attribution",
+            "/azure/azure-maps/rest-sdk-developer-guide",
+            "/azure/azure-maps/how-to-dev-guide-csharp-sdk",
+            "/azure/azure-maps/how-to-dev-guide-py-sdk",
+            "/azure/azure-maps/how-to-dev-guide-js-sdk",
+            "/azure/azure-maps/how-to-dev-guide-java-sdk"
+          ]
+        },
+        {
+          "title": [
+            "How-to guides",
             "Use Azure Maps in Power BI"
           ],
           "landing": null,
@@ -23930,6 +23816,144 @@
             "/azure/azure-maps/power-bi-visual-data-residency",
             "/azure/azure-maps/power-bi-visual-manage-access",
             "/powerapps/maker/canvas-apps/geospatial-component-map"
+          ]
+        },
+        {
+          "title": [
+            "How-to guides",
+            "Migrate a map app",
+            "Migrate from Bing Maps"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/azure-maps/migrate-bing-maps-overview"
+          ]
+        },
+        {
+          "title": [
+            "How-to guides",
+            "Migrate a map app",
+            "Migrate from Bing Maps",
+            "Migrate Web SDK"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/azure-maps/migrate-from-bing-maps-web-app",
+            "/azure/azure-maps/migrate-help-using-copilot"
+          ]
+        },
+        {
+          "title": [
+            "How-to guides",
+            "Migrate a map app",
+            "Migrate from Bing Maps",
+            "Migrate REST API",
+            "Bing Maps Imagery Services"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/azure-maps/migrate-get-imagery-metadata",
+            "/azure/azure-maps/migrate-get-static-map"
+          ]
+        },
+        {
+          "title": [
+            "How-to guides",
+            "Migrate a map app",
+            "Migrate from Bing Maps",
+            "Migrate REST API",
+            "Bing Maps Locations Services"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/azure-maps/migrate-find-location-address",
+            "/azure/azure-maps/migrate-find-location-by-point",
+            "/azure/azure-maps/migrate-find-location-query"
+          ]
+        },
+        {
+          "title": [
+            "How-to guides",
+            "Migrate a map app",
+            "Migrate from Bing Maps",
+            "Migrate REST API",
+            "Bing Maps Routes Services"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/azure-maps/migrate-calculate-route",
+            "/azure/azure-maps/migrate-calculate-truck-route"
+          ]
+        },
+        {
+          "title": [
+            "How-to guides",
+            "Migrate a map app",
+            "Migrate from Bing Maps",
+            "Migrate REST API",
+            "Bing Maps Spatial Data Services (SDS)"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/azure-maps/migrate-sds-data-source-management",
+            "/azure/azure-maps/migrate-geocode-dataflow",
+            "/azure/azure-maps/migrate-geodata"
+          ]
+        },
+        {
+          "title": [
+            "How-to guides",
+            "Migrate a map app",
+            "Migrate from Bing Maps",
+            "Migrate REST API",
+            "Bing Maps Time Zone Services"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/azure-maps/migrate-find-time-zone"
+          ]
+        },
+        {
+          "title": [
+            "How-to guides",
+            "Migrate a map app",
+            "Migrate from Bing Maps",
+            "Migrate REST API",
+            "Bing Maps Traffic Services"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/azure-maps/migrate-get-traffic-incidents"
+          ]
+        },
+        {
+          "title": [
+            "How-to guides",
+            "Migrate a map app",
+            "Migrate from Google Maps"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/azure-maps/migrate-from-google-maps",
+            "/azure/azure-maps/migrate-from-google-maps-web-app",
+            "/azure/azure-maps/migrate-from-google-maps-web-services"
+          ]
+        },
+        {
+          "title": [
+            "How-to guides",
+            "Migrate a map app",
+            "Migrate from previous versions"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/azure-maps/web-sdk-migration-guide",
+            "/azure/azure-maps/android-sdk-migration-guide",
+            "/azure/azure-maps/ios-sdk-migration-guide",
+            "/azure/azure-maps/migrate-render-v1-api",
+            "/azure/azure-maps/migrate-search-v1-api",
+            "/azure/azure-maps/migrate-route-v1-api",
+            "/azure/azure-maps/migrate-traffic-v1-api"
           ]
         },
         {
@@ -23997,9 +24021,6 @@
           ],
           "landing": null,
           "pages": [
-            "/azure/azure-maps/azure-maps-qps-rate-limits",
-            "/azure/azure-maps/understanding-azure-maps-transactions",
-            "/shows",
             "/azure/azure-maps/open-source-projects",
             "/azure/azure-maps/glossary",
             "/azure/azure-maps/elevation-data-services"
@@ -29650,9 +29671,9 @@
     },
     {
       "path": "/azure/azure-sovereign-clouds",
-      "since": "2026-12-07",
-      "sig": "dde1bff827a99ba44cdd86620f41d973f6c36063",
-      "pages": 65,
+      "since": "2026-12-24",
+      "sig": "ecf92590abb0543a497e5e7ddad9e834d95f167e",
+      "pages": 67,
       "groups": [
         {
           "title": [
@@ -29771,6 +29792,7 @@
           "landing": null,
           "pages": [
             "/azure/azure-sovereign-clouds/public/sovereign-control-panel",
+            "/azure/azure-sovereign-clouds/public/sovereign-control-panel/whats-new",
             "/azure/azure-sovereign-clouds/public/sovereign-control-panel/get-started",
             "/azure/azure-sovereign-clouds/public/sovereign-control-panel/frequently-asked-questions"
           ]
@@ -29797,12 +29819,13 @@
             "Sovereign Controls",
             "Policy Management",
             "Sovereign Control Panel (preview)",
-            "Remediating primary-resource data residency"
+            "Data residency remediation"
           ],
           "landing": null,
           "pages": [
             "/azure/azure-sovereign-clouds/public/sovereign-control-panel/remediate-primary-resource-data-residency",
-            "/azure/azure-sovereign-clouds/public/sovereign-control-panel/remediate-how-to"
+            "/azure/azure-sovereign-clouds/public/sovereign-control-panel/remediate-how-to",
+            "/azure/azure-sovereign-clouds/public/sovereign-control-panel/remediate-linked-resource-data-residency"
           ]
         },
         {
@@ -34200,8 +34223,8 @@
     },
     {
       "path": "/azure/azure-web-pubsub",
-      "since": "2026-10-26",
-      "sig": "4a2de3e5495e9b6f494dccaeb88cad46b23a4f85",
+      "since": "2026-12-24",
+      "sig": "736e6ba2ed2956441e54aaf0da3d22d767acb6a7",
       "pages": 133,
       "groups": [
         {
@@ -34409,7 +34432,7 @@
         },
         {
           "title": [
-            "Chat (Preview)"
+            "Chat"
           ],
           "landing": null,
           "pages": [
@@ -34418,7 +34441,7 @@
         },
         {
           "title": [
-            "Chat (Preview)",
+            "Chat",
             "Quickstart and tutorial"
           ],
           "landing": null,
@@ -34430,7 +34453,7 @@
         },
         {
           "title": [
-            "Chat (Preview)",
+            "Chat",
             "How-to guides"
           ],
           "landing": null,
@@ -34443,7 +34466,7 @@
         },
         {
           "title": [
-            "Chat (Preview)",
+            "Chat",
             "Reference"
           ],
           "landing": null,
@@ -55214,9 +55237,9 @@
     },
     {
       "path": "/azure/databricks",
-      "since": "2026-12-21",
-      "sig": "1e65b954266f908c1df2e6a9f9b0fde649ca417c",
-      "pages": 6373,
+      "since": "2026-12-24",
+      "sig": "da56a50344d1bd24ba7ac96970f3f55a1bee31fb",
+      "pages": 6387,
       "groups": [
         {
           "title": [],
@@ -55823,11 +55846,15 @@
           "landing": null,
           "pages": [
             "/azure/databricks/unstructured",
+            "/azure/databricks/unstructured/volumes-or-tables",
             "/azure/databricks/query/formats/binary",
             "/azure/databricks/query/formats/image",
             "/azure/databricks/unstructured/file",
             "/azure/databricks/ingestion/file",
+            "/azure/databricks/unstructured/file-inventory",
             "/azure/databricks/unstructured/file-udfs",
+            "/azure/databricks/unstructured/file-access",
+            "/azure/databricks/unstructured/file-garbage-collection",
             "/azure/databricks/sql/language-manual/sql-ref-file-functions-quickstart"
           ]
         },
@@ -57972,7 +57999,8 @@
           "pages": [
             "/azure/databricks/ingestion/zerobus-message-blocking",
             "/azure/databricks/ingestion/zerobus-callbacks",
-            "/azure/databricks/ingestion/zerobus-rescue-column"
+            "/azure/databricks/ingestion/zerobus-rescue-column",
+            "/azure/databricks/ingestion/zerobus-persistent-streams"
           ]
         },
         {
@@ -60097,7 +60125,8 @@
             "/azure/databricks/ai-gateway/send-client-side-traces",
             "/azure/databricks/ai-gateway/trace-claude-requests",
             "/azure/databricks/ai-gateway/unified-trace-table-reference",
-            "/azure/databricks/ai-gateway/genie-traces"
+            "/azure/databricks/ai-gateway/genie-traces",
+            "/azure/databricks/ai-gateway/genie-agent-traces"
           ]
         },
         {
@@ -61628,6 +61657,7 @@
           "landing": "/azure/databricks/machine-learning/model-serving/monitor-diagnose-endpoints",
           "pages": [
             "/azure/databricks/machine-learning/model-serving/metrics-export-serving-endpoint",
+            "/azure/databricks/machine-learning/model-serving/metrics-export-datadog-new-relic",
             "/azure/databricks/machine-learning/model-serving/custom-model-serving-uc-logs",
             "/azure/databricks/machine-learning/model-serving/model-serving-requests-responses",
             "/azure/databricks/machine-learning/model-serving/model-serving-traces"
@@ -62654,7 +62684,8 @@
           "landing": "/azure/databricks/iceberg",
           "pages": [
             "/azure/databricks/iceberg/iceberg-v3",
-            "/azure/databricks/iceberg/clone"
+            "/azure/databricks/iceberg/clone",
+            "/azure/databricks/iceberg/register-unregister"
           ]
         },
         {
@@ -64175,6 +64206,7 @@
             "/azure/databricks/admin/clusters/automatic-cluster-update",
             "/azure/databricks/admin/account-settings/serverless-quotas",
             "/azure/databricks/admin/account-settings/notification-destinations",
+            "/azure/databricks/admin/account-settings/notification-recipients",
             "/azure/databricks/admin/mission-critical",
             "/azure/databricks/admin/account-settings/standard-tier"
           ]
@@ -65335,7 +65367,9 @@
           "pages": [
             "/azure/databricks/lakewatch/ingest-data/ingestion-methods/cloud-storage",
             "/azure/databricks/lakewatch/ingest-data/ingestion-methods/existing-table",
-            "/azure/databricks/lakewatch/ingest-data/ingestion-methods/api-connectors"
+            "/azure/databricks/lakewatch/ingest-data/ingestion-methods/api-connectors",
+            "/azure/databricks/lakewatch/ingest-data/datasources/event-recovery-queue",
+            "/azure/databricks/lakewatch/ingest-data/datasources/monitor-ingestion-usage"
           ]
         },
         {
@@ -65419,6 +65453,8 @@
           "landing": "/azure/databricks/lakewatch/alerts/alert-destinations",
           "pages": [
             "/azure/databricks/lakewatch/alerts/alert-destinations/jira",
+            "/azure/databricks/lakewatch/alerts/alert-destinations/teams",
+            "/azure/databricks/lakewatch/alerts/alert-destinations/pagerduty",
             "/azure/databricks/lakewatch/alerts/alert-destinations/servicenow",
             "/azure/databricks/lakewatch/alerts/alert-destinations/slack",
             "/azure/databricks/lakewatch/alerts/alert-destinations/tines",
@@ -68353,6 +68389,7 @@
           ],
           "landing": "/azure/databricks/sql/language-manual/sql-ref-syntax-qry-query",
           "pages": [
+            "/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-bin-by",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-clusterby",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-cte",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-distributeby",
@@ -68404,6 +68441,7 @@
           ],
           "landing": "/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select",
           "pages": [
+            "/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-bin-by",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-clusterby",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-cte",
             "/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-distributeby",
@@ -87428,9 +87466,9 @@
     },
     {
       "path": "/azure/enclave",
-      "since": "2026-12-21",
-      "sig": "a52eac29a44eddc3f812dc2de1f4defbcab38fae",
-      "pages": 97,
+      "since": "2026-12-24",
+      "sig": "682f4aa40458c8047d3d400e09cb0af2fcf7b6a4",
+      "pages": 102,
       "groups": [
         {
           "title": [],
@@ -87584,13 +87622,18 @@
           "landing": null,
           "pages": [
             "/azure/enclave/deploy-azure-sql-service-catalog",
+            "/azure/enclave/deploy-ai-foundry-service-catalog",
+            "/azure/enclave/deploy-ai-search-service-catalog",
+            "/azure/enclave/deploy-azure-openai-service-catalog",
+            "/azure/enclave/deploy-machine-learning-service-catalog",
+            "/azure/enclave/deploy-postgresql-service-catalog",
+            "/azure/enclave/deploy-redis-cache-service-catalog",
             "/azure/enclave/deploy-key-vault-service-catalog",
             "/azure/enclave/deploy-private-dns-zones-service-catalog",
             "/azure/enclave/deploy-service-bus-service-catalog",
             "/azure/enclave/deploy-storage-account-service-catalog",
             "/azure/enclave/deploy-virtual-machine-service-catalog",
-            "/azure/enclave/deploy-template-service-catalog-azure-cli",
-            "/azure/enclave/application-deployment-using-remote-app-vm"
+            "/azure/enclave/deploy-template-service-catalog-azure-cli"
           ]
         },
         {
@@ -90853,9 +90896,9 @@
     },
     {
       "path": "/azure/foundry",
-      "since": "2026-12-21",
-      "sig": "4f941481ad17beb8ec704f047944dbdbe2ba5cb1",
-      "pages": 1010,
+      "since": "2026-12-24",
+      "sig": "ba44c91f71e0c7d55f874ca97a7387b086350de9",
+      "pages": 1011,
       "groups": [
         {
           "title": [],
@@ -92335,6 +92378,17 @@
             "/azure/azure-sovereign-clouds/private/foundry-local/how-to-deploy-model-foundry-portal",
             "/azure/foundry-classic/how-to/troubleshoot-deploy-and-monitor",
             "/azure/foundry/openai/how-to/troubleshoot-errors"
+          ]
+        },
+        {
+          "title": [
+            "Models",
+            "Model deployment",
+            "Model deletion"
+          ],
+          "landing": null,
+          "pages": [
+            "/azure/foundry/foundry-models/how-to/remove-deepseek-workloads"
           ]
         },
         {
@@ -101591,8 +101645,8 @@
     },
     {
       "path": "/azure/kubernetes-fleet",
-      "since": "2026-12-15",
-      "sig": "dba422e669bb379f1601890e8b406816492b0011",
+      "since": "2026-12-24",
+      "sig": "9f27108bdec185f0cc18055647a9b9d3ee6e8190",
       "pages": 76,
       "groups": [
         {
@@ -101641,7 +101695,7 @@
           "pages": [
             "/azure/kubernetes-fleet/concepts-fleet",
             "/azure/kubernetes-fleet/concepts-choosing-fleet",
-            "/azure/kubernetes-fleet/concepts-lifecycle",
+            "/azure/kubernetes-fleet/concepts-fleet-manager-hub-cluster",
             "/azure/kubernetes-fleet/concepts-member-cluster-types",
             "/azure/kubernetes-fleet/concepts-rbac",
             "/azure/kubernetes-fleet/concepts-preview-api-lifecycle",
@@ -115759,9 +115813,9 @@
     },
     {
       "path": "/azure/sentinel",
-      "since": "2026-12-15",
-      "sig": "bcc5e40b46305e0629809719a78375c5a586cd60",
-      "pages": 468,
+      "since": "2026-12-24",
+      "sig": "0fd97522aec1923c68f014e77368beed302505b7",
+      "pages": 469,
       "groups": [
         {
           "title": [],
@@ -116975,7 +117029,8 @@
             "/azure/sentinel/monitor-data-connector-health",
             "/azure/sentinel/monitor-automation-health",
             "/azure/sentinel/monitor-optimize-analytics-rule-execution",
-            "/azure/sentinel/monitor-analytics-rule-integrity"
+            "/azure/sentinel/monitor-analytics-rule-integrity",
+            "/defender-xdr/sochealth-overview"
           ]
         },
         {
@@ -121130,9 +121185,9 @@
     },
     {
       "path": "/azure/sre-agent",
-      "since": "2026-12-11",
-      "sig": "34853c7496d3ce1818d0fb640c5b79607199d7f3",
-      "pages": 129,
+      "since": "2026-12-24",
+      "sig": "c4bef78f8f8009c8cc6cb0261670d93452239067",
+      "pages": 130,
       "groups": [
         {
           "title": [],
@@ -121392,6 +121447,7 @@
             "/azure/sre-agent/allow-list-key-vault-firewall",
             "/azure/sre-agent/starter-prompts",
             "/azure/sre-agent/data-privacy",
+            "/azure/sre-agent/model-provider-selection",
             "/azure/sre-agent/pricing-billing",
             "/azure/sre-agent/create-support-request",
             "/azure/sre-agent/deploy-iac",
@@ -141324,9 +141380,9 @@
     },
     {
       "path": "/copilot/employee-self-service",
-      "since": "2026-11-09",
-      "sig": "5100b8126d63d42756d30ad1b32150ec77a93e70",
-      "pages": 92,
+      "since": "2026-12-24",
+      "sig": "5f48413aaf1206bc186f6f30c363085ccb615ccc",
+      "pages": 93,
       "groups": [
         {
           "title": [
@@ -141351,7 +141407,8 @@
             "/copilot/employee-self-service/maker-journey-declarative-agent",
             "/copilot/employee-self-service/deployment-playbook-declarative-agent",
             "/copilot/employee-self-service/alm-declarative-agent",
-            "/copilot/employee-self-service/declarative-agent-publish"
+            "/copilot/employee-self-service/declarative-agent-publish",
+            "/copilot/employee-self-service/declarative-agent-outside-copilot"
           ]
         },
         {
@@ -147312,9 +147369,9 @@
     },
     {
       "path": "/defender-xdr",
-      "since": "2026-12-21",
-      "sig": "c9898f36fbe1e847b4967e7671ea25a74a0ce1b2",
-      "pages": 382,
+      "since": "2026-12-24",
+      "sig": "3b82b9df55420febc6ea5f433b1d91e622850998",
+      "pages": 386,
       "groups": [
         {
           "title": [
@@ -147925,6 +147982,7 @@
             "/defender-xdr/advanced-hunting-messagepostdeliveryevents-table",
             "/defender-xdr/advanced-hunting-messageurlinfo-table",
             "/defender-xdr/advanced-hunting-oauthappinfo-table",
+            "/defender-xdr/advanced-hunting-sochealth-table",
             "/defender-xdr/advanced-hunting-synthetic-media-detection-events",
             "/defender-xdr/advanced-hunting-urlclickevents-table"
           ]
@@ -148215,7 +148273,7 @@
             "Manage multitenant environments",
             "Investigate across tenants"
           ],
-          "landing": null,
+          "landing": "/defender-xdr/mto-investigate-across-tenants",
           "pages": [
             "/defender-xdr/mto-incidents-alerts",
             "/defender-xdr/mto-manage-cases",
@@ -148292,6 +148350,18 @@
             "/defender-xdr/microsoft-xdr-auditing",
             "/defender-xdr/defender-xdr-custom-reports",
             "/defender-xdr/security-summary-report"
+          ]
+        },
+        {
+          "title": [
+            "Microsoft Defender XDR",
+            "Reference",
+            "Monitor SOCHealth (preview)"
+          ],
+          "landing": null,
+          "pages": [
+            "/defender-xdr/sochealth-overview",
+            "/defender-xdr/sochealth-monitor-automation"
           ]
         },
         {
@@ -169247,9 +169317,9 @@
     },
     {
       "path": "/dynamics365/commerce",
-      "since": "2026-12-04",
-      "sig": "ecba457fba236d186597e2c8cc76650735c99507",
-      "pages": 1281,
+      "since": "2026-12-24",
+      "sig": "e1f4ee2a21fa7464ee875a546b9a2b684e125dc6",
+      "pages": 1283,
       "groups": [
         {
           "title": [
@@ -170171,6 +170241,21 @@
             "/dynamics365/commerce/dev-itpro/pay-by-link-overview",
             "/dynamics365/commerce/dev-itpro/payment-notifications",
             "/dynamics365/commerce/dev-itpro/adyen-connector-troubleshoot"
+          ]
+        },
+        {
+          "title": [
+            "Dynamics 365 Commerce",
+            "Dynamics 365 Commerce",
+            "Set up your channels",
+            "Additional channel configuration",
+            "Payments",
+            "Microsoft-validated payment connectors"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/commerce/dev-itpro/validated-payment-connectors",
+            "/dynamics365/commerce/dev-itpro/shift4-connector-setup"
           ]
         },
         {
@@ -195679,9 +195764,9 @@
     },
     {
       "path": "/dynamics365/human-resources",
-      "since": "2026-12-21",
-      "sig": "9accba8a26446a37ca10de5e535a8d2b2343638f",
-      "pages": 542,
+      "since": "2026-12-24",
+      "sig": "e02955be1e863820fd41efcf85c9e03693922163",
+      "pages": 546,
       "groups": [
         {
           "title": [
@@ -196390,6 +196475,7 @@
             "/dynamics365/human-resources/hr-recruit-dashboard",
             "/dynamics365/human-resources/hr-recruit-job-ad",
             "/dynamics365/human-resources/hr-recruit-career-site",
+            "/dynamics365/human-resources/referral",
             "/dynamics365/human-resources/hr-recruit-prospect",
             "/dynamics365/human-resources/hr-recruit-applicant",
             "/dynamics365/human-resources/hr-recruit-panel"
@@ -196455,14 +196541,13 @@
           "title": [
             "Dynamics 365 Human Resources",
             "Dynamics 365 Human Resources",
-            "Preboarding (preview)"
+            "Preboarding"
           ],
           "landing": null,
           "pages": [
             "/dynamics365/human-resources/hr-preboarding-overview",
             "/dynamics365/human-resources/hr-preboarding-for-hr",
             "/dynamics365/human-resources/hr-preboarding-for-candidates",
-            "/dynamics365/human-resources/hr-preboarding-custom-fields",
             "/dynamics365/human-resources/hr-preboarding-faq"
           ]
         },
@@ -196470,7 +196555,7 @@
           "title": [
             "Dynamics 365 Human Resources",
             "Dynamics 365 Human Resources",
-            "Preboarding (preview)",
+            "Preboarding",
             "Get started"
           ],
           "landing": null,
@@ -196478,6 +196563,21 @@
             "/dynamics365/human-resources/hr-preboarding-prerequisites",
             "/dynamics365/human-resources/hr-preboarding-setup",
             "/dynamics365/human-resources/hr-preboarding-configuration"
+          ]
+        },
+        {
+          "title": [
+            "Dynamics 365 Human Resources",
+            "Dynamics 365 Human Resources",
+            "Preboarding",
+            "Customize"
+          ],
+          "landing": null,
+          "pages": [
+            "/dynamics365/human-resources/hr-preboarding-customize",
+            "/dynamics365/human-resources/hr-preboarding-custom-fields",
+            "/dynamics365/human-resources/hr-preboarding-document-validation",
+            "/dynamics365/human-resources/hr-preboarding-document-validation-sample-flow"
           ]
         },
         {
@@ -211034,9 +211134,9 @@
     },
     {
       "path": "/entra/global-secure-access",
-      "since": "2026-12-21",
-      "sig": "fc43a23d5c9560417ac4a0a25b836993ff271d7e",
-      "pages": 213,
+      "since": "2026-12-24",
+      "sig": "bd1c0a7ebea5652af62f54c01777eda79ca66af7",
+      "pages": 215,
       "groups": [
         {
           "title": [],
@@ -211365,6 +211465,7 @@
           "landing": null,
           "pages": [
             "/entra/global-secure-access/how-to-configure-connectors",
+            "/entra/global-secure-access/how-to-configure-linux-connectors",
             "/entra/global-secure-access/how-to-enable-multi-geo",
             "/entra/global-secure-access/how-to-register-connector-powershell"
           ]
@@ -211587,6 +211688,7 @@
             "/entra/global-secure-access/reference-ciphers",
             "/entra/global-secure-access/resource-faq",
             "/entra/global-secure-access/reference-version-history",
+            "/entra/global-secure-access/reference-linux-connector-release-history",
             "/entra/global-secure-access/reference-private-access-sensor-release-history",
             "/entra/global-secure-access/reference-windows-client-release-history",
             "/entra/global-secure-access/reference-macos-client-release-history",
@@ -214436,9 +214538,9 @@
     },
     {
       "path": "/entra/identity/authentication",
-      "since": "2026-11-30",
-      "sig": "c0dc46bc650e6a8f5abcf5c1d5504bfc5fab5add",
-      "pages": 184,
+      "since": "2026-12-24",
+      "sig": "a67f141a4e46166f3301cdb6dff9188d6449c685",
+      "pages": 185,
       "groups": [
         {
           "title": [],
@@ -214836,6 +214938,17 @@
             "/entra/identity/authentication/concept-sms-voice-retirement",
             "/entra/identity/authentication/concept-sms-voice-retirement-experience",
             "/entra/identity/authentication/concept-sms-voice-retirement-faq"
+          ]
+        },
+        {
+          "title": [
+            "How-to guides",
+            "Passkey by default and SMS/Voice retirement",
+            "Moving to other authentication methods"
+          ],
+          "landing": null,
+          "pages": [
+            "/entra/identity/authentication/how-to-migrate-sms-voice-passwordless-phone-sign-in"
           ]
         },
         {
@@ -234531,9 +234644,9 @@
     },
     {
       "path": "/fabric/real-time-intelligence",
-      "since": "2026-12-21",
-      "sig": "0c5ae8c9a190131abc6229debb86ceb70a5c2732",
-      "pages": 1648,
+      "since": "2026-12-24",
+      "sig": "798074710b109f0ab4bda7e66e8cd17c3c2d9ad5",
+      "pages": 1646,
       "groups": [
         {
           "title": [],
@@ -234603,58 +234716,82 @@
           ],
           "landing": null,
           "pages": [
-            "/fabric/real-time-intelligence/event-streams/overview",
-            "/fabric/real-time-intelligence/event-streams/migrate-from-azure-event-hubs-stream-analytics",
-            "/fabric/real-time-intelligence/event-streams/monitor-capacity-consumption",
-            "/fabric/real-time-intelligence/event-streams/data-formats",
-            "/fabric/real-time-intelligence/event-streams/delta-flow-output-transformation",
-            "/fabric/real-time-intelligence/event-streams/preview-data",
-            "/fabric/real-time-intelligence/event-streams/get-data-from-eventstream-in-multiple-fabric-items"
+            "/fabric/real-time-intelligence/event-streams/overview"
           ]
         },
         {
           "title": [
             "Eventstream",
-            "Schema-aware Eventstreams (Preview)"
-          ],
-          "landing": null,
-          "pages": [
-            "/fabric/real-time-intelligence/event-streams/schema-aware-eventstreams-overview",
-            "/fabric/real-time-intelligence/event-streams/create-schema-aware-eventstream",
-            "/fabric/real-time-intelligence/event-streams/preview-data-schema-aware",
-            "/fabric/real-time-intelligence/event-streams/process-events-with-classifier"
-          ]
-        },
-        {
-          "title": [
-            "Eventstream",
-            "Create eventstreams"
+            "Get started"
           ],
           "landing": null,
           "pages": [
             "/fabric/real-time-intelligence/event-streams/create-manage-an-eventstream",
+            "/fabric/real-time-intelligence/event-streams/edit-publish",
             "/fabric/real-time-intelligence/event-streams/create-default-derived-streams",
             "/fabric/real-time-intelligence/event-streams/create-eventstreams-discrete-events",
-            "/fabric/real-time-intelligence/event-streams/edit-publish",
-            "/fabric/real-time-intelligence/event-streams/route-events-based-on-content"
+            "/fabric/real-time-intelligence/event-streams/migrate-from-azure-event-hubs-stream-analytics"
           ]
         },
         {
           "title": [
             "Eventstream",
-            "Azure Event Hubs shortcuts (preview)"
+            "Bring events into Fabric"
           ],
           "landing": null,
           "pages": [
-            "/fabric/real-time-intelligence/event-streams/event-hubs-shortcuts-overview",
-            "/fabric/real-time-intelligence/event-streams/create-event-hubs-shortcut",
-            "/fabric/real-time-intelligence/event-streams/manage-event-hubs-shortcuts",
-            "/fabric/real-time-intelligence/event-streams/troubleshoot-event-hubs-shortcuts"
+            "/fabric/real-time-intelligence/event-streams/add-manage-eventstream-sources",
+            "/fabric/real-time-intelligence/event-streams/data-formats",
+            "/fabric/real-time-intelligence/event-streams/stream-consume-events-use-kafka-endpoint"
           ]
         },
         {
           "title": [
             "Eventstream",
+            "Bring events into Fabric",
+            "Source connectors"
+          ],
+          "landing": null,
+          "pages": [
+            "/fabric/real-time-intelligence/event-streams/add-source-amazon-kinesis-data-streams",
+            "/fabric/real-time-intelligence/event-streams/add-source-amazon-managed-streaming-for-apache-kafka",
+            "/fabric/real-time-intelligence/event-streams/add-source-apache-kafka",
+            "/fabric/real-time-intelligence/event-streams/add-source-azure-blob-storage",
+            "/fabric/real-time-intelligence/event-streams/add-source-azure-cosmos-db-change-data-capture",
+            "/fabric/real-time-intelligence/event-streams/add-source-azure-data-explorer-database",
+            "/fabric/real-time-intelligence/event-streams/add-source-azure-event-grid",
+            "/fabric/real-time-intelligence/event-streams/add-source-azure-event-hubs",
+            "/fabric/real-time-intelligence/event-streams/add-source-azure-iot-hub",
+            "/fabric/real-time-intelligence/event-streams/add-source-azure-service-bus",
+            "/fabric/real-time-intelligence/event-streams/add-source-azure-sql-database-change-data-capture",
+            "/fabric/real-time-intelligence/event-streams/add-source-azure-sql-managed-instance-change-data-capture",
+            "/fabric/real-time-intelligence/event-streams/add-source-confluent-kafka",
+            "/fabric/real-time-intelligence/event-streams/add-source-cribl",
+            "/fabric/real-time-intelligence/event-streams/add-source-custom-app",
+            "/fabric/real-time-intelligence/event-streams/add-source-fabric-capacity-operation-events",
+            "/fabric/real-time-intelligence/event-streams/add-source-fabric-capacity-overview-events",
+            "/fabric/real-time-intelligence/event-streams/add-source-fabric-job",
+            "/fabric/real-time-intelligence/event-streams/add-source-fabric-onelake",
+            "/fabric/real-time-intelligence/event-streams/add-source-fabric-workspace",
+            "/fabric/real-time-intelligence/event-streams/add-source-google-cloud-pub-sub",
+            "/fabric/real-time-intelligence/event-streams/add-source-http",
+            "/fabric/real-time-intelligence/event-streams/add-source-mqtt",
+            "/fabric/real-time-intelligence/event-streams/add-source-mirrored-database-change-feed",
+            "/fabric/real-time-intelligence/event-streams/add-source-mongodb-change-data-capture",
+            "/fabric/real-time-intelligence/event-streams/add-source-mysql-database-change-data-capture",
+            "/fabric/real-time-intelligence/event-streams/add-source-oracle-database-change-data-capture",
+            "/fabric/real-time-intelligence/event-streams/add-source-postgresql-database-change-data-capture",
+            "/fabric/real-time-intelligence/event-streams/add-source-real-time-weather",
+            "/fabric/real-time-intelligence/event-streams/add-source-sample-data",
+            "/fabric/real-time-intelligence/event-streams/add-source-sap-datasphere",
+            "/fabric/real-time-intelligence/event-streams/add-source-solace-pub-sub",
+            "/fabric/real-time-intelligence/event-streams/add-source-sql-server-change-data-capture"
+          ]
+        },
+        {
+          "title": [
+            "Eventstream",
+            "Bring events into Fabric",
             "Custom stream connector (preview)"
           ],
           "landing": null,
@@ -234671,63 +234808,15 @@
         {
           "title": [
             "Eventstream",
-            "Add source connectors to eventstreams"
+            "Bring events into Fabric",
+            "Azure Event Hubs shortcuts (preview)"
           ],
           "landing": null,
           "pages": [
-            "/fabric/real-time-intelligence/event-streams/add-manage-eventstream-sources",
-            "/fabric/real-time-intelligence/event-streams/add-source-amazon-kinesis-data-streams",
-            "/fabric/real-time-intelligence/event-streams/add-source-amazon-managed-streaming-for-apache-kafka",
-            "/fabric/real-time-intelligence/event-streams/add-source-anomaly-events",
-            "/fabric/real-time-intelligence/event-streams/add-source-apache-kafka",
-            "/fabric/real-time-intelligence/event-streams/add-source-azure-blob-storage",
-            "/fabric/real-time-intelligence/event-streams/add-source-azure-cosmos-db-change-data-capture",
-            "/fabric/real-time-intelligence/event-streams/add-source-azure-data-explorer-database",
-            "/fabric/real-time-intelligence/event-streams/add-source-azure-event-grid",
-            "/fabric/real-time-intelligence/event-streams/add-source-azure-event-hubs",
-            "/fabric/real-time-intelligence/event-streams/add-source-azure-iot-hub",
-            "/fabric/real-time-intelligence/event-streams/add-source-azure-service-bus",
-            "/fabric/real-time-intelligence/event-streams/add-source-azure-sql-database-change-data-capture",
-            "/fabric/real-time-intelligence/event-streams/add-source-azure-sql-managed-instance-change-data-capture",
-            "/fabric/real-time-intelligence/event-streams/add-source-mirrored-database-change-feed",
-            "/fabric/real-time-intelligence/event-streams/delta-flow-output-transformation",
-            "/fabric/real-time-intelligence/event-streams/add-source-confluent-kafka",
-            "/fabric/real-time-intelligence/event-streams/add-source-cribl",
-            "/fabric/real-time-intelligence/event-streams/add-source-custom-app",
-            "/fabric/real-time-intelligence/event-streams/add-source-fabric-capacity-overview-events",
-            "/fabric/real-time-intelligence/event-streams/add-source-fabric-capacity-operation-events",
-            "/fabric/real-time-intelligence/event-streams/add-source-fabric-job",
-            "/fabric/real-time-intelligence/event-streams/add-source-fabric-onelake",
-            "/fabric/real-time-intelligence/event-streams/add-source-fabric-workspace",
-            "/fabric/real-time-intelligence/event-streams/add-source-google-cloud-pub-sub",
-            "/fabric/real-time-intelligence/event-streams/add-source-http",
-            "/fabric/real-time-intelligence/event-streams/add-source-mqtt",
-            "/fabric/real-time-intelligence/event-streams/add-source-mongodb-change-data-capture",
-            "/fabric/real-time-intelligence/event-streams/add-source-mysql-database-change-data-capture",
-            "/fabric/real-time-intelligence/event-streams/add-source-oracle-database-change-data-capture",
-            "/fabric/real-time-intelligence/event-streams/add-source-postgresql-database-change-data-capture",
-            "/fabric/real-time-intelligence/event-streams/add-source-real-time-weather",
-            "/fabric/real-time-intelligence/event-streams/add-source-sap-datasphere",
-            "/fabric/real-time-intelligence/event-streams/add-source-sample-data",
-            "/fabric/real-time-intelligence/event-streams/add-source-solace-pub-sub",
-            "/fabric/real-time-intelligence/event-streams/add-source-sql-server-change-data-capture"
-          ]
-        },
-        {
-          "title": [
-            "Eventstream",
-            "Add destination connectors to eventstreams"
-          ],
-          "landing": null,
-          "pages": [
-            "/fabric/real-time-intelligence/event-streams/add-manage-eventstream-destinations",
-            "/fabric/real-time-intelligence/event-streams/add-destination-activator",
-            "/fabric/real-time-intelligence/event-streams/add-destination-business-events",
-            "/fabric/real-time-intelligence/event-streams/add-destination-custom-app",
-            "/fabric/real-time-intelligence/event-streams/add-destination-derived-stream",
-            "/fabric/real-time-intelligence/event-streams/add-destination-kql-database",
-            "/fabric/real-time-intelligence/event-streams/add-destination-lakehouse",
-            "/fabric/real-time-intelligence/event-streams/add-destination-spark-notebook"
+            "/fabric/real-time-intelligence/event-streams/event-hubs-shortcuts-overview",
+            "/fabric/real-time-intelligence/event-streams/create-event-hubs-shortcut",
+            "/fabric/real-time-intelligence/event-streams/manage-event-hubs-shortcuts",
+            "/fabric/real-time-intelligence/event-streams/troubleshoot-event-hubs-shortcuts"
           ]
         },
         {
@@ -234738,39 +234827,103 @@
           "landing": null,
           "pages": [
             "/fabric/real-time-intelligence/event-streams/process-events-using-event-processor-editor",
-            "/fabric/real-time-intelligence/event-streams/process-events-with-multiple-schemas",
             "/fabric/real-time-intelligence/event-streams/process-events-using-sql-code-editor",
             "/fabric/real-time-intelligence/event-streams/enrich-events-with-reference-data",
-            "/fabric/real-time-intelligence/event-streams/extract-event-metadata-with-eventstream"
+            "/fabric/real-time-intelligence/event-streams/extract-event-metadata-with-eventstream",
+            "/fabric/real-time-intelligence/event-streams/route-events-based-on-content",
+            "/fabric/real-time-intelligence/event-streams/preview-data"
           ]
         },
         {
           "title": [
             "Eventstream",
-            "Manage eventstreams"
+            "Route events to destinations"
+          ],
+          "landing": null,
+          "pages": [
+            "/fabric/real-time-intelligence/event-streams/add-manage-eventstream-destinations",
+            "/fabric/real-time-intelligence/event-streams/add-destination-activator",
+            "/fabric/real-time-intelligence/event-streams/add-destination-business-events",
+            "/fabric/real-time-intelligence/event-streams/add-destination-custom-app",
+            "/fabric/real-time-intelligence/event-streams/add-destination-derived-stream",
+            "/fabric/real-time-intelligence/event-streams/add-destination-kql-database",
+            "/fabric/real-time-intelligence/event-streams/add-destination-lakehouse",
+            "/fabric/real-time-intelligence/event-streams/add-destination-spark-notebook",
+            "/fabric/real-time-intelligence/event-streams/get-data-from-eventstream-in-multiple-fabric-items"
+          ]
+        },
+        {
+          "title": [
+            "Eventstream",
+            "Work with schemas"
+          ],
+          "landing": null,
+          "pages": [
+            "/fabric/real-time-intelligence/event-streams/delta-flow-output-transformation"
+          ]
+        },
+        {
+          "title": [
+            "Eventstream",
+            "Work with schemas",
+            "Schema-aware eventstreams (preview)"
+          ],
+          "landing": null,
+          "pages": [
+            "/fabric/real-time-intelligence/event-streams/schema-aware-eventstreams-overview",
+            "/fabric/real-time-intelligence/event-streams/create-schema-aware-eventstream",
+            "/fabric/real-time-intelligence/event-streams/preview-data-schema-aware",
+            "/fabric/real-time-intelligence/event-streams/process-events-with-classifier"
+          ]
+        },
+        {
+          "title": [
+            "Eventstream",
+            "Operations and security"
           ],
           "landing": null,
           "pages": [
             "/fabric/real-time-intelligence/event-streams/manage-eventstream",
             "/fabric/real-time-intelligence/event-streams/configure-settings",
             "/fabric/real-time-intelligence/event-streams/pause-resume-data-streams",
-            "/fabric/real-time-intelligence/event-streams/set-alerts-event-stream"
+            "/fabric/real-time-intelligence/event-streams/set-alerts-event-stream",
+            "/fabric/real-time-intelligence/event-streams/monitor",
+            "/fabric/real-time-intelligence/event-streams/monitor-capacity-consumption"
           ]
         },
         {
           "title": [
             "Eventstream",
-            "Monitor eventstreams"
+            "Operations and security",
+            "Security"
           ],
           "landing": null,
           "pages": [
-            "/fabric/real-time-intelligence/event-streams/monitor"
+            "/fabric/real-time-intelligence/event-streams/choose-the-right-network-security-feature",
+            "/fabric/real-time-intelligence/event-streams/set-up-private-endpoint",
+            "/fabric/real-time-intelligence/event-streams/set-up-tenant-workspace-private-links",
+            "/fabric/real-time-intelligence/event-streams/custom-endpoint-entra-id-auth",
+            "/fabric/real-time-intelligence/event-streams/connect-using-managed-identity"
           ]
         },
         {
           "title": [
             "Eventstream",
-            "Monitor eventstreams",
+            "Operations and security",
+            "Security",
+            "Secure outbound via streaming connector virtual network injection"
+          ],
+          "landing": null,
+          "pages": [
+            "/fabric/real-time-intelligence/event-streams/streaming-connector-private-network-support-overview",
+            "/fabric/real-time-intelligence/event-streams/streaming-connector-private-network-support-guide",
+            "/fabric/real-time-intelligence/event-streams/create-manage-streaming-virtual-network-data-gateways"
+          ]
+        },
+        {
+          "title": [
+            "Eventstream",
+            "Operations and security",
             "Fabric workspace monitoring"
           ],
           "landing": null,
@@ -234810,40 +234963,12 @@
         {
           "title": [
             "Eventstream",
-            "Security"
-          ],
-          "landing": null,
-          "pages": [
-            "/fabric/real-time-intelligence/event-streams/choose-the-right-network-security-feature",
-            "/fabric/real-time-intelligence/event-streams/set-up-private-endpoint",
-            "/fabric/real-time-intelligence/event-streams/set-up-tenant-workspace-private-links",
-            "/fabric/real-time-intelligence/event-streams/custom-endpoint-entra-id-auth",
-            "/fabric/real-time-intelligence/event-streams/connect-using-managed-identity"
-          ]
-        },
-        {
-          "title": [
-            "Eventstream",
-            "Security",
-            "Secure outbound via streaming connector virtual network injection"
-          ],
-          "landing": null,
-          "pages": [
-            "/fabric/real-time-intelligence/event-streams/streaming-connector-private-network-support-overview",
-            "/fabric/real-time-intelligence/event-streams/streaming-connector-private-network-support-guide",
-            "/fabric/real-time-intelligence/event-streams/create-manage-streaming-virtual-network-data-gateways"
-          ]
-        },
-        {
-          "title": [
-            "Eventstream",
             "Tutorials"
           ],
           "landing": null,
           "pages": [
             "/fabric/real-time-intelligence/event-streams/generate-building-operations-sample-events",
             "/fabric/real-time-intelligence/event-streams/tutorial-explore-classify-schema-aware-events",
-            "/fabric/real-time-intelligence/event-streams/stream-consume-events-use-kafka-endpoint",
             "/fabric/real-time-intelligence/event-streams/stream-sql-change-events-to-eventstream",
             "/fabric/real-time-intelligence/event-streams/replicate-data-with-replication-flow",
             "/fabric/real-time-intelligence/event-streams/stream-oracle-data-to-eventstream",
@@ -238729,9 +238854,9 @@
     },
     {
       "path": "/intune",
-      "since": "2026-12-17",
-      "sig": "a94caa709342f65132d75a5910cb320041581659",
-      "pages": 810,
+      "since": "2026-12-24",
+      "sig": "11894fc147fa5f6b1a75d5a562684ce72b07249b",
+      "pages": 826,
       "groups": [
         {
           "title": [],
@@ -240397,6 +240522,32 @@
             "/intune/device-security/microsoft-tunnel/upgrade",
             "/intune/device-security/microsoft-tunnel/conditional-access",
             "/intune/device-security/microsoft-tunnel/ref-file-commands"
+          ]
+        },
+        {
+          "title": [
+            "Secure devices and data",
+            "Endpoint protection",
+            "Microsoft Tunnel VPN gateway",
+            "Deployment guide tutorial series"
+          ],
+          "landing": "/intune/device-security/microsoft-tunnel",
+          "pages": [
+            "/intune/device-security/microsoft-tunnel/tutorial-deployment-01-architecture-proxies",
+            "/intune/device-security/microsoft-tunnel/tutorial-deployment-02-planning-certificates",
+            "/intune/device-security/microsoft-tunnel/tutorial-deployment-03-high-availability",
+            "/intune/device-security/microsoft-tunnel/tutorial-deployment-04-single-server",
+            "/intune/device-security/microsoft-tunnel/tutorial-deployment-05-simple-clients",
+            "/intune/device-security/microsoft-tunnel/tutorial-deployment-06-azure-network",
+            "/intune/device-security/microsoft-tunnel/tutorial-deployment-07-azure-load-balancer",
+            "/intune/device-security/microsoft-tunnel/tutorial-deployment-08-advanced-gateway",
+            "/intune/device-security/microsoft-tunnel/tutorial-deployment-09-rootless-ip-ban",
+            "/intune/device-security/microsoft-tunnel/tutorial-deployment-10-advanced-silent-install",
+            "/intune/device-security/microsoft-tunnel/tutorial-deployment-11-client-scenarios",
+            "/intune/device-security/microsoft-tunnel/tutorial-deployment-12-troubleshoot",
+            "/intune/device-security/microsoft-tunnel/tutorial-deployment-13-health-alerts",
+            "/intune/device-security/microsoft-tunnel/tutorial-deployment-14-logging",
+            "/intune/device-security/microsoft-tunnel/tutorial-deployment-15-azure-monitor"
           ]
         },
         {
@@ -242070,9 +242221,9 @@
     },
     {
       "path": "/microsoft-365/admin",
-      "since": "2026-12-21",
-      "sig": "62ff4057cde001763904b2ebfc32e5fc8fc7a896",
-      "pages": 315,
+      "since": "2026-12-24",
+      "sig": "1c11edef4d5abd58b6d2b521f1a5663f8bb3d746",
+      "pages": 316,
       "groups": [
         {
           "title": [
@@ -242080,6 +242231,7 @@
           ],
           "landing": "/microsoft-365/admin",
           "pages": [
+            "/microsoft-365/foundations",
             "/microsoft-365/commerce",
             "/troubleshoot/microsoft-365-apps",
             "/microsoft-365/microsoft-365-docs-navigation-guide"
@@ -242369,7 +242521,7 @@
             "/microsoft-365/admin/misc/experience-insights-dashboard",
             "/microsoft-365/admin/manage/change-address-contact-and-more",
             "/microsoft-365/admin/manage/people-settings-in-microsoft-365-admin-center",
-            "/microsoft-365/admin/people-relationships-m365",
+            "/microsoft-365/admin/manage/people-relationships-m365",
             "/microsoft-365/admin/manage/personal-user-index",
             "/microsoft-365/admin/manage/customize-profile-cards",
             "/microsoft-365/identity/update-phone-number-and-email-address",
@@ -243387,15 +243539,16 @@
     },
     {
       "path": "/microsoft-365/baseline-security-mode",
-      "since": "2026-12-21",
-      "sig": "292d5a3b1fdacbeeed94c7eafa7a5d52fcbba32a",
-      "pages": 43,
+      "since": "2026-12-24",
+      "sig": "c8fa4b5d6a4b257a9dc570c7ed4f417a9f4a088a",
+      "pages": 44,
       "groups": [
         {
           "title": [],
           "landing": null,
           "pages": [
-            "/microsoft-365/foundations"
+            "/microsoft-365/foundations",
+            "/microsoft-365/baseline-security-mode/plan-security"
           ]
         },
         {
@@ -266326,9 +266479,9 @@
     },
     {
       "path": "/power-apps/maker",
-      "since": "2026-12-21",
-      "sig": "5941ffb705f5dff32a7010db3ce7477f59cf322e",
-      "pages": 1050,
+      "since": "2026-12-24",
+      "sig": "4bc842e9761d866ecb88ff48d310272399339862",
+      "pages": 1054,
       "groups": [
         {
           "title": [],
@@ -267107,6 +267260,22 @@
             "/power-apps/maker/canvas-apps/mixed-reality-component-view-mr",
             "/power-apps/maker/canvas-apps/mixed-reality-component-view-shape",
             "/power-apps/maker/canvas-apps/controls/control-barcodescanner"
+          ]
+        },
+        {
+          "title": [
+            "Canvas apps",
+            "Design and build an app",
+            "Design the interface",
+            "Control reference",
+            "Mobile controls"
+          ],
+          "landing": null,
+          "pages": [
+            "/power-apps/maker/canvas-apps/controls/control-native-pdf-viewer",
+            "/power-apps/maker/canvas-apps/controls/control-native-pen-input",
+            "/power-apps/maker/canvas-apps/controls/control-datawedge-scanner",
+            "/power-apps/maker/canvas-apps/controls/control-geolocation"
           ]
         },
         {
@@ -282703,9 +282872,9 @@
     },
     {
       "path": "/security/agentic-security",
-      "since": "2026-12-21",
-      "sig": "52d65c4ff4acf36d631199f39dd9c0aa043b05b0",
-      "pages": 50,
+      "since": "2026-12-24",
+      "sig": "fa1e0529b862d66e10f4916725d4f2f0d5ba4b98",
+      "pages": 55,
       "groups": [
         {
           "title": [
@@ -282754,6 +282923,18 @@
             "/security/agentic-security/operations/supervise-measure-agents",
             "/security/agentic-security/operations/automate-integrate",
             "/security/agentic-security/operations/templates"
+          ]
+        },
+        {
+          "title": [
+            "Perception",
+            "Operations guide",
+            "Respond to emerging threats"
+          ],
+          "landing": null,
+          "pages": [
+            "/security/agentic-security/operations/emerging-threats/prepare-for-automated-attacks",
+            "/security/agentic-security/operations/emerging-threats/apply-threat-intelligence"
           ]
         },
         {
@@ -282819,6 +283000,7 @@
             "/security/agentic-security/triage-agent",
             "/security/agentic-security/attack-investigation-agent",
             "/security/agentic-security/threat-intelligence-agent",
+            "/security/agentic-security/threat-hunting-agent",
             "/security/agentic-security/detection-authoring-agent"
           ]
         },
@@ -282833,6 +283015,7 @@
             "/security/agentic-security/posture-prioritization-agent",
             "/security/agentic-security/identity-risk-reduction-agent",
             "/security/agentic-security/risk-reduction-agent",
+            "/security/agentic-security/incident-remediation-agent",
             "/security/agentic-security/routine-time-vulnerability-shielding"
           ]
         },
@@ -282844,7 +283027,8 @@
           "landing": null,
           "pages": [
             "/security/agentic-security/agentic-security-playbooks",
-            "/security/agentic-security/agentic-security-integration-scenarios"
+            "/security/agentic-security/agentic-security-integration-scenarios",
+            "/security/agentic-security/playbook-automation"
           ]
         },
         {
@@ -284864,9 +285048,9 @@
     },
     {
       "path": "/sharepoint",
-      "since": "2026-12-07",
-      "sig": "aad39cbc4de7e7dbf82545f3e1b3df2ac9048f73",
-      "pages": 357,
+      "since": "2026-12-24",
+      "sig": "c98f55d1c25f8956543c7c8d519bc4bfdf514c03",
+      "pages": 360,
       "groups": [
         {
           "title": [
@@ -285167,7 +285351,8 @@
           "landing": null,
           "pages": [
             "/sharepoint/homesites/sharepoint-app-in-teams-overview",
-            "/sharepoint/homesites/home-sites-improvements"
+            "/sharepoint/homesites/home-sites-improvements",
+            "/sharepoint/homesites/news-reader"
           ]
         },
         {
@@ -285206,6 +285391,8 @@
           ],
           "landing": null,
           "pages": [
+            "/sharepoint/homesites/use-dashboard-web-part-on-home-site",
+            "/sharepoint/homesites/news-filmstrip-layout",
             "/sharepoint/homesites/sharepoint-app-in-teams-news-notifications",
             "/sharepoint/homesites/announcements-web-part"
           ]
@@ -285659,6 +285846,7 @@
           "title": [
             "SharePoint and OneDrive",
             "Version history",
+            "Manage site version limits",
             "Tutorials"
           ],
           "landing": null,
@@ -334114,7 +334302,6 @@
     "/sharepoint/dev/spfx/extensions/get-started": "2026-12-21",
     "/sharepoint/dev/spfx/extensions/guidance": "2026-12-21",
     "/sharepoint/dev/spfx/toolchain": "2026-12-21",
-    "/sharepoint/dev/spfx/viva/bot-powered": "2026-12-21",
     "/sharepoint/dev/spfx/viva/design": "2026-12-21",
     "/sharepoint/dev/spfx/viva/get-started": "2026-12-21",
     "/sharepoint/dev/spfx/viva/get-started/actions/geolocation": "2026-12-21",
@@ -334499,7 +334686,7 @@
     "/troubleshoot/azure/azure-kubernetes/extensions": "2026-12-21",
     "/troubleshoot/azure/azure-kubernetes/load-bal-ingress-c": "2026-12-21",
     "/troubleshoot/azure/azure-kubernetes/logs": "2026-12-21",
-    "/troubleshoot/azure/azure-kubernetes/security": "2026-11-02",
+    "/troubleshoot/azure/azure-kubernetes/security": "2026-12-24",
     "/troubleshoot/azure/azure-kubernetes/storage": "2026-12-21",
     "/troubleshoot/azure/azure-monitor/activity-logs/config-export": "2026-12-21",
     "/troubleshoot/azure/azure-monitor/app-insights": "2026-12-21",
@@ -334580,6 +334767,7 @@
     "/troubleshoot/dynamics-365/customer-service/omnichannel-for-customer-service": "2026-12-21",
     "/troubleshoot/dynamics-365/customer-service/service-level-agreements": "2026-12-21",
     "/troubleshoot/dynamics-365/field-service/administration": "2026-12-21",
+    "/troubleshoot/dynamics-365/field-service/customization": "2026-12-24",
     "/troubleshoot/dynamics-365/field-service/mobile-app": "2026-12-21",
     "/troubleshoot/dynamics-365/field-service/rso": "2026-12-21",
     "/troubleshoot/dynamics-365/field-service/scheduling": "2026-12-21",
