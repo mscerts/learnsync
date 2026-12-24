@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastChecked": "2026-12-21T16:55:18.375Z",
+  "lastChecked": "2026-12-24T14:53:34.551Z",
   "sourceApi": "https://learn.microsoft.com/api/catalog/?type=modules,units,products,subjects",
   "categoryFilter": [
     "azure",
@@ -54,8 +54,8 @@
     "windows-server",
     "office-word"
   ],
-  "totalModules": 3470,
-  "totalApiModules": 3542,
+  "totalModules": 3472,
+  "totalApiModules": 3545,
   "unitUrlsRefreshedAt": "2026-12-11",
   "modules": [
     {
@@ -3307,43 +3307,6 @@
       "unitSig": "dd00967837708593a5c4e0db344a4f5429b954ae"
     },
     {
-      "uid": "learn-bizapps.create-workflows",
-      "title": "Create workflows in Copilot Studio: Automation in a Day",
-      "url": "https://learn.microsoft.com/training/modules/create-workflows/?WT.mc_id=studentamb_165290",
-      "path": "/training/modules/create-workflows",
-      "categories": [
-        "Microsoft Power Platform"
-      ],
-      "products": [
-        "Microsoft Power Platform",
-        "Power Automate"
-      ],
-      "subjects": [
-        "Process and workflow",
-        "automation"
-      ],
-      "units": [
-        "Introduction",
-        "Create the workflow",
-        "Read the order data",
-        "Branch on the return-eligibility rule",
-        "Draft and return the not-eligible message",
-        "Check your knowledge",
-        "Summary"
-      ],
-      "unitUrls": [
-        "/training/modules/create-workflows/introduction",
-        "/training/modules/create-workflows/create-workflow",
-        "/training/modules/create-workflows/read-order-data",
-        "/training/modules/create-workflows/branch-on-return-eligibility-rule",
-        "/training/modules/create-workflows/draft-return-not-eligible-message",
-        "/training/modules/create-workflows/check",
-        "/training/modules/create-workflows/summary"
-      ],
-      "lastModified": "2026-11-24T00:08:00+00:00",
-      "unitSig": "f8b3937bc674653705bd56507cabc4f451a5f876"
-    },
-    {
       "uid": "learn-bizapps.creating-and-designing-knowledge-management-solutions",
       "title": "Configure knowledge management in Dynamics 365 Customer Service and Contact Center",
       "url": "https://learn.microsoft.com/training/modules/creating-and-designing-knowledge-management-solutions/?WT.mc_id=studentamb_165290",
@@ -4201,7 +4164,7 @@
         "Prompts best practices",
         "Exercise - How to create prompts in the Dragon Copilot library",
         "Exercise - How to create question prompts in the Dragon Copilot library",
-        "Check your knowledge",
+        "Module assessment",
         "Summary"
       ],
       "unitUrls": [
@@ -4212,8 +4175,8 @@
         "/training/modules/dragon-copilot-create-prompts/check",
         "/training/modules/dragon-copilot-create-prompts/summary"
       ],
-      "lastModified": "2026-10-27T17:09:00+00:00",
-      "unitSig": "582a9d223d8892f8c2f90698e842c13ee4742d42"
+      "lastModified": "2026-12-24T00:05:00+00:00",
+      "unitSig": "ef073fa810f8f29a520070db28f1b7de4f166b7a"
     },
     {
       "uid": "learn-bizapps.dragon-copilot-create-templates",
@@ -4234,7 +4197,7 @@
         "Templates best practices",
         "Exercise - Create templates in the Dragon Copilot library",
         "Exercise - Create an HPI template in the Dragon Copilot library",
-        "Check your knowledge",
+        "Module assessment",
         "Summary"
       ],
       "unitUrls": [
@@ -4245,8 +4208,8 @@
         "/training/modules/dragon-copilot-create-templates/check",
         "/training/modules/dragon-copilot-create-templates/summary"
       ],
-      "lastModified": "2026-10-27T17:09:00+00:00",
-      "unitSig": "6ef4530b382208b90f915220c2dbab54cead680a"
+      "lastModified": "2026-12-24T00:05:00+00:00",
+      "unitSig": "94a6ef05e1aabe82bcdd00a70f3e35359c3bf781"
     },
     {
       "uid": "learn-bizapps.dragon-copilot-create-texts",
@@ -4267,7 +4230,7 @@
         "Best practices for texts",
         "Exercise - How to create texts in the Dragon Copilot library",
         "Exercise - Create a lab results text in the Dragon Copilot library",
-        "Check your knowledge",
+        "Module assessment",
         "Summary"
       ],
       "unitUrls": [
@@ -4278,8 +4241,8 @@
         "/training/modules/dragon-copilot-create-texts/check",
         "/training/modules/dragon-copilot-create-texts/summary"
       ],
-      "lastModified": "2026-10-27T17:09:00+00:00",
-      "unitSig": "84d8a62d3b10d8478009e36ec862c831bd60ee22"
+      "lastModified": "2026-12-24T00:05:00+00:00",
+      "unitSig": "66f415f6a888d13c21ea78bb7c929a4d5004ec84"
     },
     {
       "uid": "learn-bizapps.dragon-copilot-create-vocabulary",
@@ -4300,7 +4263,7 @@
         "Vocabulary best practices",
         "Exercise - How to create vocabulary in the Dragon Copilot library",
         "Exercise - How to create an acronym in the Dragon Copilot library",
-        "Check your knowledge",
+        "Module assessment",
         "Summary"
       ],
       "unitUrls": [
@@ -4311,8 +4274,8 @@
         "/training/modules/dragon-copilot-create-vocabulary/check",
         "/training/modules/dragon-copilot-create-vocabulary/summary"
       ],
-      "lastModified": "2026-10-27T17:09:00+00:00",
-      "unitSig": "e7c9483c4f582ada1267e7d1dd56c79781eb085e"
+      "lastModified": "2026-12-23T18:05:00+00:00",
+      "unitSig": "6275930e34b16a64cd31a3e56e5e1b2b3e2db54d"
     },
     {
       "uid": "learn-bizapps.dragon-copilot-create-workflows",
@@ -4333,7 +4296,7 @@
         "Workflows best practices",
         "Exercise - How to create workflows in the Dragon Copilot library",
         "Exercise - Create a workflow to add your name",
-        "Check your knowledge",
+        "Module assessment",
         "Summary"
       ],
       "unitUrls": [
@@ -4344,8 +4307,8 @@
         "/training/modules/dragon-copilot-create-workflows/check",
         "/training/modules/dragon-copilot-create-workflows/summary"
       ],
-      "lastModified": "2026-11-06T00:13:00+00:00",
-      "unitSig": "9dd607a265e0e3c9bb21c1955c7c246f5626e6c0"
+      "lastModified": "2026-12-24T00:05:00+00:00",
+      "unitSig": "5618027362abfc1d7a98919cb40da0702a73d686"
     },
     {
       "uid": "learn-bizapps.dragon-copilot-how-to-train-advanced-skills",
@@ -4469,7 +4432,7 @@
       "units": [
         "Introduction",
         "Refresher training",
-        "Check your knowledge",
+        "Module assessment",
         "Summary"
       ],
       "unitUrls": [
@@ -4478,8 +4441,8 @@
         "/training/modules/dragon-copilot-welcome-to-practical-applications/check",
         "/training/modules/dragon-copilot-welcome-to-practical-applications/summary"
       ],
-      "lastModified": "2026-10-27T17:09:00+00:00",
-      "unitSig": "4a3e12b02d48fb67c9758c6deebb8b1fa768e9f9"
+      "lastModified": "2026-12-23T00:09:00+00:00",
+      "unitSig": "87c0bdb026a64c958c6f89141aedf05ef78da2de"
     },
     {
       "uid": "learn-bizapps.dragon-copilot-learn-to-train-summary",
@@ -4565,7 +4528,7 @@
       "units": [
         "Introduction",
         "Available resources",
-        "Check your knowledge",
+        "Module assessment",
         "Summary"
       ],
       "unitUrls": [
@@ -4574,8 +4537,8 @@
         "/training/modules/dragon-copilot-practical-applications-summary/check",
         "/training/modules/dragon-copilot-practical-applications-summary/summary"
       ],
-      "lastModified": "2026-10-27T17:09:00+00:00",
-      "unitSig": "043f8015e36b63f98e1e9edc738a37ea66b76bc0"
+      "lastModified": "2026-12-24T00:05:00+00:00",
+      "unitSig": "54ad82a22f78e9dfca0ddc4860a6444d40507b84"
     },
     {
       "uid": "learn-bizapps.dragon-copilot-practice-managers-101",
@@ -15849,7 +15812,7 @@
         "/training/modules/admin-online-dynamics-365-business-central/8-summary"
       ],
       "lastModified": "2026-11-17T23:09:00+00:00",
-      "unitSig": "64a85c407441c6d161f5772b5bb924883371f6c9"
+      "unitSig": "cd9afa18e71487231b7c50eb17a5c0c74e62df8b"
     },
     {
       "uid": "learn-dynamics.administer-configure-d365-sales-professional",
@@ -16763,8 +16726,8 @@
         "/training/modules/apply-basic-performance-optimization-finance-operations/11-check",
         "/training/modules/apply-basic-performance-optimization-finance-operations/12-summary"
       ],
-      "lastModified": "2026-11-24T23:07:00+00:00",
-      "unitSig": "680fd10f9df5cdec6ebc88aa0e5033a5c37403c2"
+      "lastModified": "2026-12-21T23:10:00+00:00",
+      "unitSig": "d94451f65a672a1f38d20ffa51144cf843457fe4"
     },
     {
       "uid": "learn-dynamics.assemble-projects",
@@ -18395,8 +18358,8 @@
         "/training/modules/close-job/3-check",
         "/training/modules/close-job/4-summary"
       ],
-      "lastModified": "2026-11-05T17:18:00+00:00",
-      "unitSig": "9af2e60378f1c712e150d381548d9352c7a01ba4"
+      "lastModified": "2026-12-21T23:10:00+00:00",
+      "unitSig": "509641743668a1ef4f81ba6ebe136f501414fc7a"
     },
     {
       "uid": "learn-dynamics.complete-report-request-page",
@@ -18751,8 +18714,8 @@
         "/training/modules/configure-bins-location/4-check",
         "/training/modules/configure-bins-location/5-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "009357765e76c2228e3af725d041bb1b70eea9e4"
+      "lastModified": "2026-12-21T17:09:00+00:00",
+      "unitSig": "47238ed03e8b08a8395034b1a3cf95fab35f3a9c"
     },
     {
       "uid": "learn-dynamics.configure-cash-and-bank-management-in-dynamics-365-finance-ops",
@@ -19305,8 +19268,8 @@
         "/training/modules/configure-financial-reports-dynamics-365-business-central/5-check",
         "/training/modules/configure-financial-reports-dynamics-365-business-central/6-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "a0e2278fa8a7794de315cb8ea2a2272ddbb3fbb1"
+      "lastModified": "2026-12-21T17:09:00+00:00",
+      "unitSig": "94f2f3c8e9ad7cd473d23664b86ab525387f8ed2"
     },
     {
       "uid": "learn-dynamics.configure-fixed-asset-depreciations",
@@ -21788,8 +21751,8 @@
         "/training/modules/create-new-bins/4-check",
         "/training/modules/create-new-bins/5-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "f0a176e73d0ad4ba1d04d4de8cc412cf3d442133"
+      "lastModified": "2026-12-21T17:09:00+00:00",
+      "unitSig": "04c12eb59543cd536ca5774c37d3335b91f68c60"
     },
     {
       "uid": "learn-dynamics.create-new-companies-dynamics-365-business-central",
@@ -22405,6 +22368,46 @@
       "unitSig": "3c3fa338f72617048488e907246c49325b5947e4"
     },
     {
+      "uid": "learn-dynamics.create-workflows",
+      "title": "Create workflows in Dynamics 365 Business Central",
+      "url": "https://learn.microsoft.com/training/modules/create-workflows/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/create-workflows",
+      "categories": [
+        "Dynamics 365"
+      ],
+      "products": [
+        "Business Central",
+        "Dynamics 365"
+      ],
+      "subjects": [
+        "Process and workflow"
+      ],
+      "units": [
+        "Introduction",
+        "Create a workflow manually",
+        "Create a workflow from workflow templates",
+        "Create a Power Automate flow",
+        "Set up users",
+        "Set up notifications",
+        "Set up approval workflows by using Assisted Setup",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/create-workflows/1-introduction",
+        "/training/modules/create-workflows/2-manual-creation",
+        "/training/modules/create-workflows/3-templates",
+        "/training/modules/create-workflows/create-flow",
+        "/training/modules/create-workflows/4-user-setup",
+        "/training/modules/create-workflows/5-notifications",
+        "/training/modules/create-workflows/6-assisted-setup",
+        "/training/modules/create-workflows/7-check",
+        "/training/modules/create-workflows/8-summary"
+      ],
+      "lastModified": "2026-12-22T17:10:00+00:00",
+      "unitSig": "2520e4dc149609bd36fe8257e8a023d1764981a5"
+    },
+    {
       "uid": "learn-dynamics.cross-dock-items",
       "title": "Cross dock items in Dynamics 365 Business Central",
       "url": "https://learn.microsoft.com/training/modules/cross-dock-items/?WT.mc_id=studentamb_165290",
@@ -22469,8 +22472,8 @@
         "/training/modules/currencies-exchange-rates-dynamics-365-business-central/5-check",
         "/training/modules/currencies-exchange-rates-dynamics-365-business-central/6-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "93e0e5c2f9904d365805b99e32fd8fe5e9d1e03e"
+      "lastModified": "2026-12-21T17:09:00+00:00",
+      "unitSig": "6f709350916ffc13f4b2e5dadcb1b7c0e6606991"
     },
     {
       "uid": "learn-dynamics.custom-apps-customer-service",
@@ -22905,8 +22908,8 @@
         "/training/modules/data-integrations-finance-operations/7-check",
         "/training/modules/data-integrations-finance-operations/8-summary"
       ],
-      "lastModified": "2026-12-07T23:02:00+00:00",
-      "unitSig": "e9a3c52784b68585d950d95e80481bd3c497ca2e"
+      "lastModified": "2026-12-21T23:10:00+00:00",
+      "unitSig": "385576030e41bc867e797741ff1108b201de2f49"
     },
     {
       "uid": "learn-dynamics.data-migration",
@@ -23776,8 +23779,8 @@
         "/training/modules/dimensions-dynamics-365-business-central/9-check",
         "/training/modules/dimensions-dynamics-365-business-central/10-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "217960b343c8c392d27e3f374fb2d64a628f4490"
+      "lastModified": "2026-12-22T17:10:00+00:00",
+      "unitSig": "23ff6fa024cbddfb7d5ce41a171bad4a76956ec0"
     },
     {
       "uid": "learn-dynamics.dimensions-financial-reports-dynamics-365-business-central",
@@ -24093,8 +24096,8 @@
         "/training/modules/easy-application-upgrade/7-check",
         "/training/modules/easy-application-upgrade/8-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "9a218df73bd50d702fede26c8f5fc2e1d53a261f"
+      "lastModified": "2026-12-22T17:10:00+00:00",
+      "unitSig": "2ee456be9cc221f20130b200520a0eac3567b6a4"
     },
     {
       "uid": "learn-dynamics.electronic-documents-dynamics-365-business-central",
@@ -24166,8 +24169,8 @@
         "/training/modules/email-integration-dynamics-365-business-central/8-check",
         "/training/modules/email-integration-dynamics-365-business-central/9-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "f6541ae9727440cdd2dc232a3022ce31ad81c2f9"
+      "lastModified": "2026-12-22T17:10:00+00:00",
+      "unitSig": "41b32d852183e98d10865019bb33308aedd5726e"
     },
     {
       "uid": "learn-dynamics.enable-engineering-change-management",
@@ -24385,8 +24388,8 @@
         "/training/modules/estimate-receipt-dates-dynamics-365-business-central/3-check",
         "/training/modules/estimate-receipt-dates-dynamics-365-business-central/4-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "970c69e1ecec759dced5f65d26f9df5c51ed8d42"
+      "lastModified": "2026-12-22T17:10:00+00:00",
+      "unitSig": "8e23acdff139a247f3701fd7bc3b6efb152c544b"
     },
     {
       "uid": "learn-dynamics.evaluate-requirements-dynamics-365-projects",
@@ -25093,8 +25096,8 @@
         "/training/modules/extend-modify-existing-pages/5-check",
         "/training/modules/extend-modify-existing-pages/6-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "ed14355883e6bdd1c1a4b863e77d5ae23ef5a61c"
+      "lastModified": "2026-12-21T17:09:00+00:00",
+      "unitSig": "b9d06600b9c2e69768705c7961615f82fddcad13"
     },
     {
       "uid": "learn-dynamics.extend-modify-existing-table",
@@ -25719,8 +25722,8 @@
         "/training/modules/general-journal-templates-dynamics-365-business-central/3-check",
         "/training/modules/general-journal-templates-dynamics-365-business-central/4-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "4b9d1547b03c06689303ab7910f5adfb12f33fc5"
+      "lastModified": "2026-12-21T17:09:00+00:00",
+      "unitSig": "73a740005f863d2faa1d2520649bafad5b5765a4"
     },
     {
       "uid": "learn-dynamics.general-ledger-allocations",
@@ -28749,8 +28752,8 @@
         "/training/modules/integration-concepts-finance-operations/11-check",
         "/training/modules/integration-concepts-finance-operations/12-summary"
       ],
-      "lastModified": "2026-12-08T17:12:00+00:00",
-      "unitSig": "7832cb3f99c746680d7a8d2d93f23ca2dec3b13e"
+      "lastModified": "2026-12-21T23:10:00+00:00",
+      "unitSig": "6bfa5727ddf75750b673146427c2e26269f31254"
     },
     {
       "uid": "learn-dynamics.integration-patterns-dynamics-365-finance-operations",
@@ -29467,8 +29470,8 @@
         "/training/modules/introduction-test-automation/6-check",
         "/training/modules/introduction-test-automation/7-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "1206aa57302495375d7acc4e0dfc509c203b6857"
+      "lastModified": "2026-12-21T17:09:00+00:00",
+      "unitSig": "48f7e425433fbe2bd139a3bc713a8241c54e5dd9"
     },
     {
       "uid": "learn-dynamics.introduction-to-integration-with-dynamics-365-customer-engagement",
@@ -29805,8 +29808,8 @@
         "/training/modules/manage-customer-returns-dynamics-365-business-central/4-check",
         "/training/modules/manage-customer-returns-dynamics-365-business-central/5-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "e0d4c94e946cf0dd7162f1eb45d3636a6a516949"
+      "lastModified": "2026-12-22T17:10:00+00:00",
+      "unitSig": "5c1dbb19f52fd53121187b477a259f36a988134a"
     },
     {
       "uid": "learn-dynamics.manage-estimations-project-operations",
@@ -30406,7 +30409,7 @@
         "/training/modules/manage-sales-prices-dynamics-365-business-central/8-summary"
       ],
       "lastModified": "2026-12-15T17:09:00+00:00",
-      "unitSig": "ca8b8a70e66f8da19ec640d63cf39d5632b8e76f"
+      "unitSig": "27fd5b1e76814727d6f6d46a539614911b914cda"
     },
     {
       "uid": "learn-dynamics.manage-serial-lot-numbers-inventory",
@@ -30515,8 +30518,8 @@
         "/training/modules/manage-vendor-returns-dynamics-365-business-central/3-check",
         "/training/modules/manage-vendor-returns-dynamics-365-business-central/4-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "9640db606e8633b8bc62ef6b38c0e070c086c017"
+      "lastModified": "2026-12-21T17:09:00+00:00",
+      "unitSig": "412eb11b3a7b14bc10b56e0fe0145d96e79de8f3"
     },
     {
       "uid": "learn-dynamics.manipulate-data-via-code",
@@ -30664,7 +30667,7 @@
         "Personalize content",
         "Use brand profiles",
         "Use Copilot to generate email content ideas",
-        "Style emails with AI-assisted themes",
+        "Style emails with themes",
         "Create content blocks",
         "Preview and test emails",
         "Check your message for errors and publish",
@@ -30692,7 +30695,7 @@
         "/training/modules/marketing-emails-texts-push/summary"
       ],
       "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "9a5122e1c2bc716c8bab0a43a9707014b5465b49"
+      "unitSig": "e0f9222278372aba41f5872ea8bdf7bc41237e4b"
     },
     {
       "uid": "learn-dynamics.master-data-dynamics-365-business-central",
@@ -31368,8 +31371,8 @@
         "/training/modules/performance-monitoring-finance-operations/7-check",
         "/training/modules/performance-monitoring-finance-operations/8-summary"
       ],
-      "lastModified": "2026-12-07T23:02:00+00:00",
-      "unitSig": "578b86fb92f917c973afa970c502ba9dddd36e06"
+      "lastModified": "2026-12-21T23:10:00+00:00",
+      "unitSig": "a1a17f9f82a576b3cfe0131b304fc0afca7d01b8"
     },
     {
       "uid": "learn-dynamics.performance-testing-intelligent-order-management",
@@ -31994,8 +31997,8 @@
         "/training/modules/prepare-item-tracking/4-check",
         "/training/modules/prepare-item-tracking/5-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "bf2c4fa60de5996a838d4db8c0b31dcf67427703"
+      "lastModified": "2026-12-21T17:09:00+00:00",
+      "unitSig": "8312ddf67fae088387f2406c48ea5fc3966f6937"
     },
     {
       "uid": "learn-dynamics.prepayment-invoices-dynamics-365-business-central",
@@ -32843,8 +32846,8 @@
         "/training/modules/put-away-templates/6-check",
         "/training/modules/put-away-templates/7-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "ccab7b617ee5c4ac08777e1fc68e96be0e308fee"
+      "lastModified": "2026-12-22T17:10:00+00:00",
+      "unitSig": "aefb8d9d736edf6ad65e50db7a18691e9a07b1de"
     },
     {
       "uid": "learn-dynamics.put-items-away",
@@ -33536,8 +33539,8 @@
         "/training/modules/role-security-finance-operations/7-check",
         "/training/modules/role-security-finance-operations/8-summary"
       ],
-      "lastModified": "2026-12-07T23:02:00+00:00",
-      "unitSig": "eab623be519a609a7e8ae48dc7f2a3ffcf6b4b52"
+      "lastModified": "2026-12-21T23:10:00+00:00",
+      "unitSig": "fbda2667b0b5733c587b628c730596a6c1085c59"
     },
     {
       "uid": "learn-dynamics.route-distribute-work",
@@ -35400,8 +35403,8 @@
         "/training/modules/set-up-prices-discounts-dynamics-365-business-central/5-check",
         "/training/modules/set-up-prices-discounts-dynamics-365-business-central/6-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "080c49387d3294628c3365793c7c8165b6fc1aa9"
+      "lastModified": "2026-12-22T17:10:00+00:00",
+      "unitSig": "238ec710f6ec02b074dfa4413e6db190fcd346d9"
     },
     {
       "uid": "learn-dynamics.set-up-pricing-dimensions",
@@ -36414,8 +36417,8 @@
         "/training/modules/setup-returns-management-dynamics-365-business-central/4-check",
         "/training/modules/setup-returns-management-dynamics-365-business-central/5-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "10421319ef7ef1858e52ee5dfa8352e81ac7b039"
+      "lastModified": "2026-12-21T17:09:00+00:00",
+      "unitSig": "7372afa158650ffde0a57160046966abfc523cf5"
     },
     {
       "uid": "learn-dynamics.setup-use-basic-budgeting-finance",
@@ -36680,8 +36683,8 @@
         "/training/modules/suggest-vendor-payments-dynamics-365-business-central/5-check",
         "/training/modules/suggest-vendor-payments-dynamics-365-business-central/6-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "afa8f65456e091307c1d7a0bef07731d39da0995"
+      "lastModified": "2026-12-22T17:10:00+00:00",
+      "unitSig": "8b9fec2bb605bda5b6f00af9e4e0b8cbec25a88f"
     },
     {
       "uid": "learn-dynamics.sync-items-shopify-dynamics-365-business-central",
@@ -38884,8 +38887,8 @@
         "/training/modules/work-azure-boards/8-check",
         "/training/modules/work-azure-boards/9-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "23f4d5d73ee947993bf1bbddc0fcff7afaad3d12"
+      "lastModified": "2026-12-22T17:10:00+00:00",
+      "unitSig": "c85c55a17e225999ceacab034df84e9e21d5cf32"
     },
     {
       "uid": "learn-dynamics.work-customer-voice-projects",
@@ -39457,9 +39460,9 @@
         "Get the status of your Git repository",
         "Use a remote Git repository",
         "Clone a remote Git repository",
-        "Work with a remote Git Repository",
+        "Work with a remote Git repository",
         "Exercise - Source control with Git",
-        "Check your knowledge",
+        "Module assessment",
         "Summary"
       ],
       "unitUrls": [
@@ -39477,8 +39480,8 @@
         "/training/modules/work-source-control-git/12-check",
         "/training/modules/work-source-control-git/13-summary"
       ],
-      "lastModified": "2026-10-27T17:07:00+00:00",
-      "unitSig": "af7322398d5ede9af8f19f57c5ece9fc00731c16"
+      "lastModified": "2026-12-22T17:10:00+00:00",
+      "unitSig": "193366750f30ff6b353bc510da90aff9d997e342"
     },
     {
       "uid": "learn-dynamics.work-taxes-finance",
@@ -39675,8 +39678,8 @@
         "/training/modules/work-with-api/9-check",
         "/training/modules/work-with-api/10-summary"
       ],
-      "lastModified": "2026-11-23T17:10:00+00:00",
-      "unitSig": "f18eb69886b21facd6f021f376775bc006c299e2"
+      "lastModified": "2026-12-21T23:10:00+00:00",
+      "unitSig": "08e07b8645e7e40b020a2f0f066e9e28dea8eea8"
     },
     {
       "uid": "learn-dynamics.work-with-capacity-planning-scheduling-discrete-in-dynamics-365-finance-ops",
@@ -40425,8 +40428,8 @@
         "/training/modules/work-with-tables/12-check",
         "/training/modules/work-with-tables/13-summary"
       ],
-      "lastModified": "2026-11-17T23:09:00+00:00",
-      "unitSig": "a5f30f8621d5c206fb2f95a57061a2a3f751339e"
+      "lastModified": "2026-12-21T23:10:00+00:00",
+      "unitSig": "9c384841d0a0c0616d68da8fa822ffa3a36f9cbb"
     },
     {
       "uid": "learn-dynamics.work-with-web-services",
@@ -42244,8 +42247,8 @@
         "/training/modules/m365-compliance-information-classify-data/knowledge-check",
         "/training/modules/m365-compliance-information-classify-data/summary"
       ],
-      "lastModified": "2026-10-26T17:13:00+00:00",
-      "unitSig": "42c2c1b50c39109883e43050285443d778a74497"
+      "lastModified": "2026-12-22T18:10:00+00:00",
+      "unitSig": "df54a60c95e139af4951bea4e1cb12a5351c9e2f"
     },
     {
       "uid": "learn-m365.m365-compliance-information-governance",
@@ -48969,8 +48972,8 @@
         "/training/modules/build-first-deployment-stack/6-knowledge-check",
         "/training/modules/build-first-deployment-stack/7-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "9dc78c35c0104b5912f0dfa3d110d665703d26cd"
+      "lastModified": "2026-12-22T23:27:00+00:00",
+      "unitSig": "bfa3363a7775fcbbfe97d888d780b531ffbcf1f3"
     },
     {
       "uid": "learn.azure.build-tomcat-java-appservice",
@@ -50576,8 +50579,8 @@
         "/training/modules/introduction-to-deployment-stacks/6-knowledge-check",
         "/training/modules/introduction-to-deployment-stacks/7-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "b4e0d4e62ee0cf0d191d1c9e1a65edf773d0f586"
+      "lastModified": "2026-12-22T23:27:00+00:00",
+      "unitSig": "b34ce97bc3141e107d862117cc2b50d4058c8a82"
     },
     {
       "uid": "learn.azure.learn-introduction-tutorials-mrtk",
@@ -50944,8 +50947,8 @@
         "/training/modules/manage-resource-lifecycles-deployment-stacks/9-knowledge-check",
         "/training/modules/manage-resource-lifecycles-deployment-stacks/10-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "f39a9e914f4c804da63c987d45ea344507693737"
+      "lastModified": "2026-12-22T23:27:00+00:00",
+      "unitSig": "0ee70c010a417fce294d63ad7178ba9586c0e294"
     },
     {
       "uid": "learn.azure.manage-smb-volumes",
@@ -53523,7 +53526,7 @@
         "/training/modules/configure-dependabot-security-updates-on-github-repo/9-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "920a2a7050dd440f5aaedd34076b742b39517c5d"
+      "unitSig": "dd2a4febc0067817c3c83a4e36867427ac86bccc"
     },
     {
       "uid": "learn.configure-dependency-injection",
@@ -58467,6 +58470,39 @@
       "unitSig": "eea6b9e43dc8b86f0c2a08540ad7f2b3d1e0d4a3"
     },
     {
+      "uid": "learn.dpu.create-images-cocreator-paint",
+      "title": "Create AI-powered images with Cocreator in Paint on a Copilot+ PC",
+      "url": "https://learn.microsoft.com/training/modules/create-images-cocreator-paint/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/create-images-cocreator-paint",
+      "categories": [
+        "Windows"
+      ],
+      "products": [
+        "windows-11"
+      ],
+      "subjects": [],
+      "units": [
+        "Introduction",
+        "Explore Cocreator in Microsoft Paint",
+        "Start with a clear idea",
+        "Add a sketch to guide the composition",
+        "Refine your image with Creativity",
+        "Knowledge check",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/create-images-cocreator-paint/1-introduction",
+        "/training/modules/create-images-cocreator-paint/2-explore-cocreator-paint",
+        "/training/modules/create-images-cocreator-paint/3-start-clear-idea",
+        "/training/modules/create-images-cocreator-paint/4-guide-results-sketch",
+        "/training/modules/create-images-cocreator-paint/5-complete-visual",
+        "/training/modules/create-images-cocreator-paint/6-knowledge-check",
+        "/training/modules/create-images-cocreator-paint/7-summary"
+      ],
+      "lastModified": "2026-12-22T23:27:00+00:00",
+      "unitSig": "c3f512b9ce8dfc7aba6ca5844c07d7da8e28f7d8"
+    },
+    {
       "uid": "learn.dpu.deploy-windows",
       "title": "Deploy updates for Windows client and Microsoft 365 apps",
       "url": "https://learn.microsoft.com/training/modules/deploy-windows/?WT.mc_id=studentamb_165290",
@@ -59698,6 +59734,74 @@
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
       "unitSig": "d67b1bc714678d871ac3bde78d881fcc1eb96d14"
+    },
+    {
+      "uid": "learn.dpu.narrator-visual-content",
+      "title": "Understand visual content with AI-powered Narrator on a Copilot+ PC",
+      "url": "https://learn.microsoft.com/training/modules/narrator-visual-content/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/narrator-visual-content",
+      "categories": [
+        "Windows"
+      ],
+      "products": [
+        "windows-11"
+      ],
+      "subjects": [],
+      "units": [
+        "Introduction",
+        "Understand visual content with on-device AI",
+        "Exercise: Identify important information in a chart",
+        "Explore visual information with Copilot",
+        "Exercise: Turn visual content into actionable information",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/narrator-visual-content/1-introduction",
+        "/training/modules/narrator-visual-content/2-understand-visual-content",
+        "/training/modules/narrator-visual-content/3-exercise-identify-information",
+        "/training/modules/narrator-visual-content/4-explore-visual-information",
+        "/training/modules/narrator-visual-content/5-exercise-actionable-information",
+        "/training/modules/narrator-visual-content/6-knowledge-check",
+        "/training/modules/narrator-visual-content/7-summary"
+      ],
+      "lastModified": "2026-12-22T00:30:00+00:00",
+      "unitSig": "e4755c7dcbf1a7fef7ee06a8e3bcab632ccba107"
+    },
+    {
+      "uid": "learn.dpu.notepad-ai-features",
+      "title": "Create and refine content with AI in Notepad on a Copilot+ PC",
+      "url": "https://learn.microsoft.com/training/modules/notepad-ai-features/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/notepad-ai-features",
+      "categories": [
+        "Windows"
+      ],
+      "products": [
+        "windows-11"
+      ],
+      "subjects": [],
+      "units": [
+        "Introduction",
+        "Work with local AI features in Notepad",
+        "Summarize project notes",
+        "Draft a stakeholder update",
+        "Refine content for your audience",
+        "Review AI-generated content",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/notepad-ai-features/1-introduction",
+        "/training/modules/notepad-ai-features/2-local-ai-notepad",
+        "/training/modules/notepad-ai-features/3-summarize-project-notes",
+        "/training/modules/notepad-ai-features/4-draft-update",
+        "/training/modules/notepad-ai-features/5-refine-content",
+        "/training/modules/notepad-ai-features/6-review-content",
+        "/training/modules/notepad-ai-features/7-knowledge-check",
+        "/training/modules/notepad-ai-features/8-summary"
+      ],
+      "lastModified": "2026-12-21T23:29:00+00:00",
+      "unitSig": "de9dbbc4e8191a4a6cb5a373a07c2714b9102855"
     },
     {
       "uid": "learn.dpu.nvidia-spark-rtx",
@@ -62078,8 +62182,8 @@
         "/training/modules/github-administration-for-enterprise-support-adoption/6-knowledge-check",
         "/training/modules/github-administration-for-enterprise-support-adoption/5-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "9f891264b4f4670b04e2d2cf2b852f34b3c32d0d"
+      "lastModified": "2026-12-21T23:29:00+00:00",
+      "unitSig": "3c162f18b817451ceaa3f93035e7b1f1654b8513"
     },
     {
       "uid": "learn.github-administration-github-advanced-security",
@@ -62251,8 +62355,8 @@
         "/training/modules/agent-tooling-mcp-execution-environments/6-knowledge-check",
         "/training/modules/agent-tooling-mcp-execution-environments/7-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "1d7fa4311afc52dbd6431bcf8d45442e924f58eb"
+      "lastModified": "2026-12-21T23:29:00+00:00",
+      "unitSig": "85e8bdce0db6cd1918afbf7370e584ffc427b48b"
     },
     {
       "uid": "learn.github.authenticate-authorize-user-identities-github",
@@ -62482,8 +62586,8 @@
         "/training/modules/code-with-github-codespaces/6-knowledge-check",
         "/training/modules/code-with-github-codespaces/7-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "f0c77a3fb0e9cb56898028db6d84aec0e1b39ab9"
+      "lastModified": "2026-12-21T23:29:00+00:00",
+      "unitSig": "3e63ab708e0b3d6f6d4741cec5e33c7e48be77f9"
     },
     {
       "uid": "learn.github.communicate-using-markdown",
@@ -62515,8 +62619,8 @@
         "/training/modules/communicate-using-markdown/4-knowledge-check",
         "/training/modules/communicate-using-markdown/5-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "91a1bb5bc0dcd4793c44db479d2f6451c634cad2"
+      "lastModified": "2026-12-21T23:29:00+00:00",
+      "unitSig": "48e55199fa540a1556667792368bec75845e3846"
     },
     {
       "uid": "learn.github.configure-and-use-secret-scanning-in-your-github-repository",
@@ -62551,7 +62655,7 @@
         "/training/modules/configure-use-secret-scanning-github-repository/7-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "961d0575943e81d17237a654a4492ac931940ef9"
+      "unitSig": "aac8c16d7802832a807dc44fc456a4cbc52ca1d1"
     },
     {
       "uid": "learn.github.configure-code-scanning",
@@ -62585,8 +62689,8 @@
         "/training/modules/configure-code-scanning/6-knowledge-check",
         "/training/modules/configure-code-scanning/7-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "178f739e467ced739504cb66e6f8d318c944b7ee"
+      "lastModified": "2026-12-21T23:29:00+00:00",
+      "unitSig": "0d441840fd7990248a6dcab2790a0c94d6e0a9e9"
     },
     {
       "uid": "learn.github.contribute-opensource",
@@ -62724,7 +62828,7 @@
         "/training/modules/create-custom-github-actions/summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "d865a1da1979b45b14f8a7a2a691a3c02a578a79"
+      "unitSig": "43ed0b5f529945651c099302b4f6c66d5259bb31"
     },
     {
       "uid": "learn.github.create-host-web-sites-github-pages",
@@ -62755,7 +62859,7 @@
         "/training/modules/create-host-web-sites-github-pages/5-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "eeb6a79828d6e320e27893a6e46650fcdd1dd530"
+      "unitSig": "bc2170a56c8b7837d2c21afb0bc0fac0a3351baf"
     },
     {
       "uid": "learn.github.create-open-source-program-github",
@@ -62972,7 +63076,7 @@
         "/training/modules/github-actions-automate-tasks/5-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "22e0bed025ccd4b4e9ea0260b8e2e1cfb64f10c0"
+      "unitSig": "c7bb417d869af7f722bf9908aa8240cddcb4eedd"
     },
     {
       "uid": "learn.github.github-actions-cd",
@@ -63011,7 +63115,7 @@
         "/training/modules/github-actions-cd/5-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "6cd3d5f1ade02fcdf3d30e633b4157323bce72c4"
+      "unitSig": "5515888763d5d2bdd87414f642b901d658a5c0d1"
     },
     {
       "uid": "learn.github.github-actions-ci",
@@ -63050,7 +63154,7 @@
         "/training/modules/github-actions-ci/5-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "747c2c1a6b778d7ae23ed45d9236a6991eaf6044"
+      "unitSig": "06877da02d9a8437924777a99b14f71177426e7b"
     },
     {
       "uid": "learn.github.github-actions-packages",
@@ -63366,8 +63470,8 @@
         "/training/modules/github-introduction-products/8-knowledge-check",
         "/training/modules/github-introduction-products/9-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "2d364b17d52aa40986caf9d894c040676979dd46"
+      "lastModified": "2026-12-21T23:29:00+00:00",
+      "unitSig": "3cb39abb2be732eed572649459a62c0e94e02556"
     },
     {
       "uid": "learn.github.governance-guardrails-operations",
@@ -63636,8 +63740,8 @@
         "/training/modules/maintain-secure-repository-github/4-knowledge-check",
         "/training/modules/maintain-secure-repository-github/5-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "0489f55763e09a0717d9cb951f280c561426e4f4"
+      "lastModified": "2026-12-21T23:29:00+00:00",
+      "unitSig": "13664c180bec975aa39bf10c835c305f1dc48a71"
     },
     {
       "uid": "learn.github.manage-changes-pull-requests-github",
@@ -63669,8 +63773,8 @@
         "/training/modules/manage-changes-pull-requests-github/4-knowledge-check",
         "/training/modules/manage-changes-pull-requests-github/5-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "3d3a78a5bffacedaf3d43c201b9e2eef69ba3c30"
+      "lastModified": "2026-12-21T23:29:00+00:00",
+      "unitSig": "6e2e645888e6cfc9d3b2e17cc53056037d4a3a41"
     },
     {
       "uid": "learn.github.manage-github-actions-enterprise",
@@ -63710,8 +63814,8 @@
         "/training/modules/manage-github-actions-enterprise/knowledge-check",
         "/training/modules/manage-github-actions-enterprise/summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "155ff3dd20e6d2593f10f8fa0e7739c55503ae9a"
+      "lastModified": "2026-12-21T23:29:00+00:00",
+      "unitSig": "e424450a747bf37a4509077879102e5b013c1219"
     },
     {
       "uid": "learn.github.manage-innersource-program-github",
@@ -63916,7 +64020,7 @@
         "/training/modules/resolve-merge-conflicts-github/5-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "9111039b364aa77c0b034dc4665bf1b60c0731ff"
+      "unitSig": "6e8fbd389c15068b686c61f573ad0056832820b8"
     },
     {
       "uid": "learn.github.migrate-repository-github",
@@ -63987,8 +64091,8 @@
         "/training/modules/multi-agent-systems-orchestration/8-knowledge-check",
         "/training/modules/multi-agent-systems-orchestration/9-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "a3403fa34c84f3bba4a7df6d9990353694b30910"
+      "lastModified": "2026-12-21T23:29:00+00:00",
+      "unitSig": "05cba489a048f271be1e8c5856367bf409b38194"
     },
     {
       "uid": "learn.github.prove-agentic-workflow-value",
@@ -64058,7 +64162,7 @@
         "/training/modules/release-based-workflow-github/5-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "de94e1110a6c34ba390e4627fba529dda54b5deb"
+      "unitSig": "4ac5120ba722d5c77ad3b8ac239a83fd6211e626"
     },
     {
       "uid": "learn.github.responsible-ai-with-github-copilot",
@@ -64117,8 +64221,8 @@
         "/training/modules/search-organize-repository-history-github/4-knowledge-check",
         "/training/modules/search-organize-repository-history-github/5-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "8b9c6dfbbbc0b849c7f597aad4efc4261031166d"
+      "lastModified": "2026-12-21T23:29:00+00:00",
+      "unitSig": "a69d8db110c657c5d14531875173bcd4b3c2ce50"
     },
     {
       "uid": "learn.github.security-campaign",
@@ -70822,47 +70926,6 @@
       "unitSig": "217170ad5afa68a7b2b564c103b2b37935f090c0"
     },
     {
-      "uid": "learn.mec.power-classroom-sharepoint",
-      "title": "Power the classroom with SharePoint",
-      "url": "https://learn.microsoft.com/training/modules/power-classroom-sharepoint/?WT.mc_id=studentamb_165290",
-      "path": "/training/modules/power-classroom-sharepoint",
-      "categories": [
-        "Microsoft 365",
-        "SharePoint"
-      ],
-      "products": [
-        "SharePoint",
-        "m365-education"
-      ],
-      "subjects": [
-        "Education"
-      ],
-      "units": [
-        "Introduction",
-        "SharePoint: The app you use without realizing it",
-        "Maximize Teams files inside SharePoint",
-        "Get started with SharePoint Staff and Class pages",
-        "Communicate through a School page",
-        "Start quickly with look book templates",
-        "Get the most out of Lists",
-        "Module assessment",
-        "Summary"
-      ],
-      "unitUrls": [
-        "/training/modules/power-classroom-sharepoint/introduction",
-        "/training/modules/power-classroom-sharepoint/sharepoint-app-use-without-realizing",
-        "/training/modules/power-classroom-sharepoint/maximize-teams-files-inside-sharepoint",
-        "/training/modules/power-classroom-sharepoint/get-started-sharepoint-staff-class-pages",
-        "/training/modules/power-classroom-sharepoint/communicate-through-school-page",
-        "/training/modules/power-classroom-sharepoint/start-quickly-look-book-templates",
-        "/training/modules/power-classroom-sharepoint/get-the-most-lists",
-        "/training/modules/power-classroom-sharepoint/knowledge-check",
-        "/training/modules/power-classroom-sharepoint/summary"
-      ],
-      "lastModified": "2026-12-12T00:07:00+00:00",
-      "unitSig": "99d1bc8fc90bec85e31ed4d5455cf2178d7015e8"
-    },
-    {
       "uid": "learn.mec.practice-collaborative-skills-21cld-collaboration",
       "title": "Practice collaborative skills with the 21CLD collaboration dimension",
       "url": "https://learn.microsoft.com/training/modules/practice-collaborative-skills-21cld-collaboration/?WT.mc_id=studentamb_165290",
@@ -71513,8 +71576,8 @@
         "/training/modules/microservices-devops-aspnet-core/6-exercise-create-azure-devops-pipeline",
         "/training/modules/microservices-devops-aspnet-core/7-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "80e7cfcfe3ab808e1d5c067887c682a610ba8bd4"
+      "lastModified": "2026-12-21T23:29:00+00:00",
+      "unitSig": "ae09c385220dc89b5b61f7653c11006a755e8b35"
     },
     {
       "uid": "learn.microservices-resiliency-aspnet-core",
@@ -96650,8 +96713,8 @@
         "/training/modules/develop-code-features-using-github-copilot-tools/7-knowledge-check",
         "/training/modules/develop-code-features-using-github-copilot-tools/8-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "05bc02245e4c0682ce48e9e938ec9d403dfa9cd7"
+      "lastModified": "2026-12-21T23:29:00+00:00",
+      "unitSig": "0702b325956681b71c0c2bd2fb0f5398dd7a28d0"
     },
     {
       "uid": "learn.wwl.develop-generative-ai-audio-apps",
@@ -96772,7 +96835,7 @@
         "/training/modules/develop-monitor-status-dashboards/11-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "192320daa495d94bbf5a74b0448a27c58f274f8d"
+      "unitSig": "c98886f9cf6ae676042f8df7d1f794c774d51c1a"
     },
     {
       "uid": "learn.wwl.develop-speech-agent-speech-mcp",
@@ -96879,8 +96942,8 @@
         "/training/modules/develop-unit-tests-using-github-copilot-tools/7-knowledge-check",
         "/training/modules/develop-unit-tests-using-github-copilot-tools/8-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "2f3fc18fc8c131c09314be9b9be10730bfeed8c7"
+      "lastModified": "2026-12-21T23:29:00+00:00",
+      "unitSig": "9718119e2f1a1485bb7b759d218d70ea61197b88"
     },
     {
       "uid": "learn.wwl.develop-voice-live-agent",
@@ -104616,8 +104679,8 @@
         "/training/modules/generate-documentation-using-github-copilot-tools/8-knowledge-check",
         "/training/modules/generate-documentation-using-github-copilot-tools/9-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "ce0dd103c5dd96cf1320b364b4eb5ea9c44d6b5f"
+      "lastModified": "2026-12-21T23:29:00+00:00",
+      "unitSig": "8a3878a0d4be574ece111f61fe2b5c3c6fabeccb"
     },
     {
       "uid": "learn.wwl.generate-images-azure-openai",
@@ -105430,7 +105493,7 @@
         "/training/modules/get-started-github-copilot/14-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "117dda2e9da665f3be32913e3b6fbe885bff2b8f"
+      "unitSig": "e7657edd65376b2e8847a2ae8f629d1eeee7a638"
     },
     {
       "uid": "learn.wwl.get-started-identity-access-labs",
@@ -110053,8 +110116,8 @@
         "/training/modules/implement-code-improvements-using-github-copilot-tools/9-knowledge-check",
         "/training/modules/implement-code-improvements-using-github-copilot-tools/10-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "90587928dba9327d6bb7eec3b66eba9362deecce"
+      "lastModified": "2026-12-21T23:29:00+00:00",
+      "unitSig": "8acaa0669ab94bcce9197f9960837db17d2f42d9"
     },
     {
       "uid": "learn.wwl.implement-collection-types",
@@ -111301,7 +111364,7 @@
         "/training/modules/implement-github-actions/9-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "a4b34a52c7090726e465a4d25af63326e88e25f1"
+      "unitSig": "c82edeec06c6091efb501ed7d2c6d66fa9ee1a1b"
     },
     {
       "uid": "learn.wwl.implement-github-actions-azure",
@@ -115621,7 +115684,7 @@
         "/training/modules/introduction-agentic-devops-microsoft-tools-azure/7-summary"
       ],
       "lastModified": "2026-11-26T18:11:00+00:00",
-      "unitSig": "f900461ff2283fe6859149da6fbccab97f22bf91"
+      "unitSig": "f436db6616d9d02b348a8b1f9efd8f10d6d19067"
     },
     {
       "uid": "learn.wwl.introduction-ai-special-education",
@@ -116880,8 +116943,8 @@
         "/training/modules/introduction-to-github-actions/10-knowledge-check",
         "/training/modules/introduction-to-github-actions/11-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "1bb61b7810901f189604f9528a522a3d131131ee"
+      "lastModified": "2026-12-21T23:29:00+00:00",
+      "unitSig": "2bfc8095c2d90c759815a8ed8a7566d4ffb36e9c"
     },
     {
       "uid": "learn.wwl.introduction-to-secure-devops",
@@ -117014,8 +117077,8 @@
         "/training/modules/introduction-vibe-coding/8-knowledge-check",
         "/training/modules/introduction-vibe-coding/9-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "b2338142f35759301242eef35c0ccd929b8404e0"
+      "lastModified": "2026-12-21T23:29:00+00:00",
+      "unitSig": "450a07cde909289bd99ab2fd5bca153de9b98baa"
     },
     {
       "uid": "learn.wwl.introduction-zero-trust-best-practice-frameworks",
@@ -119542,7 +119605,7 @@
         "/training/modules/manage-git-repositories/15-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "b72f1fee2bcea8be8125c20867a49b3347b3d4c0"
+      "unitSig": "f02f1570fa3aa95b2ab55aa0fed7f3bd8e5b315c"
     },
     {
       "uid": "learn.wwl.manage-hybrid-workloads-with-azure-arc",
@@ -130746,7 +130809,7 @@
         "/training/modules/aaai-secure-multi-agent-systems-azure-zero-trust/10-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "7c4e70639033e1f867a56138ecc44acb0a3b8c9d"
+      "unitSig": "5c2fa2608786cc9d5f0da85d1e413196b3fe701f"
     },
     {
       "uid": "learn.wwl.secure-sap-microsoft-cloud",
@@ -137573,6 +137636,13 @@
       "removedOn": "2026-10-13"
     },
     {
+      "uid": "learn.mec.power-classroom-sharepoint",
+      "path": "/training/modules/power-classroom-sharepoint",
+      "title": "Power the classroom with SharePoint",
+      "lastSeen": "2026-12-21",
+      "removedOn": "2026-12-24"
+    },
+    {
       "uid": "learn.mec.transition-prepare-fundamentals-level-security-compliance-identity",
       "path": "/training/modules/transition-prepare-fundamentals-level-security-compliance-identity",
       "title": "Transition to and prepare for fundamentals-level security, compliance, and identity course",
@@ -137777,6 +137847,7 @@
     "/training/modules/surface-ink-canvas",
     "/training/modules/surface-laptop-13-inch-business",
     "/training/modules/surface-laptop-ultra-business",
+    "/training/modules/surface-laptop-ultra-creative",
     "/training/modules/surface-management-portal",
     "/training/modules/surface-mouse-second-edition",
     "/training/modules/surface-portal-onboarding-guide",

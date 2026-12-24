@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "learn": {
-    "generatedAt": "2026-12-21T16:55:18.375Z",
-    "runId": "50851560793",
-    "modules": 3470,
-    "removed": 48,
-    "outOfScope": 70,
-    "totalApiModules": 3542,
+    "generatedAt": "2026-12-24T14:53:34.551Z",
+    "runId": "51608928820",
+    "modules": 3472,
+    "removed": 49,
+    "outOfScope": 71,
+    "totalApiModules": 3545,
     "unitUrlsRefreshedAt": "2026-12-11",
-    "unitHierarchyRequests": 160,
+    "unitHierarchyRequests": 79,
     "unitHierarchyFailures": 0,
     "unitUrlsNull": 0,
     "unitHierarchyNotFound": 0,
@@ -24,16 +24,16 @@
       "studyGuides": 64
     },
     "catalogChanges": {
-      "removed": 134,
+      "removed": 135,
       "moved": 70,
       "unverified": 0,
       "newRemoved": 1,
       "newMoved": 0,
       "resurrected": 0,
-      "probed": 101
+      "probed": 108
     },
     "contentChanges": {
-      "removed": 134,
+      "removed": 135,
       "moved": 70,
       "unverified": 0,
       "newRemoved": 0,
@@ -41,8 +41,8 @@
       "resurrected": 0,
       "probed": 100
     },
-    "catalogGeneratedAt": "2026-12-21T16:55:18.375Z",
-    "contentGeneratedAt": "2026-12-21T16:56:38.305Z"
+    "catalogGeneratedAt": "2026-12-24T14:53:34.551Z",
+    "contentGeneratedAt": "2026-12-24T14:54:33.517Z"
   },
   "docs": {
     "generatedAt": "2026-12-21T17:34:08.338Z",
