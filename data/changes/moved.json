@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T14:54:33.517Z",
+  "generatedAt": "2026-12-24T15:16:10.822Z",
   "sources": {
     "learn": "2026-12-24T14:54:33.517Z",
-    "docs": "2026-12-21T17:34:08.338Z"
+    "docs": "2026-12-24T15:16:10.822Z"
   },
   "entries": [
     {
@@ -4851,7 +4851,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-10-19",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-24",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -4864,7 +4864,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-10-19",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-24",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -4877,7 +4877,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-10-19",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-24",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -4890,7 +4890,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-10-19",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-24",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -4903,7 +4903,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-10-19",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-24",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -4916,7 +4916,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-10-19",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-24",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -4929,7 +4929,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-10-19",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-24",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -4942,7 +4942,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-10-19",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-24",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -7387,6 +7387,19 @@
       "parent": null,
       "firstSeen": "2026-11-30",
       "lastVerified": "2026-11-30",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/dynamics365/contact-center/use/copilot-chat-customer-service-data",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/dynamics365/customer-service/use/use-service-agent",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-24",
+      "lastVerified": "2026-12-24",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -21153,7 +21166,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-12-21",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-24",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -21166,7 +21179,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-12-21",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-24",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -21179,7 +21192,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-12-21",
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-24",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -26224,6 +26237,123 @@
       "parent": null,
       "firstSeen": "2026-12-07",
       "lastVerified": "2026-12-07",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/sharepoint/dev/spfx/viva/bot-powered/authn-and-authz-in-bot-powered-aces",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/sharepoint/dev/spfx/use-aadhttpclient",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/sharepoint/dev/spfx/viva/bot-powered/authn-and-authz-in-bot-powered-aces-entra",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/sharepoint/dev/spfx/use-aadhttpclient",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/sharepoint/dev/spfx/viva/bot-powered/authn-and-authz-in-bot-powered-aces-magic-code",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/sharepoint/dev/spfx/use-aadhttpclient",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/sharepoint/dev/spfx/viva/bot-powered/building-your-first-bot-powered-ace",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/sharepoint/dev/spfx/viva/get-started/build-first-sharepoint-adaptive-card-extension",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/sharepoint/dev/spfx/viva/bot-powered/building-your-first-bot-powered-ace-ttk-ts",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/sharepoint/dev/spfx/viva/get-started/build-first-sharepoint-adaptive-card-extension",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/sharepoint/dev/spfx/viva/bot-powered/extending-existing-teams-bot",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/sharepoint/dev/spfx/viva/get-started/adaptive-card-extensions-and-teams",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/sharepoint/dev/spfx/viva/bot-powered/overview-bot-powered-aces",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/sharepoint/dev/spfx/viva/overview-viva-connections",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/sharepoint/dev/spfx/viva/bot-powered/publish-to-marketplace-overview",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/sharepoint/dev/spfx/publish-to-marketplace-overview",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-24",
+      "lastVerified": "2026-12-24",
+      "evidence": "docs-redirect",
+      "status": 301
+    },
+    {
+      "path": "/sharepoint/dev/spfx/viva/bot-powered/understanding-bot-powered-aces",
+      "kind": "docs",
+      "family": "docs",
+      "outcome": "moved",
+      "to": "/sharepoint/dev/spfx/viva/overview-viva-connections",
+      "title": null,
+      "parent": null,
+      "firstSeen": "2026-12-24",
+      "lastVerified": "2026-12-24",
       "evidence": "docs-redirect",
       "status": 301
     },
