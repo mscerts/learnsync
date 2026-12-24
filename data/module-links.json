@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-21T18:10:55.064Z",
+  "lastChecked": "2026-12-24T15:54:29.870Z",
   "scope": "courses",
   "fullRefreshAt": "2026-12-17",
   "modules": [
@@ -517,10 +517,10 @@
     },
     {
       "path": "/training/modules/aaai-secure-multi-agent-systems-azure-zero-trust",
-      "unitSig": "7c4e70639033e1f867a56138ecc44acb0a3b8c9d",
+      "unitSig": "5c2fa2608786cc9d5f0da85d1e413196b3fe701f",
       "unit": "/training/modules/aaai-secure-multi-agent-systems-azure-zero-trust/10-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "docs",
@@ -551,7 +551,8 @@
           "path": "/azure/cosmos-db/security",
           "text": "Azure Cosmos DB data encryption and isolation",
           "section": "Learn more",
-          "was": "/azure/cosmos-db/database-security"
+          "was": "/azure/cosmos-db/database-security",
+          "checked": "2026-12-24"
         }
       ]
     },
@@ -567,32 +568,28 @@
           "path": "/copilot/security",
           "text": "Microsoft Security Copilot documentation",
           "section": "Next steps in your learning journey",
-          "was": "/security-copilot",
-          "checked": "2026-12-21"
+          "was": "/security-copilot"
         },
         {
           "kind": "docs",
           "path": "/copilot/security/using-promptbooks",
           "text": "Create custom promptbooks",
           "section": "Next steps in your learning journey",
-          "was": "/security-copilot/using-promptbooks",
-          "checked": "2026-12-21"
+          "was": "/security-copilot/using-promptbooks"
         },
         {
           "kind": "docs",
           "path": "/copilot/security/manage-plugins",
           "text": "Security Copilot plugin ecosystem",
           "section": "Next steps in your learning journey",
-          "was": "/security-copilot/manage-plugins",
-          "checked": "2026-12-21"
+          "was": "/security-copilot/manage-plugins"
         },
         {
           "kind": "docs",
           "path": "/intune/fundamentals/setup-migration",
           "text": "Intune planning and deployment guide",
           "section": "Next steps in your learning journey",
-          "was": "/mem/intune/fundamentals/deployment-guide-intune-setup",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/fundamentals/deployment-guide-intune-setup"
         },
         {
           "kind": "external",
@@ -611,16 +608,14 @@
           "path": "/defender-endpoint/evaluate-microsoft-defender-antivirus",
           "text": "Defender for Endpoint evaluation lab",
           "section": "Next steps in your learning journey",
-          "was": "/defender-endpoint/evaluation-lab",
-          "checked": "2026-12-21"
+          "was": "/defender-endpoint/evaluation-lab"
         },
         {
           "kind": "docs",
           "path": "/defender-xdr/threat-analytics",
           "text": "Threat analytics and threat intelligence",
           "section": "Next steps in your learning journey",
-          "was": "/defender-endpoint/threat-analytics",
-          "checked": "2026-12-21"
+          "was": "/defender-endpoint/threat-analytics"
         },
         {
           "kind": "docs",
@@ -645,8 +640,7 @@
           "path": "/credentials/certifications/security-operations-analyst",
           "text": "Microsoft 365 security administration certification (SC-200)",
           "section": "Next steps in your learning journey",
-          "was": "/certifications/security-operations-analyst",
-          "checked": "2026-12-21"
+          "was": "/certifications/security-operations-analyst"
         },
         {
           "kind": "external",
@@ -784,10 +778,10 @@
     },
     {
       "path": "/training/modules/admin-online-dynamics-365-business-central",
-      "unitSig": "64a85c407441c6d161f5772b5bb924883371f6c9",
+      "unitSig": "cd9afa18e71487231b7c50eb17a5c0c74e62df8b",
       "unit": "/training/modules/admin-online-dynamics-365-business-central/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "external",
@@ -914,10 +908,10 @@
     },
     {
       "path": "/training/modules/agent-tooling-mcp-execution-environments",
-      "unitSig": "1d7fa4311afc52dbd6431bcf8d45442e924f58eb",
+      "unitSig": "85e8bdce0db6cd1918afbf7370e584ffc427b48b",
       "unit": "/training/modules/agent-tooling-mcp-execution-environments/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "external",
@@ -1556,10 +1550,10 @@
     },
     {
       "path": "/training/modules/apply-basic-performance-optimization-finance-operations",
-      "unitSig": "680fd10f9df5cdec6ebc88aa0e5033a5c37403c2",
+      "unitSig": "d94451f65a672a1f38d20ffa51144cf843457fe4",
       "unit": "/training/modules/apply-basic-performance-optimization-finance-operations/12-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": []
     },
     {
@@ -1848,8 +1842,7 @@
           "path": "/intune/device-management/tools/management-extension-windows",
           "text": "Intune PowerShell scripting guidance",
           "section": "Further reading",
-          "was": "/mem/intune/apps/intune-management-extension",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/apps/intune-management-extension"
         }
       ]
     },
@@ -3984,10 +3977,10 @@
     },
     {
       "path": "/training/modules/code-with-github-codespaces",
-      "unitSig": "f0c77a3fb0e9cb56898028db6d84aec0e1b39ab9",
+      "unitSig": "3e63ab708e0b3d6f6d4741cec5e33c7e48be77f9",
       "unit": "/training/modules/code-with-github-codespaces/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "external",
@@ -4128,10 +4121,10 @@
     },
     {
       "path": "/training/modules/communicate-using-markdown",
-      "unitSig": "91a1bb5bc0dcd4793c44db479d2f6451c634cad2",
+      "unitSig": "48e55199fa540a1556667792368bec75845e3846",
       "unit": "/training/modules/communicate-using-markdown/5-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "training",
@@ -4296,24 +4289,21 @@
           "path": "/microsoftteams/aa-cq-setup-auto-attendant",
           "text": "Set up an auto attendant - small business tutorial",
           "section": "Resources",
-          "was": "/microsoftteams/business-voice/create-a-phone-system-auto-attendant-smb",
-          "checked": "2026-12-21"
+          "was": "/microsoftteams/business-voice/create-a-phone-system-auto-attendant-smb"
         },
         {
           "kind": "docs",
           "path": "/microsoftteams/aa-cq-manage-resource-accounts",
           "text": "Manage resource accounts in Microsoft Teams",
           "section": "Resources",
-          "was": "/microsoftteams/manage-resource-accounts",
-          "checked": "2026-12-21"
+          "was": "/microsoftteams/manage-resource-accounts"
         },
         {
           "kind": "docs",
           "path": "/microsoftteams/aa-cq-setup-holidays",
           "text": "Set up holidays in Microsoft Teams",
           "section": "Resources",
-          "was": "/microsoftteams/set-up-holidays-in-teams",
-          "checked": "2026-12-21"
+          "was": "/microsoftteams/set-up-holidays-in-teams"
         },
         {
           "kind": "docs",
@@ -4334,8 +4324,7 @@
           "path": "/microsoftteams/aa-cq-setup-authorized-users",
           "text": "Set up Auto attendant and Call queue authorized users",
           "section": "Resources",
-          "was": "/microsoftteams/aa-cq-authorized-users",
-          "checked": "2026-12-21"
+          "was": "/microsoftteams/aa-cq-authorized-users"
         }
       ]
     },
@@ -4761,8 +4750,7 @@
           "path": "/microsoft-365/places/what-is-places/what-is-places",
           "text": "Microsoft Places overview",
           "section": "lead",
-          "was": "/microsoft-365/places/places-overview",
-          "checked": "2026-12-21"
+          "was": "/microsoft-365/places/places-overview"
         },
         {
           "kind": "docs",
@@ -4815,10 +4803,10 @@
     },
     {
       "path": "/training/modules/configure-code-scanning",
-      "unitSig": "178f739e467ced739504cb66e6f8d318c944b7ee",
+      "unitSig": "0d441840fd7990248a6dcab2790a0c94d6e0a9e9",
       "unit": "/training/modules/configure-code-scanning/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "external",
@@ -4869,7 +4857,7 @@
       "links": [
         {
           "kind": "docs",
-          "path": "/microsoft-365/copilot/configure-copilot-admin-center",
+          "path": "/copilot/implement/configure-copilot-admin-center",
           "text": "Manage Copilot scenarios in the Microsoft 365 admin center",
           "section": "Learn more",
           "was": "/microsoft-365/copilot/microsoft-365-copilot-page"
@@ -4897,7 +4885,7 @@
         },
         {
           "kind": "docs",
-          "path": "/microsoft-365/copilot/copilot-search-admin-experience",
+          "path": "/copilot/manage/copilot-search-admin-experience",
           "text": "Copilot Search admin experience",
           "section": "Learn more",
           "was": "/microsoft-365/copilot/microsoft-365-copilot-search-admin-experience"
@@ -5080,10 +5068,10 @@
     },
     {
       "path": "/training/modules/configure-dependabot-security-updates-on-github-repo",
-      "unitSig": "920a2a7050dd440f5aaedd34076b742b39517c5d",
+      "unitSig": "dd2a4febc0067817c3c83a4e36867427ac86bccc",
       "unit": "/training/modules/configure-dependabot-security-updates-on-github-repo/9-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "external",
@@ -5303,8 +5291,7 @@
           "path": "/training/modules/configure-deploy-direct-routing",
           "text": "Configure and manage Direct Routing with Microsoft Teams",
           "section": "Additional resources",
-          "was": "/training/modules/m365-teams-configure-manage-direct-routing",
-          "checked": "2026-12-21"
+          "was": "/training/modules/m365-teams-configure-manage-direct-routing"
         },
         {
           "kind": "docs",
@@ -5382,8 +5369,7 @@
           "path": "/microsoftteams/phones/phones-for-teams",
           "text": "Phones for Microsoft Teams",
           "section": "Resources",
-          "was": "/microsoftteams/devices/phones-for-teams",
-          "checked": "2026-12-21"
+          "was": "/microsoftteams/devices/phones-for-teams"
         },
         {
           "kind": "docs",
@@ -5409,8 +5395,7 @@
           "path": "/microsoftteams/devices/sip-gateway-plan",
           "text": "Plan for SIP Gateway",
           "section": "Resources",
-          "was": "/microsoftteams/sip-gateway-plan",
-          "checked": "2026-12-21"
+          "was": "/microsoftteams/sip-gateway-plan"
         }
       ]
     },
@@ -5434,24 +5419,21 @@
           "path": "/intune/device-configuration/overview",
           "text": "Create device profiles in Microsoft Intune",
           "section": "Learn more",
-          "was": "/mem/intune/configuration/device-profiles",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/configuration/device-profiles"
         },
         {
           "kind": "docs",
           "path": "/intune/device-security/compliance/overview",
           "text": "Compliance policies in Microsoft Intune",
           "section": "Learn more",
-          "was": "/mem/intune/protect/device-compliance-get-started",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/protect/device-compliance-get-started"
         },
         {
           "kind": "docs",
           "path": "/intune/device-configuration/import-group-policy-analytics",
           "text": "Group Policy analytics in Microsoft Intune",
           "section": "Learn more",
-          "was": "/mem/intune/configuration/group-policy-analytics",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/configuration/group-policy-analytics"
         }
       ]
     },
@@ -5610,10 +5592,10 @@
     },
     {
       "path": "/training/modules/configure-financial-reports-dynamics-365-business-central",
-      "unitSig": "a0e2278fa8a7794de315cb8ea2a2272ddbb3fbb1",
+      "unitSig": "94f2f3c8e9ad7cd473d23664b86ab525387f8ed2",
       "unit": "/training/modules/configure-financial-reports-dynamics-365-business-central/6-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": []
     },
     {
@@ -5779,16 +5761,14 @@
           "path": "/microsoftteams/getting-phone-numbers-for-your-users",
           "text": "Manage phone numbers for your organization in Microsoft Teams",
           "section": "Resources",
-          "was": "/microsoftteams/manage-phone-numbers-for-your-organization/manage-phone-numbers-for-your-organization",
-          "checked": "2026-12-21"
+          "was": "/microsoftteams/manage-phone-numbers-for-your-organization/manage-phone-numbers-for-your-organization"
         },
         {
           "kind": "docs",
           "path": "/microsoftteams/settings-policies-reference",
           "text": "Manage voice and calling policies in Microsoft Teams",
           "section": "Resources",
-          "was": "/microsoftteams/voice-and-calling-policies",
-          "checked": "2026-12-21"
+          "was": "/microsoftteams/voice-and-calling-policies"
         },
         {
           "kind": "docs",
@@ -6047,8 +6027,7 @@
           "path": "/azure/devops/pipelines/tasks/reference/run-visual-studio-testsusing-test-agent-v1",
           "text": "Run Functional Tests task - Azure Pipelines | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/devops/pipelines/tasks/test/run-functional-tests",
-          "checked": "2026-12-21"
+          "was": "/azure/devops/pipelines/tasks/test/run-functional-tests"
         },
         {
           "kind": "docs",
@@ -6151,24 +6130,21 @@
           "path": "/intune/device-configuration/overview",
           "text": "Device configuration overview",
           "section": "Additional resources",
-          "was": "/mem/intune/configuration/device-profiles",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/configuration/device-profiles"
         },
         {
           "kind": "docs",
           "path": "/intune/device-configuration/settings-catalog",
           "text": "Settings catalog in Microsoft Intune",
           "section": "Additional resources",
-          "was": "/mem/intune/configuration/settings-catalog",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/configuration/settings-catalog"
         },
         {
           "kind": "docs",
           "path": "/intune/device-security/compliance/overview",
           "text": "Device compliance policies in Microsoft Intune",
           "section": "Additional resources",
-          "was": "/mem/intune/protect/device-compliance-get-started",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/protect/device-compliance-get-started"
         },
         {
           "kind": "docs",
@@ -6181,16 +6157,14 @@
           "path": "/intune/fundamentals/filters/overview",
           "text": "Use filters in Microsoft Intune",
           "section": "Additional resources",
-          "was": "/mem/intune/fundamentals/filters",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/fundamentals/filters"
         },
         {
           "kind": "docs",
           "path": "/intune/device-management/tools/deploy-remediations",
           "text": "Remediations in Intune",
           "section": "Additional resources",
-          "was": "/mem/intune/fundamentals/remediations",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/fundamentals/remediations"
         }
       ]
     },
@@ -6453,8 +6427,7 @@
           "path": "/microsoftteams/calling-plan-overview",
           "text": "Country/region availability - Audio Conferencing, Calling Plans - Microsoft Teams | Microsoft Docs",
           "section": "Resources",
-          "was": "/microsoftteams/country-and-region-availability-for-audio-conferencing-and-calling-plans/country-and-region-availability-for-audio-conferencing-and-calling-plans",
-          "checked": "2026-12-21"
+          "was": "/microsoftteams/country-and-region-availability-for-audio-conferencing-and-calling-plans/country-and-region-availability-for-audio-conferencing-and-calling-plans"
         },
         {
           "kind": "docs",
@@ -6467,16 +6440,14 @@
           "path": "/sharepoint/find-your-office-365-tenant-id",
           "text": "Find your Microsoft 365 tenant ID",
           "section": "Resources",
-          "was": "/onedrive/find-your-office-365-tenant-id",
-          "checked": "2026-12-21"
+          "was": "/onedrive/find-your-office-365-tenant-id"
         },
         {
           "kind": "docs",
           "path": "/microsoftteams/dial-plans-routing-overview",
           "text": "What are dial plans?",
           "section": "Resources",
-          "was": "/microsoftteams/what-are-dial-plans",
-          "checked": "2026-12-21"
+          "was": "/microsoftteams/what-are-dial-plans"
         },
         {
           "kind": "docs",
@@ -6587,10 +6558,10 @@
     },
     {
       "path": "/training/modules/configure-use-secret-scanning-github-repository",
-      "unitSig": "961d0575943e81d17237a654a4492ac931940ef9",
+      "unitSig": "aac8c16d7802832a807dc44fc456a4cbc52ca1d1",
       "unit": "/training/modules/configure-use-secret-scanning-github-repository/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "external",
@@ -8014,10 +7985,10 @@
     },
     {
       "path": "/training/modules/create-custom-github-actions",
-      "unitSig": "d865a1da1979b45b14f8a7a2a691a3c02a578a79",
+      "unitSig": "43ed0b5f529945651c099302b4f6c66d5259bb31",
       "unit": "/training/modules/create-custom-github-actions/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "external",
@@ -8558,10 +8529,10 @@
     },
     {
       "path": "/training/modules/create-workflows",
-      "unitSig": "f8b3937bc674653705bd56507cabc4f451a5f876",
-      "unit": "/training/modules/create-workflows/summary",
+      "unitSig": "2520e4dc149609bd36fe8257e8a023d1764981a5",
+      "unit": "/training/modules/create-workflows/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": []
     },
     {
@@ -8621,7 +8592,7 @@
       "links": [
         {
           "kind": "docs",
-          "path": "/microsoft-365/admin/manage/agent-tools-overview",
+          "path": "/microsoft-agent-365/admin/agent-tools-overview",
           "text": "Manage tools for agents in Microsoft 365 admin center",
           "section": "Learn more",
           "was": "/microsoft-365/admin/manage/manage-tools-for-agent"
@@ -8645,30 +8616,33 @@
           "path": "/microsoft-agent-365/admin/agent-registry-overview",
           "text": "Agent Registry in Microsoft 365 admin center",
           "section": "Learn more",
-          "was": "/microsoft-365/admin/manage/agent-registry"
+          "was": "/microsoft-365/admin/manage/agent-registry",
+          "checked": "2026-12-24"
         },
         {
           "kind": "docs",
           "path": "/microsoft-agent-365/admin/agent-details",
           "text": "Understand agent details in Microsoft 365 admin center",
           "section": "Learn more",
-          "was": "/microsoft-365/admin/manage/agent-details"
+          "was": "/microsoft-365/admin/manage/agent-details",
+          "checked": "2026-12-24"
         },
         {
           "kind": "docs",
           "path": "/microsoft-agent-365/admin/agent-roles-perms",
           "text": "Agent management roles and permissions in Microsoft 365 admin center",
           "section": "Learn more",
-          "was": "/microsoft-365/admin/manage/agent-roles-perms"
+          "was": "/microsoft-365/admin/manage/agent-roles-perms",
+          "checked": "2026-12-24"
         }
       ]
     },
     {
       "path": "/training/modules/currencies-exchange-rates-dynamics-365-business-central",
-      "unitSig": "93e0e5c2f9904d365805b99e32fd8fe5e9d1e03e",
+      "unitSig": "6f709350916ffc13f4b2e5dadcb1b7c0e6606991",
       "unit": "/training/modules/currencies-exchange-rates-dynamics-365-business-central/6-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": []
     },
     {
@@ -8811,10 +8785,10 @@
     },
     {
       "path": "/training/modules/data-integrations-finance-operations",
-      "unitSig": "e9a3c52784b68585d950d95e80481bd3c497ca2e",
+      "unitSig": "385576030e41bc867e797741ff1108b201de2f49",
       "unit": "/training/modules/data-integrations-finance-operations/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "docs",
@@ -9858,24 +9832,21 @@
           "path": "/autopilot/user-driven",
           "text": "Windows Autopilot Deployment Scenarios",
           "section": "lead",
-          "was": "/mem/autopilot/user-driven",
-          "checked": "2026-12-21"
+          "was": "/mem/autopilot/user-driven"
         },
         {
           "kind": "docs",
           "path": "/autopilot/enrollment-autopilot",
           "text": "Create device groups for Windows Autopilot",
           "section": "lead",
-          "was": "/mem/autopilot/enrollment-autopilot",
-          "checked": "2026-12-21"
+          "was": "/mem/autopilot/enrollment-autopilot"
         },
         {
           "kind": "docs",
           "path": "/autopilot/troubleshooting-faq",
           "text": "Troubleshooting Windows Autopilot",
           "section": "lead",
-          "was": "/mem/autopilot/troubleshooting",
-          "checked": "2026-12-21"
+          "was": "/mem/autopilot/troubleshooting"
         }
       ]
     },
@@ -10565,8 +10536,7 @@
           "path": "/training/modules/intro-to-azure-policy",
           "text": "Intro to Azure Policy",
           "section": "Additional resources",
-          "was": "/learn/modules/intro-to-azure-policy",
-          "checked": "2026-12-21"
+          "was": "/learn/modules/intro-to-azure-policy"
         }
       ]
     },
@@ -12516,24 +12486,21 @@
           "path": "/entra/identity/conditional-access/overview",
           "text": "conditional access is used in Microsoft Entra ID",
           "section": "Learn more with Azure documentation",
-          "was": "/azure/active-directory/conditional-access/overview",
-          "checked": "2026-12-21"
+          "was": "/azure/active-directory/conditional-access/overview"
         },
         {
           "kind": "docs",
           "path": "/entra/id-protection/overview-identity-protection",
           "text": "Microsoft Entra ID Protection",
           "section": "Learn more with Azure documentation",
-          "was": "/azure/active-directory/identity-protection/overview-identity-protection",
-          "checked": "2026-12-21"
+          "was": "/azure/active-directory/identity-protection/overview-identity-protection"
         },
         {
           "kind": "docs",
           "path": "/entra/id-governance/access-reviews-overview",
           "text": "Microsoft Entra access reviews",
           "section": "Learn more with Azure documentation",
-          "was": "/azure/active-directory/governance/access-reviews-overview",
-          "checked": "2026-12-21"
+          "was": "/azure/active-directory/governance/access-reviews-overview"
         },
         {
           "kind": "training",
@@ -16793,10 +16760,10 @@
     },
     {
       "path": "/training/modules/develop-monitor-status-dashboards",
-      "unitSig": "192320daa495d94bbf5a74b0448a27c58f274f8d",
+      "unitSig": "c98886f9cf6ae676042f8df7d1f794c774d51c1a",
       "unit": "/training/modules/develop-monitor-status-dashboards/11-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "docs",
@@ -16946,46 +16913,46 @@
     },
     {
       "path": "/training/modules/develop-unit-tests-using-github-copilot-tools",
-      "unitSig": "2f3fc18fc8c131c09314be9b9be10730bfeed8c7",
+      "unitSig": "9718119e2f1a1485bb7b759d218d70ea61197b88",
       "unit": "/training/modules/develop-unit-tests-using-github-copilot-tools/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "external",
           "url": "https://docs.github.com/copilot",
           "text": "GitHub Copilot documentation",
-          "section": "lead"
+          "section": "Learn more"
         },
         {
           "kind": "external",
-          "url": "https://code.visualstudio.com/docs/copilot/overview",
-          "text": "GitHub Copilot in Visual Studio Code",
-          "section": "lead"
+          "url": "https://code.visualstudio.com/docs/agents/overview",
+          "text": "Build with AI in VS Code",
+          "section": "Learn more"
         },
         {
           "kind": "external",
-          "url": "https://code.visualstudio.com/docs/copilot/guides/test-with-copilot",
-          "text": "Test with GitHub Copilot",
-          "section": "lead"
+          "url": "https://code.visualstudio.com/docs/agents/guides/test-code-with-ai",
+          "text": "Test existing code with AI",
+          "section": "Learn more"
         },
         {
           "kind": "external",
-          "url": "https://code.visualstudio.com/docs/copilot/guides/test-driven-development-guide",
+          "url": "https://code.visualstudio.com/docs/agents/guides/test-driven-development-guide",
           "text": "Set up a test-driven development flow in VS Code",
-          "section": "lead"
+          "section": "Learn more"
         },
         {
           "kind": "external",
-          "url": "https://code.visualstudio.com/docs/copilot/reference/copilot-vscode-features",
-          "text": "GitHub Copilot in Visual Studio Code - Cheat Sheet",
-          "section": "lead"
+          "url": "https://code.visualstudio.com/docs/agents/reference/ai-features-cheat-sheet",
+          "text": "AI features cheat sheet",
+          "section": "Learn more"
         },
         {
           "kind": "external",
           "url": "https://code.visualstudio.com/docs/csharp/testing",
           "text": "Testing with the C# Dev Kit",
-          "section": "lead"
+          "section": "Learn more"
         }
       ]
     },
@@ -17165,10 +17132,10 @@
     },
     {
       "path": "/training/modules/dimensions-dynamics-365-business-central",
-      "unitSig": "217960b343c8c392d27e3f374fb2d64a628f4490",
+      "unitSig": "23ff6fa024cbddfb7d5ce41a171bad4a76956ec0",
       "unit": "/training/modules/dimensions-dynamics-365-business-central/10-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": []
     },
     {
@@ -17358,10 +17325,10 @@
     },
     {
       "path": "/training/modules/easy-application-upgrade",
-      "unitSig": "9a218df73bd50d702fede26c8f5fc2e1d53a261f",
+      "unitSig": "2ee456be9cc221f20130b200520a0eac3567b6a4",
       "unit": "/training/modules/easy-application-upgrade/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": []
     },
     {
@@ -17405,10 +17372,10 @@
     },
     {
       "path": "/training/modules/email-integration-dynamics-365-business-central",
-      "unitSig": "f6541ae9727440cdd2dc232a3022ce31ad81c2f9",
+      "unitSig": "41b32d852183e98d10865019bb33308aedd5726e",
       "unit": "/training/modules/email-integration-dynamics-365-business-central/9-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": []
     },
     {
@@ -18260,7 +18227,7 @@
         },
         {
           "kind": "docs",
-          "path": "/microsoft-365/copilot/enablement-resources",
+          "path": "/copilot/adopt/enablement-resources",
           "text": "Set up Copilot",
           "section": "Learn more",
           "was": "/microsoft-365/copilot/microsoft-365-copilot-setup"
@@ -18747,8 +18714,7 @@
           "path": "/intune/device-enrollment/enroll-devices",
           "text": "Enroll Windows devices in Microsoft Intune",
           "section": "Additional resources",
-          "was": "/mem/intune/enrollment/windows-enrollment-methods",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/enrollment/windows-enrollment-methods"
         },
         {
           "kind": "docs",
@@ -18767,8 +18733,7 @@
           "path": "/troubleshoot/mem/intune/device-enrollment/troubleshoot-device-enrollment-in-intune",
           "text": "Troubleshoot device enrollment in Microsoft Intune",
           "section": "Additional resources",
-          "was": "/mem/intune/enrollment/troubleshoot-device-enrollment-in-intune",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/enrollment/troubleshoot-device-enrollment-in-intune"
         },
         {
           "kind": "docs",
@@ -18781,8 +18746,7 @@
           "path": "/troubleshoot/mem/intune/device-enrollment/troubleshoot-windows-enrollment-errors",
           "text": "Common Intune enrollment error codes",
           "section": "Additional resources",
-          "was": "/mem/intune/enrollment/troubleshoot-windows-enrollment-errors",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/enrollment/troubleshoot-windows-enrollment-errors"
         },
         {
           "kind": "docs",
@@ -21007,48 +20971,42 @@
           "path": "/intune/fundamentals/advanced-capabilities",
           "text": "Use Microsoft Intune Suite add-on capabilities",
           "section": "lead",
-          "was": "/mem/intune/fundamentals/intune-add-ons",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/fundamentals/intune-add-ons"
         },
         {
           "kind": "docs",
           "path": "/intune/epm/overview",
           "text": "Use Endpoint Privilege Management with Microsoft Intune",
           "section": "lead",
-          "was": "/mem/intune/protect/epm-overview",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/protect/epm-overview"
         },
         {
           "kind": "docs",
           "path": "/intune/remote-help",
           "text": "Use Remote Help with Microsoft Intune",
           "section": "lead",
-          "was": "/mem/intune/remote-actions/remote-help",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/remote-actions/remote-help"
         },
         {
           "kind": "docs",
           "path": "/intune/app-management/deployment/enterprise-app-management",
           "text": "Microsoft Intune Enterprise Application Management",
           "section": "lead",
-          "was": "/mem/intune/apps/apps-enterprise-app-management",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/apps/apps-enterprise-app-management"
         },
         {
           "kind": "docs",
           "path": "/intune/device-security/microsoft-tunnel/mam",
           "text": "Microsoft Tunnel for Mobile Application Management",
           "section": "lead",
-          "was": "/mem/intune/protect/microsoft-tunnel-mam",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/protect/microsoft-tunnel-mam"
         },
         {
           "kind": "docs",
           "path": "/intune/cloud-pki",
           "text": "Overview of Microsoft Cloud PKI",
           "section": "lead",
-          "was": "/mem/intune/protect/microsoft-cloud-pki-overview",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/protect/microsoft-cloud-pki-overview"
         },
         {
           "kind": "external",
@@ -21857,8 +21815,7 @@
           "path": "/intune/solutions/cloud-native-endpoints/tutorial-cloud-native-setup",
           "text": "Cloud-native endpoints with Microsoft Intune",
           "section": "lead",
-          "was": "/intune/solutions/cloud-native-endpoints/cloud-native-windows-endpoints",
-          "checked": "2026-12-21"
+          "was": "/intune/solutions/cloud-native-endpoints/cloud-native-windows-endpoints"
         },
         {
           "kind": "docs",
@@ -22034,10 +21991,10 @@
     },
     {
       "path": "/training/modules/extend-modify-existing-pages",
-      "unitSig": "ed14355883e6bdd1c1a4b863e77d5ae23ef5a61c",
+      "unitSig": "b9d06600b9c2e69768705c7961615f82fddcad13",
       "unit": "/training/modules/extend-modify-existing-pages/6-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": []
     },
     {
@@ -22096,8 +22053,7 @@
           "path": "/azure/bot-service/provision-and-publish-a-bot",
           "text": "Deploy your bot",
           "section": "Resources",
-          "was": "/azure/bot-service/bot-builder-deploy-az-cli",
-          "checked": "2026-12-21"
+          "was": "/azure/bot-service/bot-builder-deploy-az-cli"
         },
         {
           "kind": "docs",
@@ -22566,10 +22522,10 @@
     },
     {
       "path": "/training/modules/general-journal-templates-dynamics-365-business-central",
-      "unitSig": "4b9d1547b03c06689303ab7910f5adfb12f33fc5",
+      "unitSig": "73a740005f863d2faa1d2520649bafad5b5765a4",
       "unit": "/training/modules/general-journal-templates-dynamics-365-business-central/4-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": []
     },
     {
@@ -23425,10 +23381,10 @@
     },
     {
       "path": "/training/modules/github-actions-automate-tasks",
-      "unitSig": "22e0bed025ccd4b4e9ea0260b8e2e1cfb64f10c0",
+      "unitSig": "c7bb417d869af7f722bf9908aa8240cddcb4eedd",
       "unit": "/training/modules/github-actions-automate-tasks/5-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "external",
@@ -23530,10 +23486,10 @@
     },
     {
       "path": "/training/modules/github-actions-cd",
-      "unitSig": "6cd3d5f1ade02fcdf3d30e633b4157323bce72c4",
+      "unitSig": "5515888763d5d2bdd87414f642b901d658a5c0d1",
       "unit": "/training/modules/github-actions-cd/5-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "external",
@@ -23629,10 +23585,10 @@
     },
     {
       "path": "/training/modules/github-actions-ci",
-      "unitSig": "747c2c1a6b778d7ae23ed45d9236a6991eaf6044",
+      "unitSig": "06877da02d9a8437924777a99b14f71177426e7b",
       "unit": "/training/modules/github-actions-ci/5-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "external",
@@ -23797,10 +23753,10 @@
     },
     {
       "path": "/training/modules/github-administration-for-enterprise-support-adoption",
-      "unitSig": "9f891264b4f4670b04e2d2cf2b852f34b3c32d0d",
+      "unitSig": "3c162f18b817451ceaa3f93035e7b1f1654b8513",
       "unit": "/training/modules/github-administration-for-enterprise-support-adoption/5-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "external",
@@ -24238,10 +24194,10 @@
     },
     {
       "path": "/training/modules/github-introduction-products",
-      "unitSig": "2d364b17d52aa40986caf9d894c040676979dd46",
+      "unitSig": "3cb39abb2be732eed572649459a62c0e94e02556",
       "unit": "/training/modules/github-introduction-products/9-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "external",
@@ -24465,8 +24421,7 @@
           "path": "/microsoft-365/security/set-up-multi-factor-authentication",
           "text": "Multifactor authentication",
           "section": "lead",
-          "was": "/microsoft-365/business-premium/m365bp-conditional-access",
-          "checked": "2026-12-21"
+          "was": "/microsoft-365/business-premium/m365bp-conditional-access"
         },
         {
           "kind": "docs",
@@ -24481,8 +24436,7 @@
           "path": "/microsoftteams/rooms/create-resource-account",
           "text": "Create and configure resource accounts for rooms and shared Teams devices",
           "section": "lead",
-          "was": "/microsoftteams/rooms/with-office-365",
-          "checked": "2026-12-21"
+          "was": "/microsoftteams/rooms/with-office-365"
         }
       ]
     },
@@ -24572,48 +24526,42 @@
           "path": "/intune/device-security/security-baselines/overview",
           "text": "Security baselines overview - Microsoft Intune",
           "section": "Additional resources",
-          "was": "/mem/intune/protect/security-baselines",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/protect/security-baselines"
         },
         {
           "kind": "docs",
           "path": "/intune/device-security/microsoft-defender/configure-integration",
           "text": "Onboard devices to Microsoft Defender for Endpoint using Intune",
           "section": "Additional resources",
-          "was": "/mem/intune/protect/advanced-threat-protection-configure",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/protect/advanced-threat-protection-configure"
         },
         {
           "kind": "docs",
           "path": "/defender-endpoint/attack-surface-reduction-rules-reference",
           "text": "Attack surface reduction rules reference",
           "section": "Additional resources",
-          "was": "/microsoft-365/security/defender-endpoint/attack-surface-reduction-rules-reference",
-          "checked": "2026-12-21"
+          "was": "/microsoft-365/security/defender-endpoint/attack-surface-reduction-rules-reference"
         },
         {
           "kind": "docs",
           "path": "/defender-endpoint/controlled-folder-access-overview",
           "text": "Protect important folders with controlled folder access",
           "section": "Additional resources",
-          "was": "/microsoft-365/security/defender-endpoint/controlled-folders",
-          "checked": "2026-12-21"
+          "was": "/microsoft-365/security/defender-endpoint/controlled-folders"
         },
         {
           "kind": "docs",
           "path": "/defender-endpoint/exploit-protection",
           "text": "Exploit protection in Microsoft Defender for Endpoint",
           "section": "Additional resources",
-          "was": "/microsoft-365/security/defender-endpoint/exploit-protection",
-          "checked": "2026-12-21"
+          "was": "/microsoft-365/security/defender-endpoint/exploit-protection"
         },
         {
           "kind": "docs",
           "path": "/defender-vulnerability-management/tvm-dashboard-insights",
           "text": "Microsoft Defender Vulnerability Management",
           "section": "Additional resources",
-          "was": "/microsoft-365/security/defender-endpoint/tvm-dashboard-insights",
-          "checked": "2026-12-21"
+          "was": "/microsoft-365/security/defender-endpoint/tvm-dashboard-insights"
         }
       ]
     },
@@ -25802,8 +25750,7 @@
           "path": "/azure/devops/pipelines/release/define-multistage-release-process",
           "text": "Building a pipeline with DSC - Azure Pipelines",
           "section": "Additional resources",
-          "was": "/azure/devops/pipelines/release/dsc-cicd",
-          "checked": "2026-12-21"
+          "was": "/azure/devops/pipelines/release/dsc-cicd"
         },
         {
           "kind": "docs",
@@ -25816,8 +25763,7 @@
           "path": "/azure/governance/machine-configuration/overview/01-overview-concepts",
           "text": "Azure Machine Configuration overview",
           "section": "Additional resources",
-          "was": "/azure/governance/machine-configuration/overview",
-          "checked": "2026-12-21"
+          "was": "/azure/governance/machine-configuration/overview"
         },
         {
           "kind": "docs",
@@ -28870,10 +28816,10 @@
     },
     {
       "path": "/training/modules/integration-concepts-finance-operations",
-      "unitSig": "7832cb3f99c746680d7a8d2d93f23ca2dec3b13e",
+      "unitSig": "6bfa5727ddf75750b673146427c2e26269f31254",
       "unit": "/training/modules/integration-concepts-finance-operations/12-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": []
     },
     {
@@ -29412,10 +29358,10 @@
     },
     {
       "path": "/training/modules/introduction-agentic-devops-microsoft-tools-azure",
-      "unitSig": "f900461ff2283fe6859149da6fbccab97f22bf91",
+      "unitSig": "f436db6616d9d02b348a8b1f9efd8f10d6d19067",
       "unit": "/training/modules/introduction-agentic-devops-microsoft-tools-azure/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "docs",
@@ -30003,10 +29949,10 @@
     },
     {
       "path": "/training/modules/introduction-test-automation",
-      "unitSig": "1206aa57302495375d7acc4e0dfc509c203b6857",
+      "unitSig": "48f7e425433fbe2bd139a3bc713a8241c54e5dd9",
       "unit": "/training/modules/introduction-test-automation/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": []
     },
     {
@@ -30253,10 +30199,10 @@
     },
     {
       "path": "/training/modules/introduction-to-github-actions",
-      "unitSig": "1bb61b7810901f189604f9528a522a3d131131ee",
+      "unitSig": "2bfc8095c2d90c759815a8ed8a7566d4ffb36e9c",
       "unit": "/training/modules/introduction-to-github-actions/11-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "external",
@@ -30648,7 +30594,7 @@
         },
         {
           "kind": "docs",
-          "path": "/microsoft-365/copilot/copilot-license-options",
+          "path": "/copilot/plan/copilot-license-options",
           "text": "Microsoft 365 Copilot licensing options",
           "section": "Learn more",
           "was": "/microsoft-365/copilot/microsoft-365-copilot-licensing"
@@ -30661,7 +30607,7 @@
         },
         {
           "kind": "docs",
-          "path": "/microsoft-365/copilot/pay-as-you-go/setup-pay-as-you-go",
+          "path": "/copilot/implement/setup-pay-as-you-go",
           "text": "Set up pay-as-you-go for Microsoft Copilot",
           "section": "Learn more",
           "was": "/microsoft-365/copilot/pay-as-you-go/setup"
@@ -30747,10 +30693,10 @@
     },
     {
       "path": "/training/modules/m365-compliance-information-classify-data",
-      "unitSig": "42c2c1b50c39109883e43050285443d778a74497",
+      "unitSig": "df54a60c95e139af4951bea4e1cb12a5351c9e2f",
       "unit": "/training/modules/m365-compliance-information-classify-data/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "docs",
@@ -30923,17 +30869,16 @@
           "path": "/intune/fundamentals/what-is-intune",
           "text": "What is Microsoft Intune?",
           "section": "Learn more",
-          "was": "/mem/intune/fundamentals/what-is-intune",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/fundamentals/what-is-intune"
         }
       ]
     },
     {
       "path": "/training/modules/maintain-secure-repository-github",
-      "unitSig": "0489f55763e09a0717d9cb951f280c561426e4f4",
+      "unitSig": "13664c180bec975aa39bf10c835c305f1dc48a71",
       "unit": "/training/modules/maintain-secure-repository-github/5-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "training",
@@ -31644,10 +31589,10 @@
     },
     {
       "path": "/training/modules/manage-changes-pull-requests-github",
-      "unitSig": "3d3a78a5bffacedaf3d43c201b9e2eef69ba3c30",
+      "unitSig": "6e2e645888e6cfc9d3b2e17cc53056037d4a3a41",
       "unit": "/training/modules/manage-changes-pull-requests-github/5-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "training",
@@ -31903,10 +31848,10 @@
     },
     {
       "path": "/training/modules/manage-git-repositories",
-      "unitSig": "b72f1fee2bcea8be8125c20867a49b3347b3d4c0",
+      "unitSig": "f02f1570fa3aa95b2ab55aa0fed7f3bd8e5b315c",
       "unit": "/training/modules/manage-git-repositories/15-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "docs",
@@ -31936,10 +31881,10 @@
     },
     {
       "path": "/training/modules/manage-github-actions-enterprise",
-      "unitSig": "155ff3dd20e6d2593f10f8fa0e7739c55503ae9a",
+      "unitSig": "e424450a747bf37a4509077879102e5b013c1219",
       "unit": "/training/modules/manage-github-actions-enterprise/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "external",
@@ -31949,7 +31894,7 @@
         },
         {
           "kind": "external",
-          "url": "https://docs.github.com/enterprise-server@2.22/admin/github-actions/enabling-automatic-access-to-githubcom-actions-using-github-connect",
+          "url": "https://docs.github.com/en/enterprise-server@latest/admin/managing-github-actions-for-your-enterprise/managing-access-to-actions-from-githubcom/enabling-automatic-access-to-githubcom-actions-using-github-connect",
           "text": "Enabling automatic access to GitHub.com actions using GitHub Connect",
           "section": "Learn more"
         },
@@ -31961,7 +31906,7 @@
         },
         {
           "kind": "external",
-          "url": "https://docs.github.com/enterprise-server@2.22/admin/github-actions/manually-syncing-actions-from-githubcom",
+          "url": "https://docs.github.com/en/enterprise-server@latest/admin/managing-github-actions-for-your-enterprise/managing-access-to-actions-from-githubcom/manually-syncing-actions-from-githubcom",
           "text": "Manually syncing actions from GitHub.com",
           "section": "Learn more"
         },
@@ -31981,6 +31926,24 @@
           "kind": "external",
           "url": "https://docs.github.com/actions/creating-actions/metadata-syntax-for-github-actions",
           "text": "Metadata syntax for GitHub Actions",
+          "section": "Learn more"
+        },
+        {
+          "kind": "external",
+          "url": "https://docs.github.com/actions/concepts/security/workflow-dependency-lockfiles",
+          "text": "Workflow dependency lockfiles",
+          "section": "Learn more"
+        },
+        {
+          "kind": "external",
+          "url": "https://docs.github.com/actions/how-tos/secure-your-work/lock-workflow-dependencies",
+          "text": "Locking action dependencies in a repository's workflows",
+          "section": "Learn more"
+        },
+        {
+          "kind": "external",
+          "url": "https://docs.github.com/actions/how-tos/administer/enforce-workflow-lockfiles",
+          "text": "Enforcing lockfiles for action dependencies",
           "section": "Learn more"
         },
         {
@@ -32592,10 +32555,10 @@
     },
     {
       "path": "/training/modules/manage-sales-prices-dynamics-365-business-central",
-      "unitSig": "ca8b8a70e66f8da19ec640d63cf39d5632b8e76f",
+      "unitSig": "27fd5b1e76814727d6f6d46a539614911b914cda",
       "unit": "/training/modules/manage-sales-prices-dynamics-365-business-central/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": []
     },
     {
@@ -33599,24 +33562,21 @@
           "path": "/intune/cloud-pki",
           "text": "Microsoft Cloud PKI overview",
           "section": "Learn more",
-          "was": "/mem/intune/protect/microsoft-cloud-pki-overview",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/protect/microsoft-cloud-pki-overview"
         },
         {
           "kind": "docs",
           "path": "/intune/cloud-pki/monitor-certificates",
           "text": "Monitor Cloud PKI certificates",
           "section": "Learn more",
-          "was": "/mem/intune/protect/microsoft-cloud-pki-monitor",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/protect/microsoft-cloud-pki-monitor"
         },
         {
           "kind": "docs",
           "path": "/intune/device-configuration/certificates/scep-profiles",
           "text": "Configure a SCEP certificate profile in Intune",
           "section": "Learn more",
-          "was": "/mem/intune/protect/certificates-profile-scep",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/protect/certificates-profile-scep"
         }
       ]
     },
@@ -34106,16 +34066,14 @@
           "path": "/intune/device-configuration/monitor-device-profile",
           "text": "Monitor device profiles in Microsoft Intune",
           "section": "Learn more",
-          "was": "/mem/intune/configuration/device-profile-monitor",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/configuration/device-profile-monitor"
         },
         {
           "kind": "docs",
           "path": "/intune/device-management/reports/overview",
           "text": "Intune reports",
           "section": "Learn more",
-          "was": "/mem/intune/fundamentals/reports",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/fundamentals/reports"
         }
       ]
     },
@@ -34164,24 +34122,21 @@
           "path": "/intune/app-management/monitor-assignments",
           "text": "Monitor app information and assignments with Microsoft Intune",
           "section": "Learn more",
-          "was": "/mem/intune/apps/apps-monitor",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/apps/apps-monitor"
         },
         {
           "kind": "docs",
           "path": "/intune/device-management/reports/overview",
           "text": "Intune reports",
           "section": "Learn more",
-          "was": "/mem/intune/fundamentals/reports",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/fundamentals/reports"
         },
         {
           "kind": "docs",
           "path": "/troubleshoot/mem/intune/app-management/troubleshoot-app-install",
           "text": "Troubleshoot app installation issues in Microsoft Intune",
           "section": "Learn more",
-          "was": "/mem/intune/apps/troubleshoot-app-install",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/apps/troubleshoot-app-install"
         }
       ]
     },
@@ -34209,8 +34164,7 @@
           "path": "/intune/device-updates/windows",
           "text": "Manage Windows Update rings in Intune",
           "section": "Further reading",
-          "was": "/mem/intune/protect/windows-update-for-business-configure",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/protect/windows-update-for-business-configure"
         }
       ]
     },
@@ -34223,7 +34177,7 @@
       "links": [
         {
           "kind": "docs",
-          "path": "/microsoft-365/copilot/copilot-admin-reports",
+          "path": "/copilot/manage/copilot-admin-reports",
           "text": "Microsoft Copilot reporting options for admins",
           "section": "Learn more",
           "was": "/microsoft-365/copilot/microsoft-365-copilot-reports-for-admins"
@@ -34255,7 +34209,7 @@
         },
         {
           "kind": "docs",
-          "path": "/microsoft-365/copilot/copilot-controls/copilot-controls-overview",
+          "path": "/copilot/implement/copilot-controls-overview",
           "text": "Copilot controls overview",
           "section": "Learn more",
           "was": "/microsoft-365/copilot/copilot-controls/overview"
@@ -34476,8 +34430,7 @@
           "path": "/troubleshoot/microsoftteams/teams-welcome",
           "text": "Information about Teams known issues - Microsoft Teams | Microsoft Docs",
           "section": "Resources",
-          "was": "/microsoftteams/troubleshoot/teams-welcome",
-          "checked": "2026-12-21"
+          "was": "/microsoftteams/troubleshoot/teams-welcome"
         },
         {
           "kind": "docs",
@@ -34490,8 +34443,7 @@
           "path": "/troubleshoot/microsoftteams/teams-administration/admin-self-help-diagnostics",
           "text": "Self-help diagnostics for Teams administrators - Microsoft Teams | Microsoft Docs",
           "section": "Resources",
-          "was": "/microsoftteams/troubleshoot/teams-administration/admin-self-help-diagnostics",
-          "checked": "2026-12-21"
+          "was": "/microsoftteams/troubleshoot/teams-administration/admin-self-help-diagnostics"
         },
         {
           "kind": "docs",
@@ -34648,10 +34600,10 @@
     },
     {
       "path": "/training/modules/multi-agent-systems-orchestration",
-      "unitSig": "a3403fa34c84f3bba4a7df6d9990353694b30910",
+      "unitSig": "05cba489a048f271be1e8c5856367bf409b38194",
       "unit": "/training/modules/multi-agent-systems-orchestration/9-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "external",
@@ -35552,10 +35504,10 @@
     },
     {
       "path": "/training/modules/performance-monitoring-finance-operations",
-      "unitSig": "578b86fb92f917c973afa970c502ba9dddd36e06",
+      "unitSig": "a1a17f9f82a576b3cfe0131b304fc0afca7d01b8",
       "unit": "/training/modules/performance-monitoring-finance-operations/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "docs",
@@ -35991,8 +35943,7 @@
           "path": "/intune/device-enrollment/guide",
           "text": "Microsoft Intune enrollment deployment guide",
           "section": "Learn more",
-          "was": "/intune/intune-service/fundamentals/deployment-guide-enrollment",
-          "checked": "2026-12-21"
+          "was": "/intune/intune-service/fundamentals/deployment-guide-enrollment"
         }
       ]
     },
@@ -36605,16 +36556,14 @@
           "path": "/intune/device-enrollment/windows/enable-automatic-mdm",
           "text": "Set up enrollment for Windows devices",
           "section": "Additional resources",
-          "was": "/mem/intune/enrollment/windows-enroll",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/enrollment/windows-enroll"
         },
         {
           "kind": "docs",
           "path": "/intune/device-enrollment/enroll-devices",
           "text": "Set up enrollment for iOS and iPadOS devices",
           "section": "Additional resources",
-          "was": "/mem/intune/enrollment/ios-enroll",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/enrollment/ios-enroll"
         },
         {
           "kind": "external",
@@ -36959,16 +36908,14 @@
           "path": "/intune/app-management/protection/overview",
           "text": "App protection policies overview - Microsoft Intune",
           "section": "Additional resources",
-          "was": "/mem/intune/apps/app-protection-policy",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/apps/app-protection-policy"
         },
         {
           "kind": "docs",
           "path": "/intune/app-management/protection/create-policy",
           "text": "Create and deploy app protection policies - Microsoft Intune",
           "section": "Additional resources",
-          "was": "/mem/intune/apps/app-protection-policies",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/apps/app-protection-policies"
         },
         {
           "kind": "docs",
@@ -36981,24 +36928,21 @@
           "path": "/entra/identity/conditional-access/policy-alt-all-users-compliant-hybrid-or-mfa",
           "text": "Conditional Access: Require compliant device",
           "section": "Additional resources",
-          "was": "/entra/identity/conditional-access/howto-conditional-access-policy-compliant-device",
-          "checked": "2026-12-21"
+          "was": "/entra/identity/conditional-access/howto-conditional-access-policy-compliant-device"
         },
         {
           "kind": "docs",
           "path": "/intune/app-management/protection/monitor-policies",
           "text": "Monitor app protection policies - Microsoft Intune",
           "section": "Additional resources",
-          "was": "/mem/intune/apps/app-protection-policies-monitor",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/apps/app-protection-policies-monitor"
         },
         {
           "kind": "docs",
           "path": "/entra/identity/conditional-access/what-if-tool",
           "text": "Troubleshooting Conditional Access using the What If tool",
           "section": "Additional resources",
-          "was": "/entra/identity/conditional-access/troubleshoot-conditional-access-what-if",
-          "checked": "2026-12-21"
+          "was": "/entra/identity/conditional-access/troubleshoot-conditional-access-what-if"
         },
         {
           "kind": "docs",
@@ -38658,10 +38602,10 @@
     },
     {
       "path": "/training/modules/role-security-finance-operations",
-      "unitSig": "eab623be519a609a7e8ae48dc7f2a3ffcf6b4b52",
+      "unitSig": "fbda2667b0b5733c587b628c730596a6c1085c59",
       "unit": "/training/modules/role-security-finance-operations/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "docs",
@@ -39051,10 +38995,10 @@
     },
     {
       "path": "/training/modules/search-organize-repository-history-github",
-      "unitSig": "8b9c6dfbbbc0b849c7f597aad4efc4261031166d",
+      "unitSig": "a69d8db110c657c5d14531875173bcd4b3c2ce50",
       "unit": "/training/modules/search-organize-repository-history-github/5-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": [
         {
           "kind": "training",
@@ -39607,16 +39551,14 @@
           "path": "/intune/device-security/microsoft-tunnel/overview",
           "text": "Microsoft Tunnel Gateway overview",
           "section": "Learn more",
-          "was": "/mem/intune/protect/microsoft-tunnel-overview",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/protect/microsoft-tunnel-overview"
         },
         {
           "kind": "docs",
           "path": "/intune/device-security/microsoft-tunnel/monitor",
           "text": "Monitor Microsoft Tunnel health",
           "section": "Learn more",
-          "was": "/mem/intune/protect/microsoft-tunnel-monitor",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/protect/microsoft-tunnel-monitor"
         }
       ]
     },
@@ -40296,10 +40238,10 @@
     },
     {
       "path": "/training/modules/set-up-prices-discounts-dynamics-365-business-central",
-      "unitSig": "080c49387d3294628c3365793c7c8165b6fc1aa9",
+      "unitSig": "238ec710f6ec02b074dfa4413e6db190fcd346d9",
       "unit": "/training/modules/set-up-prices-discounts-dynamics-365-business-central/6-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": []
     },
     {
@@ -41201,24 +41143,21 @@
           "path": "/troubleshoot/mem/intune/device-enrollment/troubleshoot-device-enrollment-in-intune",
           "text": "Troubleshoot device enrollment in Microsoft Intune",
           "section": "Learn more",
-          "was": "/mem/intune/enrollment/troubleshoot-device-enrollment-in-intune",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/enrollment/troubleshoot-device-enrollment-in-intune"
         },
         {
           "kind": "docs",
           "path": "/intune/device-security/compliance/monitor-policy",
           "text": "Monitor device compliance policies in Intune",
           "section": "Learn more",
-          "was": "/mem/intune/protect/compliance-policy-monitor",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/protect/compliance-policy-monitor"
         },
         {
           "kind": "docs",
           "path": "/intune/device-management/tools/deploy-remediations",
           "text": "Use Remediations with Microsoft Intune",
           "section": "Learn more",
-          "was": "/mem/intune/fundamentals/remediations",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/fundamentals/remediations"
         }
       ]
     },
@@ -41683,16 +41622,14 @@
           "path": "/intune/fundamentals/what-is-intune",
           "text": "What is device management?",
           "section": "Learn more",
-          "was": "/mem/intune/fundamentals/what-is-device-management",
-          "checked": "2026-12-21"
+          "was": "/mem/intune/fundamentals/what-is-device-management"
         },
         {
           "kind": "docs",
           "path": "/intune/configmgr/comanage/overview",
           "text": "Co-management for Windows devices",
           "section": "Learn more",
-          "was": "/mem/configmgr/comanage/overview",
-          "checked": "2026-12-21"
+          "was": "/mem/configmgr/comanage/overview"
         }
       ]
     },
@@ -42801,10 +42738,10 @@
     },
     {
       "path": "/training/modules/work-azure-boards",
-      "unitSig": "23f4d5d73ee947993bf1bbddc0fcff7afaad3d12",
+      "unitSig": "c85c55a17e225999ceacab034df84e9e21d5cf32",
       "unit": "/training/modules/work-azure-boards/9-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": []
     },
     {
@@ -43014,10 +42951,10 @@
     },
     {
       "path": "/training/modules/work-source-control-git",
-      "unitSig": "af7322398d5ede9af8f19f57c5ece9fc00731c16",
+      "unitSig": "193366750f30ff6b353bc510da90aff9d997e342",
       "unit": "/training/modules/work-source-control-git/13-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": []
     },
     {
@@ -43030,10 +42967,10 @@
     },
     {
       "path": "/training/modules/work-with-api",
-      "unitSig": "f18eb69886b21facd6f021f376775bc006c299e2",
+      "unitSig": "08e07b8645e7e40b020a2f0f066e9e28dea8eea8",
       "unit": "/training/modules/work-with-api/10-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": []
     },
     {
@@ -43122,10 +43059,10 @@
     },
     {
       "path": "/training/modules/work-with-tables",
-      "unitSig": "a5f30f8621d5c206fb2f95a57061a2a3f751339e",
+      "unitSig": "9c384841d0a0c0616d68da8fa822ffa3a36f9cbb",
       "unit": "/training/modules/work-with-tables/13-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-24",
       "links": []
     },
     {
