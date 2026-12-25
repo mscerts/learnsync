@@ -7,36 +7,52 @@
 import { relative } from "node:path";
 import { canonicalPath } from "./canonical.mjs";
 
+/** One plain, 'single quoted' or "double quoted" YAML value as text. */
+function yamlScalar(text) {
+  const single = /^'((?:[^']|'')*)'(?:\s+#.*)?$/.exec(text);
+  if (single) return single[1].replace(/''/g, "'");
+  const double = /^"((?:[^"\\]|\\.)*)"(?:\s+#.*)?$/.exec(text);
+  if (double) return double[1].replace(/\\(.)/g, (_, c) => (c === "n" || c === "t" ? " " : c));
+  return text.replace(/(^|\s)#.*$/, "").trim();
+}
+
+/**
+ * The top-level keys of a YAML text: `{ key: text }`, or `{ key: { key: text } }` for a key that holds a map. That is
+ * all the front matter and the data files of github/docs use for what this repo reads; anything else (a list) is "".
+ * A text may go on over indented lines, as a block (`>-`, `|`) or simply below its key.
+ */
+export function parseYaml(text) {
+  const out = {};
+  const lines = text.split(/\r?\n/);
+  for (let i = 0; i < lines.length; i++) {
+    const m = lines[i].match(/^([A-Za-z0-9_.-]+):\s*(.*)$/);
+    if (!m) continue;
+    const [, key, rest] = m;
+    const value = rest.replace(/^#.*$/, "").trim(); // "versions: # do not edit" has its value below
+    const below = []; // the indented lines that belong to the key, without comments
+    while (i + 1 < lines.length && /^(\s+\S|\s*$)/.test(lines[i + 1])) {
+      i++;
+      if (lines[i].trim() && !/^\s*#/.test(lines[i])) below.push(lines[i]);
+    }
+    const words = below.map((line) => line.trim());
+    if (/^[>|][+-]?\d?(\s+#.*)?$/.test(value)) out[key] = words.join(" ");
+    else if (value === "" && /^[A-Za-z0-9_.-]+:(\s|$)/.test(words[0] ?? "")) {
+      const indent = below[0].search(/\S/);
+      out[key] = parseYaml(below.map((line) => line.slice(indent)).join("\n"));
+    } else if (words[0]?.startsWith("- ")) out[key] = yamlScalar(value);
+    else out[key] = yamlScalar([value, ...words].join(" ").trim());
+  }
+  return out;
+}
+
+/** The front matter of a Markdown file (parseYaml), or null when it has none. */
 export function parseFrontmatter(content) {
   const match = content.match(/^---\r?\n([\s\S]*?)\r?\n---/);
-  if (!match) return null;
-  const fm = {};
-  for (const line of match[1].split(/\r?\n/)) {
-    const m = line.match(/^([A-Za-z0-9_.]+):\s*(.*)$/);
-    if (!m) continue;
-    let value = m[2].trim();
-    if ((value.startsWith('"') && value.endsWith('"')) || (value.startsWith("'") && value.endsWith("'"))) {
-      value = value.slice(1, -1);
-    }
-    fm[m[1]] = value;
-  }
-  return fm;
+  return match ? parseYaml(match[1]) : null;
 }
 
 export function cleanTitle(title) {
   return title.replace(/\s*[|\-]\s*Microsoft (Docs|Learn|Azure)\s*$/i, "").trim();
-}
-
-// github/docs (Next.js/Liquid pipeline, unlike every other docfx-based repo here) embeds
-// unresolved template tags like "{% data variables.product.github %}" in raw frontmatter text.
-export function stripLiquidTags(text) {
-  if (!text) return text;
-  const cleaned = text
-    .replace(/\{%\s*data\s+variables\.product\.(?:github|prodname_dotcom|prodname_ghe_cloud|prodname_ghe_server)\s*%\}/gi, "GitHub")
-    .replace(/\{%[^%]*%\}/g, "")
-    .replace(/\s{2,}/g, " ")
-    .trim();
-  return cleaned || null;
 }
 
 export function buildUrl(filePath, sourceRoot, baseUrlPath, domain, stripPrefix) {

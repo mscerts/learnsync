@@ -21,6 +21,7 @@ import { canonicalPath, slugText, firstSegment, underPrefix, LEARN_HOST } from "
 // changes.mjs imports classifyPath from this file. The cycle is safe: neither module touches the other's
 // exports while it is being evaluated, only inside functions (test/validate.test.mjs imports each one first).
 import { CHANGES_DIR, CHANGES_FILES, indexChanges, loadChanges, lookupChange } from "./changes.mjs";
+import { scopeClass } from "./docs-scope.mjs";
 import { LEARN_SCOPE, INDEX_ONLY_SCOPE } from "./scope.mjs";
 
 // Learn paths that are not documentation pages (no docs index covers them).
@@ -232,11 +233,9 @@ export function classifyPath(path) {
 
 /** Which scope covers a docs path: "learn", "index-only", "excluded" or null. */
 export function scopeFor(path) {
-  const hit = (scope) => scope.include.some((p) => underPrefix(path, p));
-  const excluded = (scope) => (scope.exclude ?? []).some((p) => underPrefix(path, p));
-  if (hit(LEARN_SCOPE)) return excluded(LEARN_SCOPE) ? "excluded" : "learn";
-  if (hit(INDEX_ONLY_SCOPE)) return excluded(INDEX_ONLY_SCOPE) ? "excluded" : "index-only";
-  return null;
+  const cls = scopeClass(path); // the rule of the sync: a part that LEARN_SCOPE excludes can be in INDEX_ONLY_SCOPE
+  if (cls) return cls === "learn" ? "learn" : "index-only";
+  return [LEARN_SCOPE, INDEX_ONLY_SCOPE].some((scope) => scope.include.some((p) => underPrefix(path, p))) ? "excluded" : null;
 }
 
 /** Live unit path with the same slug text as a dead one (for "update the link to ..."). */

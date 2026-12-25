@@ -224,6 +224,8 @@ test("classification and scope helpers", () => {
   assert.equal(scopeFor("/azure/x"), "learn");
   assert.equal(scopeFor("/cli/azure/x"), "index-only");
   assert.equal(scopeFor("/azure/templates/x"), "excluded");
+  assert.equal(scopeFor("/graph/api/user-get"), "excluded");
+  assert.equal(scopeFor("/windows/client-management/mdm/policy-csp-defender"), "index-only", "excluded from the one list, covered by the other");
   assert.equal(scopeFor("/powershell/x"), null);
   assert.equal(suggestUnit("14-exercise-add", ["/training/modules/m/exercise-add"]), "exercise-add");
   assert.equal(suggestUnit("nothing", ["/training/modules/m/summary"]), null);

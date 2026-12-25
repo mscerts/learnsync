@@ -298,6 +298,7 @@ no group says nothing about whether it exists.
                           { "title": ["Add users and groups", "Groups"], "landing": null,
                             "pages": ["/entra/fundamentals/concept-learn-about-groups",
                                       "/entra/fundamentals/how-to-manage-groups"] } ] } ],
+  "titles": { "/exchange/mail-flow/mail-routing/mail-routing": "Mail routing" },
   "noToc": { "/entra/identity": "2026-10-24" }
 }
 ```
@@ -317,6 +318,11 @@ no group says nothing about whether it exists.
   absolute path or a Learn URL; external links are not stored. `.md`, `.yml` and a trailing `/index` are removed.
 * `since` is the day the stored content was first read: an unchanged toc keeps it, so a week without a change is not
   a diff; `sig` (sha1 of `groups`) and `pages` (distinct pages) say whether and how much it changed.
+* `titles` (additive, 2026-12) is what the sidebars call the pages of `docs-urls.txt` that `docs-catalog.json` has no title
+  for: the index-only areas and the pages that still wait for their first read. Sorted by path. A sidebar title is
+  shorter than the page's own ("Overview" instead of "What is Power Query?"); of several the longest is kept. Use it to
+  find a page, not to show its name: a page's own title is in the catalog, or on the page. A title goes when the catalog
+  has read the page or no sidebar lists it any more, and stays when its toc could not be read this time.
 * `noToc` holds the folders that answered `404` (no `toc.json`) with the day they were asked; they are asked again after
   `DOCS_TOC_RECHECK_DAYS` (28) days. A folder that had a toc and answers 404 now loses its record.
 * Failsafes (abort, nothing written, `status.json` included): more than `DOCS_TOC_MAX_FAIL_PCT` (10) percent of the
@@ -327,7 +333,7 @@ no group says nothing about whether it exists.
 * Requests: at most 3 workers, `DOCS_TOC_DELAY_MS` (500) pause per worker, the shared retry and backoff rules, at most
   `DOCS_TOC_MAX_PROBES` (6,000) folders asked for the first time per run (the rest waits). Known tocs are refreshed
   every run (one small file each). `status.json` gets a `docsToc` section on every run that passes the failsafes:
-  `scope`, `tocs`, `groups`, `pages` (distinct pages in a group), `noToc`, `asked`, `failed`, `waiting`.
+  `scope`, `tocs`, `groups`, `pages` (distinct pages in a group), `titles`, `noToc`, `asked`, `failed`, `waiting`.
 * Measured on the `entra` family (2026-10-24): 72 folders hold pages, 34 have a toc, 707 groups, 4,461 of 4,779 pages
   (93%) are in a group, and the file is about 0.5 MB; for every relevant family expect about 10 MB.
 * `buildLookup(file)` of `scripts/lib/docs-toc.mjs` is the lookup a consumer builds: `groupsOf(path)` and
@@ -349,15 +355,24 @@ One line per page: `<canonical path>\t<lastmod or ->`, sorted by code point.
 Contains EVERY sitemap URL under `LEARN_SCOPE.include` AND
 `INDEX_ONLY_SCOPE.include` (minus excludes), with no page fetches involved, so
 it is complete after every successful sitemap pass. `INDEX_ONLY_SCOPE` prefixes
-get an index entry but no metadata record in `docs-catalog.json`. A page that is
+get an index entry but no metadata record in `docs-catalog.json`; a part of an
+area that `LEARN_SCOPE` excludes can be one of them (`INDEX_ONLY_PARTS`, mostly
+generated reference). A page that is
 live but missing from the sitemaps (checked live during removal detection) is
 carried in the index with its previous lastmod. Never written when a sitemap
 file failed to download (the previous index stays).
 
-### `data/docs-catalog.json` (metadata catalog, unchanged shape)
+### `data/docs-catalog.json` (metadata catalog)
 
-Array of `{ title, url, product, subproduct, description, lastmod }` plus a new
-`checked` (YYYY-MM-DD, last time the record's page was confirmed live). Records
+Array of `{ title, url, product, subproduct, description, lastmod }` plus
+`checked` (YYYY-MM-DD, last time the record's page was confirmed live). The
+docs.github.com rows have no `lastmod` and `checked`; they have `versions` (additive,
+2026-12), the editions the page exists in: `fpt` (GitHub Free, Pro and Team), `ghec`
+(Enterprise Cloud), `ghes` (Enterprise Server). The address is without language and
+edition: a page without `fpt` is served under `/en/enterprise-cloud@latest/…` or
+`/en/enterprise-server@latest/…`. The title and description of a row with `versions`
+are what the site shows; a row without it was written before the product names were
+filled in, so words can be missing in it. Records
 whose canonical path is not in the index and that were not confirmed live are
 removed. Case-variant orphans are folded into the sitemap's spelling.
 

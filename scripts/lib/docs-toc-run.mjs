@@ -6,7 +6,7 @@
 
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { LEARN_HOST } from "./canonical.mjs";
+import { LEARN_HOST, canonicalPath } from "./canonical.mjs";
 import {
   DOCS_TOC_LIMITS,
   breakerTripped,
@@ -14,11 +14,13 @@ import {
   buildTocRecord,
   directoriesOf,
   evaluateFailsafes,
+  mergeTitles,
   parseToc,
   planProbes,
   readPrevious,
   stableContent,
   summarizeTocs,
+  tocTitles,
 } from "./docs-toc.mjs";
 import { parseIndex } from "./docs-index.mjs";
 import { FailsafeAbort, readJsonIfExists, retryLogger, writeJsonAtomic } from "./learn-io.mjs";
@@ -45,6 +47,13 @@ export function familiesInScope({ env, familiesFile }) {
   return relevant.length > 0 ? { families: new Set(relevant), scope: "relevant" } : { families: null, scope: "all" };
 }
 
+/** The canonical paths of the catalog rows (docs-catalog.json) that have a title. */
+function pagesWithTitle(catalog) {
+  const paths = new Set();
+  for (const row of Array.isArray(catalog) ? catalog : []) if (row?.title) paths.add(canonicalPath(row.url ?? ""));
+  return paths;
+}
+
 export async function runDocsTocSync(options = {}) {
   const {
     dataDir,
@@ -63,6 +72,7 @@ export async function runDocsTocSync(options = {}) {
   const outputFile = join(dataDir, "docs-toc.json");
   const indexFile = join(dataDir, "docs-urls.txt");
   const familiesFile = join(dataDir, "docs-sitemap-families.json");
+  const catalogFile = join(dataDir, "docs-catalog.json");
   const statusFile = join(dataDir, "status.json");
   const today = utcDate(now);
   const dryRun = env.DRY_RUN === "1";
@@ -85,6 +95,7 @@ export async function runDocsTocSync(options = {}) {
   const previous = readPrevious(readJsonIfExists(outputFile, warn));
   const previousTocs = previous?.scope === scope ? previous.tocs : [];
   const previousNoToc = previous?.scope === scope ? previous.noToc : {};
+  const previousTitles = previous?.scope === scope ? previous.titles : {};
 
   // 1. plan ---------------------------------------------------------------------------------------------
   const directories = directoriesOf(index, { families });
@@ -102,6 +113,7 @@ export async function runDocsTocSync(options = {}) {
 
   // 2. ask ----------------------------------------------------------------------------------------------
   const fetched = new Map(); // dir -> groups
+  const read = new Map(); // dir -> what the toc calls its pages
   const none = new Set(); // dir answered "no toc.json"
   const failedDirs = new Set();
   let attempted = 0;
@@ -129,7 +141,10 @@ export async function runDocsTocSync(options = {}) {
           formatFailed++;
           failedDirs.add(dir);
           warn(`  ${dir}/toc.json answered 200 but is not a table of contents`);
-        } else fetched.set(dir, groups);
+        } else {
+          fetched.set(dir, groups);
+          read.set(dir, tocTitles(result.body, dir));
+        }
       } else if (result.outcome === "notFound") {
         none.add(dir);
       } else {
@@ -163,6 +178,10 @@ export async function runDocsTocSync(options = {}) {
     tocs.delete(dir);
   }
   const merged = [...tocs.values()];
+  // the sidebar's title is kept for the pages of the index that the catalog has no title for: the index-only areas and
+  // the pages that still wait for their first read
+  const titled = pagesWithTitle(readJsonIfExists(catalogFile, warn));
+  const titles = mergeTitles({ tocs: merged, read, previous: previousTitles, wanted: (path) => index.has(path) && !titled.has(path) });
 
   // 4. failsafes ----------------------------------------------------------------------------------------------
   const before = summarizeTocs(previousTocs);
@@ -180,10 +199,25 @@ export async function runDocsTocSync(options = {}) {
   if (problems.length > 0) throw new FailsafeAbort(problems);
 
   // 5. write --------------------------------------------------------------------------------------------------
-  const next = buildFile({ tocs: merged, noToc, scope, lastChecked: now.toISOString() });
-  const unchanged = previous !== null && previous.scope === scope && stableContent(next) === stableContent(buildFile({ tocs: previousTocs, noToc: previousNoToc, scope, lastChecked: "" }));
-  const summary = { scope, ...after, noToc: Object.keys(noToc).length, asked: attempted, failed: failed + formatFailed, waiting: plan.waiting, written: false };
-  log(`${after.tocs} tocs, ${after.groups} groups, ${after.uniquePages} pages in a group; ${Object.keys(noToc).length} folders without a toc; ${attempted} asked, ${summary.failed} failed.`);
+  const next = buildFile({ tocs: merged, noToc, titles, scope, lastChecked: now.toISOString() });
+  const unchanged =
+    previous !== null &&
+    previous.scope === scope &&
+    stableContent(next) === stableContent(buildFile({ tocs: previousTocs, noToc: previousNoToc, titles: previousTitles, scope, lastChecked: "" }));
+  const summary = {
+    scope,
+    ...after,
+    titles: Object.keys(titles).length,
+    noToc: Object.keys(noToc).length,
+    asked: attempted,
+    failed: failed + formatFailed,
+    waiting: plan.waiting,
+    written: false,
+  };
+  log(
+    `${after.tocs} tocs, ${after.groups} groups, ${after.uniquePages} pages in a group, ${summary.titles} titles kept; ` +
+      `${summary.noToc} folders without a toc; ${attempted} asked, ${summary.failed} failed.`,
+  );
   if (dryRun) {
     log("DRY_RUN=1: nothing written.");
     return summary;
@@ -203,6 +237,7 @@ export async function runDocsTocSync(options = {}) {
       tocs: after.tocs,
       groups: after.groups,
       pages: after.uniquePages,
+      titles: summary.titles,
       noToc: summary.noToc,
       asked: attempted,
       failed: summary.failed,

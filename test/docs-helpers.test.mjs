@@ -3,8 +3,8 @@ import assert from "node:assert/strict";
 import { join } from "node:path";
 import {
   parseFrontmatter,
+  parseYaml,
   cleanTitle,
-  stripLiquidTags,
   buildUrl,
   resolveTarget,
   shuffleSample,
@@ -34,18 +34,55 @@ test("parseFrontmatter ignores non key/value lines (lists, nested keys)", () => 
   assert.equal(Object.keys(fm).length, 1);
 });
 
+test("parseYaml reads texts over several lines, quotes, comments and one level of maps", () => {
+  const read = parseYaml(
+    [
+      "# a comment",
+      "plain: Learn about C# and F# # a comment",
+      "single: 'You can revoke a member''s access.'",
+      'double: "Say \\"hello\\""',
+      "folded: >-",
+      "  REST API endpoints for {% data",
+      "  variables.product.prodname_dependabot %} alerts",
+      "literal: |",
+      "  one",
+      "",
+      "  two",
+      "below:",
+      "  the text stands below its key",
+      "over: 'a quoted text",
+      "  goes on here'",
+      "list:",
+      "  - one",
+      "  - two",
+      "versions: # DO NOT MANUALLY EDIT",
+      "  # neither here",
+      "  fpt: '*'",
+      "  ghes: '>=3.14' # since then",
+      "empty:",
+      "last: end",
+    ].join("\n"),
+  );
+  assert.deepEqual(read, {
+    plain: "Learn about C# and F#",
+    single: "You can revoke a member's access.",
+    double: 'Say "hello"',
+    folded: "REST API endpoints for {% data variables.product.prodname_dependabot %} alerts",
+    literal: "one two",
+    below: "the text stands below its key",
+    over: "a quoted text goes on here",
+    list: "",
+    versions: { fpt: "*", ghes: ">=3.14" },
+    empty: "",
+    last: "end",
+  });
+  assert.deepEqual(parseYaml("title: T\r\nversions:\r\n  fpt: '*'\r\n"), { title: "T", versions: { fpt: "*" } });
+});
+
 test("cleanTitle strips Microsoft Learn/Docs/Azure suffixes", () => {
   assert.equal(cleanTitle("Import SOAP API | Microsoft Learn"), "Import SOAP API");
   assert.equal(cleanTitle("Some Page - Microsoft Docs"), "Some Page");
   assert.equal(cleanTitle("Untouched Title"), "Untouched Title");
-});
-
-test("stripLiquidTags resolves product variables to GitHub and strips other tags", () => {
-  assert.equal(stripLiquidTags("About {% data variables.product.github %} Actions"), "About GitHub Actions");
-  assert.equal(stripLiquidTags("Before {% ifversion fpt %}mid{% endif %} after"), "Before mid after");
-  assert.equal(stripLiquidTags(null), null);
-  // an all-tag string collapses to null so callers can fall back to the raw value
-  assert.equal(stripLiquidTags("{% data variables.copilot.copilot_cli %}"), null);
 });
 
 test("buildUrl strips .md and trailing index segments", () => {

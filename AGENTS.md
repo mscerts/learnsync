@@ -86,6 +86,7 @@ learnsync/
 │       ├── module-links.mjs  module-links-run.mjs         # module links: extraction/plan/failsafes (pure) / the run
 │       ├── docs-toc.mjs  docs-toc-run.mjs                 # sidebar groups: parsing/plan/failsafes/lookup (pure) / the run
 │       ├── docs-page-links.mjs  docs-page-links-run.mjs   # the links of a docs page (pure) / the fetching tool
+│       ├── github-docs.mjs  github-docs-run.mjs           # docs.github.com: names, editions, one record (pure) / the reader
 │       └── docs-*.mjs  sitemap-helpers.mjs                # docs config/reconcile/redirects/failsafes/budget/phases/run/sitemaps
 ├── test/                            # node:test, no network, no real data
 ├── data/
@@ -292,9 +293,11 @@ plan, failsafes) and `module-links-run.mjs` (the run, every dependency injectabl
 Research data, not a validity source. The left sidebar of a documentation page is a table of contents, and pages in
 the same group of it are about the same topic ("Add users and groups > Groups" holds "Manage groups" and "Learn about
 groups"). `data/docs-toc.json` stores the groups so that a consumer that finds one page finds the others (the hub's
-course tooling uses it to look for the concept pages next to a how-to page). Format, rules and failsafes are in
-`DATA_CONTRACT.md`; the code is `scripts/lib/docs-toc.mjs` (pure: parsing, plan, failsafes, the lookup) and
-`docs-toc-run.mjs` (the run, every dependency injectable).
+course tooling uses it to look for the concept pages next to a how-to page). The sidebar also names every page, so the
+file keeps the titles of the pages that `docs-catalog.json` has none for (the index-only areas, pages still waiting for
+their first read): no request is made for them. Format, rules and failsafes are in `DATA_CONTRACT.md`; the code is
+`scripts/lib/docs-toc.mjs` (pure: parsing, plan, failsafes, the lookup) and `docs-toc-run.mjs` (the run, every
+dependency injectable).
 
 - **Source and scope.** `<folder>/toc.json` of every folder of `docs-urls.txt` with at least 3 pages, in the families
   `docs-sitemap-families.json` marks relevant (`DOCS_TOC_FAMILIES` limits it to some). A toc file exists per FOLDER, not
@@ -334,14 +337,21 @@ December 2026; the old git/REPOS design is gone). The script is a thin wrapper o
 - `LEARN_SCOPE`: pages get an index entry AND a metadata record (title, description,
   product, subproduct, lastmod, checked) in `docs-catalog.json`.
 - `INDEX_ONLY_SCOPE`: index entry only (no per-page fetch), so a consumer can tell
-  whether a URL exists without paying for metadata of reference pages: cli, partner-center,
-  microsoft-copilot-studio, microsoft-sales-copilot, copilot, agent-framework, services-hub
-  and the certification product areas power-bi, power-apps, power-automate, purview,
-  microsoftteams, viva, security, exchange, sharepoint.
+  whether a URL exists without paying for metadata of thousands of pages. Their titles come from
+  the sidebars (`docs-toc.json` `titles`).
+- **Which list:** an area that the skills of a certification exam are about belongs in `LEARN_SCOPE`. A
+  consumer that looks for pages by topic (the hub's course tooling) needs titles and descriptions; until
+  2026-12 Power BI, Power Apps, Purview, Teams and Copilot Studio were index-only, and none of their pages
+  could be found by topic. Areas a consumer only links to, and generated reference, are index-only. The
+  parts of a `LEARN_SCOPE` area of which the address is enough are listed once, in `INDEX_ONLY_PARTS`: excluded
+  there, index-only here (the Business Central table reference alone had 9,200 records, two thirds without a
+  description).
 - **Adding a prefix:** edit `scope.mjs`; the family memo carries a scope signature, so
   the next run re-opens stale `relevant:false` families (one-time download of all ~350
   sitemap files). Run `DRY_RUN=1 node scripts/docs-catalog-sync.mjs` first and read the
-  per-prefix counts. Everything else is `unverifiable` in the validator.
+  per-prefix counts: `/dotnet` has 2.6 million addresses and `/windows` 133,000, nearly all API reference, so
+  name the parts that are needed (`windows/security`). `docs-catalog.json` is about 47 MB; GitHub warns at 50 MB
+  and refuses a file at 100 MB. Everything else is `unverifiable` in the validator.
 
 ### What a run does
 1. **Index** (`data/docs-urls.txt`): every in-scope sitemap URL with its lastmod, sorted by
@@ -393,14 +403,18 @@ data file.
 - Learn regenerates sitemap files every one to a few weeks, so detection lags publishing.
 - ~125 Learn pages are live but missing from the sitemaps (120/120 probed were live): they
   ride along in the index and are probed in rotation.
-- The first run after a scope change backfills metadata for ~5 weeks (`pendingNew`).
+- After a scope change the metadata is backfilled at up to 6,000 pages per run (`pendingNew`; it does not make
+  `docs.complete` false). Until then the sidebars provide the titles of the waiting pages.
 - `docs-sitemap-families.json` has an additive `scope` field per family (the scope signature);
   families that were irrelevant are re-checked after 28 days (at most 25 per run).
-- **github-docs** (`GIT_SOURCES`) is a different org, domain and pipeline (Next.js + Liquid):
-  `domain: docs.github.com`, `descriptionField: intro`, `productFromPath: true`, and
-  `stripLiquidTags()` cleans `{% data variables.product.github %}` tags. `buildUrl()` strips
-  `index` segments. A failed clone carries the previous entries forward and degrades the run.
-  `SKIP_GIT_SOURCES=1` skips it for local runs.
+- **github-docs** (`GIT_SOURCES`) is a different org, domain and pipeline (Next.js + Liquid), read from a sparse
+  clone of `github/docs` by `github-docs-run.mjs`. Titles and intros are templates: "Getting started with
+  `{% data variables.product.prodname_copilot %}`" and `{% ifversion ghes %}…{% endif %}`. `github-docs.mjs`
+  renders them as docs.github.com shows them, with the names of `data/variables/*.yml`, and reads which editions
+  (`fpt`, `ghec`, `ghes`) a page exists in from its `versions:` and `data/features/*.yml`. The names used to be
+  dropped ("Getting started with"), which made 2,000 pages hard to find. Without the names or the features the
+  reader throws: like a failed clone, that carries the previous entries forward and degrades the run.
+  `buildUrl()` strips `index` segments. `SKIP_GIT_SOURCES=1` skips the source for local runs.
 
 Env knobs: `DRY_RUN=1`, `FULL_DISCOVERY=1`, `MAX_PAGE_FETCHES`, `MAX_MISSING_CHECKS`,
 `VERIFY_PER_RUN`, `MAX_RUNTIME_MINUTES`, `CONSECUTIVE_TRANSIENT_LIMIT`,

@@ -9,6 +9,8 @@ import {
   countPages,
   directoriesOf,
   evaluateFailsafes,
+  fullerTitle,
+  mergeTitles,
   parseToc,
   planProbes,
   readPrevious,
@@ -16,6 +18,7 @@ import {
   signatureOf,
   stableContent,
   summarizeTocs,
+  tocTitles,
 } from "../scripts/lib/docs-toc.mjs";
 
 // A trimmed copy of the real /entra/fundamentals/toc.json (2026-10-24): a landing page, a group of pages,
@@ -93,6 +96,41 @@ test("a group can have a page of its own, and a group without pages is left out"
   assert.deepEqual(groups, [{ title: ["Users"], landing: "/entra/x/users", pages: ["/entra/x/users/create"] }]);
 });
 
+test("the sidebar names every page, also the page of a group; of two names for one page the fuller one counts", () => {
+  const titles = tocTitles(ENTRA_TOC, "/entra/fundamentals");
+  assert.equal(titles.get("/entra/fundamentals"), "Fundamentals documentation");
+  assert.equal(titles.get("/entra/identity/users/groups-self-service-management"), "Self-service");
+  assert.equal(titles.size, 7, "the external link and the groups without a page have none");
+  const twice = tocTitles(
+    {
+      items: [
+        { toc_title: "Overview", href: "power-query-what-is" },
+        { toc_title: "What is  Power Query?", href: "power-query-what-is", children: [{ toc_title: "Connect", href: "connect" }, { href: "untitled" }, null] },
+      ],
+    },
+    "/power-query",
+  );
+  assert.deepEqual([...twice], [["/power-query/power-query-what-is", "What is Power Query?"], ["/power-query/connect", "Connect"]]);
+  assert.equal(tocTitles({}, "/x").size, 0);
+  assert.equal(fullerTitle("Overview", undefined), "Overview");
+  assert.equal(fullerTitle(undefined, "Overview"), "Overview");
+  assert.equal(fullerTitle("bb", "aa"), "aa", "the same length: always the same one");
+  assert.equal(fullerTitle(undefined, undefined), null);
+});
+
+test("the titles that are kept: only for the pages asked for, from every sidebar, and the old ones of a sidebar that could not be read", () => {
+  const tocs = [
+    { path: "/a", groups: [{ title: [], landing: "/idx/home", pages: ["/idx/1", "/learn/1"] }] },
+    { path: "/b", groups: [{ title: ["G"], landing: null, pages: ["/idx/1", "/idx/2"] }] },
+  ];
+  const read = new Map([["/a", new Map([["/idx/home", "Home"], ["/idx/1", "One"], ["/learn/1", "In the catalog"]])]]);
+  const previous = { "/idx/1": "One, the long name", "/idx/2": "Two", "/idx/gone": "No sidebar has it now" };
+  const wanted = (path) => path.startsWith("/idx/");
+  assert.deepEqual(mergeTitles({ tocs, read, previous, wanted }), { "/idx/1": "One, the long name", "/idx/2": "Two", "/idx/home": "Home" });
+  read.set("/b", new Map([["/idx/1", "Uno"], ["/idx/2", "Two, renamed"]]));
+  assert.deepEqual(mergeTitles({ tocs, read, previous, wanted }), { "/idx/1": "One", "/idx/2": "Two, renamed", "/idx/home": "Home" });
+});
+
 test("something that is not a toc tree is null, not an empty list", () => {
   assert.equal(parseToc(null, "/x"), null);
   assert.equal(parseToc({}, "/x"), null);
@@ -165,6 +203,9 @@ test("the file is sorted by path and carries no derived data; an unreadable or f
   assert.deepEqual(file.tocs.map((t) => t.path), ["/a", "/b"]);
   assert.deepEqual(Object.keys(file.noToc), ["/y", "/z"]);
   assert.equal(file.schemaVersion, 1);
+  assert.deepEqual(file.titles, {}, "a file always says which titles it has");
+  assert.deepEqual(readPrevious({ schemaVersion: 1, tocs: [] }).titles, {}, "a file from before the titles can be built on");
+  assert.deepEqual(readPrevious({ schemaVersion: 1, tocs: [], titles: { "/a": "A" } }).titles, { "/a": "A" });
   assert.equal(readPrevious(null), null);
   assert.equal(readPrevious({ schemaVersion: 2, tocs: [] }), null);
   assert.equal(readPrevious({ schemaVersion: 1, tocs: "x" }), null);

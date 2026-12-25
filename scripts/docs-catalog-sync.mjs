@@ -29,71 +29,37 @@
  */
 
 import { execSync } from "node:child_process";
-import { readFileSync, rmSync, mkdtempSync, readdirSync } from "node:fs";
-import { join, dirname, relative } from "node:path";
+import { rmSync, mkdtempSync } from "node:fs";
+import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { tmpdir } from "node:os";
-import { parseFrontmatter, cleanTitle, stripLiquidTags, buildUrl, resolveTarget, repoUrlPrefixes } from "./lib/docs-helpers.mjs";
+import { repoUrlPrefixes } from "./lib/docs-helpers.mjs";
 import { createHttpClient } from "./lib/docs-http.mjs";
 import { runDocsSync } from "./lib/docs-run.mjs";
+import { GITHUB_DATA, readGithubDocs } from "./lib/github-docs-run.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 
 // Non-Learn sources that are still git repos and are NOT affected by the MicrosoftDocs retirement.
 const GIT_SOURCES = [
   {
-    // Different org (github, not MicrosoftDocs), open-source product docs, Next.js pipeline:
-    // frontmatter uses "intro" instead of "description" and has no ms.service, so "product"
-    // is the top-level content/ folder name. See AGENTS.md.
+    // Different org (github, not MicrosoftDocs), open-source product docs. Titles and intros are Liquid templates and
+    // "product" is the top-level content/ folder name: see scripts/lib/github-docs.mjs and AGENTS.md.
     name: "github-docs",
     repoUrl: "https://github.com/github/docs.git",
     domain: "docs.github.com",
-    descriptionField: "intro",
-    productFromPath: true,
     targets: [{ sourceFolder: "content", baseUrlPath: "" }],
   },
 ];
 
-const SKIP_DIRS = new Set(["includes", "media", "_themes", "breadcrumb", "archive", "zone-pivots", "obj", "v-fake"]);
-
-function walkMarkdownFiles(dir, results = []) {
-  for (const entry of readdirSync(dir, { withFileTypes: true })) {
-    if (SKIP_DIRS.has(entry.name)) continue;
-    const fullPath = join(dir, entry.name);
-    if (entry.isDirectory()) walkMarkdownFiles(fullPath, results);
-    else if (entry.name.endsWith(".md")) results.push(fullPath);
-  }
-  return results;
-}
-
-function processGitSource(repo, entries) {
-  const domain = repo.domain || "learn.microsoft.com";
-  const descriptionField = repo.descriptionField || "description";
+function processGitSource(repo, log) {
   const tmpDir = mkdtempSync(join(tmpdir(), "docs-catalog-"));
   try {
     execSync(`git clone --filter=blob:none --sparse --depth 1 --no-checkout --quiet ${repo.repoUrl} "${tmpDir}"`, { stdio: "inherit" });
-    const sparsePaths = repo.targets.flatMap((t) => [`"${t.sourceFolder}/**/*.md"`, `"${t.sourceFolder}/*.md"`]).join(" ");
-    execSync(`git sparse-checkout set --no-cone ${sparsePaths}`, { cwd: tmpDir, stdio: "inherit" });
+    const patterns = [...repo.targets.flatMap((t) => [`${t.sourceFolder}/**/*.md`, `${t.sourceFolder}/*.md`]), ...GITHUB_DATA];
+    execSync(`git sparse-checkout set --no-cone ${patterns.map((p) => `"${p}"`).join(" ")}`, { cwd: tmpDir, stdio: "inherit" });
     execSync(`git checkout --quiet`, { cwd: tmpDir, stdio: "inherit" });
-    for (const target of repo.targets) {
-      const sourceRoot = join(tmpDir, target.sourceFolder);
-      let added = 0;
-      for (const file of walkMarkdownFiles(sourceRoot)) {
-        const fm = parseFrontmatter(readFileSync(file, "utf-8"));
-        if (!fm || !fm.title || /\bNOINDEX\b/i.test(fm.ROBOTS || "")) continue;
-        const rel = relative(sourceRoot, file).replace(/\\/g, "/");
-        const { baseUrlPath, stripPrefix } = resolveTarget(target, rel);
-        entries.push({
-          title: cleanTitle(stripLiquidTags(fm.title) || fm.title),
-          url: buildUrl(file, sourceRoot, baseUrlPath, domain, stripPrefix),
-          product: repo.productFromPath ? rel.split("/")[0] : fm["ms.service"] || null,
-          subproduct: repo.productFromPath ? null : fm["ms.subservice"] || null,
-          description: stripLiquidTags(fm[descriptionField]),
-        });
-        added++;
-      }
-      console.log(`  ${target.sourceFolder}/ -> ${domain}/${target.baseUrlPath} (${added} entries)`);
-    }
+    return readGithubDocs(tmpDir, repo, log);
   } finally {
     rmSync(tmpDir, { recursive: true, force: true });
   }
@@ -116,12 +82,10 @@ async function gitProvider({ previous, skip, log }) {
       log(`  SKIP_GIT_SOURCES=1 -- carried forward ${carried.length} previous entries`);
       continue;
     }
-    const before = records.length;
     try {
-      processGitSource(repo, records);
+      records.push(...processGitSource(repo, log));
     } catch (err) {
       console.error(`  FAILED: ${err.message} -- carrying forward previous entries`);
-      records.length = before;
       records.push(...carried);
       failed = true;
     }

@@ -156,6 +156,35 @@ test("a request that fails keeps what the folder had and is asked again next run
   }
 });
 
+test("the sidebar's titles are kept for the pages that the catalog has none for, and survive a sidebar that cannot be read", async () => {
+  const t = setup();
+  const catalog = PAGES.map((p) => ({ title: p === "/azure/vm/v1" ? null : "From the page", url: `${BASE}${p}` })).filter((row) => !row.url.endsWith("/v2"));
+  writeFileSync(join(t.dir, "docs-catalog.json"), JSON.stringify(catalog));
+  try {
+    const first = await t.run();
+    assert.equal(first.titles, 2, "a page without a record and a page whose record has no title");
+    assert.deepEqual(t.file().titles, { "/azure/vm/v1": "1", "/azure/vm/v2": "2" });
+    assert.equal(t.status().docsToc.titles, 2);
+    // a new name is a change of the file, although the groups are the same
+    t.answers.set("/azure/vm", tocOf([{ toc_title: "VMs", children: [{ href: "v1", toc_title: "Create a VM" }, { href: "v2", toc_title: "2" }] }]));
+    const renamed = await t.run({ now: D2 });
+    assert.equal(renamed.written, true);
+    assert.equal(t.file().titles["/azure/vm/v1"], "Create a VM");
+    assert.equal(t.file().tocs.find((x) => x.path === "/azure/vm").since, "2026-10-05", "the groups have not changed");
+    // unreadable: the titles stay
+    t.answers.set("/azure/vm", 503);
+    const failed = await t.run({ now: D3, limits: { FAIL_MIN_SAMPLE: 100, BREAKER_MIN: 1000 } });
+    assert.equal(failed.titles, 2);
+    assert.equal(t.file().titles["/azure/vm/v1"], "Create a VM");
+    // the catalog has read the page meanwhile: its own title counts, the sidebar's goes
+    writeFileSync(join(t.dir, "docs-catalog.json"), JSON.stringify([...catalog, { title: "Second", url: `${BASE}/azure/vm/v2` }]));
+    await t.run({ now: D3, limits: { FAIL_MIN_SAMPLE: 100, BREAKER_MIN: 1000 } });
+    assert.deepEqual(Object.keys(t.file().titles), ["/azure/vm/v1"]);
+  } finally {
+    t.cleanup();
+  }
+});
+
 test("failsafe: too many failed requests abort the run and write nothing, not even the heartbeat", async () => {
   const t = setup();
   try {

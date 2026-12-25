@@ -2,7 +2,8 @@
  * Docs sidebar groups: the table of contents ("toc.json") that Learn serves for a folder of documentation
  * pages and that is shown as the left sidebar of every page in it. Pages that sit in the same group of the
  * sidebar are about the same topic ("Add users and groups > Groups" holds both "Manage groups" and "Learn
- * about groups"), so a consumer that finds one of them can find the others. Pure logic (no I/O, no
+ * about groups"), so a consumer that finds one of them can find the others. The sidebar also has a title for every
+ * page, which is all there is for the pages that the catalog holds no metadata of. Pure logic (no I/O, no
  * network); the run is scripts/lib/docs-toc-run.mjs and the file format is in DATA_CONTRACT.md.
  *
  * What a toc file looks like (checked on real folders): `{ items: [ { toc_title, href?, children?, expanded? } ] }`,
@@ -96,6 +97,47 @@ export function parseToc(toc, tocFolder) {
   return groups.filter((g) => g.pages.length > 0 || g.landing).map((g) => ({ title: g.title, landing: g.landing, pages: g.pages }));
 }
 
+/** The title that says more: a page can be "Overview" in one sidebar and "What is Power Query?" in another. */
+export function fullerTitle(a, b) {
+  if (!a || !b) return a || b || null;
+  if (a.length !== b.length) return a.length > b.length ? a : b;
+  return byCodePoint(a, b) <= 0 ? a : b;
+}
+
+/** What a toc calls each of its pages, the pages of its groups included: Map path -> title. */
+export function tocTitles(toc, tocFolder) {
+  const titles = new Map();
+  const walk = (items) => {
+    for (const item of items) {
+      if (!item || typeof item !== "object") continue;
+      const path = resolveTocHref(item.href, tocFolder);
+      const title = typeof item.toc_title === "string" ? item.toc_title.replace(/\s+/g, " ").trim() : "";
+      if (path && title) titles.set(path, fullerTitle(titles.get(path), title));
+      if (Array.isArray(item.children)) walk(item.children);
+    }
+  };
+  if (Array.isArray(toc?.items)) walk(toc.items);
+  return titles;
+}
+
+/**
+ * The titles to store, sorted by path: `{ path: title }` of the pages in `tocs` that `wanted(path)` asks for.
+ *   read      Map folder -> tocTitles() of the tocs that were read in this run
+ *   previous  the titles stored before, for the tocs that could not be read this time
+ */
+export function mergeTitles({ tocs, read, previous = {}, wanted }) {
+  const titles = new Map();
+  for (const toc of tocs) {
+    const pages = toc.groups.flatMap((g) => (g.landing ? [g.landing, ...g.pages] : g.pages));
+    const own = read.get(toc.path) ?? new Map(pages.map((page) => [page, previous[page]]));
+    for (const page of pages) {
+      const title = own.get(page);
+      if (title && wanted(page)) titles.set(page, fullerTitle(titles.get(page), title));
+    }
+  }
+  return Object.fromEntries([...titles].sort((a, b) => byCodePoint(a[0], b[0])));
+}
+
 /** How many distinct pages a list of groups holds (landing pages included). */
 export function countPages(groups) {
   const pages = new Set();
@@ -161,8 +203,8 @@ export function planProbes({ directories, previousTocs, previousNoToc, today, re
   return { refresh: refresh.sort(byCodePoint), probe: probe.sort(byCodePoint), waiting: Math.max(0, candidates.length - probe.length), dropped: dropped.sort(byCodePoint) };
 }
 
-/** The file: tocs and answers sorted by path, nothing derived. */
-export function buildFile({ tocs, noToc, scope, lastChecked }) {
+/** The file: tocs, titles and answers sorted by path, nothing derived. */
+export function buildFile({ tocs, noToc, titles = {}, scope, lastChecked }) {
   const sortedNoToc = {};
   for (const dir of Object.keys(noToc).sort(byCodePoint)) sortedNoToc[dir] = noToc[dir];
   return {
@@ -170,6 +212,7 @@ export function buildFile({ tocs, noToc, scope, lastChecked }) {
     lastChecked,
     scope,
     tocs: [...tocs].sort((a, b) => byCodePoint(a.path, b.path)),
+    titles,
     noToc: sortedNoToc,
   };
 }
@@ -179,7 +222,8 @@ export function readPrevious(file) {
   if (!file || file.schemaVersion !== DOCS_TOC_SCHEMA_VERSION || !Array.isArray(file.tocs)) return null;
   const tocs = file.tocs.filter((t) => t && typeof t.path === "string" && Array.isArray(t.groups));
   const noToc = file.noToc && typeof file.noToc === "object" ? file.noToc : {};
-  return { ...file, tocs, noToc };
+  const titles = file.titles && typeof file.titles === "object" ? file.titles : {};
+  return { ...file, tocs, titles, noToc };
 }
 
 /** The content of a file without the timestamp, for "did anything change". */
