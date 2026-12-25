@@ -5248,14 +5248,6 @@
     "lastSeen": "2026-11-30"
   },
   {
-    "from": "/dynamics365/contact-center/use/copilot-chat-customer-service-data",
-    "to": "/dynamics365/customer-service/use/use-service-agent",
-    "kind": "moved",
-    "status": 301,
-    "firstSeen": "2026-12-24",
-    "lastSeen": "2026-12-24"
-  },
-  {
     "from": "/dynamics365/customer-insights/data/copilot-global-consent",
     "to": "/dynamics365/customer-insights/data/removed-deprecated-features-customer-insights",
     "kind": "moved",
@@ -27124,24 +27116,24 @@
     "to": "/microsoft-365/baseline-security-mode/baseline-security-mode-settings",
     "kind": "moved",
     "status": 301,
-    "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-24"
+    "firstSeen": "2026-12-25",
+    "lastSeen": "2026-12-25"
   },
   {
     "from": "/microsoft-365/tenant/configure-services-and-applications",
     "to": "/microsoft-365/enterprise/configure-services-and-applications",
     "kind": "moved",
     "status": 301,
-    "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-24"
+    "firstSeen": "2026-12-25",
+    "lastSeen": "2026-12-25"
   },
   {
     "from": "/microsoft-365/tenant/microsoft-365-overview",
     "to": "/microsoft-365/enterprise/microsoft-365-overview",
     "kind": "moved",
     "status": 301,
-    "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-24"
+    "firstSeen": "2026-12-25",
+    "lastSeen": "2026-12-25"
   },
   {
     "from": "/microsoft-copilot-studio/add-work-iq",
@@ -27166,6 +27158,22 @@
     "status": 301,
     "firstSeen": "2026-11-09",
     "lastSeen": "2026-11-09"
+  },
+  {
+    "from": "/microsoft-copilot-studio/guidance/conversational-agents-performance-testing-direct-line",
+    "to": "/microsoft-copilot-studio/guidance/conversational-agents-performance-testing",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-25",
+    "lastSeen": "2026-12-25"
+  },
+  {
+    "from": "/microsoft-copilot-studio/guidance/conversational-agents-reference-sample",
+    "to": "/microsoft-copilot-studio/guidance/conversational-agents-performance-testing",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-25",
+    "lastSeen": "2026-12-25"
   },
   {
     "from": "/microsoft-copilot-studio/guidance/cux-disambiguate-intent",
@@ -35320,84 +35328,28 @@
     "lastSeen": "2026-12-07"
   },
   {
-    "from": "/sharepoint/dev/spfx/viva/bot-powered/authn-and-authz-in-bot-powered-aces",
-    "to": "/sharepoint/dev/spfx/use-aadhttpclient",
-    "kind": "moved",
-    "status": 301,
-    "firstSeen": "2026-12-24",
-    "lastSeen": "2026-12-24"
-  },
-  {
-    "from": "/sharepoint/dev/spfx/viva/bot-powered/authn-and-authz-in-bot-powered-aces-entra",
-    "to": "/sharepoint/dev/spfx/use-aadhttpclient",
-    "kind": "moved",
-    "status": 301,
-    "firstSeen": "2026-12-24",
-    "lastSeen": "2026-12-24"
-  },
-  {
-    "from": "/sharepoint/dev/spfx/viva/bot-powered/authn-and-authz-in-bot-powered-aces-magic-code",
-    "to": "/sharepoint/dev/spfx/use-aadhttpclient",
-    "kind": "moved",
-    "status": 301,
-    "firstSeen": "2026-12-24",
-    "lastSeen": "2026-12-24"
-  },
-  {
-    "from": "/sharepoint/dev/spfx/viva/bot-powered/building-your-first-bot-powered-ace",
-    "to": "/sharepoint/dev/spfx/viva/get-started/build-first-sharepoint-adaptive-card-extension",
-    "kind": "moved",
-    "status": 301,
-    "firstSeen": "2026-12-24",
-    "lastSeen": "2026-12-24"
-  },
-  {
-    "from": "/sharepoint/dev/spfx/viva/bot-powered/building-your-first-bot-powered-ace-ttk-ts",
-    "to": "/sharepoint/dev/spfx/viva/get-started/build-first-sharepoint-adaptive-card-extension",
-    "kind": "moved",
-    "status": 301,
-    "firstSeen": "2026-12-24",
-    "lastSeen": "2026-12-24"
-  },
-  {
-    "from": "/sharepoint/dev/spfx/viva/bot-powered/extending-existing-teams-bot",
-    "to": "/sharepoint/dev/spfx/viva/get-started/adaptive-card-extensions-and-teams",
-    "kind": "moved",
-    "status": 301,
-    "firstSeen": "2026-12-24",
-    "lastSeen": "2026-12-24"
-  },
-  {
-    "from": "/sharepoint/dev/spfx/viva/bot-powered/overview-bot-powered-aces",
-    "to": "/sharepoint/dev/spfx/viva/overview-viva-connections",
-    "kind": "moved",
-    "status": 301,
-    "firstSeen": "2026-12-24",
-    "lastSeen": "2026-12-24"
-  },
-  {
-    "from": "/sharepoint/dev/spfx/viva/bot-powered/publish-to-marketplace-overview",
-    "to": "/sharepoint/dev/spfx/publish-to-marketplace-overview",
-    "kind": "moved",
-    "status": 301,
-    "firstSeen": "2026-12-24",
-    "lastSeen": "2026-12-24"
-  },
-  {
-    "from": "/sharepoint/dev/spfx/viva/bot-powered/understanding-bot-powered-aces",
-    "to": "/sharepoint/dev/spfx/viva/overview-viva-connections",
-    "kind": "moved",
-    "status": 301,
-    "firstSeen": "2026-12-24",
-    "lastSeen": "2026-12-24"
-  },
-  {
     "from": "/sharepoint/home-sites-improvements",
     "to": "/sharepoint/homesites/home-sites-improvements",
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-10-12",
     "lastSeen": "2026-10-12"
+  },
+  {
+    "from": "/sharepoint/homesites/manage-spotlight",
+    "to": "/sharepoint/homesites/news-filmstrip-layout",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-25",
+    "lastSeen": "2026-12-25"
+  },
+  {
+    "from": "/sharepoint/homesites/set-up-admin-center",
+    "to": "/sharepoint/homesites/sharepoint-app-in-teams-plan",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-25",
+    "lastSeen": "2026-12-25"
   },
   {
     "from": "/sql/connect/ado-net/connection-events",
@@ -37782,5 +37734,21 @@
     "status": 301,
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-11-30"
+  },
+  {
+    "from": "/windows/deployment/update/wufb-reports-schema-ucdoaggregatedstatus",
+    "to": "/windows/deployment/update/wufb-reports-schema",
+    "kind": "moved",
+    "status": 301,
+    "firstSeen": "2026-12-25",
+    "lastSeen": "2026-12-25"
+  },
+  {
+    "from": "/windows/security/security-foundations",
+    "to": "/windows/security",
+    "kind": "landing",
+    "status": 301,
+    "firstSeen": "2026-12-25",
+    "lastSeen": "2026-12-25"
   }
 ]
