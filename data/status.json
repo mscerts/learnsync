@@ -80,14 +80,15 @@
     "unverified": 0
   },
   "docsToc": {
-    "generatedAt": "2026-12-24T16:51:42.462Z",
-    "runId": "51628634007",
+    "generatedAt": "2026-12-28T20:20:12.520Z",
+    "runId": "52377734019",
     "scope": "relevant",
-    "tocs": 630,
-    "groups": 21215,
-    "pages": 110524,
-    "noToc": 3573,
-    "asked": 633,
+    "tocs": 675,
+    "groups": 22304,
+    "pages": 115056,
+    "titles": 12077,
+    "noToc": 3780,
+    "asked": 931,
     "failed": 1,
     "waiting": 0
   }
