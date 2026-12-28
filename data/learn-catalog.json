@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastChecked": "2026-12-24T14:53:34.551Z",
+  "lastChecked": "2026-12-28T17:53:38.373Z",
   "sourceApi": "https://learn.microsoft.com/api/catalog/?type=modules,units,products,subjects",
   "categoryFilter": [
     "azure",
@@ -54,8 +54,8 @@
     "windows-server",
     "office-word"
   ],
-  "totalModules": 3472,
-  "totalApiModules": 3545,
+  "totalModules": 3478,
+  "totalApiModules": 3551,
   "unitUrlsRefreshedAt": "2026-12-11",
   "modules": [
     {
@@ -2504,6 +2504,43 @@
       "unitSig": "52fb06cb1396de147e6d4ae3cf7ef826f01672b1"
     },
     {
+      "uid": "learn-bizapps.component-model-harness",
+      "title": "Microsoft Copilot harness - Online workshop",
+      "url": "https://learn.microsoft.com/training/modules/component-model-harness/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/component-model-harness",
+      "categories": [
+        "Microsoft Power Platform",
+        "ms-copilot"
+      ],
+      "products": [
+        "Microsoft Power Platform",
+        "microsoft-copilot-studio"
+      ],
+      "subjects": [
+        "chatbots"
+      ],
+      "units": [
+        "Introduction",
+        "Build an agent on the Microsoft Copilot harness",
+        "Ground it with knowledge and tools, then let it choose",
+        "Trace the reasoning loop",
+        "Build a second agent and load a Skill on demand",
+        "Check your knowledge",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/component-model-harness/introduction",
+        "/training/modules/component-model-harness/build-agent-on-microsoft-copilot-harness",
+        "/training/modules/component-model-harness/ground-knowledge-tools",
+        "/training/modules/component-model-harness/trace-reasoning-loop",
+        "/training/modules/component-model-harness/second-vertical-fast-skill-on-demand",
+        "/training/modules/component-model-harness/check",
+        "/training/modules/component-model-harness/summary"
+      ],
+      "lastModified": "2026-12-24T18:09:00+00:00",
+      "unitSig": "ae6dec6949ef3b83d476864632c4f28886dd43ef"
+    },
+    {
       "uid": "learn-bizapps.configure-custom-connectors-api",
       "title": "Configure custom connectors with authenticated APIs in Microsoft Power Platform",
       "url": "https://learn.microsoft.com/training/modules/configure-custom-connectors-api/?WT.mc_id=studentamb_165290",
@@ -2779,6 +2816,70 @@
       ],
       "lastModified": "2026-10-27T17:09:00+00:00",
       "unitSig": "a306e6c1e2f69741081d115d704ee96dbcb750b5"
+    },
+    {
+      "uid": "learn-bizapps.copilot-harness-agent-builder",
+      "title": "Copilot Harness: Agent Builder - Online workshop",
+      "url": "https://learn.microsoft.com/training/modules/copilot-harness-agent-builder/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/copilot-harness-agent-builder",
+      "categories": [
+        "ms-copilot"
+      ],
+      "products": [
+        "ms-copilot"
+      ],
+      "subjects": [
+        "chatbots"
+      ],
+      "units": [
+        "Introduction",
+        "Create a web based learning assistant",
+        "Create a file based sales assistant",
+        "Check your knowledge",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/copilot-harness-agent-builder/introduction",
+        "/training/modules/copilot-harness-agent-builder/create-web-based-learning-assistant",
+        "/training/modules/copilot-harness-agent-builder/create-file-based-sales-assistant",
+        "/training/modules/copilot-harness-agent-builder/check",
+        "/training/modules/copilot-harness-agent-builder/summary"
+      ],
+      "lastModified": "2026-12-24T18:09:00+00:00",
+      "unitSig": "f1edd4b0c74ffd7a087d2e0fda0d73689d54e8f1"
+    },
+    {
+      "uid": "learn-bizapps.copilot-setup",
+      "title": "Copilot setup - Online workshop",
+      "url": "https://learn.microsoft.com/training/modules/copilot-setup/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/copilot-setup",
+      "categories": [
+        "Microsoft Power Platform",
+        "ms-copilot"
+      ],
+      "products": [
+        "Microsoft Power Platform",
+        "microsoft-copilot-studio"
+      ],
+      "subjects": [
+        "chatbots"
+      ],
+      "units": [
+        "Introduction",
+        "Create a solution",
+        "Import MCP servers",
+        "Check your knowledge",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/copilot-setup/introduction",
+        "/training/modules/copilot-setup/create-solution",
+        "/training/modules/copilot-setup/import-mcp-servers",
+        "/training/modules/copilot-setup/check",
+        "/training/modules/copilot-setup/summary"
+      ],
+      "lastModified": "2026-12-24T18:09:00+00:00",
+      "unitSig": "a0aad7643d39e27b2376b4c618f52e21d1080875"
     },
     {
       "uid": "learn-bizapps.copilot-studio-knowledge",
@@ -13276,6 +13377,78 @@
       "unitSig": "93091e3188fdd34998ad7caf0c134fef97b41f12"
     },
     {
+      "uid": "learn-bizapps.standard-harness-component-model",
+      "title": "Standard harness: Component model - Online workshop",
+      "url": "https://learn.microsoft.com/training/modules/standard-harness-component-model/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/standard-harness-component-model",
+      "categories": [
+        "Microsoft Power Platform",
+        "ms-copilot"
+      ],
+      "products": [
+        "Microsoft Power Platform",
+        "microsoft-copilot-studio"
+      ],
+      "subjects": [
+        "chatbots"
+      ],
+      "units": [
+        "Introduction",
+        "Create and configure your first agent",
+        "Build custom topics for structured conversations",
+        "Enhance agent intelligence with knowledge sources",
+        "Check your knowledge",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/standard-harness-component-model/introduction",
+        "/training/modules/standard-harness-component-model/create-configure-first-agent",
+        "/training/modules/standard-harness-component-model/build-custom-topics-for-structured-conversations",
+        "/training/modules/standard-harness-component-model/enhance-agent-intelligence-with-knowledge-sources",
+        "/training/modules/standard-harness-component-model/check",
+        "/training/modules/standard-harness-component-model/summary"
+      ],
+      "lastModified": "2026-12-24T18:09:00+00:00",
+      "unitSig": "3ad2a02d5050c9df095684913dceaf5f1c337db2"
+    },
+    {
+      "uid": "learn-bizapps.standard-harness-tools-variables",
+      "title": "Standard harness: Tools and variables - Online workshop",
+      "url": "https://learn.microsoft.com/training/modules/standard-harness-tools-variables/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/standard-harness-tools-variables",
+      "categories": [
+        "Microsoft Power Platform",
+        "ms-copilot"
+      ],
+      "products": [
+        "Microsoft Power Platform",
+        "microsoft-copilot-studio"
+      ],
+      "subjects": [
+        "chatbots"
+      ],
+      "units": [
+        "Introduction",
+        "Extend your agent with tools",
+        "Work with variables",
+        "Create and orchestrate child agents",
+        "Deploy your agent across channels (optional)",
+        "Check your knowledge",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/standard-harness-tools-variables/introduction",
+        "/training/modules/standard-harness-tools-variables/extend-agent-with-tools",
+        "/training/modules/standard-harness-tools-variables/work-with-variables",
+        "/training/modules/standard-harness-tools-variables/create-orchestrate-child-agents",
+        "/training/modules/standard-harness-tools-variables/optional-deploy-your-agent-across-channels",
+        "/training/modules/standard-harness-tools-variables/check",
+        "/training/modules/standard-harness-tools-variables/summary"
+      ],
+      "lastModified": "2026-12-24T18:09:00+00:00",
+      "unitSig": "1b3aa2e0da7b66346bbc74c393cb73948377cdec"
+    },
+    {
       "uid": "learn-bizapps.streamline-processes",
       "title": "Streamline SharePoint processes with Power Automate",
       "url": "https://learn.microsoft.com/training/modules/streamline-processes/?WT.mc_id=studentamb_165290",
@@ -15138,6 +15311,41 @@
       ],
       "lastModified": "2026-10-27T17:09:00+00:00",
       "unitSig": "6cfbb2ae65fa3bd871cf338b40029f7438c778e6"
+    },
+    {
+      "uid": "learn-bizapps.workflows",
+      "title": "Workflows - Online workshop",
+      "url": "https://learn.microsoft.com/training/modules/workflows/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/workflows",
+      "categories": [
+        "Microsoft Power Platform",
+        "ms-copilot"
+      ],
+      "products": [
+        "Microsoft Power Platform",
+        "microsoft-copilot-studio"
+      ],
+      "subjects": [
+        "chatbots"
+      ],
+      "units": [
+        "Introduction",
+        "Set up the Order Management Workflow",
+        "Use Microsoft 365 Copilot and add a human in the loop",
+        "Build an inline agent for inventory management",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/workflows/introduction",
+        "/training/modules/workflows/set-up-order-management-workflow",
+        "/training/modules/workflows/copilot-human-review",
+        "/training/modules/workflows/build-inline-agent-for-inventory-management",
+        "/training/modules/workflows/check",
+        "/training/modules/workflows/summary"
+      ],
+      "lastModified": "2026-12-24T18:09:00+00:00",
+      "unitSig": "60e7393f78ab33494a17be155fd4ae13852e9fbc"
     },
     {
       "uid": "learn-bizapps.write-data",
