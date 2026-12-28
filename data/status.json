@@ -63,20 +63,20 @@
     }
   },
   "moduleLinks": {
-    "generatedAt": "2026-12-24T15:54:29.870Z",
-    "runId": "51619191584",
+    "generatedAt": "2026-12-28T19:25:02.343Z",
+    "runId": "52368140784",
     "scope": "courses",
     "modules": 1355,
     "withLinks": 932,
     "links": 5082,
-    "fetched": 45,
+    "fetched": 0,
     "failed": 0,
     "noUnits": 0,
     "waiting": 0,
     "fullRefreshAt": "2026-12-17",
-    "probed": 6,
-    "rewritten": 9,
-    "dropped": 3,
+    "probed": 0,
+    "rewritten": 0,
+    "dropped": 0,
     "unverified": 0
   },
   "docsToc": {

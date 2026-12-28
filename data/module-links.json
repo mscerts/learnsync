@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-24T15:54:29.870Z",
+  "lastChecked": "2026-12-28T19:25:02.343Z",
   "scope": "courses",
   "fullRefreshAt": "2026-12-17",
   "modules": [
@@ -288,8 +288,7 @@
           "kind": "docs",
           "path": "/semantic-kernel/concepts/vector-store-connectors",
           "text": "Semantic Kernel Vector Store documentation",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         }
       ]
     },
@@ -433,8 +432,7 @@
           "kind": "docs",
           "path": "/agents/architecture/multi-agent-patterns",
           "text": "Multi-agent orchestration patterns",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "external",
@@ -551,8 +549,7 @@
           "path": "/azure/cosmos-db/security",
           "text": "Azure Cosmos DB data encryption and isolation",
           "section": "Learn more",
-          "was": "/azure/cosmos-db/database-security",
-          "checked": "2026-12-24"
+          "was": "/azure/cosmos-db/database-security"
         }
       ]
     },
@@ -1006,15 +1003,13 @@
           "kind": "docs",
           "path": "/ai-builder/use-a-custom-prompt-in-flow",
           "text": "Use your prompt in Power Automate",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
           "path": "/ai-builder/use-a-custom-prompt-in-app",
           "text": "Use your prompt in Power Apps",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -1375,8 +1370,7 @@
           "path": "/kusto/query/kql-quick-reference",
           "text": "KQL quick reference",
           "section": "Learn more",
-          "was": "/azure/data-explorer/kql-quick-reference",
-          "checked": "2026-12-17"
+          "was": "/azure/data-explorer/kql-quick-reference"
         },
         {
           "kind": "external",
@@ -1719,16 +1713,14 @@
           "path": "/cosmos-db/query/join",
           "text": "Joins in Azure Cosmos DB",
           "section": "Learn more",
-          "was": "/azure/cosmos-db/sql/sql-query-join",
-          "checked": "2026-12-17"
+          "was": "/azure/cosmos-db/sql/sql-query-join"
         },
         {
           "kind": "docs",
           "path": "/cosmos-db/query/subquery",
           "text": "SQL subquery examples for Azure Cosmos DB",
           "section": "Learn more",
-          "was": "/azure/cosmos-db/sql/sql-query-subquery",
-          "checked": "2026-12-17"
+          "was": "/azure/cosmos-db/sql/sql-query-subquery"
         }
       ]
     },
@@ -2720,16 +2712,14 @@
           "path": "/plugins/agent-builder-build-agents",
           "text": "Build agents in Agent Builder",
           "section": "Continue maintaining the agent",
-          "was": "/microsoft-365/copilot/extensibility/agent-builder-build-agents",
-          "checked": "2026-12-21"
+          "was": "/microsoft-365/copilot/extensibility/agent-builder-build-agents"
         },
         {
           "kind": "docs",
           "path": "/plugins/agent-builder-share-manage-agents",
           "text": "Share and manage agents",
           "section": "Continue maintaining the agent",
-          "was": "/microsoft-365/copilot/extensibility/agent-builder-share-manage-agents",
-          "checked": "2026-12-21"
+          "was": "/microsoft-365/copilot/extensibility/agent-builder-share-manage-agents"
         },
         {
           "kind": "docs",
@@ -2772,8 +2762,7 @@
           "kind": "docs",
           "path": "/kusto/query/kql-quick-reference",
           "text": "KQL quick reference",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "external",
@@ -2833,50 +2822,43 @@
           "kind": "docs",
           "path": "/connectors/custom-connectors",
           "text": "Custom connectors overview",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
           "path": "/connectors/custom-connectors/define-openapi-definition",
           "text": "Create a custom connector from an OpenAPI definition",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
           "path": "/connectors/custom-connectors/connection-parameters",
           "text": "Specify connection parameters",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
           "path": "/connectors/custom-connectors/azure-active-directory-authentication",
           "text": "Authenticate your API and connector with Microsoft Entra ID",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
           "path": "/connectors/custom-connectors/policy-templates",
           "text": "Policy overview",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
           "path": "/connectors/custom-connectors/openapi-extensions",
           "text": "Create a custom connector with an OpenAPI extension",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
           "path": "/connectors/custom-connectors/write-code",
           "text": "Use custom code in a custom connector",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         }
       ]
     },
@@ -2899,8 +2881,7 @@
           "path": "/cosmos-db/query",
           "text": "Getting started with SQL queries in Azure Cosmos DB",
           "section": "Additional resources",
-          "was": "/azure/cosmos-db/nosql/query/getting-started",
-          "checked": "2026-12-17"
+          "was": "/azure/cosmos-db/nosql/query/getting-started"
         },
         {
           "kind": "docs",
@@ -3142,8 +3123,7 @@
           "kind": "docs",
           "path": "/microsoft-agent-365/overview",
           "text": "Microsoft Agent 365 overview",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         }
       ]
     },
@@ -3241,8 +3221,7 @@
           "path": "/plugins/overview-declarative-agent",
           "text": "Declarative agents for Microsoft 365 Copilot overview",
           "section": "Learn more",
-          "was": "/microsoft-365-copilot/extensibility/overview-declarative-agent",
-          "checked": "2026-12-17"
+          "was": "/microsoft-365-copilot/extensibility/overview-declarative-agent"
         },
         {
           "kind": "docs",
@@ -5795,22 +5774,19 @@
           "kind": "docs",
           "path": "/windows-365",
           "text": "Windows 365 documentation",
-          "section": "lead",
-          "checked": "2026-12-21"
+          "section": "lead"
         },
         {
           "kind": "docs",
           "path": "/windows-365/enterprise/create-provisioning-policy",
           "text": "Create provisioning policies for Windows 365",
-          "section": "lead",
-          "checked": "2026-12-21"
+          "section": "lead"
         },
         {
           "kind": "docs",
           "path": "/windows-365/enterprise/report-cloud-pc-connection-quality",
           "text": "Monitor Cloud PC performance and connection quality",
-          "section": "lead",
-          "checked": "2026-12-21"
+          "section": "lead"
         }
       ]
     },
@@ -7390,8 +7366,7 @@
           "path": "/kusto/query/kql-quick-reference",
           "text": "KQL quick reference | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/data-explorer/kql-quick-reference",
-          "checked": "2026-12-17"
+          "was": "/azure/data-explorer/kql-quick-reference"
         },
         {
           "kind": "external",
@@ -7586,15 +7561,13 @@
           "kind": "docs",
           "path": "/microsoft-agent-365/get-started",
           "text": "Get started with Microsoft Agent 365",
-          "section": "Learn more",
-          "checked": "2026-12-21"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
           "path": "/microsoft-agent-365/admin/agent-actions",
           "text": "Governance and lifecycle actions for agents",
-          "section": "Learn more",
-          "checked": "2026-12-21"
+          "section": "Learn more"
         }
       ]
     },
@@ -8317,8 +8290,7 @@
           "path": "/semantic-kernel/overview",
           "text": "Prompt engineering overview | Microsoft Learn",
           "section": "Other resources",
-          "was": "/semantic-kernel/prompts",
-          "checked": "2026-12-17"
+          "was": "/semantic-kernel/prompts"
         },
         {
           "kind": "training",
@@ -8601,8 +8573,7 @@
           "kind": "docs",
           "path": "/graph/permissions-reference",
           "text": "Microsoft Graph permissions reference",
-          "section": "Learn more",
-          "checked": "2026-12-21"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -8616,24 +8587,21 @@
           "path": "/microsoft-agent-365/admin/agent-registry-overview",
           "text": "Agent Registry in Microsoft 365 admin center",
           "section": "Learn more",
-          "was": "/microsoft-365/admin/manage/agent-registry",
-          "checked": "2026-12-24"
+          "was": "/microsoft-365/admin/manage/agent-registry"
         },
         {
           "kind": "docs",
           "path": "/microsoft-agent-365/admin/agent-details",
           "text": "Understand agent details in Microsoft 365 admin center",
           "section": "Learn more",
-          "was": "/microsoft-365/admin/manage/agent-details",
-          "checked": "2026-12-24"
+          "was": "/microsoft-365/admin/manage/agent-details"
         },
         {
           "kind": "docs",
           "path": "/microsoft-agent-365/admin/agent-roles-perms",
           "text": "Agent management roles and permissions in Microsoft 365 admin center",
           "section": "Learn more",
-          "was": "/microsoft-365/admin/manage/agent-roles-perms",
-          "checked": "2026-12-24"
+          "was": "/microsoft-365/admin/manage/agent-roles-perms"
         }
       ]
     },
@@ -8862,8 +8830,7 @@
           "kind": "docs",
           "path": "/dax/dax-overview",
           "text": "Introduction to DAX in Power BI",
-          "section": "lead",
-          "checked": "2026-12-17"
+          "section": "lead"
         }
       ]
     },
@@ -10238,8 +10205,7 @@
           "kind": "docs",
           "path": "/ai-builder",
           "text": "AI Builder documentation",
-          "section": "Additional resources",
-          "checked": "2026-12-17"
+          "section": "Additional resources"
         },
         {
           "kind": "docs",
@@ -10319,8 +10285,7 @@
           "path": "/compliance/assurance/stp-get-started",
           "text": "Get started with the Microsoft Service Trust Portal",
           "section": "Learn more",
-          "was": "/microsoft-365/compliance/get-started-with-service-trust-portal",
-          "checked": "2026-12-17"
+          "was": "/microsoft-365/compliance/get-started-with-service-trust-portal"
         },
         {
           "kind": "external",
@@ -11893,8 +11858,7 @@
           "kind": "docs",
           "path": "/compliance/regulatory/offering-home",
           "text": "Microsoft compliance offerings",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         }
       ]
     },
@@ -12360,8 +12324,7 @@
           "kind": "docs",
           "path": "/ai-builder/overview",
           "text": "AI Builder overview",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -12677,8 +12640,7 @@
           "kind": "docs",
           "path": "/devops/deliver/what-are-microservices",
           "text": "What are Microservices?",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -13145,8 +13107,7 @@
           "kind": "docs",
           "path": "/microsoft-agent-365/builder/overview",
           "text": "Microsoft Agent 365 overview",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -13745,15 +13706,13 @@
           "kind": "docs",
           "path": "/agents/architecture/multi-agent-orchestrator-sub-agent",
           "text": "Orchestrator and subagent multi-agent patterns",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
           "path": "/agents/architecture/multi-agent-workflow-oriented",
           "text": "Workflow-oriented multi-agent patterns",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -13861,8 +13820,7 @@
           "kind": "docs",
           "path": "/cosmos-db/query/computed-properties",
           "text": "Computed properties",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -13961,8 +13919,7 @@
           "kind": "docs",
           "path": "/connectors/custom-connectors",
           "text": "Custom connectors",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -14758,8 +14715,7 @@
           "kind": "docs",
           "path": "/windows/security/identity-protection/credential-guard",
           "text": "Credential Guard overview",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -15264,8 +15220,7 @@
           "path": "/devops/devsecops/enable-devsecops-azure-github",
           "text": "DevSecOps with GitHub Security - Azure Architecture Center",
           "section": "Learn more",
-          "was": "/azure/architecture/solution-ideas/articles/devsecops-in-github",
-          "checked": "2026-12-17"
+          "was": "/azure/architecture/solution-ideas/articles/devsecops-in-github"
         },
         {
           "kind": "docs",
@@ -16111,8 +16066,7 @@
           "kind": "docs",
           "path": "/windows/security/operating-system-security/device-management/windows-security-configuration-framework/security-compliance-toolkit-10",
           "text": "Security Compliance Toolkit and baselines - Windows Security",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -18222,8 +18176,7 @@
           "path": "/microsoft-365-apps/updates/change-update-channels",
           "text": "Change the update channel of Microsoft 365 Apps to enable Copilot",
           "section": "Learn more",
-          "was": "/microsoft-365-apps/updates/change-channel-for-copilot",
-          "checked": "2026-12-21"
+          "was": "/microsoft-365-apps/updates/change-channel-for-copilot"
         },
         {
           "kind": "docs",
@@ -18945,8 +18898,7 @@
           "kind": "docs",
           "path": "/agents/agent-evaluation",
           "text": "Design and operationalize agent evaluation",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -20940,8 +20892,7 @@
           "kind": "docs",
           "path": "/devops/deliver/what-is-infrastructure-as-code",
           "text": "What is Infrastructure as Code? - Azure DevOps | Microsoft Learn",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -21639,8 +21590,7 @@
           "kind": "docs",
           "path": "/devops/plan/how-microsoft-plans-devops",
           "text": "How Microsoft plans efficient workloads with DevOps - Azure DevOps | Microsoft Learn",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -21653,8 +21603,7 @@
           "kind": "docs",
           "path": "/devops/develop/how-microsoft-develops-devops",
           "text": "How Microsoft develops modern software with DevOps - Azure DevOps | Microsoft Learn",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -21800,15 +21749,13 @@
           "kind": "docs",
           "path": "/windows-365/overview",
           "text": "What is Windows 365?",
-          "section": "lead",
-          "checked": "2026-12-21"
+          "section": "lead"
         },
         {
           "kind": "docs",
           "path": "/windows-365",
           "text": "Windows 365 documentation",
-          "section": "lead",
-          "checked": "2026-12-21"
+          "section": "lead"
         },
         {
           "kind": "docs",
@@ -21821,15 +21768,13 @@
           "kind": "docs",
           "path": "/windows-365/enterprise",
           "text": "Windows 365 Enterprise documentation",
-          "section": "lead",
-          "checked": "2026-12-21"
+          "section": "lead"
         },
         {
           "kind": "docs",
           "path": "/windows-365/business",
           "text": "Windows 365 Business documentation",
-          "section": "lead",
-          "checked": "2026-12-21"
+          "section": "lead"
         },
         {
           "kind": "docs",
@@ -22189,8 +22134,7 @@
           "path": "/power-query/query-folding-basics",
           "text": "Query folding in Power Query",
           "section": "Learn more",
-          "was": "/power-query/power-query-folding",
-          "checked": "2026-12-17"
+          "was": "/power-query/power-query-folding"
         }
       ]
     },
@@ -22480,8 +22424,7 @@
           "path": "/plugins/agent-template-writing-coach",
           "text": "Writing Coach agent template",
           "section": "Additional reading",
-          "was": "/microsoft-365/copilot/extensibility/agent-template-writing-coach",
-          "checked": "2026-12-21"
+          "was": "/microsoft-365/copilot/extensibility/agent-template-writing-coach"
         }
       ]
     },
@@ -22976,8 +22919,7 @@
           "kind": "docs",
           "path": "/connectors/custom-connectors",
           "text": "Custom connectors overview",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -24750,8 +24692,7 @@
           "kind": "docs",
           "path": "/ai-builder/form-processing-model-overview",
           "text": "Document processing model overview (AI Builder)",
-          "section": "Further resources",
-          "checked": "2026-12-17"
+          "section": "Further resources"
         },
         {
           "kind": "docs",
@@ -25368,8 +25309,7 @@
           "kind": "docs",
           "path": "/devops/operate/progressive-experimentation-feature-flags",
           "text": "Progressive experimentation with feature flags - Azure DevOps | Microsoft Learn",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -25402,8 +25342,7 @@
           "kind": "docs",
           "path": "/devops/operate/progressive-experimentation-feature-flags",
           "text": "Progressive experimentation with feature flags - Azure DevOps | Microsoft Learn",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         }
       ]
     },
@@ -26031,15 +25970,13 @@
           "kind": "docs",
           "path": "/cosmos-db/query/vectordistance",
           "text": "VectorDistance system function",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
           "path": "/cosmos-db/query/fulltextscore",
           "text": "FullTextScore system function",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -26514,22 +26451,19 @@
           "kind": "docs",
           "path": "/cosmos-db/query/rrf",
           "text": "RRF system function",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
           "path": "/cosmos-db/query/order-by-rank",
           "text": "ORDER BY RANK clause",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
           "path": "/cosmos-db/query/vectordistance",
           "text": "VectorDistance system function",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -27549,8 +27483,7 @@
           "kind": "docs",
           "path": "/devops/deliver/what-is-continuous-delivery",
           "text": "What is Continuous Delivery? - Azure DevOps | Microsoft Learn",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         }
       ]
     },
@@ -27606,40 +27539,35 @@
           "path": "/kusto/query/kql-quick-reference",
           "text": "KQL quick reference | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/data-explorer/kql-quick-reference",
-          "checked": "2026-12-17"
+          "was": "/azure/data-explorer/kql-quick-reference"
         },
         {
           "kind": "docs",
           "path": "/kusto/query/tutorials/learn-common-operators",
           "text": "Tutorial: Use Kusto queries in Azure Data Explorer and Azure Monitor | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/data-explorer/kusto/query/tutorial",
-          "checked": "2026-12-17"
+          "was": "/azure/data-explorer/kusto/query/tutorial"
         },
         {
           "kind": "docs",
           "path": "/kusto/query",
           "text": "Kusto Query Language (KQL) overview | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/data-explorer/kusto/query",
-          "checked": "2026-12-17"
+          "was": "/azure/data-explorer/kusto/query"
         },
         {
           "kind": "docs",
           "path": "/kusto/query/time-series-analysis",
           "text": "Time series analysis in Azure Data Explorer | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/data-explorer/time-series-analysis",
-          "checked": "2026-12-17"
+          "was": "/azure/data-explorer/time-series-analysis"
         },
         {
           "kind": "docs",
           "path": "/kusto/query/best-practices",
           "text": "KQL best practices | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/data-explorer/kusto/query/best-practices",
-          "checked": "2026-12-17"
+          "was": "/azure/data-explorer/kusto/query/best-practices"
         },
         {
           "kind": "docs",
@@ -27740,8 +27668,7 @@
           "path": "/cosmos-db/query/vectordistance",
           "text": "VectorDistance system function",
           "section": "Additional resources",
-          "was": "/azure/cosmos-db/nosql/query/vectordistance",
-          "checked": "2026-12-17"
+          "was": "/azure/cosmos-db/nosql/query/vectordistance"
         },
         {
           "kind": "docs",
@@ -27948,15 +27875,13 @@
           "path": "/windows/security/application-security/application-control/app-control-for-business/appcontrol",
           "text": "Application control",
           "section": "Learn more",
-          "was": "/windows/security/application-security/application-control/windows-defender-application-control/wdac",
-          "checked": "2026-12-17"
+          "was": "/windows/security/application-security/application-control/windows-defender-application-control/wdac"
         },
         {
           "kind": "docs",
           "path": "/windows/security/hardware-security",
           "text": "Hardware-based security",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -27990,8 +27915,7 @@
           "kind": "docs",
           "path": "/windows/security/operating-system-security/network-security/windows-firewall",
           "text": "Network firewall",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "external",
@@ -29606,8 +29530,7 @@
           "path": "/plugins/orchestrator",
           "text": "Overview of the Microsoft Copilot orchestrator",
           "section": "Learn more",
-          "was": "/microsoft-365-copilot/extensibility/orchestrator",
-          "checked": "2026-12-17"
+          "was": "/microsoft-365-copilot/extensibility/orchestrator"
         },
         {
           "kind": "docs",
@@ -29891,8 +29814,7 @@
           "kind": "docs",
           "path": "/graph/security-concept-overview",
           "text": "Microsoft Graph Security API overview",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         }
       ]
     },
@@ -30058,8 +29980,7 @@
           "kind": "docs",
           "path": "/devops/deliver/what-are-microservices",
           "text": "What are Microservices? - Azure DevOps | Microsoft Learn",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -30087,8 +30008,7 @@
           "kind": "docs",
           "path": "/devops/what-is-devops",
           "text": "What is DevOps? - Azure DevOps | Microsoft Learn",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "external",
@@ -30329,8 +30249,7 @@
           "path": "/devops/devsecops/enable-devsecops-azure-github",
           "text": "Enable DevSecOps with Azure and GitHub - DevSecOps | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/devops/devsecops",
-          "checked": "2026-12-17"
+          "was": "/azure/devops/devsecops"
         },
         {
           "kind": "docs",
@@ -31152,8 +31071,7 @@
           "kind": "docs",
           "path": "/microsoft-agent-365/overview",
           "text": "Microsoft Agent 365 overview",
-          "section": "Apply your learning",
-          "checked": "2026-12-17"
+          "section": "Apply your learning"
         }
       ]
     },
@@ -31835,8 +31753,7 @@
           "kind": "docs",
           "path": "/devops/develop/how-microsoft-develops-devops",
           "text": "How Microsoft develops modern software with DevOps - Azure DevOps | Microsoft Learn",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -32054,8 +31971,7 @@
           "kind": "docs",
           "path": "/windows/security/identity-protection/hello-for-business",
           "text": "Configure Windows Hello for Business",
-          "section": "Additional resources",
-          "checked": "2026-12-17"
+          "section": "Additional resources"
         },
         {
           "kind": "docs",
@@ -32630,8 +32546,7 @@
           "path": "/windows/security/identity-protection/credential-guard/configure",
           "text": "Credential Guard",
           "section": "Learn more",
-          "was": "/windows/security/identity-protection/credential-guard/credential-guard-manage",
-          "checked": "2026-12-17"
+          "was": "/windows/security/identity-protection/credential-guard/credential-guard-manage"
         }
       ]
     },
@@ -32990,8 +32905,7 @@
           "kind": "docs",
           "path": "/windows/security/identity-protection/hello-for-business",
           "text": "Windows Hello for Business overview",
-          "section": "Resources",
-          "checked": "2026-12-17"
+          "section": "Resources"
         },
         {
           "kind": "docs",
@@ -33187,8 +33101,7 @@
           "kind": "docs",
           "path": "/windows/deployment/windows-autopatch/overview/windows-autopatch-overview",
           "text": "Windows Autopatch service overview",
-          "section": "Further resources",
-          "checked": "2026-12-21"
+          "section": "Further resources"
         },
         {
           "kind": "docs",
@@ -33200,8 +33113,7 @@
           "kind": "docs",
           "path": "/windows/deployment/update/waas-configure-wufb",
           "text": "Windows Update for Business deployment guide",
-          "section": "Further resources",
-          "checked": "2026-12-21"
+          "section": "Further resources"
         },
         {
           "kind": "docs",
@@ -33468,8 +33380,7 @@
           "path": "/kusto/query/tutorials/learn-common-operators",
           "text": "Tutorial: Use Kusto queries (Azure Monitor)",
           "section": "Learn more",
-          "was": "/azure/data-explorer/kusto/query/tutorial",
-          "checked": "2026-12-17"
+          "was": "/azure/data-explorer/kusto/query/tutorial"
         }
       ]
     },
@@ -34043,8 +33954,7 @@
           "kind": "docs",
           "path": "/kusto/query",
           "text": "Kusto Query Language in Microsoft Sentinel",
-          "section": "lead",
-          "checked": "2026-12-17"
+          "section": "lead"
         },
         {
           "kind": "docs",
@@ -34683,8 +34593,7 @@
           "kind": "docs",
           "path": "/kusto/query",
           "text": "Kusto Query Language (KQL) overview",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -35453,8 +35362,7 @@
           "path": "/kusto/query/kql-quick-reference",
           "text": "KQL quick reference",
           "section": "Learn more",
-          "was": "/azure/data-explorer/kql-quick-reference",
-          "checked": "2026-12-17"
+          "was": "/azure/data-explorer/kql-quick-reference"
         }
       ]
     },
@@ -35698,8 +35606,7 @@
           "kind": "docs",
           "path": "/agents/architecture",
           "text": "Architecting agent solutions",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -35717,8 +35624,7 @@
           "kind": "docs",
           "path": "/agents/architecture/checklist-agent-architecture",
           "text": "Checklist for initiating agentic architecture discussions",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         }
       ]
     },
@@ -36026,8 +35932,7 @@
           "kind": "docs",
           "path": "/graph/tutorial-accessreviews-securitygroup",
           "text": "Review access to security groups using access reviews APIs",
-          "section": "Resources",
-          "checked": "2026-12-17"
+          "section": "Resources"
         }
       ]
     },
@@ -36176,8 +36081,7 @@
           "path": "/windows/security/operating-system-security/network-security/vpn/vpn-office-365-optimization",
           "text": "Optimizing Office 365 traffic for remote workers with the native Windows 10 VPN client",
           "section": "Resources",
-          "was": "/windows/security/identity-protection/vpn/vpn-office-365-optimization",
-          "checked": "2026-12-21"
+          "was": "/windows/security/identity-protection/vpn/vpn-office-365-optimization"
         },
         {
           "kind": "docs",
@@ -36633,8 +36537,7 @@
           "path": "/plugins/agent-template-idea-coach",
           "text": "Plan your presentation with Idea Coach",
           "section": "Additional reading",
-          "was": "/microsoft-365/copilot/extensibility/agent-template-idea-coach",
-          "checked": "2026-12-21"
+          "was": "/microsoft-365/copilot/extensibility/agent-template-idea-coach"
         },
         {
           "kind": "external",
@@ -37969,36 +37872,31 @@
           "kind": "docs",
           "path": "/cosmos-db/query",
           "text": "Query language reference for Azure Cosmos DB for NoSQL",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
           "path": "/cosmos-db/query/subquery",
           "text": "Subqueries in Azure Cosmos DB for NoSQL",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
           "path": "/cosmos-db/query/join",
           "text": "Self-joins in Azure Cosmos DB for NoSQL",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
           "path": "/cosmos-db/query/pagination",
           "text": "Pagination in Azure Cosmos DB for NoSQL",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
           "path": "/cosmos-db/query/parameterized-queries",
           "text": "Parameterized queries in Azure Cosmos DB for NoSQL",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -38026,16 +37924,14 @@
           "path": "/cosmos-db/query",
           "text": "Getting started with SQL queries",
           "section": "Learn more",
-          "was": "/azure/cosmos-db/sql/sql-query-getting-started",
-          "checked": "2026-12-17"
+          "was": "/azure/cosmos-db/sql/sql-query-getting-started"
         },
         {
           "kind": "docs",
           "path": "/cosmos-db/query/functions",
           "text": "System functions (Azure Cosmos DB)",
           "section": "Learn more",
-          "was": "/azure/cosmos-db/sql/sql-query-system-functions",
-          "checked": "2026-12-17"
+          "was": "/azure/cosmos-db/sql/sql-query-system-functions"
         }
       ]
     },
@@ -38083,15 +37979,13 @@
           "kind": "docs",
           "path": "/kusto/query",
           "text": "Kusto Query Language (KQL) overview",
-          "section": "lead",
-          "checked": "2026-12-17"
+          "section": "lead"
         },
         {
           "kind": "docs",
           "path": "/kusto/query/best-practices",
           "text": "Kusto Query Language best practices",
-          "section": "lead",
-          "checked": "2026-12-17"
+          "section": "lead"
         }
       ]
     },
@@ -38664,22 +38558,19 @@
           "kind": "docs",
           "path": "/dax/username-function-dax",
           "text": "USERNAME",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
           "path": "/dax/userprincipalname-function-dax",
           "text": "USERPRINCIPALNAME",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
           "path": "/dax/customdata-function-dax",
           "text": "CUSTOMDATA",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "docs",
@@ -39508,8 +39399,7 @@
           "path": "/windows/security/hardware-security/tpm/trusted-platform-module-overview",
           "text": "Trusted Platform Module Technology Overview",
           "section": "Learn more",
-          "was": "/windows/security/information-protection/tpm/trusted-platform-module-overview",
-          "checked": "2026-12-17"
+          "was": "/windows/security/information-protection/tpm/trusted-platform-module-overview"
         },
         {
           "kind": "docs",
@@ -39628,8 +39518,7 @@
           "path": "/windows/security/identity-protection/credential-guard/configure",
           "text": "Credential Guard",
           "section": "Resources",
-          "was": "/windows/security/identity-protection/credential-guard/credential-guard-manage",
-          "checked": "2026-12-17"
+          "was": "/windows/security/identity-protection/credential-guard/credential-guard-manage"
         }
       ]
     },
@@ -41374,8 +41263,7 @@
           "kind": "docs",
           "path": "/windows/security/application-security/application-control/app-control-for-business/applocker/applocker-overview",
           "text": "AppLocker overview",
-          "section": "Further reading",
-          "checked": "2026-12-17"
+          "section": "Further reading"
         },
         {
           "kind": "docs",
@@ -41796,8 +41684,7 @@
           "path": "/plugins/manage",
           "text": "Manage agents for Microsoft 365 Copilot",
           "section": "Resources for further learning",
-          "was": "/microsoft-365-copilot/extensibility/manage",
-          "checked": "2026-12-17"
+          "was": "/microsoft-365-copilot/extensibility/manage"
         },
         {
           "kind": "external",
@@ -43000,8 +42887,7 @@
           "kind": "docs",
           "path": "/kusto/query/kql-quick-reference",
           "text": "KQL quick reference",
-          "section": "Learn more",
-          "checked": "2026-12-17"
+          "section": "Learn more"
         },
         {
           "kind": "external",
