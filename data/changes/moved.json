@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T15:22:46.367Z",
+  "generatedAt": "2026-12-31T16:01:31.914Z",
   "sources": {
     "learn": "2026-12-31T15:22:46.367Z",
-    "docs": "2026-12-28T18:43:28.917Z"
+    "docs": "2026-12-31T16:01:31.914Z"
   },
   "entries": [
     {
@@ -7489,8 +7489,8 @@
       "to": "/dynamics365/customer-service/use/use-service-agent",
       "title": null,
       "parent": null,
-      "firstSeen": "2026-12-28",
-      "lastVerified": "2026-12-28",
+      "firstSeen": "2026-12-31",
+      "lastVerified": "2026-12-31",
       "evidence": "docs-redirect",
       "status": 301
     },
@@ -30695,7 +30695,7 @@
       "title": null,
       "parent": null,
       "firstSeen": "2026-12-28",
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2026-12-31",
       "evidence": "docs-redirect",
       "status": 301
     },

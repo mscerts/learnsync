@@ -5252,8 +5252,8 @@
     "to": "/dynamics365/customer-service/use/use-service-agent",
     "kind": "moved",
     "status": 301,
-    "firstSeen": "2026-12-28",
-    "lastSeen": "2026-12-28"
+    "firstSeen": "2026-12-31",
+    "lastSeen": "2026-12-31"
   },
   {
     "from": "/dynamics365/customer-insights/data/copilot-global-consent",
@@ -37821,7 +37821,7 @@
     "kind": "moved",
     "status": 301,
     "firstSeen": "2026-12-28",
-    "lastSeen": "2026-12-28"
+    "lastSeen": "2026-12-31"
   },
   {
     "from": "/windows/deployment/update/wufb-reports-schema-ucclient",
