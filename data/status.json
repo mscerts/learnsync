@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "learn": {
-    "generatedAt": "2026-12-28T17:53:38.373Z",
-    "runId": "52352070479",
-    "modules": 3478,
+    "generatedAt": "2026-12-31T15:21:49.952Z",
+    "runId": "52989690711",
+    "modules": 3479,
     "removed": 49,
     "outOfScope": 71,
-    "totalApiModules": 3551,
+    "totalApiModules": 3552,
     "unitUrlsRefreshedAt": "2026-12-11",
-    "unitHierarchyRequests": 6,
+    "unitHierarchyRequests": 41,
     "unitHierarchyFailures": 0,
     "unitUrlsNull": 0,
     "unitHierarchyNotFound": 0,
@@ -17,32 +17,32 @@
     "emptiedCategories": [],
     "content": {
       "learningPaths": 848,
-      "courses": 136,
-      "certifications": 153,
+      "courses": 137,
+      "certifications": 146,
       "exams": 143,
       "appliedSkills": 37,
       "studyGuides": 64
     },
     "catalogChanges": {
-      "removed": 135,
+      "removed": 136,
       "moved": 70,
       "unverified": 0,
-      "newRemoved": 0,
+      "newRemoved": 1,
       "newMoved": 0,
       "resurrected": 0,
-      "probed": 100
+      "probed": 110
     },
     "contentChanges": {
-      "removed": 135,
-      "moved": 70,
+      "removed": 136,
+      "moved": 77,
       "unverified": 0,
       "newRemoved": 0,
-      "newMoved": 0,
+      "newMoved": 7,
       "resurrected": 0,
-      "probed": 100
+      "probed": 107
     },
-    "catalogGeneratedAt": "2026-12-28T17:53:38.373Z",
-    "contentGeneratedAt": "2026-12-28T17:54:26.037Z"
+    "catalogGeneratedAt": "2026-12-31T15:21:49.952Z",
+    "contentGeneratedAt": "2026-12-31T15:22:46.367Z"
   },
   "docs": {
     "generatedAt": "2026-12-28T18:43:28.917Z",

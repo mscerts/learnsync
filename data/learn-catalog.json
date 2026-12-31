@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastChecked": "2026-12-28T17:53:38.373Z",
+  "lastChecked": "2026-12-31T15:21:49.952Z",
   "sourceApi": "https://learn.microsoft.com/api/catalog/?type=modules,units,products,subjects",
   "categoryFilter": [
     "azure",
@@ -54,8 +54,8 @@
     "windows-server",
     "office-word"
   ],
-  "totalModules": 3478,
-  "totalApiModules": 3551,
+  "totalModules": 3479,
+  "totalApiModules": 3552,
   "unitUrlsRefreshedAt": "2026-12-11",
   "modules": [
     {
@@ -906,8 +906,8 @@
         "/training/modules/approvals-and-invoice/check",
         "/training/modules/approvals-and-invoice/summary"
       ],
-      "lastModified": "2026-11-24T00:08:00+00:00",
-      "unitSig": "a002a40707f4e354c0982e7ebe60fe8352375fe0"
+      "lastModified": "2026-12-31T06:11:00+00:00",
+      "unitSig": "8f310d9d3549179e158522fe731c68dcbfbcc84b"
     },
     {
       "uid": "learn-bizapps.approvals-kit-workshop",
@@ -2226,8 +2226,8 @@
         "/training/modules/classification-and-review/check",
         "/training/modules/classification-and-review/summary"
       ],
-      "lastModified": "2026-11-24T00:08:00+00:00",
-      "unitSig": "8e4600beb44d068a6694fe98e2e24598f530996f"
+      "lastModified": "2026-12-31T06:11:00+00:00",
+      "unitSig": "b6c0ae72ba28c8d2dd392736e01d903e318cbc93"
     },
     {
       "uid": "learn-bizapps.clean-data-power-bi",
@@ -3056,7 +3056,7 @@
       "units": [
         "Introduction",
         "Create the flow and configure the trigger",
-        "Read Order Details",
+        "Read the order details",
         "Calculate the order value",
         "Check your knowledge",
         "Summary"
@@ -3069,8 +3069,8 @@
         "/training/modules/create-cloud-flow/check",
         "/training/modules/create-cloud-flow/summary"
       ],
-      "lastModified": "2026-11-24T00:08:00+00:00",
-      "unitSig": "08b0b75de3140b3a2cd38bbcf7e7a114ec285129"
+      "lastModified": "2026-12-31T06:11:00+00:00",
+      "unitSig": "e924d651bfb124bf373c95e496858f9801fa8652"
     },
     {
       "uid": "learn-bizapps.create-copilot-podcast",
@@ -3406,6 +3406,43 @@
       ],
       "lastModified": "2026-10-27T17:09:00+00:00",
       "unitSig": "dd00967837708593a5c4e0db344a4f5429b954ae"
+    },
+    {
+      "uid": "learn-bizapps.create-workflows",
+      "title": "Create workflows in Copilot Studio: Automation in a Day",
+      "url": "https://learn.microsoft.com/training/modules/create-workflows/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/create-workflows",
+      "categories": [
+        "Microsoft Power Platform"
+      ],
+      "products": [
+        "Microsoft Power Platform",
+        "Power Automate"
+      ],
+      "subjects": [
+        "Process and workflow",
+        "automation"
+      ],
+      "units": [
+        "Introduction",
+        "Create the workflow",
+        "Read the order data",
+        "Branch on the return-eligibility rule",
+        "Draft and return the not-eligible message",
+        "Check your knowledge",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/create-workflows/introduction",
+        "/training/modules/create-workflows/create-workflow",
+        "/training/modules/create-workflows/read-order-data",
+        "/training/modules/create-workflows/branch-on-return-eligibility-rule",
+        "/training/modules/create-workflows/draft-return-not-eligible-message",
+        "/training/modules/create-workflows/check",
+        "/training/modules/create-workflows/summary"
+      ],
+      "lastModified": "2026-12-31T06:11:00+00:00",
+      "unitSig": "2429916e336dba79e949e958d4120cd2d43c445b"
     },
     {
       "uid": "learn-bizapps.creating-and-designing-knowledge-management-solutions",
@@ -4231,7 +4268,7 @@
         "Exercise - How to use Dragon Copilot basic functionality",
         "Exercise - How to do ambient recording in Dragon Copilot",
         "Exercise - How to dictate in Dragon Copilot",
-        "Check your knowledge",
+        "Module assessment",
         "Summary"
       ],
       "unitUrls": [
@@ -4243,8 +4280,8 @@
         "/training/modules/dragon-copilot-basics-for-physicians/check",
         "/training/modules/dragon-copilot-basics-for-physicians/summary"
       ],
-      "lastModified": "2026-10-27T17:09:00+00:00",
-      "unitSig": "75275c0870c180a3f9c52d2ea0650cd038c81061"
+      "lastModified": "2026-12-28T18:05:00+00:00",
+      "unitSig": "e32ab21497c30e548744067af92e1350536a903f"
     },
     {
       "uid": "learn-bizapps.dragon-copilot-create-prompts",
@@ -7926,7 +7963,7 @@
         "Introduction",
         "Get Power Apps Developer Plan",
         "Install the Power Automate for desktop application",
-        "Register your machine",
+        "Install Copilot Studio",
         "Module assessment",
         "Summary"
       ],
@@ -7934,12 +7971,12 @@
         "/training/modules/install-required-software/introduction",
         "/training/modules/install-required-software/developer-plan",
         "/training/modules/install-required-software/install-power-automate",
-        "/training/modules/install-required-software/register-machine",
+        "/training/modules/install-required-software/install-copilot-studio",
         "/training/modules/install-required-software/check",
         "/training/modules/install-required-software/summary"
       ],
-      "lastModified": "2026-11-24T00:08:00+00:00",
-      "unitSig": "818d9c031f4f73356a70fe0f33e4ce451db88b43"
+      "lastModified": "2026-12-31T06:11:00+00:00",
+      "unitSig": "923c77a34f5f7873c9f3c5d2f55fac15e7496d83"
     },
     {
       "uid": "learn-bizapps.install-required-software-online-workshop",
@@ -13147,8 +13184,8 @@
         "/training/modules/robotic-process-automation-new/check",
         "/training/modules/robotic-process-automation-new/summary"
       ],
-      "lastModified": "2026-11-24T00:08:00+00:00",
-      "unitSig": "2c8f99a7f56442154e3e5802cc428674446782b5"
+      "lastModified": "2026-12-31T06:11:00+00:00",
+      "unitSig": "6d522092e298ca1d62f6e7a4b07755e4adb732d4"
     },
     {
       "uid": "learn-bizapps.row-level-security-power-bi",
@@ -22576,46 +22613,6 @@
       "unitSig": "3c3fa338f72617048488e907246c49325b5947e4"
     },
     {
-      "uid": "learn-dynamics.create-workflows",
-      "title": "Create workflows in Dynamics 365 Business Central",
-      "url": "https://learn.microsoft.com/training/modules/create-workflows/?WT.mc_id=studentamb_165290",
-      "path": "/training/modules/create-workflows",
-      "categories": [
-        "Dynamics 365"
-      ],
-      "products": [
-        "Business Central",
-        "Dynamics 365"
-      ],
-      "subjects": [
-        "Process and workflow"
-      ],
-      "units": [
-        "Introduction",
-        "Create a workflow manually",
-        "Create a workflow from workflow templates",
-        "Create a Power Automate flow",
-        "Set up users",
-        "Set up notifications",
-        "Set up approval workflows by using Assisted Setup",
-        "Module assessment",
-        "Summary"
-      ],
-      "unitUrls": [
-        "/training/modules/create-workflows/1-introduction",
-        "/training/modules/create-workflows/2-manual-creation",
-        "/training/modules/create-workflows/3-templates",
-        "/training/modules/create-workflows/create-flow",
-        "/training/modules/create-workflows/4-user-setup",
-        "/training/modules/create-workflows/5-notifications",
-        "/training/modules/create-workflows/6-assisted-setup",
-        "/training/modules/create-workflows/7-check",
-        "/training/modules/create-workflows/8-summary"
-      ],
-      "lastModified": "2026-12-22T17:10:00+00:00",
-      "unitSig": "2520e4dc149609bd36fe8257e8a023d1764981a5"
-    },
-    {
       "uid": "learn-dynamics.cross-dock-items",
       "title": "Cross dock items in Dynamics 365 Business Central",
       "url": "https://learn.microsoft.com/training/modules/cross-dock-items/?WT.mc_id=studentamb_165290",
@@ -24288,7 +24285,7 @@
         "Transfer data between tables using DataTransfer",
         "Manage apps",
         "Detect and avoid breaking changes",
-        "Frequently asked questions about updating your Business Central App",
+        "Frequently asked questions about updating your Business Central app",
         "Module assessment",
         "Summary"
       ],
@@ -24304,8 +24301,8 @@
         "/training/modules/easy-application-upgrade/7-check",
         "/training/modules/easy-application-upgrade/8-summary"
       ],
-      "lastModified": "2026-12-22T17:10:00+00:00",
-      "unitSig": "2ee456be9cc221f20130b200520a0eac3567b6a4"
+      "lastModified": "2026-12-29T17:15:00+00:00",
+      "unitSig": "348c4a3f66451d4e66ad838d03ded0d34aef3be8"
     },
     {
       "uid": "learn-dynamics.electronic-documents-dynamics-365-business-central",
@@ -44373,6 +44370,54 @@
       ],
       "lastModified": "2026-12-08T18:08:00+00:00",
       "unitSig": "a4332fd879703ca07e77cfa9a7ce64ec9dc549d6"
+    },
+    {
+      "uid": "learn-m365.sharepoint-spfx-copilot-ux-components",
+      "title": "Build Copilot UX components with the SharePoint Framework",
+      "url": "https://learn.microsoft.com/training/modules/sharepoint-spfx-copilot-ux-components/?WT.mc_id=studentamb_165290",
+      "path": "/training/modules/sharepoint-spfx-copilot-ux-components",
+      "categories": [
+        "Microsoft 365",
+        "SharePoint",
+        "ms-copilot"
+      ],
+      "products": [
+        "Microsoft 365",
+        "SharePoint Framework",
+        "ms-copilot"
+      ],
+      "subjects": [
+        "Artificial intelligence",
+        "Custom app development"
+      ],
+      "units": [
+        "Introduction",
+        "Understand Copilot UX components",
+        "Exercise - Create your first Copilot UX component",
+        "Submit a request with an interactive form",
+        "Exercise - Build the IT request form",
+        "Review and approve requests inline",
+        "Exercise - Build the approval queue",
+        "Visualize data with a leadership dashboard",
+        "Exercise - Build the IT requests dashboard",
+        "Module assessment",
+        "Summary"
+      ],
+      "unitUrls": [
+        "/training/modules/sharepoint-spfx-copilot-ux-components/1-introduction",
+        "/training/modules/sharepoint-spfx-copilot-ux-components/2-understand-copilot-ux-components",
+        "/training/modules/sharepoint-spfx-copilot-ux-components/3-exercise-create-project",
+        "/training/modules/sharepoint-spfx-copilot-ux-components/4-submit-request-form",
+        "/training/modules/sharepoint-spfx-copilot-ux-components/5-exercise-build-request-form",
+        "/training/modules/sharepoint-spfx-copilot-ux-components/6-review-approve-requests",
+        "/training/modules/sharepoint-spfx-copilot-ux-components/7-exercise-build-approval-queue",
+        "/training/modules/sharepoint-spfx-copilot-ux-components/8-visualize-data-dashboard",
+        "/training/modules/sharepoint-spfx-copilot-ux-components/9-exercise-build-dashboard",
+        "/training/modules/sharepoint-spfx-copilot-ux-components/10-module-assessment",
+        "/training/modules/sharepoint-spfx-copilot-ux-components/11-summary"
+      ],
+      "lastModified": "2026-12-29T18:09:00+00:00",
+      "unitSig": "61e85b75bbed76ffaa1ac0c797a760ff382e1175"
     },
     {
       "uid": "learn-m365.sharepoint-spfx-deployment",
@@ -80781,7 +80826,7 @@
         "/training/modules/aaai-build-enterprise-tool-ecosystems-mcp-azure/7-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "ee598290e1e8b03f5f4ad79147f5127c027c705a"
+      "unitSig": "a98c4f693cd480b8365e60f231761bd12f9f2824"
     },
     {
       "uid": "learn.wwl.build-extend-ai-agents",
@@ -84114,7 +84159,7 @@
       "units": [
         "Introduction",
         "Review the Azure Container Apps service",
-        "Examine Azure Container Apps containers and containers registries",
+        "Examine Azure Container Apps containers and container registries",
         "Create a container app and container app environment",
         "Examine managed identities in Azure Container Apps",
         "Examine ingress in Azure Container Apps",
@@ -84138,7 +84183,7 @@
         "/training/modules/configure-container-app-azure-container-apps/11-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "7ff5110dda47886a30f6987e4afc3fea4ff07596"
+      "unitSig": "475fde80ffa809ef9a2a6873b567c154a8bb411c"
     },
     {
       "uid": "learn.wwl.configure-continuous-deployment-container-apps",
@@ -87549,7 +87594,7 @@
         "/training/modules/create-azure-resources-using-azure-resource-manager-templates/8-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "f4d341d38b1db0150239f342e28cf5f7b92d6369"
+      "unitSig": "27a93bb1b84f12789e5e83e4e26ddb5b073351a7"
     },
     {
       "uid": "learn.wwl.create-business-value",
@@ -89261,7 +89306,7 @@
         "/training/modules/aaai-debug-production-multi-agent-incidents-azure/7-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "e89af2838de9250e2a6dbe1e13b921895685b700"
+      "unitSig": "faa1076be296f514727865b2a37a1b0d01168b7f"
     },
     {
       "uid": "learn.wwl.deep-learning-azure-databricks",
@@ -90281,7 +90326,7 @@
         "/training/modules/deploy-manage-container-app-using-azure-container-apps/8-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "1f17cd0be6dc6c7ab9e35e88484346f8049c1774"
+      "unitSig": "d39d70438783ccafe0a6a97721522eea801e5ad2"
     },
     {
       "uid": "learn.wwl.deploy-manage-dhcp",
@@ -92754,7 +92799,7 @@
         "/training/modules/describe-pipelines-concurrency/9-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "152c833933ddbbbcf45df57e4d1f1fa190f0d76c"
+      "unitSig": "0c1d6908f9ca55349616fcb986430333229481ee"
     },
     {
       "uid": "learn.wwl.describe-procurement-processes-dynamics-365",
@@ -93433,7 +93478,7 @@
         "/training/modules/aaai-design-advanced-prompt-production-agents/10-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "c944e48daab5cdb945d678d483f391aaaf9a035b"
+      "unitSig": "8ff3978324e749495473d5abe54c3165aaf59bea"
     },
     {
       "uid": "learn.wwl.design-agentic-loops-microsoft-foundry-agent-service",
@@ -93473,8 +93518,8 @@
         "/training/modules/aaai-design-agentic-loops-azure-ai-agent-service/8-knowledge-check",
         "/training/modules/aaai-design-agentic-loops-azure-ai-agent-service/9-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "dbd8c7cd40ef3755911ad34fc60748fda741ed04"
+      "lastModified": "2026-12-30T23:11:00+00:00",
+      "unitSig": "84b4c596084501e437e9a5b36cd9d21400ccc18a"
     },
     {
       "uid": "learn.wwl.design-ai-agents-business-solutions",
@@ -94262,8 +94307,8 @@
         "/training/modules/aaai-design-enterprise-agent-communication-a2a/7-knowledge-check",
         "/training/modules/aaai-design-enterprise-agent-communication-a2a/8-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "be011535bf3b939532d05d8f9bd8ad2a61141712"
+      "lastModified": "2026-12-30T08:20:00+00:00",
+      "unitSig": "134a8fb4873f9b533299ca28a98b4a4c97063dac"
     },
     {
       "uid": "learn.wwl.design-evaluation-frameworks-multi-agent-azure",
@@ -94300,7 +94345,7 @@
         "/training/modules/aaai-design-evaluation-frameworks-multi-agent-azure/7-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "df1a4590db913337136a2109c4072a623924cccd"
+      "unitSig": "f9dde2bf768201dce1ccf1da74acd69257530b4b"
     },
     {
       "uid": "learn.wwl.design-evolve-app-data-models-fabric-apps",
@@ -94696,7 +94741,7 @@
         "/training/modules/design-implement-data-modeling-unity-catalog/14-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "2fe64907802364321399acc22826bb14e0629c43"
+      "unitSig": "8ea4375ea96406f9fc9d8368948074f4a1723bf4"
     },
     {
       "uid": "learn.wwl.design-implement-data-pipelines",
@@ -95309,7 +95354,7 @@
         "/training/modules/aaai-design-multi-agent-memory-azure-cosmos-db/9-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "fba47f36114699083bea17e2718d406e838a3ef4"
+      "unitSig": "5461104fc76d5ef5c29b90b3268e5d59192f8239"
     },
     {
       "uid": "learn.wwl.design-multi-agent-solutions-copilot-studio",
@@ -97043,7 +97088,7 @@
         "/training/modules/develop-monitor-status-dashboards/11-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "c98886f9cf6ae676042f8df7d1f794c774d51c1a"
+      "unitSig": "1eb492fcc80aad47c7134e6039432360b7bfd729"
     },
     {
       "uid": "learn.wwl.develop-speech-agent-speech-mcp",
@@ -100581,7 +100626,7 @@
         "/training/modules/explore-azure-automation-devops/13-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "b78cab02188c313a31fcd4e53abb48e010b62407"
+      "unitSig": "27190097245a79ca3cf3c2b6d7ceb66f372c65c3"
     },
     {
       "uid": "learn.wwl.explore-azure-center-sap-solutions",
@@ -102959,7 +103004,7 @@
         "/training/modules/explore-provision-deploy-relational-database-offerings-azure/6-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "66eccc58de7f6a8ece3120e2cdd57650d2d1954b"
+      "unitSig": "8ea15af883ac684791f80ec22ba9426334407161"
     },
     {
       "uid": "learn.wwl.explore-purview-message-encryption",
@@ -107343,7 +107388,7 @@
         "/training/modules/aaai-govern-enterprise-agent-lifecycle-azure/7-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "57cc8508aa63ad65ad0dfceacc14892a74cd495f"
+      "unitSig": "7b98a49a7aaa0c1cc685abe60e1b88d0387448df"
     },
     {
       "uid": "learn.wwl.govern-protect-local-ai-agents",
@@ -110853,7 +110898,7 @@
         "Introduction",
         "Understand configuration drift",
         "Explore Desired State Configuration (DSC)",
-        "Explore Azure Automation State Configuration (DSC)",
+        "Explore DSC in Azure Automation",
         "Examine DSC configuration file",
         "Evaluate Linux configuration management options",
         "Module assessment",
@@ -110870,7 +110915,7 @@
         "/training/modules/implement-desired-state-configuration-dsc/8-summary"
       ],
       "lastModified": "2026-12-18T17:21:00+00:00",
-      "unitSig": "934a768ba8d0a8d4d2106a2520765f9e2bd3b6f6"
+      "unitSig": "c8710a15a38abb9cb907492354c98da72dfea8c9"
     },
     {
       "uid": "learn.wwl.implement-developer-self-service",
@@ -110927,7 +110972,7 @@
         "/training/modules/implement-developer-self-service/10-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "57b32358da4478c068ea2257be703176eef9ea0f"
+      "unitSig": "8d218c537b693b9a9fbaa180eae6df29566be14a"
     },
     {
       "uid": "learn.wwl.implement-development-lifecycle-processes-azure-databricks",
@@ -112887,8 +112932,8 @@
         "/training/modules/aaai-implement-multi-agent-orchestration-azure-ai-foundry/7-knowledge-check",
         "/training/modules/aaai-implement-multi-agent-orchestration-azure-ai-foundry/8-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "9b6ef272c26288577b92034434188a74aa7f70f0"
+      "lastModified": "2026-12-29T23:10:00+00:00",
+      "unitSig": "b29af917cbbb614ca072eeffec21f4bc1501eff9"
     },
     {
       "uid": "learn.wwl.implement-non-relational-data-model",
@@ -114062,7 +114107,7 @@
         "/training/modules/implement-tools-track-usage-flow/11-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "3554c408eef5e7b47e085057a1c9129eb98f9f76"
+      "unitSig": "55b817652b9aad42f398c2adf3626cce0a7c4409"
     },
     {
       "uid": "learn.wwl.implement-transactions-transact-sql",
@@ -114300,7 +114345,7 @@
         "/training/modules/implement-versioning-strategy/8-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "b442d18e2fc224fd61cbc962ae1e2694eeae8ea3"
+      "unitSig": "96f81d7cffcb8ae9c355fe3a733e582b4f9581b0"
     },
     {
       "uid": "learn.wwl.implement-visual-studio-code-debugging-tools",
@@ -119052,7 +119097,7 @@
         "/training/modules/manage-azure-pipeline-agents-pools/13-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "c0e56910fe949bc1425faeeb822d845f7d463e12"
+      "unitSig": "2ef0681dc95aab08edc509d8938ef5ab64141f62"
     },
     {
       "uid": "learn.wwl.manage-azure-resources-windows-powershell",
@@ -119903,7 +119948,7 @@
         "/training/modules/manage-identity-projects-pipelines-agents/9-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "1c44b991f65d96db2c355cab9c460cac8ef1c833"
+      "unitSig": "2904e786393afeb28db84bd6ee5c249ba2d9d126"
     },
     {
       "uid": "learn.wwl.manage-implement-authentication-methods",
@@ -122607,7 +122652,7 @@
         "/training/modules/migrate-consolidating-secure-artifacts/9-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "03fa170cc43f69f3a7e269db2cb49de43f14d65a"
+      "unitSig": "a1f22d6216e97db4b86267977a023158f0a24549"
     },
     {
       "uid": "learn.wwl.migrate-file-server-workloads-using-storage-migration-service",
@@ -124185,7 +124230,7 @@
         "Use cases from the field",
         "Trust, safety, and governance",
         "Exercise - Optimize Azure reliability using SRE Agent",
-        "Knowledge check",
+        "Module assessment",
         "Summary and next steps"
       ],
       "unitUrls": [
@@ -124200,8 +124245,8 @@
         "/training/modules/optimize-azure-reliability-with-sre-agent/9-knowledge-check",
         "/training/modules/optimize-azure-reliability-with-sre-agent/9-summary"
       ],
-      "lastModified": "2026-11-26T23:11:00+00:00",
-      "unitSig": "0177bcb450aeb2c8294357f6122a5d39a1c4907a"
+      "lastModified": "2026-12-30T23:11:00+00:00",
+      "unitSig": "97f8718ac4fff345d7f6c38f93057967859676e0"
     },
     {
       "uid": "learn.wwl.optimize-business-value-usage-based-ai",
@@ -124444,8 +124489,8 @@
         "/training/modules/aaai-optimize-multi-agent-performance-cost-azure/6-knowledge-check",
         "/training/modules/aaai-optimize-multi-agent-performance-cost-azure/7-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "e4ade1a76c8ba274b98d0b5d3bc39818e9cd4fab"
+      "lastModified": "2026-12-29T08:19:00+00:00",
+      "unitSig": "171f347e04584631ef88c43f3c942d133276dc50"
     },
     {
       "uid": "learn.wwl.optimize-query-performance-azure-cosmos-db",
@@ -125987,21 +126032,21 @@
       "units": [
         "Introduction",
         "Explore foster inner source",
-        "Implement the fork workflow",
         "Describe inner source with forks",
+        "Implement the fork workflow",
         "Module assessment",
         "Summary"
       ],
       "unitUrls": [
         "/training/modules/plan-fostering-inner-source/1-introduction",
         "/training/modules/plan-fostering-inner-source/2-explore-foster-inner-source",
-        "/training/modules/plan-fostering-inner-source/3-implement-fork-workflow",
         "/training/modules/plan-fostering-inner-source/4-describe-forks",
+        "/training/modules/plan-fostering-inner-source/3-implement-fork-workflow",
         "/training/modules/plan-fostering-inner-source/5-knowledge-check",
         "/training/modules/plan-fostering-inner-source/6-summary"
       ],
-      "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "92ac70263b2a0f505cbd9540b289b8235f11877f"
+      "lastModified": "2026-12-31T08:11:00+00:00",
+      "unitSig": "809e4e282243ffb874d174b4997c6cd63a313e12"
     },
     {
       "uid": "learn.wwl.plan-implement-administer-conditional-access",
@@ -130513,7 +130558,7 @@
         "/training/modules/aaai-scale-responsible-ai-governance-multi-agent/7-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "53ccd1368be869e06c2a97080767b510054a0432"
+      "unitSig": "26ad179a9c3d6ba320e0f3ee1e184fb9019ba2cf"
     },
     {
       "uid": "learn.wwl.scale-work-creating-ai-agents",
@@ -131366,7 +131411,7 @@
         "/training/modules/security-monitoring-and-governance/13-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "0bd77b0efcc1c728b1ff2989af1ffb2333c8e582"
+      "unitSig": "9ba4521125e92e528c1a3da20bc412426ae0ef32"
     },
     {
       "uid": "learn.wwl.security-monitoring-automation-solutions",
@@ -131946,7 +131991,7 @@
         "/training/modules/share-knowledge-within-teams/7-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "09e93bb121658610993d5677f081cfdca10daf94"
+      "unitSig": "dd832801b47f808d57df335f57ac4249b1d18fa7"
     },
     {
       "uid": "learn.wwl.site-topology-replication",
@@ -132031,7 +132076,7 @@
         "/training/modules/software-composition-analysis/10-summary"
       ],
       "lastModified": "2026-10-28T17:12:00+00:00",
-      "unitSig": "b8f5c7b64341a13eb41da7fa91044bd5ea8f8153"
+      "unitSig": "d60cab21a47e2bd7e0202431ccd425a8aa982c3b"
     },
     {
       "uid": "learn.wwl.sort-and-filter-queries",
@@ -133559,7 +133604,7 @@
         "/training/modules/transition-traditional-ops-agent-automation/8-summary"
       ],
       "lastModified": "2026-11-26T23:11:00+00:00",
-      "unitSig": "4077c2b5ca684f625cc353360cf1e4e1c80a4ccc"
+      "unitSig": "fd4bb1d542e583d910dba6e703d9496313e5abd8"
     },
     {
       "uid": "learn.wwl.transition-your-business-azure",

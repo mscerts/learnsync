@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-28T17:54:26.037Z",
+  "lastChecked": "2026-12-31T15:22:46.367Z",
   "learningPaths": [
     {
       "uid": "learn-bizapps.accident-tracking-app",
@@ -3327,7 +3327,7 @@
       "uid": "learn-m365.sharepoint-associate",
       "title": "Extend Microsoft SharePoint – Associate",
       "path": "/training/paths/m365-sharepoint-associate",
-      "lastModified": "2026-10-26T17:13:00+00:00",
+      "lastModified": "2026-12-29T18:09:00+00:00",
       "modules": [
         "/training/modules/sharepoint-spfx-get-started",
         "/training/modules/sharepoint-spfx-web-parts",
@@ -3337,7 +3337,8 @@
         "/training/modules/sharepoint-spfx-adaptive-card-extension-card-types",
         "/training/modules/sharepoint-spfx-graph-3rd-party-apis",
         "/training/modules/sharepoint-spfx-deployment",
-        "/training/modules/sharepoint-spfx-teams-dev"
+        "/training/modules/sharepoint-spfx-teams-dev",
+        "/training/modules/sharepoint-spfx-copilot-ux-components"
       ]
     },
     {
@@ -10748,6 +10749,13 @@
       "lastModified": "2026-07-06T20:03:00+00:00"
     },
     {
+      "uid": "course.ab-330t00",
+      "code": "AB-330T00",
+      "title": "Implement supply chain operations with Microsoft Dynamics 365 Supply Chain Management",
+      "path": "/training/courses/ab-330t00",
+      "lastModified": "2026-12-29T22:05:00+00:00"
+    },
+    {
       "uid": "course.ab-400t00",
       "code": "AB-400T00",
       "title": "Extend Microsoft Power Platform Solutions with code and AI",
@@ -10918,9 +10926,9 @@
     {
       "uid": "course.az-1011",
       "code": "AZ-1011",
-      "title": "Get started with Microsoft Sovereign Cloud",
+      "title": "Introduction to Sovereign Cloud",
       "path": "/training/courses/az-1011",
-      "lastModified": "2026-12-16T17:17:00+00:00"
+      "lastModified": "2026-12-29T22:05:00+00:00"
     },
     {
       "uid": "course.az-104t00",
@@ -11705,9 +11713,9 @@
     },
     {
       "uid": "certification.agentic-devops-engineer-expert",
-      "title": "Microsoft Certified: Agentic DevOps Engineer Expert (beta)",
+      "title": "Microsoft Certified: Agentic DevOps Engineer Expert",
       "path": "/credentials/certifications/agentic-devops-engineer-expert",
-      "lastModified": "2026-10-15T23:49:00+00:00",
+      "lastModified": "2026-12-29T22:05:00+00:00",
       "exams": [
         "az-401"
       ]
@@ -12211,7 +12219,7 @@
       "uid": "certification.identity-and-access-administrator",
       "title": "Microsoft Certified: Identity and Access Administrator Associate",
       "path": "/credentials/certifications/identity-and-access-administrator",
-      "lastModified": "2026-11-05T22:08:00+00:00",
+      "lastModified": "2026-12-28T20:16:00+00:00",
       "exams": []
     },
     {
@@ -12497,28 +12505,6 @@
       "exams": []
     },
     {
-      "uid": "certification.microsoft-office-specialist-associate-2019",
-      "title": "Microsoft Office Specialist: Associate (Office 2019)",
-      "path": "/credentials/certifications/microsoft-office-specialist-associate-2019",
-      "lastModified": "2025-02-05T01:17:00+00:00",
-      "exams": [
-        "mo-100",
-        "mo-200",
-        "mo-300"
-      ]
-    },
-    {
-      "uid": "certification.microsoft-office-specialist-expert-2019",
-      "title": "Microsoft Office Specialist: Expert (Office 2019)",
-      "path": "/credentials/certifications/microsoft-office-specialist-expert-2019",
-      "lastModified": "2025-02-05T01:17:00+00:00",
-      "exams": [
-        "mo-101",
-        "mo-201",
-        "mo-500"
-      ]
-    },
-    {
       "uid": "certification.microsoft-office-specialist-master-certification-2013",
       "title": "Microsoft Office Specialist 2013 Master",
       "path": "/credentials/certifications/microsoft-office-specialist-master-certification-2013",
@@ -12563,7 +12549,7 @@
       "uid": "certification.mos-associate-m365-apps",
       "title": "Microsoft Office Specialist: Associate (Microsoft 365 Apps)",
       "path": "/credentials/certifications/microsoft-office-specialist-associate-m365-apps",
-      "lastModified": "2026-08-14T19:42:00+00:00",
+      "lastModified": "2026-12-29T22:05:00+00:00",
       "exams": [
         "mo-110"
       ]
@@ -12583,23 +12569,9 @@
       "exams": []
     },
     {
-      "uid": "certification.mos-excel-2019",
-      "title": "Microsoft Office Specialist: Excel Associate (Office 2019)",
-      "path": "/credentials/certifications/mos-excel-2019",
-      "lastModified": "2026-07-31T18:27:00+00:00",
-      "exams": []
-    },
-    {
       "uid": "certification.mos-excel-associate-m365-apps",
       "title": "Microsoft Office Specialist: Excel Associate (Microsoft 365 Apps)",
       "path": "/credentials/certifications/mos-excel-associate-m365-apps",
-      "lastModified": "2026-07-31T18:27:00+00:00",
-      "exams": []
-    },
-    {
-      "uid": "certification.mos-excel-expert-2019",
-      "title": "Microsoft Office Specialist: Excel Expert (Office 2019)",
-      "path": "/credentials/certifications/mos-excel-expert-2019",
       "lastModified": "2026-07-31T18:27:00+00:00",
       "exams": []
     },
@@ -12635,7 +12607,7 @@
       "uid": "certification.mos-expert-m365-apps",
       "title": "Microsoft Office Specialist: Expert (Microsoft 365 Apps)",
       "path": "/credentials/certifications/microsoft-office-specialist-expert-m365-apps",
-      "lastModified": "2025-02-05T01:17:00+00:00",
+      "lastModified": "2026-12-28T20:16:00+00:00",
       "exams": [
         "mo-211"
       ]
@@ -12662,13 +12634,6 @@
       "exams": []
     },
     {
-      "uid": "certification.mos-powerpoint-2019",
-      "title": "Microsoft Office Specialist: PowerPoint Associate (Office 2019)",
-      "path": "/credentials/certifications/mos-powerpoint-2019",
-      "lastModified": "2026-07-31T18:27:00+00:00",
-      "exams": []
-    },
-    {
       "uid": "certification.mos-powerpoint-associate-365-apps",
       "title": "Microsoft Office Specialist: PowerPoint Associate (Microsoft 365 Apps)",
       "path": "/credentials/certifications/mos-powerpoint-associate-m365-apps",
@@ -12690,23 +12655,9 @@
       "exams": []
     },
     {
-      "uid": "certification.mos-word-2019",
-      "title": "Microsoft Office Specialist: Word Associate (Office 2019)",
-      "path": "/credentials/certifications/mos-word-2019",
-      "lastModified": "2026-07-31T18:27:00+00:00",
-      "exams": []
-    },
-    {
       "uid": "certification.mos-word-associate-m365-apps",
       "title": "Microsoft Office Specialist: Word Associate (Microsoft 365 Apps)",
       "path": "/credentials/certifications/mos-word-associate-m365-apps",
-      "lastModified": "2026-07-31T18:27:00+00:00",
-      "exams": []
-    },
-    {
-      "uid": "certification.mos-word-expert-2019",
-      "title": "Microsoft Office Specialist: Word Expert (Office 2019)",
-      "path": "/credentials/certifications/mos-word-expert-2019",
       "lastModified": "2026-07-31T18:27:00+00:00",
       "exams": []
     },
@@ -13625,9 +13576,9 @@
     {
       "uid": "exam.az-401",
       "code": "az-401",
-      "title": "Designing and Implementing Microsoft Agentic DevOps Solutions (beta)",
+      "title": "Designing and Implementing Microsoft Agentic DevOps Solutions",
       "path": "/credentials/certifications/exams/az-401",
-      "lastModified": "2026-10-20T22:43:00+00:00",
+      "lastModified": "2026-12-28T23:55:00+00:00",
       "studyGuide": "/credentials/certifications/resources/study-guides/az-401"
     },
     {
@@ -14380,259 +14331,259 @@
   "studyGuides": [
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0100",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0200",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0302",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0501",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-0502",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-1002",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-1003",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-1004",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-1008",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2001",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2003",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2006",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2007",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2014",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-2015",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3001",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3008",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3019",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3020",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3021",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3022",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3030",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3031",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3032",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-3034",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5002",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5003",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5004",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5007",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5009",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-5010",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-6000",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-6006",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-6500",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-6501",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-7001",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/applied-skills/resources/study-guides/apl-7002",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ab-100",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ai-500",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ai-900",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ai-901",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-220",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-305",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-400",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-401",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-600",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-720",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-800",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-801",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/az-802",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-210",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-220",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-240",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-335",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/mb-700",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-102",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-220",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-500",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-720",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/ms-740",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/pl-200",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/pl-400",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/pl-600",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "path": "/credentials/certifications/resources/study-guides/sc-100",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     }
   ],
   "unverifiedStudyGuides": [],
@@ -14652,6 +14603,62 @@
       "title": "Microsoft Certified: Dynamics 365 Customer Service Functional Consultant Associate (Legacy)",
       "lastSeen": "2026-11-17",
       "removedOn": "2026-11-23"
+    },
+    {
+      "type": "certification",
+      "uid": "certification.microsoft-office-specialist-associate-2019",
+      "path": "/credentials/certifications/microsoft-office-specialist-associate-2019",
+      "title": "Microsoft Office Specialist: Associate (Office 2019)",
+      "lastSeen": "2026-12-28",
+      "removedOn": "2026-12-31"
+    },
+    {
+      "type": "certification",
+      "uid": "certification.microsoft-office-specialist-expert-2019",
+      "path": "/credentials/certifications/microsoft-office-specialist-expert-2019",
+      "title": "Microsoft Office Specialist: Expert (Office 2019)",
+      "lastSeen": "2026-12-28",
+      "removedOn": "2026-12-31"
+    },
+    {
+      "type": "certification",
+      "uid": "certification.mos-excel-2019",
+      "path": "/credentials/certifications/mos-excel-2019",
+      "title": "Microsoft Office Specialist: Excel Associate (Office 2019)",
+      "lastSeen": "2026-12-28",
+      "removedOn": "2026-12-31"
+    },
+    {
+      "type": "certification",
+      "uid": "certification.mos-excel-expert-2019",
+      "path": "/credentials/certifications/mos-excel-expert-2019",
+      "title": "Microsoft Office Specialist: Excel Expert (Office 2019)",
+      "lastSeen": "2026-12-28",
+      "removedOn": "2026-12-31"
+    },
+    {
+      "type": "certification",
+      "uid": "certification.mos-powerpoint-2019",
+      "path": "/credentials/certifications/mos-powerpoint-2019",
+      "title": "Microsoft Office Specialist: PowerPoint Associate (Office 2019)",
+      "lastSeen": "2026-12-28",
+      "removedOn": "2026-12-31"
+    },
+    {
+      "type": "certification",
+      "uid": "certification.mos-word-2019",
+      "path": "/credentials/certifications/mos-word-2019",
+      "title": "Microsoft Office Specialist: Word Associate (Office 2019)",
+      "lastSeen": "2026-12-28",
+      "removedOn": "2026-12-31"
+    },
+    {
+      "type": "certification",
+      "uid": "certification.mos-word-expert-2019",
+      "path": "/credentials/certifications/mos-word-expert-2019",
+      "title": "Microsoft Office Specialist: Word Expert (Office 2019)",
+      "lastSeen": "2026-12-28",
+      "removedOn": "2026-12-31"
     },
     {
       "type": "course",
