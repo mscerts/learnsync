@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-28T19:25:02.343Z",
+  "lastChecked": "2026-12-31T16:43:13.867Z",
   "scope": "courses",
   "fullRefreshAt": "2026-12-17",
   "modules": [
@@ -33,10 +33,10 @@
     },
     {
       "path": "/training/modules/aaai-build-enterprise-tool-ecosystems-mcp-azure",
-      "unitSig": "ee598290e1e8b03f5f4ad79147f5127c027c705a",
+      "unitSig": "a98c4f693cd480b8365e60f231761bd12f9f2824",
       "unit": "/training/modules/aaai-build-enterprise-tool-ecosystems-mcp-azure/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "external",
@@ -78,10 +78,10 @@
     },
     {
       "path": "/training/modules/aaai-debug-production-multi-agent-incidents-azure",
-      "unitSig": "e89af2838de9250e2a6dbe1e13b921895685b700",
+      "unitSig": "faa1076be296f514727865b2a37a1b0d01168b7f",
       "unit": "/training/modules/aaai-debug-production-multi-agent-incidents-azure/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "docs",
@@ -94,7 +94,8 @@
           "path": "/azure/durable-task/durable-functions/durable-functions-overview",
           "text": "Azure Durable Functions for complex orchestration workflows",
           "section": "Learn more",
-          "was": "/azure/azure-functions/durable/durable-functions-overview"
+          "was": "/azure/azure-functions/durable/durable-functions-overview",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
@@ -112,17 +113,18 @@
     },
     {
       "path": "/training/modules/aaai-design-advanced-prompt-production-agents",
-      "unitSig": "c944e48daab5cdb945d678d483f391aaaf9a035b",
+      "unitSig": "8ff3978324e749495473d5abe54c3165aaf59bea",
       "unit": "/training/modules/aaai-design-advanced-prompt-production-agents/10-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "docs",
           "path": "/azure/foundry/openai/concepts/advanced-prompt-engineering",
           "text": "Prompt engineering techniques for Azure OpenAI",
           "section": "Learn more",
-          "was": "/azure/ai-services/openai/concepts/advanced-prompt-engineering"
+          "was": "/azure/ai-services/openai/concepts/advanced-prompt-engineering",
+          "checked": "2026-12-31"
         },
         {
           "kind": "external",
@@ -135,7 +137,8 @@
           "path": "/azure/foundry-classic/how-to/develop/evaluate-sdk",
           "text": "Azure AI Evaluation SDK documentation",
           "section": "Learn more",
-          "was": "/azure/ai-foundry/how-to/develop/evaluate-sdk"
+          "was": "/azure/ai-foundry/how-to/develop/evaluate-sdk",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
@@ -147,10 +150,10 @@
     },
     {
       "path": "/training/modules/aaai-design-agentic-loops-azure-ai-agent-service",
-      "unitSig": "dbd8c7cd40ef3755911ad34fc60748fda741ed04",
+      "unitSig": "84b4c596084501e437e9a5b36cd9d21400ccc18a",
       "unit": "/training/modules/aaai-design-agentic-loops-azure-ai-agent-service/9-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "docs",
@@ -162,14 +165,14 @@
     },
     {
       "path": "/training/modules/aaai-design-enterprise-agent-communication-a2a",
-      "unitSig": "be011535bf3b939532d05d8f9bd8ad2a61141712",
+      "unitSig": "134a8fb4873f9b533299ca28a98b4a4c97063dac",
       "unit": "/training/modules/aaai-design-enterprise-agent-communication-a2a/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "external",
-          "url": "https://a2a.dev/",
+          "url": "https://a2a-protocol.org/latest/",
           "text": "A2A Protocol Specification",
           "section": "Learn more"
         },
@@ -193,39 +196,42 @@
         },
         {
           "kind": "docs",
-          "path": "/azure/cosmos-db/transactional-batch",
-          "text": "Distributed Transactions in Cosmos DB",
+          "path": "/azure/cosmos-db/database-transactions-optimistic-concurrency",
+          "text": "Transactions and optimistic concurrency in Azure Cosmos DB",
           "section": "Learn more"
         }
       ]
     },
     {
       "path": "/training/modules/aaai-design-evaluation-frameworks-multi-agent-azure",
-      "unitSig": "df1a4590db913337136a2109c4072a623924cccd",
+      "unitSig": "f9dde2bf768201dce1ccf1da74acd69257530b4b",
       "unit": "/training/modules/aaai-design-evaluation-frameworks-multi-agent-azure/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "docs",
           "path": "/azure/foundry/how-to/evaluate-generative-ai-app",
           "text": "Microsoft Foundry evaluation documentation",
           "section": "Learn more",
-          "was": "/azure/ai-foundry/how-to/evaluate-generative-ai-app"
+          "was": "/azure/ai-foundry/how-to/evaluate-generative-ai-app",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
           "path": "/azure/foundry/concepts/built-in-evaluators",
           "text": "Built-in evaluators for agentic quality",
           "section": "Learn more",
-          "was": "/azure/ai-foundry/concepts/evaluation-metrics-built-in"
+          "was": "/azure/ai-foundry/concepts/evaluation-metrics-built-in",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
           "path": "/azure/foundry-classic/how-to/develop/simulator-interaction-data",
           "text": "Synthetic data generation for testing",
           "section": "Learn more",
-          "was": "/azure/ai-foundry/how-to/develop/simulator-interaction-data"
+          "was": "/azure/ai-foundry/how-to/develop/simulator-interaction-data",
+          "checked": "2026-12-31"
         }
       ]
     },
@@ -259,24 +265,26 @@
     },
     {
       "path": "/training/modules/aaai-design-multi-agent-memory-azure-cosmos-db",
-      "unitSig": "fba47f36114699083bea17e2718d406e838a3ef4",
+      "unitSig": "5461104fc76d5ef5c29b90b3268e5d59192f8239",
       "unit": "/training/modules/aaai-design-multi-agent-memory-azure-cosmos-db/9-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "docs",
           "path": "/azure/cosmos-db/overview",
           "text": "What is Azure Cosmos DB?",
           "section": "Learn more",
-          "was": "/azure/cosmos-db/introduction"
+          "was": "/azure/cosmos-db/introduction",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
           "path": "/azure/cosmos-db/vector-search",
           "text": "Vector search in Azure Cosmos DB for NoSQL",
           "section": "Learn more",
-          "was": "/azure/cosmos-db/nosql/vector-search"
+          "was": "/azure/cosmos-db/nosql/vector-search",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
@@ -294,10 +302,10 @@
     },
     {
       "path": "/training/modules/aaai-govern-enterprise-agent-lifecycle-azure",
-      "unitSig": "57cc8508aa63ad65ad0dfceacc14892a74cd495f",
+      "unitSig": "7b98a49a7aaa0c1cc685abe60e1b88d0387448df",
       "unit": "/training/modules/aaai-govern-enterprise-agent-lifecycle-azure/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "docs",
@@ -310,14 +318,16 @@
           "path": "/azure/foundry/openai/concepts/model-retirements",
           "text": "Azure OpenAI model deprecation and retirement",
           "section": "Learn more",
-          "was": "/azure/ai-services/openai/concepts/model-retirements"
+          "was": "/azure/ai-services/openai/concepts/model-retirements",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
           "path": "/azure/azure-monitor/app/app-insights-overview",
           "text": "Azure Monitor OpenTelemetry overview",
           "section": "Learn more",
-          "was": "/azure/azure-monitor/app/opentelemetry-overview"
+          "was": "/azure/azure-monitor/app/opentelemetry-overview",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
@@ -411,10 +421,10 @@
     },
     {
       "path": "/training/modules/aaai-implement-multi-agent-orchestration-azure-ai-foundry",
-      "unitSig": "9b6ef272c26288577b92034434188a74aa7f70f0",
+      "unitSig": "b29af917cbbb614ca072eeffec21f4bc1501eff9",
       "unit": "/training/modules/aaai-implement-multi-agent-orchestration-azure-ai-foundry/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "docs",
@@ -436,7 +446,7 @@
         },
         {
           "kind": "external",
-          "url": "https://langchain-ai.github.io/langgraph/",
+          "url": "https://docs.langchain.com/oss/python/langgraph/overview",
           "text": "LangGraph documentation",
           "section": "Learn more"
         }
@@ -444,47 +454,61 @@
     },
     {
       "path": "/training/modules/aaai-optimize-multi-agent-performance-cost-azure",
-      "unitSig": "e4ade1a76c8ba274b98d0b5d3bc39818e9cd4fab",
+      "unitSig": "171f347e04584631ef88c43f3c942d133276dc50",
       "unit": "/training/modules/aaai-optimize-multi-agent-performance-cost-azure/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": [
+        {
+          "kind": "docs",
+          "path": "/azure/azure-cache-for-redis/retirement-faq",
+          "text": "Azure Cache for Redis retirement FAQ",
+          "section": "lead"
+        },
         {
           "kind": "docs",
           "path": "/azure/foundry/openai/how-to/prompt-caching",
           "text": "Azure OpenAI Service prompt caching documentation",
           "section": "Learn more",
-          "was": "/azure/ai-services/openai/how-to/prompt-caching"
+          "was": "/azure/ai-services/openai/how-to/prompt-caching",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
           "path": "/azure/redis/overview-vector-similarity",
-          "text": "Azure Cache for Redis with vector search",
-          "section": "Learn more",
-          "was": "/azure/azure-cache-for-redis/cache-tutorial-vector-similarity"
+          "text": "Azure Managed Redis vector search",
+          "section": "Learn more"
+        },
+        {
+          "kind": "docs",
+          "path": "/azure/redis/tutorial-semantic-cache",
+          "text": "Azure Managed Redis semantic caching tutorial",
+          "section": "Learn more"
         },
         {
           "kind": "docs",
           "path": "/azure/foundry/foundry-models/how-to/deploy-foundry-models",
           "text": "Microsoft Foundry model deployment and optimization",
           "section": "Learn more",
-          "was": "/azure/ai-foundry/how-to/deploy-models-openai"
+          "was": "/azure/ai-foundry/how-to/deploy-models-openai",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
           "path": "/azure/foundry/openai/how-to/latency",
           "text": "Token optimization strategies for large language models",
           "section": "Learn more",
-          "was": "/azure/ai-services/openai/how-to/latency"
+          "was": "/azure/ai-services/openai/how-to/latency",
+          "checked": "2026-12-31"
         }
       ]
     },
     {
       "path": "/training/modules/aaai-scale-responsible-ai-governance-multi-agent",
-      "unitSig": "53ccd1368be869e06c2a97080767b510054a0432",
+      "unitSig": "26ad179a9c3d6ba320e0f3ee1e184fb9019ba2cf",
       "unit": "/training/modules/aaai-scale-responsible-ai-governance-multi-agent/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "external",
@@ -509,7 +533,8 @@
           "path": "/azure/azure-monitor/logs/data-retention-configure",
           "text": "Azure Monitor immutable logs",
           "section": "Learn more",
-          "was": "/azure/azure-monitor/logs/data-retention-archive"
+          "was": "/azure/azure-monitor/logs/data-retention-archive",
+          "checked": "2026-12-31"
         }
       ]
     },
@@ -7712,10 +7737,10 @@
     },
     {
       "path": "/training/modules/create-azure-resources-using-azure-resource-manager-templates",
-      "unitSig": "f4d341d38b1db0150239f342e28cf5f7b92d6369",
+      "unitSig": "27a93bb1b84f12789e5e83e4e26ddb5b073351a7",
       "unit": "/training/modules/create-azure-resources-using-azure-resource-manager-templates/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "docs",
@@ -8501,10 +8526,10 @@
     },
     {
       "path": "/training/modules/create-workflows",
-      "unitSig": "2520e4dc149609bd36fe8257e8a023d1764981a5",
-      "unit": "/training/modules/create-workflows/8-summary",
+      "unitSig": "2429916e336dba79e949e958d4120cd2d43c445b",
+      "unit": "/training/modules/create-workflows/summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-24",
+      "harvestedAt": "2026-12-31",
       "links": []
     },
     {
@@ -11189,10 +11214,10 @@
     },
     {
       "path": "/training/modules/describe-pipelines-concurrency",
-      "unitSig": "152c833933ddbbbcf45df57e4d1f1fa190f0d76c",
+      "unitSig": "0c1d6908f9ca55349616fcb986430333229481ee",
       "unit": "/training/modules/describe-pipelines-concurrency/9-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-21",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "docs",
@@ -13191,10 +13216,10 @@
     },
     {
       "path": "/training/modules/design-implement-data-modeling-unity-catalog",
-      "unitSig": "2fe64907802364321399acc22826bb14e0629c43",
+      "unitSig": "8ea4375ea96406f9fc9d8368948074f4a1723bf4",
       "unit": "/training/modules/design-implement-data-modeling-unity-catalog/14-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": []
     },
     {
@@ -16714,10 +16739,10 @@
     },
     {
       "path": "/training/modules/develop-monitor-status-dashboards",
-      "unitSig": "c98886f9cf6ae676042f8df7d1f794c774d51c1a",
+      "unitSig": "1eb492fcc80aad47c7134e6039432360b7bfd729",
       "unit": "/training/modules/develop-monitor-status-dashboards/11-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-24",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "docs",
@@ -17279,10 +17304,10 @@
     },
     {
       "path": "/training/modules/easy-application-upgrade",
-      "unitSig": "2ee456be9cc221f20130b200520a0eac3567b6a4",
+      "unitSig": "348c4a3f66451d4e66ad838d03ded0d34aef3be8",
       "unit": "/training/modules/easy-application-upgrade/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-24",
+      "harvestedAt": "2026-12-31",
       "links": []
     },
     {
@@ -19344,10 +19369,10 @@
     },
     {
       "path": "/training/modules/explore-azure-automation-devops",
-      "unitSig": "b78cab02188c313a31fcd4e53abb48e010b62407",
+      "unitSig": "27190097245a79ca3cf3c2b6d7ceb66f372c65c3",
       "unit": "/training/modules/explore-azure-automation-devops/13-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "docs",
@@ -21518,10 +21543,10 @@
     },
     {
       "path": "/training/modules/explore-provision-deploy-relational-database-offerings-azure",
-      "unitSig": "66eccc58de7f6a8ece3120e2cdd57650d2d1954b",
+      "unitSig": "8ea15af883ac684791f80ec22ba9426334407161",
       "unit": "/training/modules/explore-provision-deploy-relational-database-offerings-azure/6-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "learn-other",
@@ -25679,17 +25704,18 @@
     },
     {
       "path": "/training/modules/implement-desired-state-configuration-dsc",
-      "unitSig": "934a768ba8d0a8d4d2106a2520765f9e2bd3b6f6",
+      "unitSig": "c8710a15a38abb9cb907492354c98da72dfea8c9",
       "unit": "/training/modules/implement-desired-state-configuration-dsc/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-21",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "docs",
           "path": "/azure/devops/pipelines/release/define-multistage-release-process",
           "text": "Building a pipeline with DSC - Azure Pipelines",
           "section": "Additional resources",
-          "was": "/azure/devops/pipelines/release/dsc-cicd"
+          "was": "/azure/devops/pipelines/release/dsc-cicd",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
@@ -25702,14 +25728,15 @@
           "path": "/azure/governance/machine-configuration/overview/01-overview-concepts",
           "text": "Azure Machine Configuration overview",
           "section": "Additional resources",
-          "was": "/azure/governance/machine-configuration/overview"
+          "was": "/azure/governance/machine-configuration/overview",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
           "path": "/powershell/dsc/reference/resources/linux",
           "text": "DSC for Linux resources and retirement guidance",
           "section": "Additional resources",
-          "checked": "2026-12-21"
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
@@ -25721,10 +25748,10 @@
     },
     {
       "path": "/training/modules/implement-developer-self-service",
-      "unitSig": "57b32358da4478c068ea2257be703176eef9ea0f",
+      "unitSig": "8d218c537b693b9a9fbaa180eae6df29566be14a",
       "unit": "/training/modules/implement-developer-self-service/10-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "docs",
@@ -27489,24 +27516,26 @@
     },
     {
       "path": "/training/modules/implement-tools-track-usage-flow",
-      "unitSig": "3554c408eef5e7b47e085057a1c9129eb98f9f76",
+      "unitSig": "55b817652b9aad42f398c2adf3626cce0a7c4409",
       "unit": "/training/modules/implement-tools-track-usage-flow/11-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "docs",
           "path": "/azure/cloud-adoption-framework/management/monitor",
           "text": "Continuous monitoring with Azure Monitor - Azure Monitor | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/azure-monitor/continuous-monitoring"
+          "was": "/azure/azure-monitor/continuous-monitoring",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
           "path": "/azure/azure-monitor/fundamentals/overview",
           "text": "Azure Monitor overview - Azure Monitor | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/azure-monitor/overview"
+          "was": "/azure/azure-monitor/overview",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
@@ -27519,7 +27548,8 @@
           "path": "/azure/azure-monitor/fundamentals/monitor-azure-resource",
           "text": "Azure Monitor best practices - Azure Monitor | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/azure-monitor/best-practices"
+          "was": "/azure/azure-monitor/best-practices",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
@@ -27532,70 +27562,80 @@
           "path": "/azure/azure-monitor/app/javascript-sdk",
           "text": "Application Insights for JavaScript web apps - Azure Monitor | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/azure-monitor/app/javascript"
+          "was": "/azure/azure-monitor/app/javascript",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
           "path": "/kusto/query/kql-quick-reference",
           "text": "KQL quick reference | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/data-explorer/kql-quick-reference"
+          "was": "/azure/data-explorer/kql-quick-reference",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
           "path": "/kusto/query/tutorials/learn-common-operators",
           "text": "Tutorial: Use Kusto queries in Azure Data Explorer and Azure Monitor | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/data-explorer/kusto/query/tutorial"
+          "was": "/azure/data-explorer/kusto/query/tutorial",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
           "path": "/kusto/query",
           "text": "Kusto Query Language (KQL) overview | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/data-explorer/kusto/query"
+          "was": "/azure/data-explorer/kusto/query",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
           "path": "/kusto/query/time-series-analysis",
           "text": "Time series analysis in Azure Data Explorer | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/data-explorer/time-series-analysis"
+          "was": "/azure/data-explorer/time-series-analysis",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
           "path": "/kusto/query/best-practices",
           "text": "KQL best practices | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/data-explorer/kusto/query/best-practices"
+          "was": "/azure/data-explorer/kusto/query/best-practices",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
           "path": "/azure/app-testing/load-testing/overview-what-is-azure-load-testing",
           "text": "What is Azure Load Testing? | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/load-testing/overview-what-is-azure-load-testing"
+          "was": "/azure/load-testing/overview-what-is-azure-load-testing",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
           "path": "/azure/app-testing/load-testing/quickstart-create-and-run-load-test",
           "text": "Create a load test with Azure Load Testing | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/load-testing/quickstart-create-and-run-load-test"
+          "was": "/azure/load-testing/quickstart-create-and-run-load-test",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
           "path": "/azure/app-testing/load-testing/how-to-create-and-run-load-test-with-jmeter-script",
           "text": "Use a JMeter script with Azure Load Testing | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/load-testing/how-to-create-and-run-load-test-with-jmeter-script"
+          "was": "/azure/load-testing/how-to-create-and-run-load-test-with-jmeter-script",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
           "path": "/azure/app-testing/load-testing/tutorial-identify-bottlenecks-azure-portal",
           "text": "Identify performance bottlenecks with Azure Load Testing | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/load-testing/tutorial-identify-bottlenecks-azure-portal"
+          "was": "/azure/load-testing/tutorial-identify-bottlenecks-azure-portal",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
@@ -27626,7 +27666,8 @@
           "path": "/azure/azure-monitor/logs/log-powerbi",
           "text": "Power BI integration with Application Insights | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/azure-monitor/app/export-power-bi"
+          "was": "/azure/azure-monitor/app/export-power-bi",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
@@ -27639,7 +27680,8 @@
           "path": "/azure/azure-monitor/fundamentals/best-practices-security",
           "text": "Data security and privacy in Azure Monitor | Microsoft Learn",
           "section": "Learn more",
-          "was": "/azure/azure-monitor/logs/data-security"
+          "was": "/azure/azure-monitor/logs/data-security",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
@@ -27758,10 +27800,10 @@
     },
     {
       "path": "/training/modules/implement-versioning-strategy",
-      "unitSig": "b442d18e2fc224fd61cbc962ae1e2694eeae8ea3",
+      "unitSig": "96f81d7cffcb8ae9c355fe3a733e582b4f9581b0",
       "unit": "/training/modules/implement-versioning-strategy/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "docs",
@@ -27772,13 +27814,13 @@
         {
           "kind": "docs",
           "path": "/azure/devops/artifacts/quickstarts/universal-packages",
-          "text": "Publish and download universal packages - Azure Artifacts | Microsoft Learn",
+          "text": "Publish and download universal packages",
           "section": "Learn more"
         },
         {
           "kind": "docs",
           "path": "/azure/devops/artifacts/get-started-nuget",
-          "text": "Get started with NuGet packages - Azure Artifacts | Microsoft Learn",
+          "text": "Get started with NuGet packages",
           "section": "Learn more"
         },
         {
@@ -27816,7 +27858,7 @@
           "path": "/nuget/concepts/package-versioning",
           "text": "NuGet package versioning",
           "section": "Learn more",
-          "checked": "2026-12-17"
+          "checked": "2026-12-31"
         },
         {
           "kind": "external",
@@ -31372,10 +31414,10 @@
     },
     {
       "path": "/training/modules/manage-azure-pipeline-agents-pools",
-      "unitSig": "c0e56910fe949bc1425faeeb822d845f7d463e12",
+      "unitSig": "2ef0681dc95aab08edc509d8938ef5ab64141f62",
       "unit": "/training/modules/manage-azure-pipeline-agents-pools/13-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "docs",
@@ -31388,21 +31430,24 @@
           "path": "/azure/devops/pipelines/agents/linux-agent",
           "text": "Deploy an Azure Pipelines agent on Linux",
           "section": "Learn more",
-          "was": "/azure/devops/pipelines/agents/v2-linux"
+          "was": "/azure/devops/pipelines/agents/v2-linux",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
           "path": "/azure/devops/pipelines/agents/osx-agent",
           "text": "Deploy a build and release agent on macOS",
           "section": "Learn more",
-          "was": "/azure/devops/pipelines/agents/v2-osx"
+          "was": "/azure/devops/pipelines/agents/v2-osx",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
           "path": "/azure/devops/pipelines/agents/windows-agent",
           "text": "Deploy an Azure Pipelines agent on Windows",
           "section": "Learn more",
-          "was": "/azure/devops/pipelines/agents/v2-windows"
+          "was": "/azure/devops/pipelines/agents/v2-windows",
+          "checked": "2026-12-31"
         },
         {
           "kind": "docs",
@@ -33493,10 +33538,10 @@
     },
     {
       "path": "/training/modules/migrate-consolidating-secure-artifacts",
-      "unitSig": "03fa170cc43f69f3a7e269db2cb49de43f14d65a",
+      "unitSig": "a1f22d6216e97db4b86267977a023158f0a24549",
       "unit": "/training/modules/migrate-consolidating-secure-artifacts/9-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "docs",
@@ -33525,7 +33570,7 @@
         {
           "kind": "docs",
           "path": "/azure/devops/artifacts/npm/npmrc",
-          "text": "Azure Artifacts credential provider",
+          "text": "Connect to an Azure Artifacts feed - npm",
           "section": "Learn more"
         },
         {
@@ -33539,7 +33584,7 @@
           "path": "/rest/api/azure/devops/artifacts/artifact-details",
           "text": "Azure Artifacts REST API",
           "section": "Learn more",
-          "checked": "2026-12-17"
+          "checked": "2026-12-31"
         }
       ]
     },
@@ -34693,10 +34738,10 @@
     },
     {
       "path": "/training/modules/optimize-azure-reliability-with-sre-agent",
-      "unitSig": "0177bcb450aeb2c8294357f6122a5d39a1c4907a",
+      "unitSig": "97f8718ac4fff345d7f6c38f93057967859676e0",
       "unit": "/training/modules/optimize-azure-reliability-with-sre-agent/9-summary",
       "unitTitle": "Summary and next steps",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": []
     },
     {
@@ -35663,10 +35708,10 @@
     },
     {
       "path": "/training/modules/plan-fostering-inner-source",
-      "unitSig": "92ac70263b2a0f505cbd9540b289b8235f11877f",
+      "unitSig": "809e4e282243ffb874d174b4997c6cd63a313e12",
       "unit": "/training/modules/plan-fostering-inner-source/6-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "docs",
@@ -39888,10 +39933,10 @@
     },
     {
       "path": "/training/modules/security-monitoring-and-governance",
-      "unitSig": "0bd77b0efcc1c728b1ff2989af1ffb2333c8e582",
+      "unitSig": "9ba4521125e92e528c1a3da20bc412426ae0ef32",
       "unit": "/training/modules/security-monitoring-and-governance/13-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "docs",
@@ -39934,7 +39979,8 @@
           "path": "/azure/architecture/guide/devsecops/devsecops-on-aks",
           "text": "DevSecOps on Azure",
           "section": "Additional resources",
-          "was": "/azure/architecture/solution-ideas/articles/devsecops-in-azure"
+          "was": "/azure/architecture/solution-ideas/articles/devsecops-in-azure",
+          "checked": "2026-12-31"
         }
       ]
     },
@@ -40207,10 +40253,10 @@
     },
     {
       "path": "/training/modules/share-knowledge-within-teams",
-      "unitSig": "09e93bb121658610993d5677f081cfdca10daf94",
+      "unitSig": "dd832801b47f808d57df335f57ac4249b1d18fa7",
       "unit": "/training/modules/share-knowledge-within-teams/7-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "docs",
@@ -40232,17 +40278,21 @@
         },
         {
           "kind": "docs",
-          "path": "/azure/devops/boards/extensions/migrate-integrate",
-          "text": "Overview of extensions for Azure Boards - Azure DevOps | Microsoft Learn",
-          "section": "Additional resources",
-          "was": "/azure/devops/boards/extensions"
+          "path": "/azure/devops/boards/integrations/boards-teams",
+          "text": "Use Azure Boards in Microsoft Teams - Azure DevOps | Microsoft Learn",
+          "section": "Additional resources"
         },
         {
           "kind": "docs",
-          "path": "/microsoftteams/m365-custom-connectors",
-          "text": "Azure Pipelines with Microsoft Teams - Azure DevOps | Microsoft Learn",
-          "section": "Additional resources",
-          "was": "/azure/devops/pipelines/integrations/microsoft-teams"
+          "path": "/azure/devops/repos/integrations/repos-teams",
+          "text": "Use Azure Repos with Microsoft Teams - Azure DevOps | Microsoft Learn",
+          "section": "Additional resources"
+        },
+        {
+          "kind": "docs",
+          "path": "/azure/devops/service-hooks/services/teams",
+          "text": "Azure DevOps integration with Microsoft Teams - Azure DevOps | Microsoft Learn",
+          "section": "Additional resources"
         },
         {
           "kind": "external",
@@ -40304,10 +40354,10 @@
     },
     {
       "path": "/training/modules/software-composition-analysis",
-      "unitSig": "b8f5c7b64341a13eb41da7fa91044bd5ea8f8153",
+      "unitSig": "d60cab21a47e2bd7e0202431ccd425a8aa982c3b",
       "unit": "/training/modules/software-composition-analysis/10-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "docs",
@@ -40873,10 +40923,10 @@
     },
     {
       "path": "/training/modules/transition-traditional-ops-agent-automation",
-      "unitSig": "4077c2b5ca684f625cc353360cf1e4e1c80a4ccc",
+      "unitSig": "fd4bb1d542e583d910dba6e703d9496313e5abd8",
       "unit": "/training/modules/transition-traditional-ops-agent-automation/8-summary",
       "unitTitle": "Summary",
-      "harvestedAt": "2026-12-17",
+      "harvestedAt": "2026-12-31",
       "links": [
         {
           "kind": "training",
